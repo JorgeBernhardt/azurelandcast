@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Production: npx wrangler deploy --env=""
+  "name": "azurelandcast",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  },
+  // Uncomment once the domain is an active zone in Cloudflare:
+  // "routes": [{ "pattern": "azurelandcast.com", "custom_domain": true }],
+  "env": {
+    // Test: npx wrangler deploy --env dev
+    "dev": {
+      "name": "azurelandcast-dev",
+      // Always keep this key: without it, dev would inherit the production domain.
+      // Once the zone is active: [{ "pattern": "dev.azurelandcast.com", "custom_domain": true }]
+      "routes": []
+    }
+  }
+}

@@ -1,0 +1,10 @@
+baseURL: https://azurelandcast.com/
+title: Azure Landcast
+defaultContentLanguage: en
+enableRobotsTXT: true
+disableKinds: [taxonomy, term, rss]
+module:
+  hugoVersion:
+    min: 0.146.0
+params:
+  description: Technical tools for Azure and Terraform that run in your browser.

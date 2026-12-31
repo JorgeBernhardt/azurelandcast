@@ -1,0 +1,2 @@
+# Applied on top of hugo.yaml with: hugo --environment dev
+baseURL: https://dev.azurelandcast.com/

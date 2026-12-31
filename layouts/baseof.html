@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}: {{ .Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ .Description | default site.Params.description }}">
+  {{ if ne hugo.Environment "production" }}<meta name="robots" content="noindex, nofollow">{{ end }}
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta property="og:title" content="{{ .Title }}">
+  <meta property="og:description" content="{{ .Description | default site.Params.description }}">
+  <meta property="og:image" content="{{ "cover.png" | absURL }}">
+  <meta name="theme-color" content="#050507">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  {{ with resources.Get "theme.ts" | js.Build (dict "minify" true "target" "es2020") | fingerprint }}
+  <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+  {{ end }}
+  {{ with resources.Get "css/main.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+  {{ end }}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  {{ if ne hugo.Environment "production" }}<p class="env">Test environment</p>{{ end }}
+  <header class="site"><div class="wrap"><a class="brand" href="/"><img src="/logo.svg" alt="" width="36" height="36">Azure Landcast</a><nav><a href="/tools/">Tools</a><button type="button" id="theme" class="quiet" hidden></button></nav></div></header>
+  {{ block "hero" . }}{{ end }}
+  <main id="main" class="wrap">{{ block "main" . }}{{ end }}</main>
+  <footer class="site wrap">A personal project, not affiliated with Microsoft. Azure is a trademark of Microsoft.</footer>
+</body>
+</html>

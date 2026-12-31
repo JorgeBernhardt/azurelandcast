@@ -1,0 +1,8 @@
+node_modules/
+public/
+resources/
+.wrangler/
+.hugo_build.lock
+assets/jsconfig.json
+.env*
+.dev.vars*
