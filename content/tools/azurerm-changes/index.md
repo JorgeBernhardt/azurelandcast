@@ -15,14 +15,20 @@ related_tools: [resource-id-explorer]
 ---
 ## Choose how to see it
 
-- **What to do:** the changes grouped by action. Start here if you are not sure.
+- **Changes:** what to do, grouped by action. In the list, each resource opens its own changes. On the page of a resource, choose a release on the line to see only that one.
 - **In my code:** your own Terraform code, with a note next to each line that changes.
-- **Bars:** each property over time, in color.
-- **By version** and **Route:** on the page of each resource. The route only stops at the versions where something changes.
 
 Your choice is remembered in this browser.
 
-## What the colors mean
+## What the marks mean
+
+- **Full, change your code:** something you use may be gone, renamed or now required.
+- **Half, be careful:** a new default, or a change that can now recreate the resource.
+- **Hollow:** nothing to do. Fewer changes recreate the resource, or there is something new.
+
+The chart compares each release with the one before it. The columns of releases with more than 60 changes are cut, with the number on top.
+
+## What happens when you change a property
 
 - **Replaces:** changing the property destroys the resource and creates it again.
 - **Sometimes replaces:** it depends on the values, for example when you reduce a size.

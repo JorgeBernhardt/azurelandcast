@@ -22,15 +22,18 @@
 </section>
 
 <section id="write" class="gate">
-<h2>What happens if I change…</h2>
-<p>Every property in azurerm {{ with $r.removed }}before {{ . }}{{ else }}{{ $data.latest }}{{ end }}.</p>
+{{ $n := dict }}{{ range $r.groups }}{{ $n = merge $n (dict .effect .count) }}{{ end }}
+<h2>{{ if $n.replace }}Changing {{ $n.replace }} of its {{ $r.total }} properties replaces the resource.{{ with $n.conditional }} {{ . }} more {{ cond (eq (int .) 1) "does" "do" }}, depending on the values.{{ end }}{{ else if $n.conditional }}Changing {{ $n.conditional }} of its {{ $r.total }} properties can replace the resource, depending on the values.{{ else }}We found no property that replaces the resource.{{ end }}</h2>
+<p>In azurerm {{ with $r.removed }}before {{ . }}{{ else }}{{ $data.latest }}{{ end }}.</p>
+<div id="find-property"></div>
 <svg class="share" viewBox="0 0 {{ $r.total }} 10" preserveAspectRatio="none" aria-hidden="true">
-  {{ range $r.groups }}{{ if .count }}<rect class="{{ .effect }}" x="{{ .x }}" y="{{ if eq .effect "conditional" }}5{{ else }}0{{ end }}" width="{{ .count }}" height="{{ if eq .effect "conditional" }}5{{ else }}10{{ end }}"/>{{ end }}{{ end }}
+  {{ range $r.groups }}{{ if .count }}{{ if eq .effect "conditional" }}<rect class="some" x="{{ .x }}" width="{{ .count }}" height="5"/>{{ end }}<rect class="{{ .effect }}" x="{{ .x }}" y="{{ if eq .effect "conditional" }}5{{ else }}0{{ end }}" width="{{ .count }}" height="{{ if eq .effect "conditional" }}5{{ else }}10{{ end }}"/>{{ end }}{{ end }}
 </svg>
-<div class="groups">
+<div id="effects" class="effects">
 {{ range $r.groups }}{{ if .count }}
-  <details{{ if or (ne .effect "update") (le .count 40) }} open{{ end }}><summary><i class="key {{ .effect }}"></i>{{ index $label .effect }} <span>{{ .count }}</span></summary>
-  <ul>{{ range .names }}<li><code>{{ . }}</code></li>{{ end }}</ul></details>
+  <section><h3><i class="key {{ .effect }}"></i>{{ index $label .effect }} <span>{{ .count }}</span></h3>
+  <ul>{{ range first 14 .names }}{{ partial "property.html" . }}{{ end }}</ul>
+  {{ with after 14 .names }}<details><summary>{{ len . }} more</summary><ul>{{ range . }}{{ partial "property.html" . }}{{ end }}</ul></details>{{ end }}</section>
 {{ end }}{{ end }}
 </div>
 {{ with $r.corrected }}

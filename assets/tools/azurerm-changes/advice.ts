@@ -1,7 +1,9 @@
 /** Turns the differences between two versions into what the reader has to do about them. */
-import { compare, type ChangeData, type Effect, type Move, type ResourceData } from "./logic";
+import { compare, touched, type ChangeData, type Effect, type Move, type ResourceData } from "./logic";
 
 export type Group = "edit" | "careful" | "easier" | "new";
+/** From what needs work to what does not. */
+export const GROUPS: readonly Group[] = ["edit", "careful", "easier", "new"];
 export interface Advice {
   group: Group;
   /** The property or block, as a path. Empty when it is about the whole resource. */
@@ -111,11 +113,24 @@ export function adviseResource(data: ChangeData, resource: ResourceData, from: n
 /** How many properties need attention: several notes about one property count once. */
 export const countOf = (advice: Advice[], group: Group) => new Set(advice.filter((a) => a.group === group).map((a) => a.path)).size;
 
+/** The group that matters most in a list of advice. */
+export const worst = (advice: Advice[]): Group => GROUPS.find((g) => advice.some((a) => a.group === g)) ?? "new";
+
+/** How many properties each release changes, against the one before it. */
+export function perRelease(data: ChangeData): Record<Group, number[]> {
+  const row = () => data.versions.map(() => 0);
+  const out = { edit: row(), careful: row(), easier: row(), new: row() };
+  for (const r of data.resources) for (const v of touched(r)) {
+    const advice = adviseResource(data, r, v - 1, v);
+    for (const g of GROUPS) out[g][v]! += countOf(advice, g);
+  }
+  return out;
+}
+
 /** The versions where something changes, in order. What needs work goes first in each one. */
 export function stopsOf(advice: Advice[]): { version: number; advice: Advice[] }[] {
-  const order: Group[] = ["edit", "careful", "easier", "new"];
   return [...new Set(advice.map((a) => a.version))].sort((a, b) => a - b)
-    .map((version) => ({ version, advice: advice.filter((a) => a.version === version).sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group)) }));
+    .map((version) => ({ version, advice: advice.filter((a) => a.version === version).sort((a, b) => GROUPS.indexOf(a.group) - GROUPS.indexOf(b.group)) }));
 }
 
 export function headline(advice: Advice[]): string {

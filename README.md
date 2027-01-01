@@ -75,4 +75,6 @@ It stops without touching the data when the numbers look wrong; after checking w
 builds run it. `scripts/azurerm/corrections.json` lists known errors in the provider docs.
 
 In `assets/tools/azurerm-changes`, `advice.ts` decides what each change means for the reader,
-`code.ts` marks Terraform code, and `views.ts` draws the views. To add a view, add it to `VIEWS`.
+`code.ts` marks Terraform code, and `views.ts` draws the parts that every page shares: the line of releases, the list of changes
+and the marks (full, half or hollow), always with the same meaning. `main.ts` is the comparison of every
+resource and `page.ts` the page of one.

@@ -1,135 +1,158 @@
 import { el, svg } from "../../lib/dom";
-import { adviseResource, countOf, type Advice, type Group } from "./advice";
+import { adviseResource, countOf, GROUPS, perRelease, type Advice, type Group } from "./advice";
 import { annotate } from "./code";
-import { changeMap, compare, exists, MAP_ROWS, resourcesIn, type ChangeData, type Move, type ResourceData } from "./logic";
-import { adviceGroups, barsView, codeView, GROUP, GROUPS, key, link, rangePicker, saveCode, savedCode, savedView, viewPicker, type View } from "./views";
+import { exists, wanted, type ChangeData, type ResourceData } from "./logic";
+import { breaks, changes, codeView, GROUP, line, link, mark, rangePicker, saveCode, savedCode, savedView, viewPicker } from "./views";
 
 const data = JSON.parse(document.getElementById("data")!.textContent!) as ChangeData;
 const { versions } = data;
 const last = versions.length - 1;
-const PAGE = 20;
-const ROW: Record<(typeof MAP_ROWS)[number], string> = { replace: "Replaces", conditional: "Sometimes", gone: "Removed", update: "In place" };
-const KIND: Record<(typeof MAP_ROWS)[number], string> = { replace: "now replace", conditional: "now replace in some cases", gone: "removed", update: "no longer replace" };
-const byName = new Map(data.resources.map((r) => [r[0], r]));
+const PAGE = 15;
+const byName = new Set(data.resources.map((r) => r[0]));
+const counts = perRelease(data);
 
-const views: View[] = ["advice", "code", "bars"];
-let view = savedView(views);
-const shown = new Set<Group>(["edit", "careful", "easier"]);
-let code = savedCode();
+let view = savedView();
+let text = savedCode();
 let limit = PAGE;
+const shown = new Set<Group>(["edit", "careful"]);
+const open = new Set<string>();
 const range = rangePicker(versions, () => { limit = PAGE; render(); });
 
-// The map: one column per version, one row per kind of change. Drag across it to choose the range.
-const counts = changeMap(data);
-const H = 30;
-const level = (n: number) => (n > 29 ? 4 : n > 9 ? 3 : n > 2 ? 2 : 1);
-const selection = svg("rect", { class: "selection", y: 0, height: MAP_ROWS.length * H });
-const cursor = svg("rect", { class: "cursor", y: 0, width: 1, height: MAP_ROWS.length * H });
-const map = svg("svg", { viewBox: `0 0 ${versions.length} ${MAP_ROWS.length * H}`, preserveAspectRatio: "none", role: "img", "aria-label": "Changes in each provider version. Use the From and To menus to choose the range." }, selection);
-MAP_ROWS.forEach((row, y) => counts[row].forEach((n, x) => {
-  map.append(svg("rect", { class: n ? `cell ${row} l${level(n)}` : "cell", x: x + 0.1, y: y * H + 2, width: 0.8, height: H - 4 }));
-}));
-versions.forEach((v, x) => { if (x && v.endsWith(".0.0")) map.append(svg("rect", { class: "major", x: x - 0.06, y: 0, width: 0.12, height: MAP_ROWS.length * H })); });
-map.append(cursor);
+// One column per release. Drag across them to choose the range.
+const CAP = 60; // A major release has hundreds: its column is cut, and says how many.
+const [TOP, HEIGHT, LEFT] = [26, 130, 28];
+const drawing = el("div", { className: "drawing" });
 const readout = el("p", { className: "readout" });
-const describe = (x: number) => {
-  const parts = MAP_ROWS.filter((r) => counts[r][x]).map((r) => `${counts[r][x]} ${KIND[r]}`);
-  return [el("b", {}, versions[x]!), ` ${parts.length ? parts.join(", ") : "no changes of this kind"}`];
-};
-const column = (e: PointerEvent) => { const b = map.getBoundingClientRect(); return Math.min(last, Math.max(0, Math.floor(((e.clientX - b.left) / b.width) * versions.length))); };
-let anchor = -1;
-map.addEventListener("pointerdown", (e) => { anchor = column(e); map.setPointerCapture(e.pointerId); });
-map.addEventListener("pointermove", (e) => {
-  const x = column(e);
-  cursor.setAttribute("x", String(x));
-  readout.replaceChildren(...describe(x));
-  if (anchor >= 0 && x !== anchor) { range.set(anchor, x); }
-});
-map.addEventListener("pointerup", () => (anchor = -1));
-map.addEventListener("pointercancel", () => (anchor = -1));
-map.addEventListener("pointerleave", idle);
-function idle(): void { cursor.setAttribute("x", "-5"); readout.replaceChildren("A stronger color means more changes. Drag across the map to choose a range."); }
+function say(i?: number): void {
+  if (i === undefined) return readout.replaceChildren("Drag across the releases to choose a range.");
+  const parts = GROUPS.filter((g) => counts[g][i]).map((g) => `${counts[g][i]} ${GROUP[g].title.toLowerCase()}`);
+  readout.replaceChildren(el("b", {}, versions[i]!), ` ${parts.join(", ") || "nothing to do"}`);
+}
+function drawReleases(): void {
+  const width = Math.max(280, drawing.clientWidth);
+  const step = (width - LEFT) / versions.length;
+  const base = TOP + HEIGHT;
+  const at = (i: number) => LEFT + i * step;
+  const node = svg("svg", { class: "releases", width, height: base + 26, viewBox: `0 0 ${width} ${base + 26}`, role: "img", "aria-label": "Changes in each azurerm release. Use the From and To menus to choose the range." });
+  const label = (x: number, y: number, value: string, anchor = "middle", name = "") => { const t = svg("text", { x, y, class: name, "text-anchor": anchor }); t.textContent = value; node.append(t); };
+  const selection = svg("rect", { class: "selection", x: at(range.from + 1), y: 0, width: (range.to - range.from) * step, height: base });
+  node.append(selection);
+  for (const n of [0, 20, 40]) {
+    const y = base - (n / CAP) * HEIGHT;
+    node.append(svg("line", { class: "grid", x1: LEFT, x2: width, y1: y, y2: y }));
+    label(LEFT - 6, y + 4, String(n), "end");
+  }
+  versions.forEach((v, i) => {
+    const parts = GROUPS.filter((g) => shown.has(g) && counts[g][i]).map((g) => [g, counts[g][i]!] as const);
+    const total = parts.reduce((n, [, k]) => n + k, 0);
+    let y = base;
+    for (const [g, n] of parts) {
+      const height = (n / Math.max(CAP, total)) * HEIGHT;
+      y -= height;
+      node.append(svg("rect", { class: `column ${g}`, x: at(i) + step * 0.12, y, width: step * 0.76, height: Math.max(1, height - (parts.length > 1 ? 1 : 0)) }));
+    }
+    const middle = at(i) + step / 2;
+    if (total > CAP) { node.append(svg("path", { class: "cut", d: `M${at(i) - 2} ${TOP + 16}l${step + 4} -6v4l${-step - 4} 6z` })); label(middle, TOP - 8, String(total), "middle", "count"); }
+    if (i === last) label(width, base + 18, v, "end");
+    else if (v.endsWith(".0.0") && width - at(i) > 80) label(Math.max(middle, LEFT + 14), base + 18, v);
+  });
+  const cursor = svg("rect", { class: "cursor", x: -99, y: 0, width: step, height: base });
+  node.append(cursor);
+  const column = (e: PointerEvent) => Math.min(last, Math.max(0, Math.floor((e.clientX - node.getBoundingClientRect().left - LEFT) / step)));
+  let anchor = -1;
+  node.onpointerdown = (e) => { anchor = column(e); node.setPointerCapture(e.pointerId); };
+  node.onpointermove = (e) => {
+    const i = column(e);
+    cursor.setAttribute("x", String(at(i)));
+    say(i);
+    if (anchor < 0 || i === anchor) return;
+    selection.setAttribute("x", String(at(Math.min(anchor, i))));
+    selection.setAttribute("width", String((Math.abs(i - anchor) + 1) * step));
+  };
+  // The first column chosen is a release to arrive at, so the range starts in the one before it.
+  node.onpointerup = (e) => { const i = column(e); if (anchor >= 0 && i !== anchor) range.set(Math.max(0, Math.min(anchor, i) - 1), Math.max(anchor, i)); anchor = -1; };
+  node.onpointercancel = () => drawReleases();
+  node.onpointerleave = () => { cursor.setAttribute("x", "-99"); say(); };
+  drawing.replaceChildren(node);
+}
 
 const totals = el("div", { className: "totals" });
 const heading = el("h2");
-const whole = el("div");
-const results = el("div", { className: "impacts" });
+const results = el("div");
 const more = el("button", { type: "button" });
 more.onclick = () => { limit = Infinity; render(); };
 
-const groupOf = (m: Move): Group => (m.kind === "new" ? "new" : m.kind === "gone" ? "edit" : m.kind === "replace" || m.from === "update" ? "careful" : "easier");
 interface Found { resource: ResourceData; advice: Advice[]; gone: boolean }
-const WEIGHT: Record<Group, number> = { edit: 100, careful: 30, easier: 1, new: 0 };
-const weight = (f: Found) => f.advice.reduce((n, a) => n + WEIGHT[a.group] * (a.source === "docs" ? 0.1 : 1), 0);
+const count = (f: Found, g: Group) => countOf(f.advice, g);
 
-function find(): Found[] {
-  const mine = resourcesIn(code);
-  return data.resources.filter(([name]) => !mine.size || mine.has(name))
-    .map((resource) => ({ resource, advice: adviseResource(data, resource, range.from, range.to), gone: exists(resource[1], resource[2], range.from) && !exists(resource[1], resource[2], range.to) }))
-    .filter((f) => f.advice.length).sort((a, b) => weight(b) - weight(a) || a.resource[0].localeCompare(b.resource[0]));
+/** One line per resource. It opens the same list as its own page. */
+function row(f: Found): HTMLElement {
+  const name = f.resource[0];
+  const details = el("details", { open: open.has(name) }, el("summary", {}, el("code", {}, ...breaks(name)), line(f.advice, versions, { from: range.from, to: range.to, width: 150, mini: true }),
+    el("span", { className: "numbers" }, ...GROUPS.filter((g) => shown.has(g)).map((g) => el("span", { className: count(f, g) ? "" : "none" }, mark(g), el("span", { className: "sr" }, `${GROUP[g].title}: `), String(count(f, g)))))));
+  const fill = () => {
+    if (!details.open) { open.delete(name); return; }
+    open.add(name);
+    if (details.children.length < 2) details.append(el("div", { className: "inside" }, ...changes(f.advice, versions), el("p", {}, "Open ", link(name))));
+  };
+  details.ontoggle = fill;
+  fill();
+  return el("li", {}, details);
 }
-
-function removedView(found: Found[]): HTMLElement[] {
-  if (!found.length) return [];
-  const row = ({ resource, advice: [a] }: Found) => el("li", {}, link(resource[0]), ...(a!.use.length
-    ? [el("span", { className: "arrow" }, "→"), ...a!.use.flatMap((u, i) => [...(i ? [" or "] : []), byName.has(u.replace("azurerm_", "")) ? link(u.replace("azurerm_", "")) : el("code", {}, u)])]
-    : [el("span", { className: "arrow" }, " "), el("small", {}, "no replacement given")]));
-  return [el("details", { className: "whole", open: found.length <= 8 }, el("summary", {}, key("gone"), `${found.length} ${found.length === 1 ? "resource" : "resources"} removed`), el("ul", {}, ...found.map(row)))];
+/** Removed resources are a different kind of work: they go together. */
+function removedRow(gone: Found[], unfolded: boolean): HTMLElement[] {
+  if (!gone.length) return [];
+  const use = (u: string) => (byName.has(u.replace("azurerm_", "")) ? link(u.replace("azurerm_", "")) : el("code", {}, ...breaks(u)));
+  return [el("li", { className: "removed" }, el("details", { open: unfolded }, el("summary", {}, el("b", {}, `${gone.length} ${gone.length === 1 ? "resource" : "resources"} removed`), el("small", {}, "and what to use instead")),
+    el("ul", {}, ...gone.map(({ resource, advice: [a] }) => el("li", {}, link(resource[0]), el("span", {}, ...(a!.use.length ? a!.use.flatMap((u, i) => [...(i ? [" or "] : []), use(u)]) : [el("small", {}, "no replacement given")])))))))];
 }
 
 function render(): void {
-  selection.setAttribute("x", String(range.from + 1));
-  selection.setAttribute("width", String(Math.max(0, range.to - range.from)));
-  const all = find();
+  const filter = wanted(text);
+  const all: Found[] = data.resources.filter(([name]) => filter.test(name))
+    .map((resource) => ({ resource, advice: adviseResource(data, resource, range.from, range.to), gone: exists(resource[1], resource[2], range.from) && !exists(resource[1], resource[2], range.to) }))
+    .filter((f) => f.advice.length);
   totals.replaceChildren(...GROUPS.map((g) => {
-    const n = all.reduce((sum, f) => sum + countOf(f.advice, g), 0);
-    const b = el("button", { type: "button", className: g }, el("b", { className: "flaps" }, ...[...String(n)].map((d) => el("i", {}, d))), el("span", {}, GROUP[g].title));
-    b.setAttribute("aria-label", `${n} ${GROUP[g].title}`);
+    const b = el("button", { type: "button", className: g }, el("b", {}, String(all.reduce((n, f) => n + count(f, g), 0))), el("span", {}, mark(g), GROUP[g].title));
     b.setAttribute("aria-pressed", String(shown.has(g)));
     b.onclick = () => { if (!shown.delete(g)) shown.add(g); limit = PAGE; render(); totals.querySelector<HTMLElement>(`.${g}`)!.focus(); };
     return b;
   }));
-  const mine = resourcesIn(code);
-  found.textContent = mine.size ? `Showing only your ${mine.size} resource ${mine.size === 1 ? "type" : "types"}.` : code.trim() ? "No azurerm resources found in this text." : "";
+  drawReleases();
+  const unknown = !filter.code && /[^a-z0-9_ ]/i.test(text.trim());
+  found.textContent = filter.code ? "Showing only the resources in your code." : unknown ? "No azurerm resources found in this text." : "";
+  paste.rows = view === "code" || text.includes("\n") ? 6 : 1;
+  const visible = all.map((f) => ({ ...f, advice: f.advice.filter((a) => shown.has(a.group)) })).filter((f) => f.advice.length)
+    .sort((a, b) => count(b, "edit") - count(a, "edit") || count(b, "careful") - count(a, "careful") || a.resource[0].localeCompare(b.resource[0]));
   more.hidden = true;
-  whole.replaceChildren();
   if (view === "code") {
-    const hasCode = /resource\s+"azurerm_/.test(code);
-    heading.textContent = hasCode ? "Your code, with the lines that change" : "Paste your code to see the lines that change";
-    if (!hasCode) box.open = true;
-    const cache = new Map(all.map((f) => [f.resource[0], f.advice.filter((a) => shown.has(a.group))]));
-    results.replaceChildren(...(hasCode ? [codeView(annotate(code, (name) => cache.get(name) ?? []), versions)] : []));
+    const own = /resource\s+"azurerm_/.test(text);
+    heading.textContent = own ? "Your code, with the lines that change" : "Paste your code to see the lines that change";
+    const notes = new Map(visible.map((f) => [f.resource[0], f.advice]));
+    results.replaceChildren(...(own ? [codeView(annotate(text, (name) => notes.get(name) ?? []), versions)] : []));
     return;
   }
-  const visible = all.map((f) => ({ ...f, advice: f.advice.filter((a) => shown.has(a.group)) })).filter((f) => f.advice.length);
   const gone = visible.filter((f) => f.gone);
   const moved = visible.filter((f) => !f.gone);
-  heading.textContent = `${visible.length} ${visible.length === 1 ? "resource" : "resources"} to review`;
-  whole.replaceChildren(...removedView(gone));
-  const cards = moved.slice(0, limit).map((f) => {
-    const moves = view === "bars" ? (compare({ versions, resources: [f.resource] }, range.from, range.to)[0]?.moves ?? []).filter((m) => shown.has(groupOf(m))) : [];
-    const body = view === "advice" ? adviceGroups(f.advice, versions) : moves.length ? [barsView(moves, range.from, range.to, versions)] : [el("p", {}, "Only new defaults or rules. See “What to do”.")];
-    return el("article", { className: view }, el("h3", {}, link(f.resource[0])), el("div", {}, ...body));
-  });
-  results.replaceChildren(...cards);
-  if (!visible.length) results.append(el("p", {}, range.from === range.to ? "Choose two different versions." : "Nothing to review with these filters."));
+  heading.textContent = `${moved.length} ${moved.length === 1 ? "resource" : "resources"} to review${gone.length ? `, and ${gone.length} removed` : ""}`;
+  results.replaceChildren(visible.length ? el("ul", { className: "resources" }, ...removedRow(gone, gone.length <= 3), ...moved.slice(0, limit).map(row))
+    : el("p", {}, range.from === range.to ? "Choose two different versions." : "Nothing to review with these filters."));
   more.hidden = moved.length <= limit;
   more.textContent = `Show all ${moved.length}`;
 }
 
-const paste = el("textarea", { id: "mine", rows: 6, spellcheck: false, value: code, placeholder: 'resource "azurerm_storage_account" "logs" { … }' });
+const paste = el("textarea", { id: "mine", rows: 1, spellcheck: false, value: text, placeholder: "storage_account" });
 const found = el("p", { className: "status" });
 found.setAttribute("role", "status");
-paste.oninput = () => { code = paste.value; saveCode(code); limit = PAGE; render(); };
-const box = el("details", {}, el("summary", {}, "Show only what I use"), el("label", { htmlFor: "mine" }, "Paste your Terraform code, or the output of terraform state list. It never leaves your browser."), paste, found);
-box.open = code.trim() !== "";
+paste.oninput = () => { text = paste.value; saveCode(wanted(text).code ? text : ""); limit = PAGE; render(); };
 
-idle();
+say();
 document.getElementById("tool")!.replaceChildren(
-  range.element,
-  el("div", { className: "map" }, el("div", { className: "rows" }, ...MAP_ROWS.map((r) => el("span", {}, key(r), ROW[r]))), map as unknown as HTMLElement,
-    el("div", { className: "ends" }, el("span", {}, versions[0]!), el("span", {}, versions[last]!))),
-  readout, totals, viewPicker(views, view, (v) => { view = v; limit = PAGE; render(); }), box,
-  heading, whole, results, more,
+  range.element, totals, drawing, readout,
+  el("label", { htmlFor: "mine" }, "Show only what I use"), paste,
+  el("p", { className: "hint" }, "A name, your Terraform code or the output of ", el("code", {}, "terraform state list"), ". It never leaves your browser."), found,
+  viewPicker(view, (v) => { view = v; limit = PAGE; render(); }), heading, results, more,
 );
+let width = 0;
+new ResizeObserver(() => { if (drawing.clientWidth !== width) { width = drawing.clientWidth; drawReleases(); } }).observe(drawing);
 render();
