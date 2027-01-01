@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_automation_hybrid_runbook_worker",
+ "properties": {
+  "automation_account_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "vm_resource_id": {
+   "effect": "replace"
+  },
+  "worker_group_name": {
+   "effect": "replace"
+  },
+  "worker_id": {
+   "effect": "replace"
+  }
+ }
+}

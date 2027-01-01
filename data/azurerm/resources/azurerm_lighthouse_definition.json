@@ -1,0 +1,80 @@
+{
+ "name": "azurerm_lighthouse_definition",
+ "properties": {
+  "approver.principal_display_name": {
+   "effect": "update"
+  },
+  "approver.principal_id": {
+   "effect": "update"
+  },
+  "authorization": {
+   "effect": "update"
+  },
+  "authorization.delegated_role_definition_ids": {
+   "effect": "update"
+  },
+  "authorization.principal_display_name": {
+   "effect": "update"
+  },
+  "authorization.principal_id": {
+   "effect": "update"
+  },
+  "authorization.role_definition_id": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "eligible_authorization": {
+   "effect": "update"
+  },
+  "eligible_authorization.just_in_time_access_policy": {
+   "effect": "update"
+  },
+  "eligible_authorization.principal_display_name": {
+   "effect": "update"
+  },
+  "eligible_authorization.principal_id": {
+   "effect": "update"
+  },
+  "eligible_authorization.role_definition_id": {
+   "effect": "update"
+  },
+  "just_in_time_access_policy.approver": {
+   "effect": "update"
+  },
+  "just_in_time_access_policy.maximum_activation_duration": {
+   "effect": "update"
+  },
+  "just_in_time_access_policy.multi_factor_auth_provider": {
+   "effect": "update"
+  },
+  "lighthouse_definition_id": {
+   "effect": "replace"
+  },
+  "managing_tenant_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "plan": {
+   "effect": "update"
+  },
+  "plan.name": {
+   "effect": "update"
+  },
+  "plan.product": {
+   "effect": "update"
+  },
+  "plan.publisher": {
+   "effect": "update"
+  },
+  "plan.version": {
+   "effect": "update"
+  },
+  "scope": {
+   "effect": "replace"
+  }
+ }
+}

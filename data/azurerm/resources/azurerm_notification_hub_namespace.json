@@ -1,0 +1,50 @@
+{
+ "name": "azurerm_notification_hub_namespace",
+ "properties": {
+  "enabled": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "namespace_type": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "replication_region": {
+   "effect": "replace",
+   "since": "4.48.0"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zone_redundancy_enabled": {
+   "effect": "replace",
+   "since": "4.48.0"
+  }
+ }
+}

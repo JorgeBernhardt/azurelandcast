@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_express_route_circuit_connection",
+ "properties": {
+  "address_prefix_ipv4": {
+   "effect": "replace"
+  },
+  "address_prefix_ipv6": {
+   "effect": "update"
+  },
+  "authorization_key": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "peer_peering_id": {
+   "effect": "replace"
+  },
+  "peering_id": {
+   "effect": "replace"
+  }
+ }
+}

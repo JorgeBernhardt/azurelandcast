@@ -1,0 +1,47 @@
+{
+ "name": "azurerm_application_insights_workbook_template",
+ "properties": {
+  "author": {
+   "effect": "update"
+  },
+  "galleries": {
+   "effect": "update"
+  },
+  "galleries.category": {
+   "effect": "update"
+  },
+  "galleries.name": {
+   "effect": "update"
+  },
+  "galleries.order": {
+   "effect": "update"
+  },
+  "galleries.resource_type": {
+   "effect": "update"
+  },
+  "galleries.type": {
+   "effect": "update"
+  },
+  "localized": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "priority": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "template_data": {
+   "effect": "update"
+  }
+ }
+}

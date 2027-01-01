@@ -1,0 +1,56 @@
+{
+ "name": "azurerm_lb",
+ "properties": {
+  "edge_zone": {
+   "effect": "replace"
+  },
+  "frontend_ip_configuration": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.gateway_load_balancer_frontend_ip_configuration_id": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.name": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.private_ip_address": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.private_ip_address_allocation": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.private_ip_address_version": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.public_ip_address_id": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.public_ip_prefix_id": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.subnet_id": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.zones": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "replace"
+  },
+  "sku_tier": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "name": "azurerm_api_connection",
+ "properties": {
+  "display_name": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.22.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "managed_api_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameter_values": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.22.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

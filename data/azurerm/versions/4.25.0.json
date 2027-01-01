@@ -1,0 +1,120 @@
+{
+ "version": "4.25.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "zones",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_key_vault_managed_hardware_security_module_role_definition",
+   "property": "managed_hsm_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_linux_function_app_slot",
+   "property": "vnet_image_pull_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_job_agent",
+   "property": "identity",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_job_agent",
+   "property": "identity.identity_ids",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_job_agent",
+   "property": "identity.type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_job_agent",
+   "property": "sku",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "system_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_virtual_hub_connection",
+   "property": "routing.static_vnet_propagate_static_routes_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "content_share_force_disabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "daily_memory_time_quota",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "https_only",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "key_vault_reference_identity_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "site_config.scm_minimum_tls_version",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "storage_account.access_key",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "storage_account.account_name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "storage_account.mount_path",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "storage_account.name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "storage_account.share_name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "storage_account.type",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_key_vault_managed_hardware_security_module_role_definition",
+   "property": "vault_base_url",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_linux_web_app_slot",
+   "property": "slow_request.path",
+   "from": "update"
+  }
+ ],
+ "changed": []
+}

@@ -1,0 +1,47 @@
+{
+ "name": "azurerm_monitor_smart_detector_alert_rule",
+ "properties": {
+  "action_group": {
+   "effect": "update"
+  },
+  "action_group.email_subject": {
+   "effect": "update"
+  },
+  "action_group.ids": {
+   "effect": "update"
+  },
+  "action_group.webhook_payload": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "detector_type": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "frequency": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "scope_resource_ids": {
+   "effect": "update"
+  },
+  "severity": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "throttling_duration": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "name": "azurerm_stack_hci_network_interface",
+ "since": "4.9.0",
+ "properties": {
+  "custom_location_id": {
+   "effect": "replace"
+  },
+  "dns_servers": {
+   "effect": "replace"
+  },
+  "ip_configuration": {
+   "effect": "replace"
+  },
+  "ip_configuration.private_ip_address": {
+   "effect": "replace"
+  },
+  "ip_configuration.subnet_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "mac_address": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

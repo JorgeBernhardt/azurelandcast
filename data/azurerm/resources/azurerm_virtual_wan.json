@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_virtual_wan",
+ "properties": {
+  "allow_branch_to_branch_traffic": {
+   "effect": "update"
+  },
+  "disable_vpn_encryption": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "office365_local_breakout_category": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "name": "azurerm_site_recovery_vmware_replicated_vm",
+ "properties": {
+  "appliance_name": {
+   "effect": "replace"
+  },
+  "default_log_storage_account_id": {
+   "effect": "replace"
+  },
+  "default_recovery_disk_type": {
+   "effect": "replace"
+  },
+  "default_target_disk_encryption_set_id": {
+   "effect": "replace"
+  },
+  "license_type": {
+   "effect": "update"
+  },
+  "managed_disk": {
+   "effect": "conditional"
+  },
+  "managed_disk.disk_id": {
+   "effect": "update"
+  },
+  "managed_disk.log_storage_account_id": {
+   "effect": "update"
+  },
+  "managed_disk.target_disk_encryption_set_id": {
+   "effect": "update"
+  },
+  "managed_disk.target_disk_type": {
+   "effect": "update"
+  },
+  "multi_vm_group_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_interface": {
+   "effect": "update"
+  },
+  "network_interface.is_primary": {
+   "effect": "update"
+  },
+  "network_interface.source_mac_address": {
+   "effect": "update"
+  },
+  "network_interface.target_static_ip": {
+   "effect": "update"
+  },
+  "network_interface.target_subnet_name": {
+   "effect": "update"
+  },
+  "network_interface.test_subnet_name": {
+   "effect": "update"
+  },
+  "physical_server_credential_name": {
+   "effect": "replace"
+  },
+  "recovery_replication_policy_id": {
+   "effect": "update"
+  },
+  "recovery_vault_id": {
+   "effect": "update"
+  },
+  "source_vm_name": {
+   "effect": "replace"
+  },
+  "target_availability_set_id": {
+   "effect": "update"
+  },
+  "target_boot_diagnostics_storage_account_id": {
+   "effect": "update"
+  },
+  "target_network_id": {
+   "effect": "update"
+  },
+  "target_proximity_placement_group_id": {
+   "effect": "update"
+  },
+  "target_resource_group_id": {
+   "effect": "update"
+  },
+  "target_vm_name": {
+   "effect": "replace"
+  },
+  "target_vm_size": {
+   "effect": "update"
+  },
+  "target_zone": {
+   "effect": "update"
+  },
+  "test_network_id": {
+   "effect": "update"
+  }
+ }
+}

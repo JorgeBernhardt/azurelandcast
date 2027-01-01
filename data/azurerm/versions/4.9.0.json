@@ -1,0 +1,68 @@
+{
+ "version": "4.9.0",
+ "newResources": [
+  "azurerm_dashboard_grafana_managed_private_endpoint",
+  "azurerm_data_protection_backup_instance_mysql_flexible_server",
+  "azurerm_dynatrace_monitors",
+  "azurerm_mongo_cluster",
+  "azurerm_stack_hci_network_interface",
+  "azurerm_storage_account_queue_properties",
+  "azurerm_storage_account_static_website"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_mssql_managed_database",
+   "property": "tags",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "domain",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "scan_listener_port_tcp",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "scan_listener_port_tcp_ssl",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "zone_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_public_ip",
+   "property": "domain_name_label_scope",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_public_ip_prefix",
+   "property": "sku_tier",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_storage_container",
+   "property": "storage_account_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_storage_share",
+   "property": "storage_account_id",
+   "to": "replace"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_sentinel_alert_rule_fusion",
+   "property": "name",
+   "from": "replace"
+  }
+ ],
+ "changed": []
+}

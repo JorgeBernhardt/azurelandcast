@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_machine_learning_datastore_fileshare",
+ "properties": {
+  "account_key": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "service_data_identity": {
+   "effect": "update"
+  },
+  "shared_access_signature": {
+   "effect": "update"
+  },
+  "storage_fileshare_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "replace"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

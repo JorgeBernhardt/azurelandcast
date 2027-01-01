@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_gallery_application",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "end_of_life_date": {
+   "effect": "update"
+  },
+  "eula": {
+   "effect": "update"
+  },
+  "gallery_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "privacy_statement_uri": {
+   "effect": "update"
+  },
+  "release_note_uri": {
+   "effect": "update"
+  },
+  "supported_os_type": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "name": "azurerm_automation_schedule",
+ "properties": {
+  "automation_account_name": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "expiry_time": {
+   "effect": "update"
+  },
+  "frequency": {
+   "effect": "update"
+  },
+  "interval": {
+   "effect": "update"
+  },
+  "month_days": {
+   "effect": "update"
+  },
+  "monthly_occurrence": {
+   "effect": "update"
+  },
+  "monthly_occurrence.day": {
+   "effect": "update"
+  },
+  "monthly_occurrence.occurrence": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "start_time": {
+   "effect": "update"
+  },
+  "timezone": {
+   "effect": "update"
+  },
+  "week_days": {
+   "effect": "update"
+  }
+ }
+}

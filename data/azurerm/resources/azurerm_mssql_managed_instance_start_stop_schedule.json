@@ -1,0 +1,30 @@
+{
+ "name": "azurerm_mssql_managed_instance_start_stop_schedule",
+ "since": "4.39.0",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "managed_instance_id": {
+   "effect": "replace"
+  },
+  "schedule": {
+   "effect": "update"
+  },
+  "schedule.start_day": {
+   "effect": "update"
+  },
+  "schedule.start_time": {
+   "effect": "update"
+  },
+  "schedule.stop_day": {
+   "effect": "update"
+  },
+  "schedule.stop_time": {
+   "effect": "update"
+  },
+  "timezone_id": {
+   "effect": "update"
+  }
+ }
+}

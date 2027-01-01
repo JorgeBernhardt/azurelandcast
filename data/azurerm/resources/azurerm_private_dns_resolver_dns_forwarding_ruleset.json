@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_private_dns_resolver_dns_forwarding_ruleset",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "private_dns_resolver_outbound_endpoint_ids": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

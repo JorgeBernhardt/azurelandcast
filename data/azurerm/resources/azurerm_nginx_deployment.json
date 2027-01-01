@@ -1,0 +1,174 @@
+{
+ "name": "azurerm_nginx_deployment",
+ "properties": {
+  "auto_scale_profile": {
+   "effect": "update"
+  },
+  "auto_scale_profile.max_capacity": {
+   "effect": "update"
+  },
+  "auto_scale_profile.min_capacity": {
+   "effect": "update"
+  },
+  "auto_scale_profile.name": {
+   "effect": "update"
+  },
+  "automatic_upgrade_channel": {
+   "effect": "update"
+  },
+  "capacity": {
+   "effect": "update"
+  },
+  "diagnose_support_enabled": {
+   "effect": "update",
+   "removed": "4.67.0"
+  },
+  "email": {
+   "effect": "update"
+  },
+  "frontend_private": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.26.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "frontend_private.allocation_method": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.26.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "frontend_private.ip_address": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.26.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "frontend_private.subnet_id": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.26.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "frontend_public": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.26.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "frontend_public.ip_address": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.26.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "logging_storage_account": {
+   "effect": "update",
+   "removed": "4.15.0"
+  },
+  "logging_storage_account.container_name": {
+   "effect": "update",
+   "removed": "4.15.0"
+  },
+  "logging_storage_account.name": {
+   "effect": "update",
+   "removed": "4.15.0"
+  },
+  "managed_resource_group": {
+   "effect": "replace",
+   "removed": "4.14.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_interface": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.26.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "network_interface.subnet_id": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.26.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.6.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "web_application_firewall": {
+   "effect": "update",
+   "since": "4.28.0"
+  },
+  "web_application_firewall.activation_state_enabled": {
+   "effect": "update",
+   "since": "4.28.0"
+  }
+ }
+}

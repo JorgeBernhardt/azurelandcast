@@ -1,0 +1,15 @@
+{
+ "name": "azurerm_machine_learning_workspace_network_outbound_rule_fqdn",
+ "since": "4.8.0",
+ "properties": {
+  "destination_fqdn": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

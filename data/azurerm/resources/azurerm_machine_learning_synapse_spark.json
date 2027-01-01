@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_machine_learning_synapse_spark",
+ "properties": {
+  "description": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "replace"
+  },
+  "identity.identity_ids": {
+   "effect": "replace"
+  },
+  "identity.type": {
+   "effect": "replace"
+  },
+  "local_auth_enabled": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "machine_learning_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "synapse_spark_pool_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "replace"
+  }
+ }
+}

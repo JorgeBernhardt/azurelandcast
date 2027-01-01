@@ -1,0 +1,37 @@
+{
+ "name": "azurerm_key_vault_managed_hardware_security_module_role_definition",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "managed_hsm_id": {
+   "effect": "replace",
+   "since": "4.25.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "permission": {
+   "effect": "update"
+  },
+  "permission.actions": {
+   "effect": "update"
+  },
+  "permission.data_actions": {
+   "effect": "update"
+  },
+  "permission.not_actions": {
+   "effect": "update"
+  },
+  "permission.not_data_actions": {
+   "effect": "update"
+  },
+  "role_name": {
+   "effect": "update"
+  },
+  "vault_base_url": {
+   "effect": "replace",
+   "removed": "4.25.0"
+  }
+ }
+}

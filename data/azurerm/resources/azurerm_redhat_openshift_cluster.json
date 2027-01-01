@@ -1,0 +1,155 @@
+{
+ "name": "azurerm_redhat_openshift_cluster",
+ "properties": {
+  "api_server_profile": {
+   "effect": "replace"
+  },
+  "api_server_profile.visibility": {
+   "effect": "replace"
+  },
+  "cluster_profile": {
+   "effect": "replace"
+  },
+  "cluster_profile.domain": {
+   "effect": "replace"
+  },
+  "cluster_profile.fips_enabled": {
+   "effect": "replace"
+  },
+  "cluster_profile.managed_resource_group_name": {
+   "effect": "replace"
+  },
+  "cluster_profile.pull_secret": {
+   "effect": "replace"
+  },
+  "cluster_profile.version": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update",
+   "since": "5.2.0"
+  },
+  "identity.identity_ids": {
+   "effect": "update",
+   "since": "5.2.0"
+  },
+  "identity.type": {
+   "effect": "update",
+   "since": "5.2.0"
+  },
+  "ingress_profile": {
+   "effect": "replace"
+  },
+  "ingress_profile.visibility": {
+   "effect": "replace"
+  },
+  "load_balancer_profile.managed_outbound_ip_count": {
+   "effect": "update",
+   "since": "5.2.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "main_profile": {
+   "effect": "replace"
+  },
+  "main_profile.disk_encryption_set_id": {
+   "effect": "replace"
+  },
+  "main_profile.encryption_at_host_enabled": {
+   "effect": "replace"
+  },
+  "main_profile.subnet_id": {
+   "effect": "replace"
+  },
+  "main_profile.vm_size": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_profile": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "5.2.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "network_profile.load_balancer_profile": {
+   "effect": "update",
+   "since": "5.2.0"
+  },
+  "network_profile.outbound_type": {
+   "effect": "replace"
+  },
+  "network_profile.pod_cidr": {
+   "effect": "replace"
+  },
+  "network_profile.preconfigured_network_security_group_enabled": {
+   "effect": "replace"
+  },
+  "network_profile.service_cidr": {
+   "effect": "replace"
+  },
+  "platform_workload_identity.identity_id": {
+   "effect": "update",
+   "since": "5.2.0"
+  },
+  "platform_workload_identity.name": {
+   "effect": "update",
+   "since": "5.2.0"
+  },
+  "platform_workload_identity_profile": {
+   "effect": "update",
+   "since": "5.2.0"
+  },
+  "platform_workload_identity_profile.platform_workload_identity": {
+   "effect": "update",
+   "since": "5.2.0"
+  },
+  "platform_workload_identity_profile.upgradeable_to": {
+   "effect": "update",
+   "since": "5.2.0"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "service_principal": {
+   "effect": "update"
+  },
+  "service_principal.client_id": {
+   "effect": "update"
+  },
+  "service_principal.client_secret": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "worker_profile": {
+   "effect": "replace"
+  },
+  "worker_profile.disk_encryption_set_id": {
+   "effect": "replace"
+  },
+  "worker_profile.disk_size_gb": {
+   "effect": "replace"
+  },
+  "worker_profile.encryption_at_host_enabled": {
+   "effect": "replace"
+  },
+  "worker_profile.node_count": {
+   "effect": "replace"
+  },
+  "worker_profile.subnet_id": {
+   "effect": "replace"
+  },
+  "worker_profile.vm_size": {
+   "effect": "replace"
+  }
+ }
+}

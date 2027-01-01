@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_sentinel_watchlist",
+ "properties": {
+  "default_duration": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "replace"
+  },
+  "display_name": {
+   "effect": "replace"
+  },
+  "item_search_key": {
+   "effect": "replace"
+  },
+  "labels": {
+   "effect": "replace"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

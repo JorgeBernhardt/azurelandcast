@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_system_center_virtual_machine_manager_virtual_network",
+ "properties": {
+  "custom_location_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "system_center_virtual_machine_manager_server_inventory_item_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

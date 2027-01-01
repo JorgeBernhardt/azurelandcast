@@ -1,0 +1,146 @@
+{
+ "name": "azurerm_api_management_backend",
+ "properties": {
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "authorization.parameter": {
+   "effect": "update"
+  },
+  "authorization.scheme": {
+   "effect": "update"
+  },
+  "circuit_breaker_rule": {
+   "effect": "update",
+   "since": "4.53.0"
+  },
+  "circuit_breaker_rule.accept_retry_after_enabled": {
+   "effect": "update",
+   "since": "4.53.0"
+  },
+  "circuit_breaker_rule.failure_condition": {
+   "effect": "update",
+   "since": "4.53.0"
+  },
+  "circuit_breaker_rule.name": {
+   "effect": "update",
+   "since": "4.53.0"
+  },
+  "circuit_breaker_rule.trip_duration": {
+   "effect": "update",
+   "since": "4.53.0"
+  },
+  "credentials": {
+   "effect": "update"
+  },
+  "credentials.authorization": {
+   "effect": "update"
+  },
+  "credentials.certificate": {
+   "effect": "update"
+  },
+  "credentials.header": {
+   "effect": "update"
+  },
+  "credentials.query": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "failure_condition.count": {
+   "effect": "update",
+   "since": "4.53.0"
+  },
+  "failure_condition.error_reasons": {
+   "effect": "update",
+   "since": "4.53.0"
+  },
+  "failure_condition.interval_duration": {
+   "effect": "update",
+   "since": "4.53.0"
+  },
+  "failure_condition.percentage": {
+   "effect": "update",
+   "since": "4.53.0"
+  },
+  "failure_condition.status_code_range": {
+   "effect": "update",
+   "since": "4.53.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "protocol": {
+   "effect": "update"
+  },
+  "proxy": {
+   "effect": "update"
+  },
+  "proxy.password": {
+   "effect": "update"
+  },
+  "proxy.url": {
+   "effect": "update"
+  },
+  "proxy.username": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "resource_id": {
+   "effect": "update"
+  },
+  "server_x509_name.issuer_certificate_thumbprint": {
+   "effect": "update"
+  },
+  "server_x509_name.name": {
+   "effect": "update"
+  },
+  "service_fabric_cluster": {
+   "effect": "update"
+  },
+  "service_fabric_cluster.client_certificate_id": {
+   "effect": "update"
+  },
+  "service_fabric_cluster.client_certificate_thumbprint": {
+   "effect": "update"
+  },
+  "service_fabric_cluster.management_endpoints": {
+   "effect": "update"
+  },
+  "service_fabric_cluster.max_partition_resolution_retries": {
+   "effect": "update"
+  },
+  "service_fabric_cluster.server_certificate_thumbprints": {
+   "effect": "update"
+  },
+  "service_fabric_cluster.server_x509_name": {
+   "effect": "update"
+  },
+  "status_code_range.max": {
+   "effect": "update",
+   "since": "4.53.0"
+  },
+  "status_code_range.min": {
+   "effect": "update",
+   "since": "4.53.0"
+  },
+  "title": {
+   "effect": "update"
+  },
+  "tls": {
+   "effect": "update"
+  },
+  "tls.validate_certificate_chain": {
+   "effect": "update"
+  },
+  "tls.validate_certificate_name": {
+   "effect": "update"
+  },
+  "url": {
+   "effect": "update"
+  }
+ }
+}

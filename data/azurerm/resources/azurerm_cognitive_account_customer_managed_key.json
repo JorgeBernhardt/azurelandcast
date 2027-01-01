@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_cognitive_account_customer_managed_key",
+ "properties": {
+  "cognitive_account_id": {
+   "effect": "replace"
+  },
+  "identity_client_id": {
+   "effect": "update"
+  },
+  "key_vault_key_id": {
+   "effect": "update"
+  }
+ }
+}

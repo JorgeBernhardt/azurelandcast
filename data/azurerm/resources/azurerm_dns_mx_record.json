@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_dns_mx_record",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "record": {
+   "effect": "update"
+  },
+  "record.exchange": {
+   "effect": "update"
+  },
+  "record.preference": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "ttl": {
+   "effect": "update"
+  },
+  "zone_name": {
+   "effect": "replace"
+  }
+ }
+}

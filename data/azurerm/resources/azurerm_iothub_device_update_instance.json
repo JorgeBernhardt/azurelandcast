@@ -1,0 +1,37 @@
+{
+ "name": "azurerm_iothub_device_update_instance",
+ "properties": {
+  "device_update_account_id": {
+   "effect": "replace"
+  },
+  "diagnostic_enabled": {
+   "effect": "update"
+  },
+  "diagnostic_storage_account": {
+   "effect": "update"
+  },
+  "diagnostic_storage_account.connection_string": {
+   "effect": "update"
+  },
+  "diagnostic_storage_account.connection_string_wo": {
+   "effect": "update",
+   "since": "5.6.0"
+  },
+  "diagnostic_storage_account.connection_string_wo_version": {
+   "effect": "update",
+   "since": "5.6.0"
+  },
+  "diagnostic_storage_account.id": {
+   "effect": "update"
+  },
+  "iothub_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

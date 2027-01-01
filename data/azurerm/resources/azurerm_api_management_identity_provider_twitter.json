@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_api_management_identity_provider_twitter",
+ "properties": {
+  "api_key": {
+   "effect": "update"
+  },
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "api_secret_key": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

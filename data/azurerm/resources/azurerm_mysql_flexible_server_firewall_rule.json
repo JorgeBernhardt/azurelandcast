@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_mysql_flexible_server_firewall_rule",
+ "properties": {
+  "end_ip_address": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "server_name": {
+   "effect": "replace"
+  },
+  "start_ip_address": {
+   "effect": "update"
+  }
+ }
+}

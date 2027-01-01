@@ -1,0 +1,50 @@
+{
+ "name": "azurerm_elastic_cloud_elasticsearch",
+ "properties": {
+  "elastic_cloud_email_address": {
+   "effect": "replace"
+  },
+  "filtering_tag.action": {
+   "effect": "update"
+  },
+  "filtering_tag.name": {
+   "effect": "update"
+  },
+  "filtering_tag.value": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "logs": {
+   "effect": "update"
+  },
+  "logs.filtering_tag": {
+   "effect": "update"
+  },
+  "logs.send_activity_logs": {
+   "effect": "update"
+  },
+  "logs.send_azuread_logs": {
+   "effect": "update"
+  },
+  "logs.send_subscription_logs": {
+   "effect": "update"
+  },
+  "monitoring_enabled": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

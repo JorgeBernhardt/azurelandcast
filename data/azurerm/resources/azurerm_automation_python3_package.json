@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_automation_python3_package",
+ "properties": {
+  "automation_account_name": {
+   "effect": "replace"
+  },
+  "content_uri": {
+   "effect": "replace"
+  },
+  "content_version": {
+   "effect": "replace"
+  },
+  "hash_algorithm": {
+   "effect": "replace"
+  },
+  "hash_value": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

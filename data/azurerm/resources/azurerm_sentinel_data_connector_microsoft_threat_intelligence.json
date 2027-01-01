@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_sentinel_data_connector_microsoft_threat_intelligence",
+ "properties": {
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "microsoft_emerging_threat_feed_lookback_date": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tenant_id": {
+   "effect": "replace"
+  }
+ }
+}

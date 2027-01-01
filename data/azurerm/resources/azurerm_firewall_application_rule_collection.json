@@ -1,0 +1,50 @@
+{
+ "name": "azurerm_firewall_application_rule_collection",
+ "properties": {
+  "action": {
+   "effect": "update"
+  },
+  "azure_firewall_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "priority": {
+   "effect": "update"
+  },
+  "protocol.port": {
+   "effect": "update"
+  },
+  "protocol.type": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "rule": {
+   "effect": "update"
+  },
+  "rule.description": {
+   "effect": "update"
+  },
+  "rule.fqdn_tags": {
+   "effect": "update"
+  },
+  "rule.name": {
+   "effect": "update"
+  },
+  "rule.protocol": {
+   "effect": "update"
+  },
+  "rule.source_addresses": {
+   "effect": "update"
+  },
+  "rule.source_ip_groups": {
+   "effect": "update"
+  },
+  "rule.target_fqdns": {
+   "effect": "update"
+  }
+ }
+}

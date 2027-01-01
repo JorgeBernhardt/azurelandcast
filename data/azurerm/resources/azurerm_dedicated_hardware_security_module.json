@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_dedicated_hardware_security_module",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "management_network_profile": {
+   "effect": "update"
+  },
+  "management_network_profile.network_interface_private_ip_addresses": {
+   "effect": "replace"
+  },
+  "management_network_profile.subnet_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_profile": {
+   "effect": "update"
+  },
+  "network_profile.network_interface_private_ip_addresses": {
+   "effect": "replace"
+  },
+  "network_profile.subnet_id": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "replace"
+  },
+  "stamp_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

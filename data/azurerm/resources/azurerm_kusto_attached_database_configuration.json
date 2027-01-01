@@ -1,0 +1,76 @@
+{
+ "name": "azurerm_kusto_attached_database_configuration",
+ "properties": {
+  "cluster_id": {
+   "effect": "update",
+   "since": "4.20.0",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "cluster_name": {
+   "effect": "replace"
+  },
+  "cluster_resource_id": {
+   "effect": "replace",
+   "removed": "4.20.0"
+  },
+  "database_name": {
+   "effect": "replace"
+  },
+  "database_name_override": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "database_name_prefix": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "default_principal_modification_kind": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sharing": {
+   "effect": "update"
+  },
+  "sharing.external_tables_to_exclude": {
+   "effect": "update"
+  },
+  "sharing.external_tables_to_include": {
+   "effect": "update"
+  },
+  "sharing.functions_to_exclude": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "sharing.functions_to_include": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "sharing.materialized_views_to_exclude": {
+   "effect": "update"
+  },
+  "sharing.materialized_views_to_include": {
+   "effect": "update"
+  },
+  "sharing.tables_to_exclude": {
+   "effect": "update"
+  },
+  "sharing.tables_to_include": {
+   "effect": "update"
+  }
+ }
+}

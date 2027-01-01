@@ -1,0 +1,813 @@
+{
+ "version": "4.54.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_arc_machine",
+   "property": "identity.type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_automation_software_update_configuration",
+   "property": "schedule.expiry_time_offset_minutes",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_automation_software_update_configuration",
+   "property": "schedule.next_run_offset_minutes",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_automation_software_update_configuration",
+   "property": "schedule.start_time_offset_minutes",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_billing_account_cost_management_export",
+   "property": "file_format",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_app",
+   "property": "template.cooldown_period_in_seconds",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_app",
+   "property": "template.polling_interval_in_seconds",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_app_environment_dapr_component",
+   "property": "secret.identity",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_app_environment_dapr_component",
+   "property": "secret.key_vault_secret_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_app_job",
+   "property": "readiness_probe.initial_delay",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_app_job",
+   "property": "startup_probe.initial_delay",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "ip_configuration.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "ip_configuration.primary",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "ip_configuration.private_ip_address",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "ip_configuration.private_ip_allocation_method",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "ip_configuration.subnet_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "private_link_configuration.ip_configuration",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "ip_configuration.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "ip_configuration.primary",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "ip_configuration.private_ip_address",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "ip_configuration.private_ip_allocation_method",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "ip_configuration.subnet_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "private_link_configuration.ip_configuration",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "ip_configuration.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "ip_configuration.primary",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "ip_configuration.private_ip_address",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "ip_configuration.private_ip_allocation_method",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "ip_configuration.subnet_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "private_link_configuration.ip_configuration",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "ip_configuration.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "ip_configuration.primary",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "ip_configuration.private_ip_address",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "ip_configuration.private_ip_allocation_method",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "ip_configuration.subnet_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "private_link_configuration.ip_configuration",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "ip_configuration.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "ip_configuration.primary",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "ip_configuration.private_ip_address",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "ip_configuration.private_ip_allocation_method",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "ip_configuration.subnet_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "private_link_configuration.ip_configuration",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "default_node_pool.gpu_driver",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_linux_web_app_slot",
+   "property": "virtual_network_backup_restore_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_managed_redis",
+   "property": "default_database.persistence_append_only_file_backup_frequency",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_managed_redis",
+   "property": "default_database.persistence_redis_database_backup_frequency",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_database",
+   "property": "long_term_retention_policy.immutable_backups_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_database",
+   "property": "long_term_retention_policy.immutable_backups_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "minimum_tls_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_role_management_policy",
+   "property": "approval_stage.primary_approver",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_storage_share_directory",
+   "property": "storage_share_url",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_storage_share_file",
+   "property": "storage_share_url",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_web_pubsub_socketio",
+   "property": "sku.capacity",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_web_pubsub_socketio",
+   "property": "sku.name",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_arc_machine",
+   "property": "type",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "private_link_configuration.private_link_service_connection",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "private_link_service_connection.name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "private_link_service_connection.primary",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "private_link_service_connection.private_ip_address",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "private_link_service_connection.private_ip_allocation_method",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "private_link_service_connection.subnet_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "private_link_configuration.private_link_service_connection",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "private_link_service_connection.name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "private_link_service_connection.primary",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "private_link_service_connection.private_ip_address",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "private_link_service_connection.private_ip_allocation_method",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "private_link_service_connection.subnet_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "private_link_configuration.private_link_service_connection",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "private_link_service_connection.name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "private_link_service_connection.primary",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "private_link_service_connection.private_ip_address",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "private_link_service_connection.private_ip_allocation_method",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "private_link_service_connection.subnet_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "private_link_configuration.private_link_service_connection",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "private_link_service_connection.name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "private_link_service_connection.primary",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "private_link_service_connection.private_ip_address",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "private_link_service_connection.private_ip_allocation_method",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "private_link_service_connection.subnet_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "private_link_configuration.private_link_service_connection",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "private_link_service_connection.name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "private_link_service_connection.primary",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "private_link_service_connection.private_ip_address",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "private_link_service_connection.private_ip_allocation_method",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "private_link_service_connection.subnet_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_linux_web_app_slot",
+   "property": "ip_restriction.virtual_network_backup_restore_enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_stack_hci_deployment_setting",
+   "property": "scale_unit.security_setting",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_storage_share_directory",
+   "property": "storage_share_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_storage_share_file",
+   "property": "storage_share_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_web_pubsub_socketio",
+   "property": "capacity",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_cognitive_account",
+   "property": "project_management_enabled",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_cognitive_deployment",
+   "property": "sku.name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_container_app_job",
+   "property": "event_trigger_config",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_container_app_job",
+   "property": "manual_trigger_config",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_container_app_job",
+   "property": "schedule_trigger_config",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_dashboard_grafana",
+   "property": "grafana_major_version",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_data_protection_backup_instance_kubernetes_cluster",
+   "property": "backup_datasource_parameters",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_data_protection_backup_vault",
+   "property": "immutability",
+   "from": "conditional",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_dynatrace_monitor",
+   "property": "marketplace_subscription",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_dynatrace_monitor",
+   "property": "monitoring_enabled",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_dynatrace_monitor",
+   "property": "user",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_elastic_san_volume",
+   "property": "create_source",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_eventgrid_namespace",
+   "property": "topic_spaces_configuration",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_eventhub",
+   "property": "namespace_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_eventhub",
+   "property": "retention_description.cleanup_policy",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_extended_location_custom_location",
+   "property": "host_resource_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_extended_location_custom_location",
+   "property": "host_type",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "zones",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_healthcare_dicom_service",
+   "property": "storage",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kusto_attached_database_configuration",
+   "property": "cluster_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine",
+   "property": "os_managed_disk_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_log_analytics_cluster",
+   "property": "identity.identity_ids",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_machine_learning_compute_cluster",
+   "property": "identity.identity_ids",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_machine_learning_compute_cluster",
+   "property": "identity.type",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_managed_redis",
+   "property": "default_database.clustering_policy",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_managed_redis",
+   "property": "default_database.geo_replication_group_name",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_managed_redis",
+   "property": "module.args",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_managed_redis",
+   "property": "module.name",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "create_mode",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_oracle",
+   "property": "volume.remote_volume_location",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_sap_hana",
+   "property": "volume.remote_volume_location",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_notification_hub",
+   "property": "browser_credential",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_notification_hub_namespace",
+   "property": "enabled",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_notification_hub_namespace",
+   "property": "namespace_type",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database_backup",
+   "property": "type",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "system_version",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_postgresql_flexible_server_virtual_endpoint",
+   "property": "name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_postgresql_flexible_server_virtual_endpoint",
+   "property": "source_server_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_postgresql_flexible_server_virtual_endpoint",
+   "property": "type",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_public_ip",
+   "property": "domain_name_label_scope",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "immutability_policy.state",
+   "from": "conditional",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_blob",
+   "property": "encryption_scope",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_container",
+   "property": "storage_account_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_container",
+   "property": "storage_account_name",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_queue",
+   "property": "storage_account_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_queue",
+   "property": "storage_account_name",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_share",
+   "property": "storage_account_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_share",
+   "property": "storage_account_name",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_sync_server_endpoint",
+   "property": "initial_download_policy",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_table_entity",
+   "property": "storage_table_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine",
+   "property": "os_managed_disk_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "version": "4.62.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "http2_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "ssl_profile.verify_client_certificate_issuer_dn",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_express_route_connection",
+   "property": "internet_security_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_private_link_service",
+   "property": "proxy_protocol_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_virtual_network_gateway",
+   "property": "bgp_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_virtual_network_gateway_connection",
+   "property": "bgp_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "enable_http2",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "ssl_profile.verify_client_cert_issuer_dn",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_express_route_connection",
+   "property": "enable_internet_security",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_private_link_service",
+   "property": "enable_proxy_protocol",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_virtual_network_gateway",
+   "property": "enable_bgp",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_virtual_network_gateway_connection",
+   "property": "enable_bgp",
+   "from": "update"
+  }
+ ],
+ "changed": []
+}

@@ -1,0 +1,75 @@
+{
+ "version": "4.61.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_data_factory_linked_service_azure_blob_storage",
+   "property": "sas_token_linked_key_vault_key",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_azure_blob_storage",
+   "property": "sas_token_linked_key_vault_key.linked_service_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_azure_blob_storage",
+   "property": "sas_token_linked_key_vault_key.secret_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_azure_blob_storage",
+   "property": "sas_token_linked_key_vault_key.service_principal_linked_key_vault_key",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_azure_databricks",
+   "property": "msi_workspace_id",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_data_factory_linked_service_azure_blob_storage",
+   "property": "key_vault_sas_token",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_azure_blob_storage",
+   "property": "key_vault_sas_token.linked_service_name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_azure_blob_storage",
+   "property": "key_vault_sas_token.secret_name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_azure_blob_storage",
+   "property": "key_vault_sas_token.service_principal_linked_key_vault_key",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_azure_databricks",
+   "property": "msi_work_space_resource_id",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_managed_redis",
+   "property": "sku_name",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_point_to_site_vpn_gateway",
+   "property": "connection_configuration.internet_security_enabled",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  }
+ ]
+}

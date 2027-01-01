@@ -1,0 +1,72 @@
+{
+ "name": "azurerm_network_watcher_flow_log",
+ "properties": {
+  "enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_security_group_id": {
+   "effect": "replace",
+   "removed": "4.11.0"
+  },
+  "network_watcher_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "retention_policy": {
+   "effect": "update"
+  },
+  "retention_policy.days": {
+   "effect": "update"
+  },
+  "retention_policy.enabled": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "target_resource_id": {
+   "effect": "update",
+   "since": "4.11.0",
+   "changes": [
+    {
+     "version": "4.48.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "traffic_analytics": {
+   "effect": "update"
+  },
+  "traffic_analytics.enabled": {
+   "effect": "update"
+  },
+  "traffic_analytics.interval_in_minutes": {
+   "effect": "update"
+  },
+  "traffic_analytics.workspace_id": {
+   "effect": "update"
+  },
+  "traffic_analytics.workspace_region": {
+   "effect": "update"
+  },
+  "traffic_analytics.workspace_resource_id": {
+   "effect": "update"
+  },
+  "version": {
+   "effect": "update"
+  }
+ }
+}

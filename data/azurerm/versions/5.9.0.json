@@ -1,0 +1,19 @@
+{
+ "version": "5.9.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "ssl_profile.client_authentication_mode",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_storage_blob_inventory_policy",
+   "property": "filter.created_within_days",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

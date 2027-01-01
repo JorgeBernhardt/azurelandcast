@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_private_endpoint_application_security_group_association",
+ "properties": {
+  "application_security_group_id": {
+   "effect": "replace"
+  },
+  "private_endpoint_id": {
+   "effect": "replace"
+  }
+ }
+}

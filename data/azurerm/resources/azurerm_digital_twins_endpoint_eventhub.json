@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_digital_twins_endpoint_eventhub",
+ "properties": {
+  "dead_letter_storage_secret": {
+   "effect": "update"
+  },
+  "digital_twins_id": {
+   "effect": "replace"
+  },
+  "eventhub_primary_connection_string": {
+   "effect": "update"
+  },
+  "eventhub_secondary_connection_string": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

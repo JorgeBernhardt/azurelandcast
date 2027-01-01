@@ -1,0 +1,59 @@
+{
+ "name": "azurerm_servicebus_subscription",
+ "properties": {
+  "auto_delete_on_idle": {
+   "effect": "update"
+  },
+  "batched_operations_enabled": {
+   "effect": "update"
+  },
+  "client_scoped_subscription": {
+   "effect": "update"
+  },
+  "client_scoped_subscription.client_id": {
+   "effect": "replace"
+  },
+  "client_scoped_subscription.is_client_scoped_subscription_durable": {
+   "effect": "update"
+  },
+  "client_scoped_subscription.is_client_scoped_subscription_shareable": {
+   "effect": "replace"
+  },
+  "client_scoped_subscription_enabled": {
+   "effect": "update"
+  },
+  "dead_lettering_on_filter_evaluation_error": {
+   "effect": "update"
+  },
+  "dead_lettering_on_message_expiration": {
+   "effect": "update"
+  },
+  "default_message_ttl": {
+   "effect": "update"
+  },
+  "forward_dead_lettered_messages_to": {
+   "effect": "update"
+  },
+  "forward_to": {
+   "effect": "update"
+  },
+  "lock_duration": {
+   "effect": "update"
+  },
+  "max_delivery_count": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "requires_session": {
+   "effect": "replace"
+  },
+  "status": {
+   "effect": "update"
+  },
+  "topic_id": {
+   "effect": "replace"
+  }
+ }
+}

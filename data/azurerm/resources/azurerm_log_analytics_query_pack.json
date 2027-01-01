@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_log_analytics_query_pack",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

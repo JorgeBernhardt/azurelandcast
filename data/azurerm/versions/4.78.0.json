@@ -1,0 +1,78 @@
+{
+ "version": "4.78.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_application_insights",
+   "property": "daily_data_cap_notifications_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_insights",
+   "property": "ip_masking_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_insights",
+   "property": "local_authentication_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cosmosdb_account",
+   "property": "local_authentication_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "storage_iops",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_network_manager_connectivity_configuration",
+   "property": "connected_group_address_overlap_enabled",
+   "to": "conditional"
+  },
+  {
+   "resource": "azurerm_network_manager_connectivity_configuration",
+   "property": "connected_group_private_endpoints_scale",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_network_manager_connectivity_configuration",
+   "property": "peering_enforcement_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_application_insights",
+   "property": "daily_data_cap_notifications_disabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_application_insights",
+   "property": "disable_ip_masking",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_application_insights",
+   "property": "local_authentication_disabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cosmosdb_account",
+   "property": "local_authentication_disabled",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_cosmosdb_account",
+   "property": "geo_location.zone_redundant",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": false
+  }
+ ]
+}

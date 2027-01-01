@@ -1,0 +1,65 @@
+{
+ "name": "azurerm_mssql_virtual_machine_availability_group_listener",
+ "properties": {
+  "availability_group_name": {
+   "effect": "replace"
+  },
+  "load_balancer_configuration": {
+   "effect": "replace"
+  },
+  "load_balancer_configuration.load_balancer_id": {
+   "effect": "replace"
+  },
+  "load_balancer_configuration.private_ip_address": {
+   "effect": "replace"
+  },
+  "load_balancer_configuration.probe_port": {
+   "effect": "replace"
+  },
+  "load_balancer_configuration.sql_virtual_machine_ids": {
+   "effect": "replace"
+  },
+  "load_balancer_configuration.subnet_id": {
+   "effect": "replace"
+  },
+  "multi_subnet_ip_configuration": {
+   "effect": "replace"
+  },
+  "multi_subnet_ip_configuration.private_ip_address": {
+   "effect": "replace"
+  },
+  "multi_subnet_ip_configuration.sql_virtual_machine_id": {
+   "effect": "replace"
+  },
+  "multi_subnet_ip_configuration.subnet_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "port": {
+   "effect": "replace"
+  },
+  "replica": {
+   "effect": "replace"
+  },
+  "replica.commit": {
+   "effect": "replace"
+  },
+  "replica.failover_mode": {
+   "effect": "replace"
+  },
+  "replica.readable_secondary": {
+   "effect": "replace"
+  },
+  "replica.role": {
+   "effect": "replace"
+  },
+  "replica.sql_virtual_machine_id": {
+   "effect": "replace"
+  },
+  "sql_virtual_machine_group_id": {
+   "effect": "replace"
+  }
+ }
+}

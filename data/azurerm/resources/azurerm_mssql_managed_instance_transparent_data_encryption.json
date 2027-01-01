@@ -1,0 +1,19 @@
+{
+ "name": "azurerm_mssql_managed_instance_transparent_data_encryption",
+ "properties": {
+  "auto_rotation_enabled": {
+   "effect": "update"
+  },
+  "key_vault_key_id": {
+   "effect": "update"
+  },
+  "managed_hsm_key_id": {
+   "effect": "update",
+   "since": "4.17.0",
+   "removed": "4.60.0"
+  },
+  "managed_instance_id": {
+   "effect": "replace"
+  }
+ }
+}

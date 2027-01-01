@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_automation_variable_object",
+ "properties": {
+  "automation_account_name": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "encrypted": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "value": {
+   "effect": "update"
+  }
+ }
+}

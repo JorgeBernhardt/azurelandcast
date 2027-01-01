@@ -1,0 +1,64 @@
+{
+ "version": "4.29.0",
+ "newResources": [
+  "azurerm_advisor_suppression",
+  "azurerm_api_management_global_schema",
+  "azurerm_data_factory_credential_user_managed_identity",
+  "azurerm_data_factory_trigger_tumbling_window",
+  "azurerm_datadog_monitor",
+  "azurerm_dev_center_catalog",
+  "azurerm_dynatrace_monitor",
+  "azurerm_fluid_relay_server",
+  "azurerm_healthbot",
+  "azurerm_healthcare_dicom_service",
+  "azurerm_managed_disk_sas_token",
+  "azurerm_marketplace_role_assignment",
+  "azurerm_palo_alto_next_generation_firewall_virtual_hub_local_rulestack",
+  "azurerm_palo_alto_next_generation_firewall_virtual_hub_panorama",
+  "azurerm_palo_alto_virtual_network_appliance",
+  "azurerm_signalr_shared_private_link_resource",
+  "azurerm_system_center_virtual_machine_manager_virtual_machine_instance_guest_agent",
+  "azurerm_web_pubsub_shared_private_link_resource"
+ ],
+ "removedResources": [
+  "azurerm_api_management_schema",
+  "azurerm_bot_healthbot",
+  "azurerm_data_factory_credential_user_assigned_managed_identity",
+  "azurerm_data_factory_tumbling_window",
+  "azurerm_datadog_monitors",
+  "azurerm_dev_center_catalogs",
+  "azurerm_disk_sas_token",
+  "azurerm_fluid_relay_servers",
+  "azurerm_healthcare_dicom",
+  "azurerm_palo_alto_network_virtual_appliance",
+  "azurerm_palo_alto_next_generation_firewall_vhub_local_rulestack",
+  "azurerm_palo_alto_next_generation_firewall_vhub_panorama",
+  "azurerm_role_assignment_marketplace",
+  "azurerm_signalr_shared_private_link",
+  "azurerm_web_pubsub_shared_private_link",
+  "azurerm_advisor_suppresion",
+  "azurerm_dynatrace_monitors"
+ ],
+ "added": [
+  {
+   "resource": "azurerm_container_app_environment_storage",
+   "property": "nfs_server_url",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_netapp_pool",
+   "property": "cool_access_enabled",
+   "to": "conditional"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_virtual_machine_implicit_data_disk_from_source",
+   "property": "disk_size_gb",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": true
+  }
+ ]
+}

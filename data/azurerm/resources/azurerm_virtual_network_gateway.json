@@ -1,0 +1,239 @@
+{
+ "name": "azurerm_virtual_network_gateway",
+ "properties": {
+  "active_active": {
+   "effect": "update"
+  },
+  "bgp_enabled": {
+   "effect": "update",
+   "since": "4.62.0"
+  },
+  "bgp_route_translation_for_nat_enabled": {
+   "effect": "update"
+  },
+  "bgp_settings": {
+   "effect": "update"
+  },
+  "bgp_settings.asn": {
+   "effect": "update"
+  },
+  "bgp_settings.peer_weight": {
+   "effect": "update"
+  },
+  "bgp_settings.peering_addresses": {
+   "effect": "update"
+  },
+  "custom_route": {
+   "effect": "update"
+  },
+  "custom_route.address_prefixes": {
+   "effect": "update"
+  },
+  "default_local_network_gateway_id": {
+   "effect": "update"
+  },
+  "dns_forwarding_enabled": {
+   "effect": "update"
+  },
+  "edge_zone": {
+   "effect": "replace"
+  },
+  "enable_bgp": {
+   "effect": "update",
+   "removed": "4.62.0"
+  },
+  "generation": {
+   "effect": "replace"
+  },
+  "ip_configuration": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.11.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "ip_configuration.name": {
+   "effect": "update"
+  },
+  "ip_configuration.private_ip_address_allocation": {
+   "effect": "update"
+  },
+  "ip_configuration.public_ip_address_id": {
+   "effect": "update"
+  },
+  "ip_configuration.subnet_id": {
+   "effect": "update"
+  },
+  "ip_sec_replay_protection_enabled": {
+   "effect": "update"
+  },
+  "ipsec_policy.dh_group": {
+   "effect": "update"
+  },
+  "ipsec_policy.ike_encryption": {
+   "effect": "update"
+  },
+  "ipsec_policy.ike_integrity": {
+   "effect": "update"
+  },
+  "ipsec_policy.ipsec_encryption": {
+   "effect": "update"
+  },
+  "ipsec_policy.ipsec_integrity": {
+   "effect": "update"
+  },
+  "ipsec_policy.pfs_group": {
+   "effect": "update"
+  },
+  "ipsec_policy.sa_data_size_in_kilobytes": {
+   "effect": "update"
+  },
+  "ipsec_policy.sa_lifetime_in_seconds": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "maximum_scale_unit": {
+   "effect": "update",
+   "since": "4.79.0"
+  },
+  "minimum_scale_unit": {
+   "effect": "conditional",
+   "since": "4.79.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "peering_addresses.apipa_addresses": {
+   "effect": "update"
+  },
+  "peering_addresses.ip_configuration_name": {
+   "effect": "update"
+  },
+  "policy_group": {
+   "effect": "update"
+  },
+  "policy_group.is_default": {
+   "effect": "update"
+  },
+  "policy_group.name": {
+   "effect": "update"
+  },
+  "policy_group.policy_member": {
+   "effect": "update"
+  },
+  "policy_group.priority": {
+   "effect": "update"
+  },
+  "policy_member.name": {
+   "effect": "update"
+  },
+  "policy_member.type": {
+   "effect": "update"
+  },
+  "policy_member.value": {
+   "effect": "update"
+  },
+  "private_ip_address_enabled": {
+   "effect": "replace"
+  },
+  "radius_server.address": {
+   "effect": "update"
+  },
+  "radius_server.score": {
+   "effect": "update"
+  },
+  "radius_server.secret": {
+   "effect": "update"
+  },
+  "remote_vnet_traffic_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "revoked_certificate.name": {
+   "effect": "update"
+  },
+  "revoked_certificate.thumbprint": {
+   "effect": "update"
+  },
+  "root_certificate.name": {
+   "effect": "update"
+  },
+  "root_certificate.public_cert_data": {
+   "effect": "update"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "replace"
+  },
+  "virtual_network_gateway_client_connection.address_prefixes": {
+   "effect": "update"
+  },
+  "virtual_network_gateway_client_connection.name": {
+   "effect": "update"
+  },
+  "virtual_network_gateway_client_connection.policy_group_names": {
+   "effect": "update"
+  },
+  "virtual_wan_traffic_enabled": {
+   "effect": "update"
+  },
+  "vpn_client_configuration": {
+   "effect": "update"
+  },
+  "vpn_client_configuration.aad_audience": {
+   "effect": "update"
+  },
+  "vpn_client_configuration.aad_issuer": {
+   "effect": "update"
+  },
+  "vpn_client_configuration.aad_tenant": {
+   "effect": "update"
+  },
+  "vpn_client_configuration.address_space": {
+   "effect": "update"
+  },
+  "vpn_client_configuration.ipsec_policy": {
+   "effect": "update"
+  },
+  "vpn_client_configuration.radius_server": {
+   "effect": "update"
+  },
+  "vpn_client_configuration.radius_server_address": {
+   "effect": "update"
+  },
+  "vpn_client_configuration.radius_server_secret": {
+   "effect": "update"
+  },
+  "vpn_client_configuration.revoked_certificate": {
+   "effect": "update"
+  },
+  "vpn_client_configuration.root_certificate": {
+   "effect": "update"
+  },
+  "vpn_client_configuration.virtual_network_gateway_client_connection": {
+   "effect": "update"
+  },
+  "vpn_client_configuration.vpn_auth_types": {
+   "effect": "update"
+  },
+  "vpn_client_configuration.vpn_client_protocols": {
+   "effect": "update"
+  },
+  "vpn_type": {
+   "effect": "replace"
+  }
+ }
+}

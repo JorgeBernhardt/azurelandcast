@@ -1,0 +1,47 @@
+{
+ "name": "azurerm_kubernetes_fleet_update_run",
+ "properties": {
+  "fleet_update_strategy_id": {
+   "effect": "update"
+  },
+  "group.name": {
+   "effect": "update"
+  },
+  "kubernetes_fleet_manager_id": {
+   "effect": "replace"
+  },
+  "managed_cluster_update": {
+   "effect": "update"
+  },
+  "managed_cluster_update.node_image_selection": {
+   "effect": "update"
+  },
+  "managed_cluster_update.upgrade": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "node_image_selection.type": {
+   "effect": "update"
+  },
+  "stage": {
+   "effect": "update"
+  },
+  "stage.after_stage_wait_in_seconds": {
+   "effect": "update"
+  },
+  "stage.group": {
+   "effect": "update"
+  },
+  "stage.name": {
+   "effect": "update"
+  },
+  "upgrade.kubernetes_version": {
+   "effect": "update"
+  },
+  "upgrade.type": {
+   "effect": "update"
+  }
+ }
+}

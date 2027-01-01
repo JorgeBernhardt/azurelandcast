@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_api_management_product_tag",
+ "properties": {
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "api_management_product_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

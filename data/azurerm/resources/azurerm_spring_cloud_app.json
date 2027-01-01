@@ -1,0 +1,83 @@
+{
+ "name": "azurerm_spring_cloud_app",
+ "properties": {
+  "addon_json": {
+   "effect": "update"
+  },
+  "custom_persistent_disk": {
+   "effect": "update"
+  },
+  "custom_persistent_disk.mount_options": {
+   "effect": "update"
+  },
+  "custom_persistent_disk.mount_path": {
+   "effect": "update"
+  },
+  "custom_persistent_disk.read_only_enabled": {
+   "effect": "update"
+  },
+  "custom_persistent_disk.share_name": {
+   "effect": "update"
+  },
+  "custom_persistent_disk.storage_name": {
+   "effect": "update"
+  },
+  "https_only": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "ingress_settings": {
+   "effect": "update"
+  },
+  "ingress_settings.backend_protocol": {
+   "effect": "update"
+  },
+  "ingress_settings.read_timeout_in_seconds": {
+   "effect": "update"
+  },
+  "ingress_settings.send_timeout_in_seconds": {
+   "effect": "update"
+  },
+  "ingress_settings.session_affinity": {
+   "effect": "update"
+  },
+  "ingress_settings.session_cookie_max_age": {
+   "effect": "update"
+  },
+  "is_public": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "persistent_disk": {
+   "effect": "update"
+  },
+  "persistent_disk.mount_path": {
+   "effect": "update"
+  },
+  "persistent_disk.size_in_gb": {
+   "effect": "update"
+  },
+  "public_endpoint_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "service_name": {
+   "effect": "replace"
+  },
+  "tls_enabled": {
+   "effect": "update"
+  }
+ }
+}

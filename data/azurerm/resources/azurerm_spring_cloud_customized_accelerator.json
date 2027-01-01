@@ -1,0 +1,71 @@
+{
+ "name": "azurerm_spring_cloud_customized_accelerator",
+ "properties": {
+  "accelerator_tags": {
+   "effect": "update"
+  },
+  "accelerator_type": {
+   "effect": "update"
+  },
+  "basic_auth.password": {
+   "effect": "update"
+  },
+  "basic_auth.username": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "git_repository": {
+   "effect": "update"
+  },
+  "git_repository.basic_auth": {
+   "effect": "replace"
+  },
+  "git_repository.branch": {
+   "effect": "update"
+  },
+  "git_repository.ca_certificate_id": {
+   "effect": "update"
+  },
+  "git_repository.commit": {
+   "effect": "update"
+  },
+  "git_repository.git_tag": {
+   "effect": "update"
+  },
+  "git_repository.interval_in_seconds": {
+   "effect": "update"
+  },
+  "git_repository.path": {
+   "effect": "update"
+  },
+  "git_repository.ssh_auth": {
+   "effect": "replace"
+  },
+  "git_repository.url": {
+   "effect": "update"
+  },
+  "icon_url": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "spring_cloud_accelerator_id": {
+   "effect": "replace"
+  },
+  "ssh_auth.host_key": {
+   "effect": "update"
+  },
+  "ssh_auth.host_key_algorithm": {
+   "effect": "update"
+  },
+  "ssh_auth.private_key": {
+   "effect": "update"
+  }
+ }
+}

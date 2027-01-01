@@ -1,0 +1,248 @@
+{
+ "version": "4.26.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_data_factory_linked_service_sftp",
+   "property": "key_vault_password",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_sftp",
+   "property": "key_vault_password.linked_service_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_sftp",
+   "property": "key_vault_password.secret_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_sftp",
+   "property": "key_vault_private_key_content_base64",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_sftp",
+   "property": "key_vault_private_key_content_base64.linked_service_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_sftp",
+   "property": "key_vault_private_key_content_base64.secret_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_sftp",
+   "property": "key_vault_private_key_passphrase",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_sftp",
+   "property": "key_vault_private_key_passphrase.linked_service_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_sftp",
+   "property": "key_vault_private_key_passphrase.secret_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_sftp",
+   "property": "private_key_content_base64",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_sftp",
+   "property": "private_key_passphrase",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_sftp",
+   "property": "private_key_path",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "site_config.scm_minimum_tls_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "site_config.use_32_bit_worker",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_server",
+   "property": "express_vulnerability_assessment_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mysql_flexible_server",
+   "property": "public_network_access",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "rolling_upgrade_policy",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "rolling_upgrade_policy.cross_zone_upgrades_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "rolling_upgrade_policy.max_batch_instance_percent",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "rolling_upgrade_policy.max_unhealthy_instance_percent",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "rolling_upgrade_policy.max_unhealthy_upgraded_instance_percent",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "rolling_upgrade_policy.maximum_surge_instances_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "rolling_upgrade_policy.pause_time_between_batches",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "rolling_upgrade_policy.prioritize_unhealthy_instances_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "upgrade_mode",
+   "to": "replace"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "backup",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "backup.enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "backup.name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "backup.schedule",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "backup.storage_account_url",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine",
+   "property": "vm_agent_platform_updates_enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine",
+   "property": "vm_agent_platform_updates_enabled",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "service_plan_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "pool_name",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "service_level",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "frontend_private",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "frontend_private.allocation_method",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "frontend_private.ip_address",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "frontend_private.subnet_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "frontend_public",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "frontend_public.ip_address",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "network_interface",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "network_interface.subnet_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  }
+ ]
+}

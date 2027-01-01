@@ -1,0 +1,15 @@
+{
+ "name": "azurerm_servicebus_namespace_customer_managed_key",
+ "since": "4.24.0",
+ "properties": {
+  "infrastructure_encryption_enabled": {
+   "effect": "replace"
+  },
+  "key_vault_key_id": {
+   "effect": "update"
+  },
+  "namespace_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_netapp_volume_quota_rule",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "quota_size_in_kib": {
+   "effect": "update"
+  },
+  "quota_target": {
+   "effect": "replace"
+  },
+  "quota_type": {
+   "effect": "replace"
+  },
+  "volume_id": {
+   "effect": "replace"
+  }
+ }
+}

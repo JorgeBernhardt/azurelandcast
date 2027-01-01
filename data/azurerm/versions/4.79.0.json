@@ -1,0 +1,22 @@
+{
+ "version": "4.79.0",
+ "newResources": [
+  "azurerm_netapp_volume_bucket",
+  "azurerm_netapp_volume_bucket_with_server"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_virtual_network_gateway",
+   "property": "maximum_scale_unit",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_virtual_network_gateway",
+   "property": "minimum_scale_unit",
+   "to": "conditional"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

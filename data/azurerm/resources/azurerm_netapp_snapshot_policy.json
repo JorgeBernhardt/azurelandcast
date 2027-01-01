@@ -1,0 +1,74 @@
+{
+ "name": "azurerm_netapp_snapshot_policy",
+ "properties": {
+  "account_name": {
+   "effect": "replace"
+  },
+  "daily_schedule": {
+   "effect": "update"
+  },
+  "daily_schedule.hour": {
+   "effect": "update"
+  },
+  "daily_schedule.minute": {
+   "effect": "update"
+  },
+  "daily_schedule.snapshots_to_keep": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "hourly_schedule": {
+   "effect": "update"
+  },
+  "hourly_schedule.minute": {
+   "effect": "update"
+  },
+  "hourly_schedule.snapshots_to_keep": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "monthly_schedule": {
+   "effect": "update"
+  },
+  "monthly_schedule.days_of_month": {
+   "effect": "update"
+  },
+  "monthly_schedule.hour": {
+   "effect": "update"
+  },
+  "monthly_schedule.minute": {
+   "effect": "update"
+  },
+  "monthly_schedule.snapshots_to_keep": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "weekly_schedule": {
+   "effect": "update"
+  },
+  "weekly_schedule.days_of_week": {
+   "effect": "update"
+  },
+  "weekly_schedule.hour": {
+   "effect": "update"
+  },
+  "weekly_schedule.minute": {
+   "effect": "update"
+  },
+  "weekly_schedule.snapshots_to_keep": {
+   "effect": "update"
+  }
+ }
+}

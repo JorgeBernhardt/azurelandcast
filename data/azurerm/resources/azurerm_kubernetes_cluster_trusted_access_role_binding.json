@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_kubernetes_cluster_trusted_access_role_binding",
+ "properties": {
+  "kubernetes_cluster_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "roles": {
+   "effect": "update"
+  },
+  "source_resource_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_kusto_cluster_principal_assignment",
+ "properties": {
+  "cluster_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "principal_id": {
+   "effect": "replace"
+  },
+  "principal_type": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "role": {
+   "effect": "replace"
+  },
+  "tenant_id": {
+   "effect": "replace"
+  }
+ }
+}

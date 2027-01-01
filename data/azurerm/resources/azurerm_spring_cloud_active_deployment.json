@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_spring_cloud_active_deployment",
+ "properties": {
+  "deployment_name": {
+   "effect": "update"
+  },
+  "spring_cloud_app_id": {
+   "effect": "replace"
+  }
+ }
+}

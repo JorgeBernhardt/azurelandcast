@@ -1,0 +1,120 @@
+{
+ "name": "azurerm_monitor_scheduled_query_rules_alert_v2",
+ "properties": {
+  "action": {
+   "effect": "update"
+  },
+  "action.action_groups": {
+   "effect": "update"
+  },
+  "action.custom_properties": {
+   "effect": "update"
+  },
+  "action.email_subject": {
+   "effect": "update",
+   "since": "4.69.0"
+  },
+  "auto_mitigation_enabled": {
+   "effect": "update"
+  },
+  "criteria": {
+   "effect": "update"
+  },
+  "criteria.dimension": {
+   "effect": "update"
+  },
+  "criteria.failing_periods": {
+   "effect": "update"
+  },
+  "criteria.metric_measure_column": {
+   "effect": "update"
+  },
+  "criteria.operator": {
+   "effect": "update"
+  },
+  "criteria.query": {
+   "effect": "update"
+  },
+  "criteria.resource_id_column": {
+   "effect": "update"
+  },
+  "criteria.threshold": {
+   "effect": "update"
+  },
+  "criteria.time_aggregation_method": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "dimension.name": {
+   "effect": "update"
+  },
+  "dimension.operator": {
+   "effect": "update"
+  },
+  "dimension.values": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "evaluation_frequency": {
+   "effect": "update"
+  },
+  "failing_periods.minimum_failing_periods_to_trigger_alert": {
+   "effect": "update"
+  },
+  "failing_periods.number_of_evaluation_periods": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "mute_actions_after_alert_duration": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "query_time_range_override": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "scopes": {
+   "effect": "replace"
+  },
+  "severity": {
+   "effect": "update"
+  },
+  "skip_query_validation": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "target_resource_types": {
+   "effect": "update"
+  },
+  "window_duration": {
+   "effect": "update"
+  },
+  "workspace_alerts_storage_enabled": {
+   "effect": "update"
+  }
+ }
+}

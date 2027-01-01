@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_data_factory_linked_custom_service",
+ "properties": {
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "integration_runtime": {
+   "effect": "update"
+  },
+  "integration_runtime.name": {
+   "effect": "update"
+  },
+  "integration_runtime.parameters": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "replace"
+  },
+  "type_properties_json": {
+   "effect": "update"
+  }
+ }
+}

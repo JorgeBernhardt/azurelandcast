@@ -1,0 +1,77 @@
+{
+ "name": "azurerm_maintenance_configuration",
+ "properties": {
+  "in_guest_user_patch_mode": {
+   "effect": "update"
+  },
+  "install_patches": {
+   "effect": "update"
+  },
+  "install_patches.linux": {
+   "effect": "update"
+  },
+  "install_patches.reboot": {
+   "effect": "update"
+  },
+  "install_patches.windows": {
+   "effect": "update"
+  },
+  "linux.classifications_to_include": {
+   "effect": "update"
+  },
+  "linux.package_names_mask_to_exclude": {
+   "effect": "update"
+  },
+  "linux.package_names_mask_to_include": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "properties": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "scope": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "visibility": {
+   "effect": "update"
+  },
+  "window": {
+   "effect": "update"
+  },
+  "window.duration": {
+   "effect": "update"
+  },
+  "window.expiration_date_time": {
+   "effect": "update"
+  },
+  "window.recur_every": {
+   "effect": "update"
+  },
+  "window.start_date_time": {
+   "effect": "update"
+  },
+  "window.time_zone": {
+   "effect": "update"
+  },
+  "windows.classifications_to_include": {
+   "effect": "update"
+  },
+  "windows.kb_numbers_to_exclude": {
+   "effect": "update"
+  },
+  "windows.kb_numbers_to_include": {
+   "effect": "update"
+  }
+ }
+}

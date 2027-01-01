@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_data_protection_backup_instance_mysql_flexible_server",
+ "since": "4.9.0",
+ "properties": {
+  "backup_policy_id": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "server_id": {
+   "effect": "replace"
+  },
+  "vault_id": {
+   "effect": "replace"
+  }
+ }
+}

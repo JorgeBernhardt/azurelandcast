@@ -1,0 +1,18 @@
+{
+ "name": "azurerm_mongo_cluster_firewall_rule",
+ "since": "4.53.0",
+ "properties": {
+  "end_ip_address": {
+   "effect": "update"
+  },
+  "mongo_cluster_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "start_ip_address": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "version": "5.11.0",
+ "newResources": [
+  "azurerm_data_protection_backup_policy_cosmosdb_account"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_api_management_api_diagnostic",
+   "property": "metrics_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_diagnostic",
+   "property": "metrics_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

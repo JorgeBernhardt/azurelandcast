@@ -1,0 +1,141 @@
+{
+ "name": "azurerm_spring_cloud_gateway",
+ "properties": {
+  "api_metadata": {
+   "effect": "update"
+  },
+  "api_metadata.description": {
+   "effect": "update"
+  },
+  "api_metadata.documentation_url": {
+   "effect": "update"
+  },
+  "api_metadata.server_url": {
+   "effect": "update"
+  },
+  "api_metadata.title": {
+   "effect": "update"
+  },
+  "api_metadata.version": {
+   "effect": "update"
+  },
+  "application_performance_monitoring_ids": {
+   "effect": "update"
+  },
+  "application_performance_monitoring_types": {
+   "effect": "update"
+  },
+  "client_authorization": {
+   "effect": "update"
+  },
+  "client_authorization.certificate_ids": {
+   "effect": "update"
+  },
+  "client_authorization.verification_enabled": {
+   "effect": "update"
+  },
+  "cors": {
+   "effect": "update"
+  },
+  "cors.allowed_headers": {
+   "effect": "update"
+  },
+  "cors.allowed_methods": {
+   "effect": "update"
+  },
+  "cors.allowed_origin_patterns": {
+   "effect": "update"
+  },
+  "cors.allowed_origins": {
+   "effect": "update"
+  },
+  "cors.credentials_allowed": {
+   "effect": "update"
+  },
+  "cors.exposed_headers": {
+   "effect": "update"
+  },
+  "cors.max_age_seconds": {
+   "effect": "update"
+  },
+  "environment_variables": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.3.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "https_only": {
+   "effect": "update"
+  },
+  "instance_count": {
+   "effect": "update"
+  },
+  "local_response_cache_per_instance": {
+   "effect": "update"
+  },
+  "local_response_cache_per_instance.size": {
+   "effect": "update"
+  },
+  "local_response_cache_per_instance.time_to_live": {
+   "effect": "update"
+  },
+  "local_response_cache_per_route": {
+   "effect": "update"
+  },
+  "local_response_cache_per_route.size": {
+   "effect": "update"
+  },
+  "local_response_cache_per_route.time_to_live": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "quota": {
+   "effect": "update"
+  },
+  "quota.cpu": {
+   "effect": "update"
+  },
+  "quota.memory": {
+   "effect": "update"
+  },
+  "sensitive_environment_variables": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.3.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "spring_cloud_service_id": {
+   "effect": "replace"
+  },
+  "sso": {
+   "effect": "update"
+  },
+  "sso.client_id": {
+   "effect": "update"
+  },
+  "sso.client_secret": {
+   "effect": "update"
+  },
+  "sso.issuer_uri": {
+   "effect": "update"
+  },
+  "sso.scope": {
+   "effect": "update"
+  }
+ }
+}

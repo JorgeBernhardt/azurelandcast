@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_app_configuration_key",
+ "properties": {
+  "configuration_store_id": {
+   "effect": "replace",
+   "changelog": [
+    "4.27.0"
+   ]
+  },
+  "content_type": {
+   "effect": "update"
+  },
+  "key": {
+   "effect": "replace"
+  },
+  "label": {
+   "effect": "replace"
+  },
+  "locked": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "update"
+  },
+  "value": {
+   "effect": "update"
+  },
+  "vault_key_reference": {
+   "effect": "update"
+  }
+ }
+}

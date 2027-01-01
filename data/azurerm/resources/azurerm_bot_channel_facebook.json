@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_bot_channel_facebook",
+ "properties": {
+  "bot_name": {
+   "effect": "replace"
+  },
+  "facebook_application_id": {
+   "effect": "update"
+  },
+  "facebook_application_secret": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "page": {
+   "effect": "update"
+  },
+  "page.access_token": {
+   "effect": "update"
+  },
+  "page.id": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

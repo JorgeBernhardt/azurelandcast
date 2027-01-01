@@ -1,0 +1,60 @@
+{
+ "version": "4.45.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "advanced_networking.observability_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "advanced_networking.security_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "network_profile.advanced_networking",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kusto_cluster",
+   "property": "language_extension",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kusto_cluster",
+   "property": "language_extension.image",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kusto_cluster",
+   "property": "language_extension.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_subnet",
+   "property": "sharing_scope",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_kusto_cluster",
+   "property": "language_extensions",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_kusto_cluster",
+   "property": "language_extensions.image",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_kusto_cluster",
+   "property": "language_extensions.name",
+   "from": "update"
+  }
+ ],
+ "changed": []
+}

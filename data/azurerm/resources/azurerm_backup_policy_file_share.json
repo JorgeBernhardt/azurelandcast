@@ -1,0 +1,100 @@
+{
+ "name": "azurerm_backup_policy_file_share",
+ "properties": {
+  "backup": {
+   "effect": "update"
+  },
+  "backup.frequency": {
+   "effect": "update"
+  },
+  "backup.hourly": {
+   "effect": "update"
+  },
+  "backup.time": {
+   "effect": "update"
+  },
+  "backup_tier": {
+   "effect": "update",
+   "since": "4.58.0"
+  },
+  "hourly.interval": {
+   "effect": "update"
+  },
+  "hourly.start_time": {
+   "effect": "update"
+  },
+  "hourly.window_duration": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "recovery_vault_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "retention_daily": {
+   "effect": "update"
+  },
+  "retention_daily.count": {
+   "effect": "update"
+  },
+  "retention_monthly": {
+   "effect": "update"
+  },
+  "retention_monthly.count": {
+   "effect": "update"
+  },
+  "retention_monthly.days": {
+   "effect": "update"
+  },
+  "retention_monthly.include_last_days": {
+   "effect": "update"
+  },
+  "retention_monthly.weekdays": {
+   "effect": "update"
+  },
+  "retention_monthly.weeks": {
+   "effect": "update"
+  },
+  "retention_weekly": {
+   "effect": "update"
+  },
+  "retention_weekly.count": {
+   "effect": "update"
+  },
+  "retention_weekly.weekdays": {
+   "effect": "update"
+  },
+  "retention_yearly": {
+   "effect": "update"
+  },
+  "retention_yearly.count": {
+   "effect": "update"
+  },
+  "retention_yearly.days": {
+   "effect": "update"
+  },
+  "retention_yearly.include_last_days": {
+   "effect": "update"
+  },
+  "retention_yearly.months": {
+   "effect": "update"
+  },
+  "retention_yearly.weekdays": {
+   "effect": "update"
+  },
+  "retention_yearly.weeks": {
+   "effect": "update"
+  },
+  "snapshot_retention_in_days": {
+   "effect": "update",
+   "since": "4.58.0"
+  },
+  "timezone": {
+   "effect": "update"
+  }
+ }
+}

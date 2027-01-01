@@ -1,0 +1,69 @@
+{
+ "name": "azurerm_mobile_network_attached_data_network",
+ "properties": {
+  "dns_addresses": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "mobile_network_data_network_name": {
+   "effect": "replace"
+  },
+  "mobile_network_packet_core_data_plane_id": {
+   "effect": "replace"
+  },
+  "network_address_port_translation": {
+   "effect": "update"
+  },
+  "network_address_port_translation.icmp_pinhole_timeout_in_seconds": {
+   "effect": "update"
+  },
+  "network_address_port_translation.pinhole_maximum_number": {
+   "effect": "update"
+  },
+  "network_address_port_translation.port_range": {
+   "effect": "update"
+  },
+  "network_address_port_translation.tcp_pinhole_timeout_in_seconds": {
+   "effect": "update"
+  },
+  "network_address_port_translation.tcp_port_reuse_minimum_hold_time_in_seconds": {
+   "effect": "update"
+  },
+  "network_address_port_translation.udp_pinhole_timeout_in_seconds": {
+   "effect": "update"
+  },
+  "network_address_port_translation.udp_port_reuse_minimum_hold_time_in_seconds": {
+   "effect": "update"
+  },
+  "port_range.maximum": {
+   "effect": "update"
+  },
+  "port_range.minimum": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "user_equipment_address_pool_prefixes": {
+   "effect": "update"
+  },
+  "user_equipment_static_address_pool_prefixes": {
+   "effect": "update"
+  },
+  "user_plane_access_ipv4_address": {
+   "effect": "update"
+  },
+  "user_plane_access_ipv4_gateway": {
+   "effect": "update"
+  },
+  "user_plane_access_ipv4_subnet": {
+   "effect": "update"
+  },
+  "user_plane_access_name": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.57.0"
+}

@@ -1,0 +1,45 @@
+{
+ "name": "azurerm_workloads_sap_discovery_virtual_instance",
+ "properties": {
+  "central_server_virtual_machine_id": {
+   "effect": "replace"
+  },
+  "environment": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_resource_group_name": {
+   "effect": "replace"
+  },
+  "managed_resources_network_access_type": {
+   "effect": "update",
+   "since": "4.22.0"
+  },
+  "managed_storage_account_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sap_product": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

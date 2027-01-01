@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_stream_analytics_output_synapse",
+ "properties": {
+  "database": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "password": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "server": {
+   "effect": "replace"
+  },
+  "stream_analytics_job_name": {
+   "effect": "replace"
+  },
+  "table": {
+   "effect": "replace"
+  },
+  "user": {
+   "effect": "replace"
+  }
+ }
+}

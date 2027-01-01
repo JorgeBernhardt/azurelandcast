@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_relay_namespace",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

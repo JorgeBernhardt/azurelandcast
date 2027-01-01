@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_storage_account_network_rules",
+ "properties": {
+  "bypass": {
+   "effect": "update"
+  },
+  "default_action": {
+   "effect": "update"
+  },
+  "ip_rules": {
+   "effect": "update"
+  },
+  "private_link_access": {
+   "effect": "update"
+  },
+  "private_link_access.endpoint_resource_id": {
+   "effect": "update"
+  },
+  "private_link_access.endpoint_tenant_id": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  },
+  "virtual_network_subnet_ids": {
+   "effect": "update"
+  }
+ }
+}

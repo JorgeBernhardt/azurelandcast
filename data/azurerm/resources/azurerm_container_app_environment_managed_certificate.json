@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_container_app_environment_managed_certificate",
+ "since": "4.69.0",
+ "properties": {
+  "container_app_environment_id": {
+   "effect": "replace"
+  },
+  "domain_control_validation": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "subject_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

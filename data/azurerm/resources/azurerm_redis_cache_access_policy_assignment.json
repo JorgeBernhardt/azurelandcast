@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_redis_cache_access_policy_assignment",
+ "properties": {
+  "access_policy_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "object_id": {
+   "effect": "replace"
+  },
+  "object_id_alias": {
+   "effect": "replace"
+  },
+  "redis_cache_id": {
+   "effect": "replace"
+  }
+ }
+}

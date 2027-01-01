@@ -1,0 +1,27 @@
+{
+ "name": "azurerm_batch_certificate",
+ "properties": {
+  "account_name": {
+   "effect": "replace"
+  },
+  "certificate": {
+   "effect": "update"
+  },
+  "format": {
+   "effect": "update"
+  },
+  "password": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "thumbprint": {
+   "effect": "replace"
+  },
+  "thumbprint_algorithm": {
+   "effect": "replace"
+  }
+ },
+ "removed": "5.0.0"
+}

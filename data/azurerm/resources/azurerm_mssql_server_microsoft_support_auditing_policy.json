@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_mssql_server_microsoft_support_auditing_policy",
+ "properties": {
+  "blob_storage_endpoint": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "log_monitoring_enabled": {
+   "effect": "update"
+  },
+  "server_id": {
+   "effect": "replace"
+  },
+  "storage_account_access_key": {
+   "effect": "update"
+  },
+  "storage_account_subscription_id": {
+   "effect": "update"
+  }
+ }
+}

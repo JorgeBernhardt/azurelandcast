@@ -1,0 +1,19 @@
+{
+ "name": "azurerm_network_manager_routing_configuration",
+ "since": "4.31.0",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_manager_id": {
+   "effect": "replace"
+  },
+  "route_table_usage_mode": {
+   "effect": "update",
+   "since": "4.58.0"
+  }
+ }
+}

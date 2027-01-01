@@ -1,0 +1,68 @@
+{
+ "name": "azurerm_api_management_authorization_server",
+ "properties": {
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "authorization_endpoint": {
+   "effect": "update"
+  },
+  "authorization_methods": {
+   "effect": "update"
+  },
+  "bearer_token_sending_methods": {
+   "effect": "update"
+  },
+  "client_authentication_method": {
+   "effect": "update"
+  },
+  "client_id": {
+   "effect": "update"
+  },
+  "client_registration_endpoint": {
+   "effect": "update"
+  },
+  "client_secret": {
+   "effect": "update"
+  },
+  "default_scope": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "grant_types": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "resource_owner_password": {
+   "effect": "update"
+  },
+  "resource_owner_username": {
+   "effect": "update"
+  },
+  "support_state": {
+   "effect": "update"
+  },
+  "token_body_parameter": {
+   "effect": "update"
+  },
+  "token_body_parameter.name": {
+   "effect": "update"
+  },
+  "token_body_parameter.value": {
+   "effect": "update"
+  },
+  "token_endpoint": {
+   "effect": "update"
+  }
+ }
+}

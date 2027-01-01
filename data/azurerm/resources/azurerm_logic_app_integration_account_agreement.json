@@ -1,0 +1,47 @@
+{
+ "name": "azurerm_logic_app_integration_account_agreement",
+ "properties": {
+  "agreement_type": {
+   "effect": "update"
+  },
+  "content": {
+   "effect": "update"
+  },
+  "guest_identity": {
+   "effect": "update"
+  },
+  "guest_identity.qualifier": {
+   "effect": "update"
+  },
+  "guest_identity.value": {
+   "effect": "update"
+  },
+  "guest_partner_name": {
+   "effect": "update"
+  },
+  "host_identity": {
+   "effect": "update"
+  },
+  "host_identity.qualifier": {
+   "effect": "update"
+  },
+  "host_identity.value": {
+   "effect": "update"
+  },
+  "host_partner_name": {
+   "effect": "update"
+  },
+  "integration_account_name": {
+   "effect": "replace"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

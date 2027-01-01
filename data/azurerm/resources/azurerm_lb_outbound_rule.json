@@ -1,0 +1,37 @@
+{
+ "name": "azurerm_lb_outbound_rule",
+ "properties": {
+  "allocated_outbound_ports": {
+   "effect": "update"
+  },
+  "backend_address_pool_id": {
+   "effect": "update"
+  },
+  "enable_tcp_reset": {
+   "effect": "update",
+   "removed": "4.42.0"
+  },
+  "frontend_ip_configuration": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.name": {
+   "effect": "update"
+  },
+  "idle_timeout_in_minutes": {
+   "effect": "update"
+  },
+  "loadbalancer_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "protocol": {
+   "effect": "update"
+  },
+  "tcp_reset_enabled": {
+   "effect": "update",
+   "since": "4.42.0"
+  }
+ }
+}

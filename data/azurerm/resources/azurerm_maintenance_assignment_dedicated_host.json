@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_maintenance_assignment_dedicated_host",
+ "properties": {
+  "dedicated_host_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "maintenance_configuration_id": {
+   "effect": "replace"
+  }
+ }
+}

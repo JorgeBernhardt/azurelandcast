@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_data_protection_resource_guard",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "vault_critical_operation_exclusion_list": {
+   "effect": "update"
+  }
+ }
+}

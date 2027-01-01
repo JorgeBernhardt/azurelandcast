@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_api_management_api_tag",
+ "properties": {
+  "api_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

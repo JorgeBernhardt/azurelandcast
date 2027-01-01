@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_mssql_managed_instance_active_directory_administrator",
+ "properties": {
+  "azuread_authentication_only": {
+   "effect": "update"
+  },
+  "login_username": {
+   "effect": "update"
+  },
+  "managed_instance_id": {
+   "effect": "replace"
+  },
+  "object_id": {
+   "effect": "update"
+  },
+  "tenant_id": {
+   "effect": "update"
+  }
+ }
+}

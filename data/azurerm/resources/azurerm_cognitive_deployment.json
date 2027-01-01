@@ -1,0 +1,93 @@
+{
+ "name": "azurerm_cognitive_deployment",
+ "properties": {
+  "cognitive_account_id": {
+   "effect": "replace"
+  },
+  "dynamic_throttling_enabled": {
+   "effect": "update",
+   "since": "4.13.0"
+  },
+  "model": {
+   "effect": "replace"
+  },
+  "model.format": {
+   "effect": "replace"
+  },
+  "model.name": {
+   "effect": "replace"
+  },
+  "model.version": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "rai_policy_name": {
+   "effect": "update"
+  },
+  "scale": {
+   "effect": "update",
+   "removed": "4.0.1"
+  },
+  "scale.capacity": {
+   "effect": "update",
+   "removed": "4.0.1"
+  },
+  "scale.family": {
+   "effect": "replace",
+   "removed": "4.0.1"
+  },
+  "scale.size": {
+   "effect": "replace",
+   "removed": "4.0.1"
+  },
+  "scale.tier": {
+   "effect": "replace",
+   "removed": "4.0.1"
+  },
+  "scale.type": {
+   "effect": "replace",
+   "removed": "4.0.1"
+  },
+  "sku": {
+   "effect": "update",
+   "since": "4.0.1"
+  },
+  "sku.capacity": {
+   "effect": "update",
+   "since": "4.0.1"
+  },
+  "sku.family": {
+   "effect": "replace",
+   "since": "4.0.1"
+  },
+  "sku.name": {
+   "effect": "replace",
+   "since": "4.0.1",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "sku.size": {
+   "effect": "replace",
+   "since": "4.0.1"
+  },
+  "sku.tier": {
+   "effect": "replace",
+   "since": "4.0.1"
+  },
+  "spillover_deployment_name": {
+   "effect": "update",
+   "since": "5.10.0"
+  },
+  "version_upgrade_option": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "name": "azurerm_network_manager_network_group",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "member_type": {
+   "effect": "update",
+   "since": "4.56.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_manager_id": {
+   "effect": "replace"
+  }
+ }
+}

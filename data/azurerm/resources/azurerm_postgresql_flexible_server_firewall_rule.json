@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_postgresql_flexible_server_firewall_rule",
+ "properties": {
+  "end_ip_address": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "server_id": {
+   "effect": "replace"
+  },
+  "start_ip_address": {
+   "effect": "update"
+  }
+ }
+}

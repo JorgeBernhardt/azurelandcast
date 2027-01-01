@@ -1,0 +1,41 @@
+{
+ "name": "azurerm_mobile_network_slice",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "mobile_network_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "single_network_slice_selection_assistance_information": {
+   "effect": "update",
+   "removed": "4.40.0"
+  },
+  "single_network_slice_selection_assistance_information.slice_differentiator": {
+   "effect": "update",
+   "removed": "4.40.0"
+  },
+  "single_network_slice_selection_assistance_information.slice_service_type": {
+   "effect": "update",
+   "removed": "4.40.0"
+  },
+  "slice_differentiator": {
+   "effect": "update",
+   "since": "4.40.0"
+  },
+  "slice_service_type": {
+   "effect": "update",
+   "since": "4.40.0"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.57.0"
+}

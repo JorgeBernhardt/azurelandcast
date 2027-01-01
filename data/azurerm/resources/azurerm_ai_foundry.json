@@ -1,0 +1,72 @@
+{
+ "name": "azurerm_ai_foundry",
+ "since": "4.19.0",
+ "properties": {
+  "application_insights_id": {
+   "effect": "update"
+  },
+  "container_registry_id": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "encryption": {
+   "effect": "replace"
+  },
+  "encryption.key_id": {
+   "effect": "update"
+  },
+  "encryption.key_vault_id": {
+   "effect": "update"
+  },
+  "encryption.user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "friendly_name": {
+   "effect": "update"
+  },
+  "high_business_impact_enabled": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "key_vault_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_network": {
+   "effect": "update"
+  },
+  "managed_network.isolation_mode": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "primary_user_assigned_identity": {
+   "effect": "update"
+  },
+  "public_network_access": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

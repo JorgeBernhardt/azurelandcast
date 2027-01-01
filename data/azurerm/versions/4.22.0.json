@@ -1,0 +1,86 @@
+{
+ "version": "4.22.0",
+ "newResources": [
+  "azurerm_system_center_virtual_machine_manager_virtual_machine_instance"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_cdn_frontdoor_firewall_policy",
+   "property": "log_scrubbing",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_firewall_policy",
+   "property": "log_scrubbing.enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_firewall_policy",
+   "property": "log_scrubbing.scrubbing_rule",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_firewall_policy",
+   "property": "scrubbing_rule.enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_firewall_policy",
+   "property": "scrubbing_rule.match_variable",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_firewall_policy",
+   "property": "scrubbing_rule.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_firewall_policy",
+   "property": "scrubbing_rule.selector",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_app",
+   "property": "volume.mount_options",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_app_job",
+   "property": "volume.mount_options",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_workloads_sap_discovery_virtual_instance",
+   "property": "managed_resources_network_access_type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_workloads_sap_single_node_virtual_instance",
+   "property": "managed_resources_network_access_type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_workloads_sap_three_tier_virtual_instance",
+   "property": "managed_resources_network_access_type",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_api_connection",
+   "property": "display_name",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_api_connection",
+   "property": "parameter_values",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  }
+ ]
+}

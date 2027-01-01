@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_cosmosdb_mongo_role_definition",
+ "properties": {
+  "cosmos_mongo_database_id": {
+   "effect": "replace"
+  },
+  "inherited_role_names": {
+   "effect": "update"
+  },
+  "privilege": {
+   "effect": "update"
+  },
+  "privilege.actions": {
+   "effect": "update"
+  },
+  "privilege.resource": {
+   "effect": "update"
+  },
+  "resource.collection_name": {
+   "effect": "update"
+  },
+  "resource.db_name": {
+   "effect": "update"
+  },
+  "role_name": {
+   "effect": "replace"
+  }
+ }
+}

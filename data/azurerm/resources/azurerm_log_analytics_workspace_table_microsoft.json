@@ -1,0 +1,48 @@
+{
+ "name": "azurerm_log_analytics_workspace_table_microsoft",
+ "since": "4.81.0",
+ "properties": {
+  "column": {
+   "effect": "update"
+  },
+  "column.description": {
+   "effect": "update"
+  },
+  "column.display_by_default": {
+   "effect": "update"
+  },
+  "column.display_name": {
+   "effect": "update"
+  },
+  "column.hidden": {
+   "effect": "update"
+  },
+  "column.name": {
+   "effect": "update"
+  },
+  "column.type": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "labels": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "retention_in_days": {
+   "effect": "update"
+  },
+  "total_retention_in_days": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

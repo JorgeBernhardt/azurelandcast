@@ -1,0 +1,75 @@
+{
+ "name": "azurerm_private_link_service",
+ "properties": {
+  "auto_approval_subscription_ids": {
+   "effect": "update"
+  },
+  "destination_ip_address": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "enable_proxy_protocol": {
+   "effect": "update",
+   "removed": "4.62.0"
+  },
+  "fqdns": {
+   "effect": "update"
+  },
+  "load_balancer_frontend_ip_configuration_ids": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "nat_ip_configuration": {
+   "effect": "update"
+  },
+  "nat_ip_configuration.name": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.59.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "nat_ip_configuration.primary": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.59.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "nat_ip_configuration.private_ip_address": {
+   "effect": "update"
+  },
+  "nat_ip_configuration.private_ip_address_version": {
+   "effect": "update"
+  },
+  "nat_ip_configuration.subnet_id": {
+   "effect": "update"
+  },
+  "proxy_protocol_enabled": {
+   "effect": "update",
+   "since": "4.62.0"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "visibility_subscription_ids": {
+   "effect": "update"
+  }
+ }
+}

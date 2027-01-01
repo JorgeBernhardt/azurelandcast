@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_advanced_threat_protection",
+ "properties": {
+  "enabled": {
+   "effect": "update"
+  },
+  "target_resource_id": {
+   "effect": "replace"
+  }
+ }
+}

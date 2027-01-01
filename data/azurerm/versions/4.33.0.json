@@ -1,0 +1,70 @@
+{
+ "version": "4.33.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_netapp_volume_group_oracle",
+   "property": "volume.data_protection_replication",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_oracle",
+   "property": "volume.endpoint_type",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_oracle",
+   "property": "volume.remote_volume_location",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_oracle",
+   "property": "volume.remote_volume_resource_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_oracle",
+   "property": "volume.replication_frequency",
+   "to": "replace"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_netapp_volume_group_sap_hana",
+   "property": "volume.endpoint_type",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_sap_hana",
+   "property": "volume.remote_volume_location",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_sap_hana",
+   "property": "volume.remote_volume_resource_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_sap_hana",
+   "property": "volume.replication_frequency",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_postgresql_flexible_server",
+   "property": "identity.type",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": false
+  }
+ ]
+}

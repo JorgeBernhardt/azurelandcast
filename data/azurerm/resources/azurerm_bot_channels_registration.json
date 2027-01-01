@@ -1,0 +1,65 @@
+{
+ "name": "azurerm_bot_channels_registration",
+ "properties": {
+  "cmk_key_vault_url": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "developer_app_insights_api_key": {
+   "effect": "update"
+  },
+  "developer_app_insights_application_id": {
+   "effect": "update"
+  },
+  "developer_app_insights_key": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "endpoint": {
+   "effect": "update"
+  },
+  "icon_url": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "microsoft_app_id": {
+   "effect": "replace"
+  },
+  "microsoft_app_tenant_id": {
+   "effect": "replace",
+   "since": "4.69.0"
+  },
+  "microsoft_app_type": {
+   "effect": "replace",
+   "since": "4.69.0"
+  },
+  "microsoft_app_user_assigned_identity_id": {
+   "effect": "replace",
+   "since": "4.69.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "replace"
+  },
+  "streaming_endpoint_enabled": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

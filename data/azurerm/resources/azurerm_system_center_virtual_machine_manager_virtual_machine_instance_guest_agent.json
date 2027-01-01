@@ -1,0 +1,18 @@
+{
+ "name": "azurerm_system_center_virtual_machine_manager_virtual_machine_instance_guest_agent",
+ "since": "4.29.0",
+ "properties": {
+  "password": {
+   "effect": "replace"
+  },
+  "provisioning_action": {
+   "effect": "replace"
+  },
+  "scoped_resource_id": {
+   "effect": "replace"
+  },
+  "username": {
+   "effect": "replace"
+  }
+ }
+}

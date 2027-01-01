@@ -1,0 +1,86 @@
+{
+ "name": "azurerm_active_directory_domain_service",
+ "properties": {
+  "domain_configuration_type": {
+   "effect": "replace"
+  },
+  "domain_name": {
+   "effect": "replace"
+  },
+  "filtered_sync_enabled": {
+   "effect": "update"
+  },
+  "initial_replica_set": {
+   "effect": "update"
+  },
+  "initial_replica_set.subnet_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "notifications": {
+   "effect": "update"
+  },
+  "notifications.additional_recipients": {
+   "effect": "update"
+  },
+  "notifications.notify_dc_admins": {
+   "effect": "update"
+  },
+  "notifications.notify_global_admins": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "secure_ldap": {
+   "effect": "update"
+  },
+  "secure_ldap.enabled": {
+   "effect": "update"
+  },
+  "secure_ldap.external_access_enabled": {
+   "effect": "update"
+  },
+  "secure_ldap.pfx_certificate": {
+   "effect": "update"
+  },
+  "secure_ldap.pfx_certificate_password": {
+   "effect": "update"
+  },
+  "security": {
+   "effect": "update"
+  },
+  "security.kerberos_armoring_enabled": {
+   "effect": "update"
+  },
+  "security.kerberos_rc4_encryption_enabled": {
+   "effect": "update"
+  },
+  "security.ntlm_v1_enabled": {
+   "effect": "update"
+  },
+  "security.sync_kerberos_passwords": {
+   "effect": "update"
+  },
+  "security.sync_ntlm_passwords": {
+   "effect": "update"
+  },
+  "security.sync_on_prem_passwords": {
+   "effect": "update"
+  },
+  "security.tls_v1_enabled": {
+   "effect": "update"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

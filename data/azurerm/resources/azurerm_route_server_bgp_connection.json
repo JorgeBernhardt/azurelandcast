@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_route_server_bgp_connection",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "peer_asn": {
+   "effect": "replace"
+  },
+  "peer_ip": {
+   "effect": "replace"
+  },
+  "route_server_id": {
+   "effect": "replace"
+  }
+ }
+}

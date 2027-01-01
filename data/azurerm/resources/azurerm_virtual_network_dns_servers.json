@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_virtual_network_dns_servers",
+ "properties": {
+  "dns_servers": {
+   "effect": "update"
+  },
+  "virtual_network_id": {
+   "effect": "replace"
+  }
+ }
+}

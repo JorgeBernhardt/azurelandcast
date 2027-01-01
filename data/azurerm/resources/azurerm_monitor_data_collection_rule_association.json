@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_monitor_data_collection_rule_association",
+ "properties": {
+  "data_collection_endpoint_id": {
+   "effect": "update"
+  },
+  "data_collection_rule_id": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "target_resource_id": {
+   "effect": "replace"
+  }
+ }
+}

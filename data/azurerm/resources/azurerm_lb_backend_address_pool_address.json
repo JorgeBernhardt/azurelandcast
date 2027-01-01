@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_lb_backend_address_pool_address",
+ "properties": {
+  "backend_address_ip_configuration_id": {
+   "effect": "update"
+  },
+  "backend_address_pool_id": {
+   "effect": "replace"
+  },
+  "ip_address": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "virtual_network_id": {
+   "effect": "update"
+  }
+ }
+}

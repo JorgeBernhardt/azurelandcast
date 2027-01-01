@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_container_registry_webhook",
+ "properties": {
+  "actions": {
+   "effect": "update"
+  },
+  "custom_headers": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "registry_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "scope": {
+   "effect": "update"
+  },
+  "service_uri": {
+   "effect": "update"
+  },
+  "status": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

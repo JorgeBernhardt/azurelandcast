@@ -1,0 +1,402 @@
+{
+ "name": "azurerm_storage_account",
+ "properties": {
+  "access_tier": {
+   "effect": "update"
+  },
+  "account_kind": {
+   "effect": "conditional"
+  },
+  "account_replication_type": {
+   "effect": "conditional",
+   "changelog": [
+    "5.4.0"
+   ]
+  },
+  "account_tier": {
+   "effect": "replace"
+  },
+  "active_directory.domain_guid": {
+   "effect": "update"
+  },
+  "active_directory.domain_name": {
+   "effect": "update"
+  },
+  "active_directory.domain_sid": {
+   "effect": "update"
+  },
+  "active_directory.forest_name": {
+   "effect": "update"
+  },
+  "active_directory.netbios_domain_name": {
+   "effect": "update"
+  },
+  "active_directory.storage_sid": {
+   "effect": "update"
+  },
+  "allow_nested_items_to_be_public": {
+   "effect": "update"
+  },
+  "allowed_copy_scope": {
+   "effect": "update"
+  },
+  "azure_files_authentication": {
+   "effect": "update"
+  },
+  "azure_files_authentication.active_directory": {
+   "effect": "update"
+  },
+  "azure_files_authentication.default_share_level_permission": {
+   "effect": "update"
+  },
+  "azure_files_authentication.directory_type": {
+   "effect": "update"
+  },
+  "blob_properties": {
+   "effect": "update"
+  },
+  "blob_properties.change_feed_enabled": {
+   "effect": "update"
+  },
+  "blob_properties.change_feed_retention_in_days": {
+   "effect": "update"
+  },
+  "blob_properties.container_delete_retention_policy": {
+   "effect": "update"
+  },
+  "blob_properties.cors_rule": {
+   "effect": "update"
+  },
+  "blob_properties.default_service_version": {
+   "effect": "update"
+  },
+  "blob_properties.delete_retention_policy": {
+   "effect": "update"
+  },
+  "blob_properties.last_access_time_enabled": {
+   "effect": "update"
+  },
+  "blob_properties.restore_policy": {
+   "effect": "update"
+  },
+  "blob_properties.versioning_enabled": {
+   "effect": "update"
+  },
+  "container_delete_retention_policy.days": {
+   "effect": "update"
+  },
+  "cors_rule.allowed_headers": {
+   "effect": "update"
+  },
+  "cors_rule.allowed_methods": {
+   "effect": "update"
+  },
+  "cors_rule.allowed_origins": {
+   "effect": "update"
+  },
+  "cors_rule.exposed_headers": {
+   "effect": "update"
+  },
+  "cors_rule.max_age_in_seconds": {
+   "effect": "update"
+  },
+  "cross_tenant_replication_enabled": {
+   "effect": "update"
+  },
+  "custom_domain": {
+   "effect": "update"
+  },
+  "custom_domain.name": {
+   "effect": "update"
+  },
+  "custom_domain.use_subdomain": {
+   "effect": "update"
+  },
+  "customer_managed_key": {
+   "effect": "update"
+  },
+  "customer_managed_key.key_vault_key_id": {
+   "effect": "update"
+  },
+  "customer_managed_key.managed_hsm_key_id": {
+   "effect": "update",
+   "removed": "4.58.0"
+  },
+  "customer_managed_key.user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "default_to_oauth_authentication": {
+   "effect": "update"
+  },
+  "delete_retention_policy.days": {
+   "effect": "update"
+  },
+  "delete_retention_policy.permanent_delete_enabled": {
+   "effect": "update"
+  },
+  "dns_endpoint_type": {
+   "effect": "replace"
+  },
+  "edge_zone": {
+   "effect": "replace"
+  },
+  "hour_metrics.enabled": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "hour_metrics.include_apis": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "hour_metrics.retention_policy_days": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "hour_metrics.version": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "https_traffic_only_enabled": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "immutability_policy": {
+   "effect": "replace"
+  },
+  "immutability_policy.allow_protected_append_writes": {
+   "effect": "update"
+  },
+  "immutability_policy.period_since_creation_in_days": {
+   "effect": "update"
+  },
+  "immutability_policy.state": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.21.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": false
+    },
+    {
+     "version": "4.54.0",
+     "from": "conditional",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "infrastructure_encryption_enabled": {
+   "effect": "replace"
+  },
+  "is_hns_enabled": {
+   "effect": "replace"
+  },
+  "large_file_share_enabled": {
+   "effect": "update"
+  },
+  "local_user_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "logging.delete": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "logging.read": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "logging.retention_policy_days": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "logging.version": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "logging.write": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "min_tls_version": {
+   "effect": "update"
+  },
+  "minute_metrics.enabled": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "minute_metrics.include_apis": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "minute_metrics.retention_policy_days": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "minute_metrics.version": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_rules": {
+   "effect": "update"
+  },
+  "network_rules.bypass": {
+   "effect": "update"
+  },
+  "network_rules.default_action": {
+   "effect": "update"
+  },
+  "network_rules.ip_rules": {
+   "effect": "update"
+  },
+  "network_rules.private_link_access": {
+   "effect": "update"
+  },
+  "network_rules.virtual_network_subnet_ids": {
+   "effect": "update"
+  },
+  "nfsv3_enabled": {
+   "effect": "replace"
+  },
+  "private_link_access.endpoint_resource_id": {
+   "effect": "update"
+  },
+  "private_link_access.endpoint_tenant_id": {
+   "effect": "update"
+  },
+  "provisioned_billing_model_version": {
+   "effect": "replace",
+   "since": "4.37.0"
+  },
+  "public_network_access": {
+   "effect": "update",
+   "since": "5.5.0"
+  },
+  "public_network_access_enabled": {
+   "effect": "update",
+   "removed": "5.5.0"
+  },
+  "queue_encryption_key_type": {
+   "effect": "replace"
+  },
+  "queue_properties": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "queue_properties.cors_rule": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "queue_properties.hour_metrics": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "queue_properties.logging": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "queue_properties.minute_metrics": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "restore_policy.days": {
+   "effect": "update"
+  },
+  "retention_policy.days": {
+   "effect": "update"
+  },
+  "routing": {
+   "effect": "update"
+  },
+  "routing.choice": {
+   "effect": "update"
+  },
+  "routing.publish_internet_endpoints": {
+   "effect": "update"
+  },
+  "routing.publish_microsoft_endpoints": {
+   "effect": "update"
+  },
+  "sas_policy": {
+   "effect": "update"
+  },
+  "sas_policy.expiration_action": {
+   "effect": "update"
+  },
+  "sas_policy.expiration_period": {
+   "effect": "update"
+  },
+  "sftp_enabled": {
+   "effect": "update"
+  },
+  "share_properties": {
+   "effect": "update"
+  },
+  "share_properties.cors_rule": {
+   "effect": "update"
+  },
+  "share_properties.retention_policy": {
+   "effect": "update"
+  },
+  "share_properties.smb": {
+   "effect": "update"
+  },
+  "shared_access_key_enabled": {
+   "effect": "update"
+  },
+  "smb.authentication_types": {
+   "effect": "update"
+  },
+  "smb.channel_encryption_type": {
+   "effect": "update"
+  },
+  "smb.kerberos_ticket_encryption_type": {
+   "effect": "update"
+  },
+  "smb.multichannel_enabled": {
+   "effect": "update"
+  },
+  "smb.versions": {
+   "effect": "update"
+  },
+  "smb_oauth_enabled": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "static_website": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "static_website.error_404_document": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "static_website.index_document": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "table_encryption_key_type": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

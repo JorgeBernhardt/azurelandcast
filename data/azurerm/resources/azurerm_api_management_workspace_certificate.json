@@ -1,0 +1,24 @@
+{
+ "name": "azurerm_api_management_workspace_certificate",
+ "since": "4.53.0",
+ "properties": {
+  "api_management_workspace_id": {
+   "effect": "replace"
+  },
+  "certificate_data_base64": {
+   "effect": "update"
+  },
+  "key_vault_secret_id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "password": {
+   "effect": "update"
+  },
+  "user_assigned_identity_client_id": {
+   "effect": "update"
+  }
+ }
+}

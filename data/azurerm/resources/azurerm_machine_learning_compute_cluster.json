@@ -1,0 +1,127 @@
+{
+ "name": "azurerm_machine_learning_compute_cluster",
+ "properties": {
+  "description": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "identity.type": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "local_auth_enabled": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "machine_learning_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "node_public_ip_enabled": {
+   "effect": "replace"
+  },
+  "scale_settings": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.35.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "scale_settings.max_node_count": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.35.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "scale_settings.min_node_count": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.35.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "scale_settings.scale_down_nodes_after_idle_duration": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.35.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "ssh": {
+   "effect": "replace"
+  },
+  "ssh.admin_password": {
+   "effect": "replace"
+  },
+  "ssh.admin_username": {
+   "effect": "replace"
+  },
+  "ssh.key_value": {
+   "effect": "replace"
+  },
+  "ssh_public_access_enabled": {
+   "effect": "replace"
+  },
+  "subnet_resource_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.35.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "vm_priority": {
+   "effect": "replace"
+  },
+  "vm_size": {
+   "effect": "replace"
+  }
+ }
+}

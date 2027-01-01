@@ -1,0 +1,39 @@
+{
+ "name": "azurerm_fluid_relay_server",
+ "since": "4.29.0",
+ "properties": {
+  "customer_managed_key": {
+   "effect": "replace"
+  },
+  "customer_managed_key.key_vault_key_id": {
+   "effect": "update"
+  },
+  "customer_managed_key.user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "storage_sku": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

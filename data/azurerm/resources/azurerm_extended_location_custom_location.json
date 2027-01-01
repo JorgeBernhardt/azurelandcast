@@ -1,0 +1,54 @@
+{
+ "name": "azurerm_extended_location_custom_location",
+ "properties": {
+  "authentication": {
+   "effect": "update"
+  },
+  "authentication.type": {
+   "effect": "update"
+  },
+  "authentication.value": {
+   "effect": "update"
+  },
+  "cluster_extension_ids": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "host_resource_id": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "host_type": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "namespace": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

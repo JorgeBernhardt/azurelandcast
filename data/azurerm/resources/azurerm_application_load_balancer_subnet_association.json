@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_application_load_balancer_subnet_association",
+ "properties": {
+  "application_load_balancer_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

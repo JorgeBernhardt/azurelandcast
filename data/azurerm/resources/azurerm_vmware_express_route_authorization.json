@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_vmware_express_route_authorization",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "private_cloud_id": {
+   "effect": "replace"
+  }
+ }
+}

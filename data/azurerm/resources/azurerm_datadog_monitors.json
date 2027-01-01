@@ -1,0 +1,63 @@
+{
+ "name": "azurerm_datadog_monitors",
+ "properties": {
+  "datadog_organization": {
+   "effect": "update"
+  },
+  "datadog_organization.api_key": {
+   "effect": "replace"
+  },
+  "datadog_organization.application_key": {
+   "effect": "replace"
+  },
+  "datadog_organization.enterprise_app_id": {
+   "effect": "replace"
+  },
+  "datadog_organization.linking_auth_code": {
+   "effect": "replace"
+  },
+  "datadog_organization.linking_client_id": {
+   "effect": "replace"
+  },
+  "datadog_organization.redirect_uri": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "monitoring_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "user": {
+   "effect": "update"
+  },
+  "user.email": {
+   "effect": "replace"
+  },
+  "user.name": {
+   "effect": "replace"
+  },
+  "user.phone_number": {
+   "effect": "replace"
+  }
+ },
+ "removed": "4.29.0"
+}

@@ -1,0 +1,118 @@
+{
+ "name": "azurerm_databricks_workspace",
+ "properties": {
+  "access_connector_id": {
+   "effect": "update"
+  },
+  "custom_parameters": {
+   "effect": "update"
+  },
+  "custom_parameters.machine_learning_workspace_id": {
+   "effect": "replace"
+  },
+  "custom_parameters.nat_gateway_name": {
+   "effect": "replace"
+  },
+  "custom_parameters.no_public_ip": {
+   "effect": "update"
+  },
+  "custom_parameters.private_subnet_name": {
+   "effect": "replace"
+  },
+  "custom_parameters.private_subnet_network_security_group_association_id": {
+   "effect": "update"
+  },
+  "custom_parameters.public_ip_name": {
+   "effect": "replace"
+  },
+  "custom_parameters.public_subnet_name": {
+   "effect": "replace"
+  },
+  "custom_parameters.public_subnet_network_security_group_association_id": {
+   "effect": "update"
+  },
+  "custom_parameters.storage_account_name": {
+   "effect": "replace"
+  },
+  "custom_parameters.storage_account_sku_name": {
+   "effect": "update"
+  },
+  "custom_parameters.virtual_network_id": {
+   "effect": "replace"
+  },
+  "custom_parameters.vnet_address_prefix": {
+   "effect": "replace"
+  },
+  "customer_managed_key_enabled": {
+   "effect": "update"
+  },
+  "default_storage_firewall_enabled": {
+   "effect": "update"
+  },
+  "enhanced_security_compliance": {
+   "effect": "update",
+   "since": "4.12.0"
+  },
+  "enhanced_security_compliance.automatic_cluster_update_enabled": {
+   "effect": "update",
+   "since": "4.12.0"
+  },
+  "enhanced_security_compliance.compliance_security_profile_enabled": {
+   "effect": "conditional",
+   "since": "4.12.0"
+  },
+  "enhanced_security_compliance.compliance_security_profile_standards": {
+   "effect": "conditional",
+   "since": "4.12.0"
+  },
+  "enhanced_security_compliance.enhanced_security_monitoring_enabled": {
+   "effect": "update",
+   "since": "4.12.0"
+  },
+  "infrastructure_encryption_enabled": {
+   "effect": "replace"
+  },
+  "load_balancer_backend_address_pool_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_disk_cmk_key_vault_id": {
+   "effect": "update"
+  },
+  "managed_disk_cmk_key_vault_key_id": {
+   "effect": "update"
+  },
+  "managed_disk_cmk_rotation_to_latest_version_enabled": {
+   "effect": "update"
+  },
+  "managed_resource_group_name": {
+   "effect": "replace"
+  },
+  "managed_services_cmk_key_vault_id": {
+   "effect": "update"
+  },
+  "managed_services_cmk_key_vault_key_id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_security_group_rules_required": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "conditional"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_cosmosdb_postgresql_firewall_rule",
+ "properties": {
+  "cluster_id": {
+   "effect": "replace"
+  },
+  "end_ip_address": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "start_ip_address": {
+   "effect": "update"
+  }
+ }
+}

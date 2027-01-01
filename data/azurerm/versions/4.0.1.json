@@ -1,0 +1,70 @@
+{
+ "version": "4.0.1",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_cognitive_deployment",
+   "property": "sku",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cognitive_deployment",
+   "property": "sku.capacity",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cognitive_deployment",
+   "property": "sku.family",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_cognitive_deployment",
+   "property": "sku.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cognitive_deployment",
+   "property": "sku.size",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_cognitive_deployment",
+   "property": "sku.tier",
+   "to": "replace"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_cognitive_deployment",
+   "property": "scale",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cognitive_deployment",
+   "property": "scale.capacity",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cognitive_deployment",
+   "property": "scale.family",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_cognitive_deployment",
+   "property": "scale.size",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_cognitive_deployment",
+   "property": "scale.tier",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_cognitive_deployment",
+   "property": "scale.type",
+   "from": "replace"
+  }
+ ],
+ "changed": []
+}

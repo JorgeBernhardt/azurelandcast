@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_application_insights_smart_detection_rule",
+ "properties": {
+  "additional_email_recipients": {
+   "effect": "update"
+  },
+  "application_insights_id": {
+   "effect": "replace"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "send_emails_to_subscription_owners": {
+   "effect": "update"
+  }
+ }
+}

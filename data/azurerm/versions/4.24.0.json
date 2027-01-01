@@ -1,0 +1,73 @@
+{
+ "version": "4.24.0",
+ "newResources": [
+  "azurerm_servicebus_namespace_customer_managed_key",
+  "azurerm_stream_analytics_job_storage_account",
+  "azurerm_web_pubsub_socketio"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_ai_services",
+   "property": "network_acls.bypass",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_function_app",
+   "property": "virtual_network_backup_restore_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_function_app_slot",
+   "property": "virtual_network_backup_restore_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_web_app",
+   "property": "virtual_network_backup_restore_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_web_app_slot",
+   "property": "ip_restriction.virtual_network_backup_restore_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_function_app",
+   "property": "virtual_network_backup_restore_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_function_app_slot",
+   "property": "virtual_network_backup_restore_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_web_app",
+   "property": "virtual_network_backup_restore_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_web_app_slot",
+   "property": "virtual_network_backup_restore_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_container_group",
+   "property": "dns_name_label_reuse_policy",
+   "from": "update",
+   "to": "replace",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_key_vault_secret",
+   "property": "expiration_date",
+   "from": "conditional",
+   "to": "update",
+   "confirmed": false
+  }
+ ]
+}

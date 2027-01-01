@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_palo_alto_local_rulestack_certificate",
+ "properties": {
+  "audit_comment": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "key_vault_certificate_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "update"
+  },
+  "rulestack_id": {
+   "effect": "replace"
+  },
+  "self_signed": {
+   "effect": "replace"
+  }
+ }
+}

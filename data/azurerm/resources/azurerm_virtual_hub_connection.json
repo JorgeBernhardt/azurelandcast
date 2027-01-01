@@ -1,0 +1,57 @@
+{
+ "name": "azurerm_virtual_hub_connection",
+ "properties": {
+  "internet_security_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "propagated_route_table.labels": {
+   "effect": "update"
+  },
+  "propagated_route_table.route_table_ids": {
+   "effect": "update"
+  },
+  "remote_virtual_network_id": {
+   "effect": "replace"
+  },
+  "routing": {
+   "effect": "update"
+  },
+  "routing.associated_route_table_id": {
+   "effect": "update"
+  },
+  "routing.inbound_route_map_id": {
+   "effect": "update"
+  },
+  "routing.outbound_route_map_id": {
+   "effect": "update"
+  },
+  "routing.propagated_route_table": {
+   "effect": "update"
+  },
+  "routing.static_vnet_local_route_override_criteria": {
+   "effect": "replace"
+  },
+  "routing.static_vnet_propagate_static_routes_enabled": {
+   "effect": "update",
+   "since": "4.25.0"
+  },
+  "routing.static_vnet_route": {
+   "effect": "update"
+  },
+  "static_vnet_route.address_prefixes": {
+   "effect": "update"
+  },
+  "static_vnet_route.name": {
+   "effect": "update"
+  },
+  "static_vnet_route.next_hop_ip_address": {
+   "effect": "update"
+  },
+  "virtual_hub_id": {
+   "effect": "replace"
+  }
+ }
+}

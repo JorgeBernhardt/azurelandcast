@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_bot_channel_directline",
+ "properties": {
+  "bot_name": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "site": {
+   "effect": "update"
+  },
+  "site.enabled": {
+   "effect": "update"
+  },
+  "site.endpoint_parameters_enabled": {
+   "effect": "update"
+  },
+  "site.enhanced_authentication_enabled": {
+   "effect": "update"
+  },
+  "site.name": {
+   "effect": "update"
+  },
+  "site.storage_enabled": {
+   "effect": "update"
+  },
+  "site.trusted_origins": {
+   "effect": "update"
+  },
+  "site.user_upload_enabled": {
+   "effect": "update"
+  },
+  "site.v1_allowed": {
+   "effect": "update"
+  },
+  "site.v3_allowed": {
+   "effect": "update"
+  }
+ }
+}

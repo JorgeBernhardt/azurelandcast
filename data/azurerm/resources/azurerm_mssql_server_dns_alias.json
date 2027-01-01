@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_mssql_server_dns_alias",
+ "properties": {
+  "mssql_server_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

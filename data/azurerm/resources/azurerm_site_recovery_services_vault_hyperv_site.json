@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_site_recovery_services_vault_hyperv_site",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "recovery_vault_id": {
+   "effect": "replace"
+  }
+ }
+}

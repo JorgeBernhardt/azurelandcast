@@ -1,0 +1,64 @@
+{
+ "version": "5.16.0",
+ "newResources": [
+  "azurerm_machine_learning_registry"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_data_factory",
+   "property": "github_configuration.last_commit_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_public_ip_prefix",
+   "property": "edge_zone",
+   "to": "replace"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_log_analytics_saved_search",
+   "property": "category",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_log_analytics_saved_search",
+   "property": "display_name",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_log_analytics_saved_search",
+   "property": "function_alias",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_log_analytics_saved_search",
+   "property": "function_parameters",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_log_analytics_saved_search",
+   "property": "query",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_log_analytics_saved_search",
+   "property": "tags",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  }
+ ]
+}

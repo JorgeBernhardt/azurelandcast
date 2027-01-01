@@ -1,0 +1,62 @@
+{
+ "name": "azurerm_role_assignment",
+ "properties": {
+  "condition": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "5.2.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "condition_version": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "5.2.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "delegated_managed_identity_resource_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "5.2.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "principal_id": {
+   "effect": "replace"
+  },
+  "principal_type": {
+   "effect": "replace"
+  },
+  "role_definition_id": {
+   "effect": "replace"
+  },
+  "role_definition_name": {
+   "effect": "replace"
+  },
+  "scope": {
+   "effect": "replace"
+  },
+  "skip_service_principal_aad_check": {
+   "effect": "update"
+  }
+ }
+}

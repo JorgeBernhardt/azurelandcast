@@ -1,0 +1,65 @@
+{
+ "name": "azurerm_security_center_automation",
+ "properties": {
+  "action": {
+   "effect": "update"
+  },
+  "action.connection_string": {
+   "effect": "update"
+  },
+  "action.resource_id": {
+   "effect": "update"
+  },
+  "action.trigger_url": {
+   "effect": "update"
+  },
+  "action.type": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "rule.expected_value": {
+   "effect": "update"
+  },
+  "rule.operator": {
+   "effect": "update"
+  },
+  "rule.property_path": {
+   "effect": "update"
+  },
+  "rule.property_type": {
+   "effect": "update"
+  },
+  "rule_set.rule": {
+   "effect": "update"
+  },
+  "scopes": {
+   "effect": "update"
+  },
+  "source": {
+   "effect": "update"
+  },
+  "source.event_source": {
+   "effect": "update"
+  },
+  "source.rule_set": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "name": "azurerm_managed_application",
+ "properties": {
+  "application_definition_id": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "conditional",
+   "since": "5.3.0"
+  },
+  "identity.identity_ids": {
+   "effect": "update",
+   "since": "5.3.0"
+  },
+  "identity.type": {
+   "effect": "update",
+   "since": "5.3.0"
+  },
+  "kind": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_resource_group_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameter_values": {
+   "effect": "update"
+  },
+  "plan": {
+   "effect": "replace"
+  },
+  "plan.name": {
+   "effect": "replace"
+  },
+  "plan.product": {
+   "effect": "replace"
+  },
+  "plan.promotion_code": {
+   "effect": "replace"
+  },
+  "plan.publisher": {
+   "effect": "replace"
+  },
+  "plan.version": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

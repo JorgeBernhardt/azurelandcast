@@ -1,0 +1,134 @@
+{
+ "name": "azurerm_redis_cache",
+ "properties": {
+  "access_keys_authentication_enabled": {
+   "effect": "update"
+  },
+  "capacity": {
+   "effect": "update"
+  },
+  "family": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "minimum_tls_version": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "non_ssl_port_enabled": {
+   "effect": "update"
+  },
+  "patch_schedule": {
+   "effect": "update"
+  },
+  "patch_schedule.day_of_week": {
+   "effect": "update"
+  },
+  "patch_schedule.maintenance_window": {
+   "effect": "update"
+  },
+  "patch_schedule.start_hour_utc": {
+   "effect": "update"
+  },
+  "private_static_ip_address": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "redis_configuration": {
+   "effect": "update"
+  },
+  "redis_configuration.active_directory_authentication_enabled": {
+   "effect": "update"
+  },
+  "redis_configuration.aof_backup_enabled": {
+   "effect": "update"
+  },
+  "redis_configuration.aof_storage_connection_string_0": {
+   "effect": "update"
+  },
+  "redis_configuration.aof_storage_connection_string_1": {
+   "effect": "update"
+  },
+  "redis_configuration.authentication_enabled": {
+   "effect": "update"
+  },
+  "redis_configuration.data_persistence_authentication_method": {
+   "effect": "update"
+  },
+  "redis_configuration.maxfragmentationmemory_reserved": {
+   "effect": "update"
+  },
+  "redis_configuration.maxmemory_delta": {
+   "effect": "update"
+  },
+  "redis_configuration.maxmemory_policy": {
+   "effect": "update"
+  },
+  "redis_configuration.maxmemory_reserved": {
+   "effect": "update"
+  },
+  "redis_configuration.notify_keyspace_events": {
+   "effect": "update"
+  },
+  "redis_configuration.rdb_backup_enabled": {
+   "effect": "update"
+  },
+  "redis_configuration.rdb_backup_frequency": {
+   "effect": "update"
+  },
+  "redis_configuration.rdb_backup_max_snapshot_count": {
+   "effect": "update"
+  },
+  "redis_configuration.rdb_storage_connection_string": {
+   "effect": "update"
+  },
+  "redis_configuration.storage_account_subscription_id": {
+   "effect": "update"
+  },
+  "redis_version": {
+   "effect": "update"
+  },
+  "replicas_per_master": {
+   "effect": "update"
+  },
+  "replicas_per_primary": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "shard_count": {
+   "effect": "update"
+  },
+  "sku_name": {
+   "effect": "conditional"
+  },
+  "subnet_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "tenant_settings": {
+   "effect": "update"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

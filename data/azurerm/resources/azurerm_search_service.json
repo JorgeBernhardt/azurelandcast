@@ -1,0 +1,69 @@
+{
+ "name": "azurerm_search_service",
+ "properties": {
+  "allowed_ips": {
+   "effect": "update"
+  },
+  "authentication_failure_mode": {
+   "effect": "update"
+  },
+  "customer_managed_key_enforcement_enabled": {
+   "effect": "update"
+  },
+  "hosting_mode": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update",
+   "since": "4.12.0"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "local_authentication_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_rule_bypass_option": {
+   "effect": "update",
+   "since": "4.14.0"
+  },
+  "partition_count": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "replica_count": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "semantic_search_sku": {
+   "effect": "update"
+  },
+  "sku": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.49.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

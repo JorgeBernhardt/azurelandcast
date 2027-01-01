@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_postgresql_flexible_server_configuration",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "server_id": {
+   "effect": "replace"
+  },
+  "value": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_eventhub_authorization_rule",
+ "properties": {
+  "eventhub_name": {
+   "effect": "replace"
+  },
+  "listen": {
+   "effect": "update"
+  },
+  "manage": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "namespace_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "send": {
+   "effect": "update"
+  }
+ }
+}

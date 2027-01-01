@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_data_factory_linked_service_cosmosdb_mongoapi",
+ "properties": {
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "connection_string": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "database": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "integration_runtime_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "server_version_is_32_or_higher": {
+   "effect": "update"
+  }
+ }
+}

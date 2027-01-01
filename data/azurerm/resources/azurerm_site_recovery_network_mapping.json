@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_site_recovery_network_mapping",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "recovery_vault_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "source_network_id": {
+   "effect": "replace"
+  },
+  "source_recovery_fabric_name": {
+   "effect": "replace"
+  },
+  "target_network_id": {
+   "effect": "replace"
+  },
+  "target_recovery_fabric_name": {
+   "effect": "replace"
+  }
+ }
+}

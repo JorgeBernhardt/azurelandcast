@@ -1,0 +1,86 @@
+{
+ "name": "azurerm_site_recovery_replication_recovery_plan",
+ "properties": {
+  "action.fabric_location": {
+   "effect": "update"
+  },
+  "action.fail_over_directions": {
+   "effect": "update"
+  },
+  "action.fail_over_types": {
+   "effect": "update"
+  },
+  "action.manual_action_instruction": {
+   "effect": "update"
+  },
+  "action.name": {
+   "effect": "update"
+  },
+  "action.runbook_id": {
+   "effect": "update"
+  },
+  "action.script_path": {
+   "effect": "update"
+  },
+  "action.type": {
+   "effect": "update"
+  },
+  "azure_to_azure_settings": {
+   "effect": "update"
+  },
+  "azure_to_azure_settings.primary_edge_zone": {
+   "effect": "replace"
+  },
+  "azure_to_azure_settings.primary_zone": {
+   "effect": "replace"
+  },
+  "azure_to_azure_settings.recovery_edge_zone": {
+   "effect": "replace"
+  },
+  "azure_to_azure_settings.recovery_zone": {
+   "effect": "replace"
+  },
+  "boot_recovery_group": {
+   "effect": "update"
+  },
+  "boot_recovery_group.post_action": {
+   "effect": "update"
+  },
+  "boot_recovery_group.pre_action": {
+   "effect": "update"
+  },
+  "boot_recovery_group.replicated_protected_items": {
+   "effect": "update"
+  },
+  "failover_recovery_group": {
+   "effect": "update"
+  },
+  "failover_recovery_group.post_action": {
+   "effect": "update"
+  },
+  "failover_recovery_group.pre_action": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "recovery_vault_id": {
+   "effect": "replace"
+  },
+  "shutdown_recovery_group": {
+   "effect": "update"
+  },
+  "shutdown_recovery_group.post_action": {
+   "effect": "update"
+  },
+  "shutdown_recovery_group.pre_action": {
+   "effect": "update"
+  },
+  "source_recovery_fabric_id": {
+   "effect": "replace"
+  },
+  "target_recovery_fabric_id": {
+   "effect": "replace"
+  }
+ }
+}

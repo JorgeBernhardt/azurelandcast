@@ -1,0 +1,59 @@
+{
+ "name": "azurerm_network_manager_connectivity_configuration",
+ "properties": {
+  "applies_to_group": {
+   "effect": "update"
+  },
+  "applies_to_group.global_mesh_enabled": {
+   "effect": "update"
+  },
+  "applies_to_group.group_connectivity": {
+   "effect": "update"
+  },
+  "applies_to_group.network_group_id": {
+   "effect": "update"
+  },
+  "applies_to_group.use_hub_gateway": {
+   "effect": "update"
+  },
+  "connected_group_address_overlap_enabled": {
+   "effect": "conditional",
+   "since": "4.78.0"
+  },
+  "connected_group_private_endpoints_scale": {
+   "effect": "update",
+   "since": "4.78.0"
+  },
+  "connectivity_topology": {
+   "effect": "update"
+  },
+  "delete_existing_peering_enabled": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "global_mesh_enabled": {
+   "effect": "update"
+  },
+  "hub": {
+   "effect": "update"
+  },
+  "hub.resource_id": {
+   "effect": "update"
+  },
+  "hub.resource_type": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_manager_id": {
+   "effect": "replace"
+  },
+  "peering_enforcement_enabled": {
+   "effect": "update",
+   "since": "4.78.0"
+  }
+ }
+}

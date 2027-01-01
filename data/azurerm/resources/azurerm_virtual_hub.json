@@ -1,0 +1,46 @@
+{
+ "name": "azurerm_virtual_hub",
+ "properties": {
+  "address_prefix": {
+   "effect": "replace"
+  },
+  "branch_to_branch_traffic_enabled": {
+   "effect": "update",
+   "since": "4.36.0"
+  },
+  "hub_routing_preference": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "route": {
+   "effect": "update"
+  },
+  "route.address_prefixes": {
+   "effect": "update"
+  },
+  "route.next_hop_ip_address": {
+   "effect": "update"
+  },
+  "sku": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_router_auto_scale_min_capacity": {
+   "effect": "update",
+   "since": "4.6.0"
+  },
+  "virtual_wan_id": {
+   "effect": "replace"
+  }
+ }
+}

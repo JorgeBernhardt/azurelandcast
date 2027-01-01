@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_backup_protected_file_share",
+ "properties": {
+  "backup_policy_id": {
+   "effect": "update"
+  },
+  "recovery_vault_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "source_file_share_name": {
+   "effect": "replace"
+  },
+  "source_storage_account_id": {
+   "effect": "replace"
+  }
+ }
+}

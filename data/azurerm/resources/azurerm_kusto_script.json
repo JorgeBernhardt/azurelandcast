@@ -1,0 +1,34 @@
+{
+ "name": "azurerm_kusto_script",
+ "properties": {
+  "continue_on_errors_enabled": {
+   "effect": "update"
+  },
+  "database_id": {
+   "effect": "replace"
+  },
+  "force_an_update_when_value_changed": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "principal_permissions_action": {
+   "effect": "update",
+   "since": "4.58.0"
+  },
+  "sas_token": {
+   "effect": "replace"
+  },
+  "script_content": {
+   "effect": "replace"
+  },
+  "script_level": {
+   "effect": "replace",
+   "since": "4.58.0"
+  },
+  "url": {
+   "effect": "update"
+  }
+ }
+}

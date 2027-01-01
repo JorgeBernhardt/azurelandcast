@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_virtual_machine_scale_set_standby_pool",
+ "since": "4.19.0",
+ "properties": {
+  "attached_virtual_machine_scale_set_id": {
+   "effect": "update"
+  },
+  "elasticity_profile": {
+   "effect": "update"
+  },
+  "elasticity_profile.max_ready_capacity": {
+   "effect": "update"
+  },
+  "elasticity_profile.min_ready_capacity": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_machine_state": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_private_dns_zone_virtual_network_link",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "private_dns_zone_id": {
+   "effect": "replace",
+   "since": "5.0.0"
+  },
+  "private_dns_zone_name": {
+   "effect": "replace",
+   "removed": "5.0.0"
+  },
+  "registration_enabled": {
+   "effect": "update"
+  },
+  "resolution_policy": {
+   "effect": "update",
+   "since": "4.36.0"
+  },
+  "resource_group_name": {
+   "effect": "replace",
+   "removed": "5.0.0"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_network_id": {
+   "effect": "replace"
+  }
+ }
+}

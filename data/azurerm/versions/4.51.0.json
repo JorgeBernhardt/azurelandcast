@@ -1,0 +1,23 @@
+{
+ "version": "4.51.0",
+ "newResources": [
+  "azurerm_network_manager_routing_rule",
+  "azurerm_oracle_resource_anchor"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_bot_channel_ms_teams",
+   "property": "calling_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_bot_channel_ms_teams",
+   "property": "enable_calling",
+   "from": "update"
+  }
+ ],
+ "changed": []
+}

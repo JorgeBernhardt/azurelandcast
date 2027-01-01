@@ -1,0 +1,25 @@
+{
+ "name": "azurerm_resource_group",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "managed_by": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "5.5.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": true
+    }
+   ]
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_network_manager_routing_rule_collection",
+ "since": "4.41.0",
+ "properties": {
+  "bgp_route_propagation_enabled": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_group_ids": {
+   "effect": "update"
+  },
+  "routing_configuration_id": {
+   "effect": "replace"
+  }
+ }
+}

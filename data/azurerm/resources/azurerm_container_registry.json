@@ -1,0 +1,116 @@
+{
+ "name": "azurerm_container_registry",
+ "properties": {
+  "admin_enabled": {
+   "effect": "update"
+  },
+  "anonymous_pull_enabled": {
+   "effect": "update"
+  },
+  "azuread_authentication_as_arm_policy_enabled": {
+   "effect": "update",
+   "since": "4.81.0"
+  },
+  "data_endpoint_enabled": {
+   "effect": "update"
+  },
+  "encryption": {
+   "effect": "update"
+  },
+  "encryption.identity_client_id": {
+   "effect": "update"
+  },
+  "encryption.key_vault_key_id": {
+   "effect": "update"
+  },
+  "export_policy_enabled": {
+   "effect": "update"
+  },
+  "georeplications": {
+   "effect": "update"
+  },
+  "georeplications.global_endpoint_routing_enabled": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "georeplications.location": {
+   "effect": "update"
+  },
+  "georeplications.regional_endpoint_enabled": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "georeplications.tags": {
+   "effect": "update"
+  },
+  "georeplications.zone_redundancy_enabled": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "ip_rule.action": {
+   "effect": "update"
+  },
+  "ip_rule.ip_range": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_rule_bypass_for_tasks_enabled": {
+   "effect": "update",
+   "since": "4.81.0"
+  },
+  "network_rule_bypass_option": {
+   "effect": "update"
+  },
+  "network_rule_set": {
+   "effect": "update"
+  },
+  "network_rule_set.default_action": {
+   "effect": "update"
+  },
+  "network_rule_set.ip_rule": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "quarantine_policy_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "retention_policy_in_days": {
+   "effect": "update"
+  },
+  "role_assignment_mode": {
+   "effect": "update",
+   "since": "4.81.0"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "trust_policy_enabled": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "zone_redundancy_enabled": {
+   "effect": "replace"
+  }
+ }
+}

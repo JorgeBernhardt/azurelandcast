@@ -1,0 +1,18 @@
+{
+ "name": "azurerm_spatial_anchors_account",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.52.0"
+}

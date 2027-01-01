@@ -1,0 +1,95 @@
+{
+ "version": "4.8.0",
+ "newResources": [
+  "azurerm_machine_learning_workspace_network_outbound_rule_fqdn",
+  "azurerm_oracle_autonomous_database",
+  "azurerm_stack_hci_extension",
+  "azurerm_stack_hci_marketplace_gallery_image",
+  "azurerm_trusted_signing_account"
+ ],
+ "removedResources": [
+  "azurerm_oracle_autonomous_database_regular"
+ ],
+ "added": [
+  {
+   "resource": "azurerm_cosmosdb_account",
+   "property": "managed_hsm_key_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_azure_sql_database",
+   "property": "credential_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "auto_scaler_profile.daemonset_eviction_for_empty_nodes_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "auto_scaler_profile.daemonset_eviction_for_occupied_nodes_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "auto_scaler_profile.ignore_daemonsets_utilization_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "load_balancer_profile.backend_pool_type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "sku_profile",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "sku_profile.allocation_strategy",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "sku_profile.vm_sizes",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_web_application_firewall_policy",
+   "property": "policy_settings.file_upload_enforcement",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "hostname_actual",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_container_app_environment",
+   "property": "log_analytics_workspace_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_key_vault_key",
+   "property": "expiration_date",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_load_test",
+   "property": "description",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  }
+ ]
+}

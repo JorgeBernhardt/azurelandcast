@@ -1,0 +1,71 @@
+{
+ "name": "azurerm_healthcare_service",
+ "properties": {
+  "access_policy_object_ids": {
+   "effect": "update"
+  },
+  "authentication_configuration": {
+   "effect": "update"
+  },
+  "authentication_configuration.audience": {
+   "effect": "update"
+  },
+  "authentication_configuration.authority": {
+   "effect": "update"
+  },
+  "authentication_configuration.smart_proxy_enabled": {
+   "effect": "update"
+  },
+  "configuration_export_storage_account_name": {
+   "effect": "update"
+  },
+  "cors_configuration": {
+   "effect": "update"
+  },
+  "cors_configuration.allow_credentials": {
+   "effect": "update"
+  },
+  "cors_configuration.allowed_headers": {
+   "effect": "update"
+  },
+  "cors_configuration.allowed_methods": {
+   "effect": "update"
+  },
+  "cors_configuration.allowed_origins": {
+   "effect": "update"
+  },
+  "cors_configuration.max_age_in_seconds": {
+   "effect": "update"
+  },
+  "cosmosdb_key_vault_key_versionless_id": {
+   "effect": "replace"
+  },
+  "cosmosdb_throughput": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "kind": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

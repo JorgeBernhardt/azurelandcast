@@ -1,0 +1,36 @@
+{
+ "version": "4.49.0",
+ "newResources": [
+  "azurerm_api_management_workspace_policy_fragment",
+  "azurerm_oracle_exascale_database_storage_vault"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_data_protection_backup_vault",
+   "property": "identity.identity_ids",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine",
+   "property": "automatic_updates_enabled",
+   "to": "replace"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_windows_virtual_machine",
+   "property": "enable_automatic_updates",
+   "from": "replace"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_search_service",
+   "property": "sku",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": false
+  }
+ ]
+}

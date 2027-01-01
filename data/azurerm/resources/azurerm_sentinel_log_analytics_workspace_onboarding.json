@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_sentinel_log_analytics_workspace_onboarding",
+ "properties": {
+  "customer_managed_key_enabled": {
+   "effect": "replace"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

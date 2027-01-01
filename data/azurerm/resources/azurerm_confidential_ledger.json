@@ -1,0 +1,41 @@
+{
+ "name": "azurerm_confidential_ledger",
+ "properties": {
+  "azuread_based_service_principal": {
+   "effect": "update"
+  },
+  "azuread_based_service_principal.ledger_role_name": {
+   "effect": "update"
+  },
+  "azuread_based_service_principal.principal_id": {
+   "effect": "update"
+  },
+  "azuread_based_service_principal.tenant_id": {
+   "effect": "update"
+  },
+  "certificate_based_security_principal": {
+   "effect": "update"
+  },
+  "certificate_based_security_principal.ledger_role_name": {
+   "effect": "update"
+  },
+  "certificate_based_security_principal.pem_public_key": {
+   "effect": "update"
+  },
+  "ledger_type": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

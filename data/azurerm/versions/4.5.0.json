@@ -1,0 +1,16 @@
+{
+ "version": "4.5.0",
+ "newResources": [
+  "azurerm_stack_hci_virtual_hard_disk"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_bastion_host",
+   "property": "session_recording_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

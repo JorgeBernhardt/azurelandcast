@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_healthcare_medtech_service_fhir_destination",
+ "properties": {
+  "destination_fhir_mapping_json": {
+   "effect": "update"
+  },
+  "destination_fhir_service_id": {
+   "effect": "update"
+  },
+  "destination_identity_resolution_type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "medtech_service_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

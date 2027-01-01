@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_container_app_environment_custom_domain",
+ "properties": {
+  "certificate_blob_base64": {
+   "effect": "update"
+  },
+  "certificate_password": {
+   "effect": "update"
+  },
+  "container_app_environment_id": {
+   "effect": "replace"
+  },
+  "dns_suffix": {
+   "effect": "update"
+  }
+ }
+}

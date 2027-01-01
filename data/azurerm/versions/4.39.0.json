@@ -1,0 +1,35 @@
+{
+ "version": "4.39.0",
+ "newResources": [
+  "azurerm_api_management_standalone_gateway",
+  "azurerm_eventgrid_partner_namespace",
+  "azurerm_mssql_managed_instance_start_stop_schedule",
+  "azurerm_postgresql_flexible_server_backup"
+ ],
+ "removedResources": [
+  "azurerm_mssql_managed_instance_sql_start_stop_schedule"
+ ],
+ "added": [
+  {
+   "resource": "azurerm_eventgrid_system_topic",
+   "property": "tags",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_eventgrid_system_topic",
+   "property": "identity.tags",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_key_vault_managed_hardware_security_module",
+   "property": "public_network_access_enabled",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  }
+ ]
+}

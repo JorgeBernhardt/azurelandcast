@@ -1,0 +1,39 @@
+{
+ "name": "azurerm_eventgrid_partner_namespace",
+ "since": "4.39.0",
+ "properties": {
+  "inbound_ip_rule": {
+   "effect": "update"
+  },
+  "inbound_ip_rule.action": {
+   "effect": "update"
+  },
+  "inbound_ip_rule.ip_mask": {
+   "effect": "update"
+  },
+  "local_authentication_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "partner_registration_id": {
+   "effect": "replace"
+  },
+  "partner_topic_routing_mode": {
+   "effect": "replace"
+  },
+  "public_network_access": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

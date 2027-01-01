@@ -1,0 +1,53 @@
+{
+ "name": "azurerm_container_connected_registry",
+ "properties": {
+  "audit_log_enabled": {
+   "effect": "update"
+  },
+  "client_token_ids": {
+   "effect": "update"
+  },
+  "container_registry_id": {
+   "effect": "replace"
+  },
+  "log_level": {
+   "effect": "update"
+  },
+  "mode": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "notification": {
+   "effect": "update"
+  },
+  "notification.action": {
+   "effect": "update"
+  },
+  "notification.digest": {
+   "effect": "update"
+  },
+  "notification.name": {
+   "effect": "update"
+  },
+  "notification.tag": {
+   "effect": "update"
+  },
+  "parent_registry_id": {
+   "effect": "replace"
+  },
+  "sync_message_ttl": {
+   "effect": "update"
+  },
+  "sync_schedule": {
+   "effect": "update"
+  },
+  "sync_token_id": {
+   "effect": "replace"
+  },
+  "sync_window": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "name": "azurerm_eventgrid_partner_registration",
+ "since": "4.38.0",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

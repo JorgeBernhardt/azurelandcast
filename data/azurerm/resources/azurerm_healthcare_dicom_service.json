@@ -1,0 +1,71 @@
+{
+ "name": "azurerm_healthcare_dicom_service",
+ "since": "4.29.0",
+ "properties": {
+  "cors": {
+   "effect": "update"
+  },
+  "cors.allow_credentials": {
+   "effect": "update"
+  },
+  "cors.allowed_headers": {
+   "effect": "update"
+  },
+  "cors.allowed_methods": {
+   "effect": "update"
+  },
+  "cors.allowed_origins": {
+   "effect": "update"
+  },
+  "cors.max_age_in_seconds": {
+   "effect": "update"
+  },
+  "data_partitions_enabled": {
+   "effect": "replace"
+  },
+  "encryption_key_url": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "storage": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "storage.file_system_name": {
+   "effect": "replace"
+  },
+  "storage.storage_account_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

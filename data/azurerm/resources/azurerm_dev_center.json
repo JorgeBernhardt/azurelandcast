@@ -1,0 +1,24 @@
+{
+ "name": "azurerm_dev_center",
+ "properties": {
+  "identity": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "project_catalog_item_sync_enabled": {
+   "effect": "update",
+   "since": "4.38.0"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

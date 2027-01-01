@@ -1,0 +1,45 @@
+{
+ "name": "azurerm_iothub_endpoint_storage_container",
+ "properties": {
+  "authentication_type": {
+   "effect": "update"
+  },
+  "batch_frequency_in_seconds": {
+   "effect": "update"
+  },
+  "connection_string": {
+   "effect": "update"
+  },
+  "container_name": {
+   "effect": "update"
+  },
+  "encoding": {
+   "effect": "replace"
+  },
+  "endpoint_uri": {
+   "effect": "update"
+  },
+  "file_name_format": {
+   "effect": "update"
+  },
+  "identity_id": {
+   "effect": "update"
+  },
+  "iothub_id": {
+   "effect": "replace"
+  },
+  "max_chunk_size_in_bytes": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "subscription_id": {
+   "effect": "update",
+   "since": "4.42.0"
+  }
+ }
+}

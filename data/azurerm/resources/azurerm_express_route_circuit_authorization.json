@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_express_route_circuit_authorization",
+ "properties": {
+  "express_route_circuit_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

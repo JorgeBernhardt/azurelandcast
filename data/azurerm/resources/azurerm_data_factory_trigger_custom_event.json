@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_data_factory_trigger_custom_event",
+ "properties": {
+  "activated": {
+   "effect": "update"
+  },
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "eventgrid_topic_id": {
+   "effect": "replace"
+  },
+  "events": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "pipeline": {
+   "effect": "update"
+  },
+  "pipeline.name": {
+   "effect": "update"
+  },
+  "pipeline.parameters": {
+   "effect": "update"
+  },
+  "subject_begins_with": {
+   "effect": "update"
+  },
+  "subject_ends_with": {
+   "effect": "update"
+  }
+ }
+}

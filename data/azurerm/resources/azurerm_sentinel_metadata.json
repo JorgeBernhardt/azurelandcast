@@ -1,0 +1,116 @@
+{
+ "name": "azurerm_sentinel_metadata",
+ "properties": {
+  "author": {
+   "effect": "update"
+  },
+  "author.email": {
+   "effect": "update"
+  },
+  "author.link": {
+   "effect": "update"
+  },
+  "author.name": {
+   "effect": "update"
+  },
+  "category": {
+   "effect": "update"
+  },
+  "category.domains": {
+   "effect": "update"
+  },
+  "category.verticals": {
+   "effect": "update"
+  },
+  "content_id": {
+   "effect": "update"
+  },
+  "content_schema_version": {
+   "effect": "update"
+  },
+  "custom_version": {
+   "effect": "update"
+  },
+  "dependency": {
+   "effect": "update"
+  },
+  "dependency.criteria": {
+   "effect": "update"
+  },
+  "dependency.kind": {
+   "effect": "update"
+  },
+  "dependency.operator": {
+   "effect": "update"
+  },
+  "dependency.version": {
+   "effect": "update"
+  },
+  "first_publish_date": {
+   "effect": "update"
+  },
+  "icon_id": {
+   "effect": "update"
+  },
+  "kind": {
+   "effect": "update"
+  },
+  "last_publish_date": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parent_id": {
+   "effect": "update"
+  },
+  "preview_images": {
+   "effect": "update"
+  },
+  "preview_images_dark": {
+   "effect": "update"
+  },
+  "providers": {
+   "effect": "update"
+  },
+  "source": {
+   "effect": "update"
+  },
+  "source.id": {
+   "effect": "update"
+  },
+  "source.kind": {
+   "effect": "update"
+  },
+  "source.name": {
+   "effect": "update"
+  },
+  "support": {
+   "effect": "update"
+  },
+  "support.email": {
+   "effect": "update"
+  },
+  "support.link": {
+   "effect": "update"
+  },
+  "support.name": {
+   "effect": "update"
+  },
+  "support.tier": {
+   "effect": "update"
+  },
+  "threat_analysis_tactics": {
+   "effect": "update"
+  },
+  "threat_analysis_techniques": {
+   "effect": "update"
+  },
+  "version": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

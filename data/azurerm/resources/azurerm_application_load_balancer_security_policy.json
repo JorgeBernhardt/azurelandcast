@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_application_load_balancer_security_policy",
+ "since": "4.38.0",
+ "properties": {
+  "application_load_balancer_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "web_application_firewall_policy_id": {
+   "effect": "replace"
+  }
+ }
+}

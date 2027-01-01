@@ -1,0 +1,57 @@
+{
+ "name": "azurerm_media_streaming_locator",
+ "properties": {
+  "alternative_media_id": {
+   "effect": "replace"
+  },
+  "asset_name": {
+   "effect": "replace"
+  },
+  "content_key": {
+   "effect": "replace"
+  },
+  "content_key.content_key_id": {
+   "effect": "replace"
+  },
+  "content_key.label_reference_in_streaming_policy": {
+   "effect": "replace"
+  },
+  "content_key.policy_name": {
+   "effect": "replace"
+  },
+  "content_key.type": {
+   "effect": "replace"
+  },
+  "content_key.value": {
+   "effect": "replace"
+  },
+  "default_content_key_policy_name": {
+   "effect": "conditional"
+  },
+  "end_time": {
+   "effect": "replace"
+  },
+  "filter_names": {
+   "effect": "replace"
+  },
+  "media_services_account_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "start_time": {
+   "effect": "replace"
+  },
+  "streaming_locator_id": {
+   "effect": "replace"
+  },
+  "streaming_policy_name": {
+   "effect": "replace"
+  }
+ },
+ "removed": "4.1.0"
+}

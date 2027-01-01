@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_communication_service_email_domain_association",
+ "properties": {
+  "communication_service_id": {
+   "effect": "replace"
+  },
+  "email_service_domain_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "name": "azurerm_mobile_network_packet_core_data_plane",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "mobile_network_packet_core_control_plane_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "user_plane_access_ipv4_address": {
+   "effect": "update"
+  },
+  "user_plane_access_ipv4_gateway": {
+   "effect": "update"
+  },
+  "user_plane_access_ipv4_subnet": {
+   "effect": "update"
+  },
+  "user_plane_access_name": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.57.0"
+}

@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_cosmosdb_postgresql_coordinator_configuration",
+ "properties": {
+  "cluster_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "value": {
+   "effect": "update"
+  }
+ }
+}

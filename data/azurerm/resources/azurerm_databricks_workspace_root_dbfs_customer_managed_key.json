@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_databricks_workspace_root_dbfs_customer_managed_key",
+ "properties": {
+  "key_vault_id": {
+   "effect": "update"
+  },
+  "key_vault_key_id": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "update"
+  }
+ }
+}

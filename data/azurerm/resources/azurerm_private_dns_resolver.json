@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_private_dns_resolver",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_network_id": {
+   "effect": "replace"
+  }
+ }
+}

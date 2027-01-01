@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_palo_alto_local_rulestack_fqdn_list",
+ "properties": {
+  "audit_comment": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "fully_qualified_domain_names": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "update"
+  },
+  "rulestack_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_new_relic_tag_rule",
+ "properties": {
+  "activity_log_enabled": {
+   "effect": "update"
+  },
+  "azure_active_directory_log_enabled": {
+   "effect": "update"
+  },
+  "log_tag_filter": {
+   "effect": "update"
+  },
+  "log_tag_filter.action": {
+   "effect": "update"
+  },
+  "log_tag_filter.name": {
+   "effect": "update"
+  },
+  "log_tag_filter.value": {
+   "effect": "update"
+  },
+  "metric_enabled": {
+   "effect": "update"
+  },
+  "metric_tag_filter": {
+   "effect": "update"
+  },
+  "metric_tag_filter.action": {
+   "effect": "update"
+  },
+  "metric_tag_filter.name": {
+   "effect": "update"
+  },
+  "metric_tag_filter.value": {
+   "effect": "update"
+  },
+  "monitor_id": {
+   "effect": "replace"
+  },
+  "subscription_log_enabled": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,406 @@
+{
+ "name": "azurerm_hdinsight_interactive_query_cluster",
+ "properties": {
+  "ambari.database_name": {
+   "effect": "replace"
+  },
+  "ambari.password": {
+   "effect": "replace"
+  },
+  "ambari.server": {
+   "effect": "replace"
+  },
+  "ambari.username": {
+   "effect": "replace"
+  },
+  "autoscale.recurrence": {
+   "effect": "update"
+  },
+  "cluster_version": {
+   "effect": "replace"
+  },
+  "component_version": {
+   "effect": "update"
+  },
+  "component_version.interactive_hive": {
+   "effect": "replace"
+  },
+  "compute_isolation": {
+   "effect": "update"
+  },
+  "compute_isolation.compute_isolation_enabled": {
+   "effect": "update"
+  },
+  "compute_isolation.host_sku": {
+   "effect": "update"
+  },
+  "disk_encryption": {
+   "effect": "update"
+  },
+  "disk_encryption.encryption_algorithm": {
+   "effect": "update"
+  },
+  "disk_encryption.encryption_at_host_enabled": {
+   "effect": "update"
+  },
+  "disk_encryption.key_vault_key_id": {
+   "effect": "update"
+  },
+  "disk_encryption.key_vault_managed_identity_id": {
+   "effect": "update"
+  },
+  "encryption_in_transit_enabled": {
+   "effect": "replace"
+  },
+  "extension": {
+   "effect": "update"
+  },
+  "extension.log_analytics_workspace_id": {
+   "effect": "update"
+  },
+  "extension.primary_key": {
+   "effect": "update"
+  },
+  "gateway": {
+   "effect": "update"
+  },
+  "gateway.password": {
+   "effect": "update"
+  },
+  "gateway.username": {
+   "effect": "replace"
+  },
+  "head_node.password": {
+   "effect": "replace"
+  },
+  "head_node.script_actions": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.31.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "head_node.ssh_keys": {
+   "effect": "replace"
+  },
+  "head_node.subnet_id": {
+   "effect": "replace"
+  },
+  "head_node.username": {
+   "effect": "replace"
+  },
+  "head_node.virtual_network_id": {
+   "effect": "replace"
+  },
+  "head_node.vm_size": {
+   "effect": "replace"
+  },
+  "hive.database_name": {
+   "effect": "replace"
+  },
+  "hive.password": {
+   "effect": "replace"
+  },
+  "hive.server": {
+   "effect": "replace"
+  },
+  "hive.username": {
+   "effect": "replace"
+  },
+  "ip_configuration.name": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "ip_configuration.primary": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "ip_configuration.private_ip_address": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "ip_configuration.private_ip_allocation_method": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "ip_configuration.subnet_id": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "metastores": {
+   "effect": "update"
+  },
+  "metastores.ambari": {
+   "effect": "update"
+  },
+  "metastores.hive": {
+   "effect": "update"
+  },
+  "metastores.oozie": {
+   "effect": "update"
+  },
+  "monitor": {
+   "effect": "update"
+  },
+  "monitor.log_analytics_workspace_id": {
+   "effect": "update"
+  },
+  "monitor.primary_key": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network": {
+   "effect": "update"
+  },
+  "network.connection_direction": {
+   "effect": "replace"
+  },
+  "network.private_link_enabled": {
+   "effect": "replace"
+  },
+  "oozie.database_name": {
+   "effect": "replace"
+  },
+  "oozie.password": {
+   "effect": "replace"
+  },
+  "oozie.server": {
+   "effect": "replace"
+  },
+  "oozie.username": {
+   "effect": "replace"
+  },
+  "private_link_configuration": {
+   "effect": "update"
+  },
+  "private_link_configuration.group_id": {
+   "effect": "update"
+  },
+  "private_link_configuration.ip_configuration": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "private_link_configuration.name": {
+   "effect": "update"
+  },
+  "private_link_configuration.private_link_service_connection": {
+   "effect": "update",
+   "removed": "4.54.0"
+  },
+  "private_link_service_connection.name": {
+   "effect": "update",
+   "removed": "4.54.0"
+  },
+  "private_link_service_connection.primary": {
+   "effect": "update",
+   "removed": "4.54.0"
+  },
+  "private_link_service_connection.private_ip_address": {
+   "effect": "update",
+   "removed": "4.54.0"
+  },
+  "private_link_service_connection.private_ip_allocation_method": {
+   "effect": "update",
+   "removed": "4.54.0"
+  },
+  "private_link_service_connection.subnet_id": {
+   "effect": "update",
+   "removed": "4.54.0"
+  },
+  "recurrence.schedule": {
+   "effect": "update"
+  },
+  "recurrence.timezone": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "roles": {
+   "effect": "update"
+  },
+  "roles.head_node": {
+   "effect": "update"
+  },
+  "roles.worker_node": {
+   "effect": "update"
+  },
+  "roles.zookeeper_node": {
+   "effect": "update"
+  },
+  "schedule.days": {
+   "effect": "update"
+  },
+  "schedule.target_instance_count": {
+   "effect": "update"
+  },
+  "schedule.time": {
+   "effect": "update"
+  },
+  "script_actions.name": {
+   "effect": "update"
+  },
+  "script_actions.parameters": {
+   "effect": "update"
+  },
+  "script_actions.uri": {
+   "effect": "update"
+  },
+  "security_profile": {
+   "effect": "replace"
+  },
+  "security_profile.aadds_resource_id": {
+   "effect": "replace"
+  },
+  "security_profile.cluster_users_group_dns": {
+   "effect": "replace"
+  },
+  "security_profile.domain_name": {
+   "effect": "replace"
+  },
+  "security_profile.domain_user_password": {
+   "effect": "replace"
+  },
+  "security_profile.domain_username": {
+   "effect": "replace"
+  },
+  "security_profile.ldaps_urls": {
+   "effect": "replace"
+  },
+  "security_profile.msi_resource_id": {
+   "effect": "replace"
+  },
+  "storage_account": {
+   "effect": "update"
+  },
+  "storage_account.is_default": {
+   "effect": "replace"
+  },
+  "storage_account.storage_account_id": {
+   "effect": "replace",
+   "since": "5.0.0"
+  },
+  "storage_account.storage_account_key": {
+   "effect": "replace"
+  },
+  "storage_account.storage_container_id": {
+   "effect": "replace",
+   "removed": "5.0.0"
+  },
+  "storage_account.storage_container_url": {
+   "effect": "replace",
+   "since": "5.0.0"
+  },
+  "storage_account.storage_resource_id": {
+   "effect": "replace",
+   "removed": "5.0.0"
+  },
+  "storage_account_gen2": {
+   "effect": "update"
+  },
+  "storage_account_gen2.filesystem_id": {
+   "effect": "replace"
+  },
+  "storage_account_gen2.is_default": {
+   "effect": "replace"
+  },
+  "storage_account_gen2.managed_identity_resource_id": {
+   "effect": "replace",
+   "removed": "5.0.0"
+  },
+  "storage_account_gen2.storage_account_id": {
+   "effect": "replace",
+   "since": "5.0.0"
+  },
+  "storage_account_gen2.storage_resource_id": {
+   "effect": "replace",
+   "removed": "5.0.0"
+  },
+  "storage_account_gen2.user_assigned_identity_id": {
+   "effect": "replace",
+   "since": "5.0.0"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "tier": {
+   "effect": "replace"
+  },
+  "tls_min_version": {
+   "effect": "replace"
+  },
+  "worker_node.autoscale": {
+   "effect": "update"
+  },
+  "worker_node.password": {
+   "effect": "replace"
+  },
+  "worker_node.script_actions": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.31.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "worker_node.ssh_keys": {
+   "effect": "replace"
+  },
+  "worker_node.subnet_id": {
+   "effect": "replace"
+  },
+  "worker_node.target_instance_count": {
+   "effect": "update"
+  },
+  "worker_node.username": {
+   "effect": "replace"
+  },
+  "worker_node.virtual_network_id": {
+   "effect": "replace"
+  },
+  "worker_node.vm_size": {
+   "effect": "replace"
+  },
+  "zookeeper_node.password": {
+   "effect": "replace"
+  },
+  "zookeeper_node.script_actions": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.31.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "zookeeper_node.ssh_keys": {
+   "effect": "replace"
+  },
+  "zookeeper_node.subnet_id": {
+   "effect": "replace"
+  },
+  "zookeeper_node.username": {
+   "effect": "replace"
+  },
+  "zookeeper_node.virtual_network_id": {
+   "effect": "replace"
+  },
+  "zookeeper_node.vm_size": {
+   "effect": "replace"
+  }
+ }
+}

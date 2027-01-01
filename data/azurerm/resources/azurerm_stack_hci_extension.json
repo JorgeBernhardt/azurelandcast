@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_stack_hci_extension",
+ "since": "4.8.0",
+ "properties": {
+  "arc_setting_id": {
+   "effect": "replace"
+  },
+  "auto_upgrade_minor_version_enabled": {
+   "effect": "replace"
+  },
+  "automatic_upgrade_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "protected_settings": {
+   "effect": "update"
+  },
+  "publisher": {
+   "effect": "replace"
+  },
+  "settings": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "replace"
+  },
+  "type_handler_version": {
+   "effect": "update"
+  }
+ }
+}

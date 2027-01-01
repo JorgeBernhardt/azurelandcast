@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_palo_alto_local_rulestack",
+ "properties": {
+  "anti_spyware_profile": {
+   "effect": "update"
+  },
+  "anti_virus_profile": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "dns_subscription": {
+   "effect": "update"
+  },
+  "file_blocking_profile": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "url_filtering_profile": {
+   "effect": "update"
+  },
+  "vulnerability_profile": {
+   "effect": "update"
+  }
+ }
+}

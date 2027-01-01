@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_cosmosdb_postgresql_role",
+ "properties": {
+  "cluster_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "password": {
+   "effect": "replace"
+  }
+ }
+}

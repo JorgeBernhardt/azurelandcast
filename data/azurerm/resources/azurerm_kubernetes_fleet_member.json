@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_kubernetes_fleet_member",
+ "properties": {
+  "group": {
+   "effect": "update"
+  },
+  "kubernetes_cluster_id": {
+   "effect": "replace"
+  },
+  "kubernetes_fleet_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "name": "azurerm_traffic_manager_nested_endpoint",
+ "properties": {
+  "custom_header": {
+   "effect": "update"
+  },
+  "custom_header.name": {
+   "effect": "update"
+  },
+  "custom_header.value": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "endpoint_location": {
+   "effect": "update"
+  },
+  "geo_mappings": {
+   "effect": "update"
+  },
+  "minimum_child_endpoints": {
+   "effect": "update"
+  },
+  "minimum_required_child_endpoints_ipv4": {
+   "effect": "update"
+  },
+  "minimum_required_child_endpoints_ipv6": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "priority": {
+   "effect": "update"
+  },
+  "profile_id": {
+   "effect": "replace"
+  },
+  "subnet": {
+   "effect": "replace"
+  },
+  "subnet.first": {
+   "effect": "update"
+  },
+  "subnet.last": {
+   "effect": "update"
+  },
+  "subnet.scope": {
+   "effect": "update"
+  },
+  "target_resource_id": {
+   "effect": "update"
+  },
+  "weight": {
+   "effect": "update"
+  }
+ }
+}

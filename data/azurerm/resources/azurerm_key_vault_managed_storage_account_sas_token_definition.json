@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_key_vault_managed_storage_account_sas_token_definition",
+ "properties": {
+  "managed_storage_account_id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "update"
+  },
+  "sas_template_uri": {
+   "effect": "update"
+  },
+  "sas_type": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "replace"
+  },
+  "validity_period": {
+   "effect": "update"
+  }
+ }
+}

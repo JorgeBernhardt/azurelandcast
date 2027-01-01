@@ -1,0 +1,92 @@
+{
+ "name": "azurerm_subnet",
+ "properties": {
+  "address_prefixes": {
+   "effect": "update"
+  },
+  "default_outbound_access_enabled": {
+   "effect": "update"
+  },
+  "delegation": {
+   "effect": "update"
+  },
+  "delegation.name": {
+   "effect": "update"
+  },
+  "delegation.service_delegation": {
+   "effect": "update"
+  },
+  "ip_address_pool": {
+   "effect": "update",
+   "since": "4.38.0"
+  },
+  "ip_address_pool.id": {
+   "effect": "update",
+   "since": "4.38.0"
+  },
+  "ip_address_pool.number_of_ip_addresses": {
+   "effect": "update",
+   "since": "4.38.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_security_group_id_wo": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "network_security_group_id_wo_version": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "private_endpoint_network_policies": {
+   "effect": "update"
+  },
+  "private_link_service_network_policies_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "route_table_id_wo": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "route_table_id_wo_version": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "service_delegation.actions": {
+   "effect": "update"
+  },
+  "service_delegation.name": {
+   "effect": "update"
+  },
+  "service_endpoint": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "service_endpoint.network_identifier": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "service_endpoint.service": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "service_endpoint_policy_ids": {
+   "effect": "update"
+  },
+  "service_endpoints": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "sharing_scope": {
+   "effect": "update",
+   "since": "4.45.0"
+  },
+  "virtual_network_name": {
+   "effect": "replace"
+  }
+ }
+}

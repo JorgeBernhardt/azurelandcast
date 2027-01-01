@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_spring_cloud_dev_tool_portal",
+ "properties": {
+  "application_accelerator_enabled": {
+   "effect": "update"
+  },
+  "application_live_view_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "spring_cloud_service_id": {
+   "effect": "replace"
+  },
+  "sso": {
+   "effect": "update"
+  },
+  "sso.client_id": {
+   "effect": "update"
+  },
+  "sso.client_secret": {
+   "effect": "update"
+  },
+  "sso.metadata_url": {
+   "effect": "update"
+  },
+  "sso.scope": {
+   "effect": "update"
+  }
+ }
+}

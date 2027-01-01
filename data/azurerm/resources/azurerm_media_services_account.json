@@ -1,0 +1,72 @@
+{
+ "name": "azurerm_media_services_account",
+ "properties": {
+  "encryption": {
+   "effect": "update"
+  },
+  "encryption.key_vault_key_identifier": {
+   "effect": "update"
+  },
+  "encryption.managed_identity": {
+   "effect": "update"
+  },
+  "encryption.type": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "key_delivery_access_control": {
+   "effect": "update"
+  },
+  "key_delivery_access_control.default_action": {
+   "effect": "update"
+  },
+  "key_delivery_access_control.ip_allow_list": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_identity.use_system_assigned_identity": {
+   "effect": "update"
+  },
+  "managed_identity.user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "storage_account": {
+   "effect": "update"
+  },
+  "storage_account.id": {
+   "effect": "update"
+  },
+  "storage_account.is_primary": {
+   "effect": "update"
+  },
+  "storage_account.managed_identity": {
+   "effect": "update"
+  },
+  "storage_authentication_type": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.1.0"
+}

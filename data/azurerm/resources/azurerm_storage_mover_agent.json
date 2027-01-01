@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_storage_mover_agent",
+ "properties": {
+  "arc_virtual_machine_id": {
+   "effect": "replace"
+  },
+  "arc_virtual_machine_uuid": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "storage_mover_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "name": "azurerm_iothub_dps",
+ "properties": {
+  "allocation_policy": {
+   "effect": "update"
+  },
+  "data_residency_enabled": {
+   "effect": "replace"
+  },
+  "ip_filter_rule": {
+   "effect": "update"
+  },
+  "ip_filter_rule.action": {
+   "effect": "update"
+  },
+  "ip_filter_rule.ip_mask": {
+   "effect": "update"
+  },
+  "ip_filter_rule.name": {
+   "effect": "update"
+  },
+  "ip_filter_rule.target": {
+   "effect": "update"
+  },
+  "linked_hub": {
+   "effect": "update"
+  },
+  "linked_hub.allocation_weight": {
+   "effect": "update"
+  },
+  "linked_hub.apply_allocation_policy": {
+   "effect": "update"
+  },
+  "linked_hub.connection_string": {
+   "effect": "update"
+  },
+  "linked_hub.hostname": {
+   "effect": "update"
+  },
+  "linked_hub.location": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "sku.capacity": {
+   "effect": "update"
+  },
+  "sku.name": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

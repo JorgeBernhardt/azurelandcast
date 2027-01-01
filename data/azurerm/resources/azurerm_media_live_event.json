@@ -1,0 +1,102 @@
+{
+ "name": "azurerm_media_live_event",
+ "properties": {
+  "auto_start_enabled": {
+   "effect": "replace"
+  },
+  "cross_site_access_policy": {
+   "effect": "update"
+  },
+  "cross_site_access_policy.client_access_policy": {
+   "effect": "update"
+  },
+  "cross_site_access_policy.cross_domain_policy": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "encoding": {
+   "effect": "update"
+  },
+  "encoding.key_frame_interval": {
+   "effect": "update"
+  },
+  "encoding.preset_name": {
+   "effect": "replace"
+  },
+  "encoding.stretch_mode": {
+   "effect": "update"
+  },
+  "encoding.type": {
+   "effect": "replace"
+  },
+  "hostname_prefix": {
+   "effect": "update"
+  },
+  "input": {
+   "effect": "update"
+  },
+  "input.access_token": {
+   "effect": "replace"
+  },
+  "input.ip_access_control_allow": {
+   "effect": "update"
+  },
+  "input.key_frame_interval_duration": {
+   "effect": "update"
+  },
+  "input.streaming_protocol": {
+   "effect": "replace"
+  },
+  "ip_access_control_allow.address": {
+   "effect": "update"
+  },
+  "ip_access_control_allow.name": {
+   "effect": "update"
+  },
+  "ip_access_control_allow.subnet_prefix_length": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "media_services_account_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "preview": {
+   "effect": "update"
+  },
+  "preview.alternative_media_id": {
+   "effect": "update"
+  },
+  "preview.ip_access_control_allow": {
+   "effect": "update"
+  },
+  "preview.preview_locator": {
+   "effect": "replace"
+  },
+  "preview.streaming_policy_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "stream_options": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "transcription_languages": {
+   "effect": "update"
+  },
+  "use_static_hostname": {
+   "effect": "replace"
+  }
+ },
+ "removed": "4.1.0"
+}

@@ -1,0 +1,69 @@
+{
+ "name": "azurerm_storage_account_table_properties",
+ "since": "4.81.0",
+ "properties": {
+  "cors_rule": {
+   "effect": "update"
+  },
+  "cors_rule.allowed_headers": {
+   "effect": "update"
+  },
+  "cors_rule.allowed_methods": {
+   "effect": "update"
+  },
+  "cors_rule.allowed_origins": {
+   "effect": "update"
+  },
+  "cors_rule.exposed_headers": {
+   "effect": "update"
+  },
+  "cors_rule.max_age_in_seconds": {
+   "effect": "update"
+  },
+  "hour_metrics": {
+   "effect": "update"
+  },
+  "hour_metrics.include_apis": {
+   "effect": "update"
+  },
+  "hour_metrics.retention_policy_days": {
+   "effect": "update"
+  },
+  "hour_metrics.version": {
+   "effect": "update"
+  },
+  "logging": {
+   "effect": "update"
+  },
+  "logging.delete": {
+   "effect": "update"
+  },
+  "logging.read": {
+   "effect": "update"
+  },
+  "logging.retention_policy_days": {
+   "effect": "update"
+  },
+  "logging.version": {
+   "effect": "update"
+  },
+  "logging.write": {
+   "effect": "update"
+  },
+  "minute_metrics": {
+   "effect": "update"
+  },
+  "minute_metrics.include_apis": {
+   "effect": "update"
+  },
+  "minute_metrics.retention_policy_days": {
+   "effect": "update"
+  },
+  "minute_metrics.version": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  }
+ }
+}

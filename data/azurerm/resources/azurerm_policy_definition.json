@@ -1,0 +1,40 @@
+{
+ "name": "azurerm_policy_definition",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "management_group_id": {
+   "effect": "replace"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "mode": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.37.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "policy_rule": {
+   "effect": "update"
+  },
+  "policy_type": {
+   "effect": "replace"
+  }
+ }
+}

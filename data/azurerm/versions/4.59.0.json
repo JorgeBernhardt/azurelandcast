@@ -1,0 +1,54 @@
+{
+ "version": "4.59.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_automation_runbook",
+   "property": "runtime_environment_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_sap_hana",
+   "property": "volume.encryption_key_source",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_sap_hana",
+   "property": "volume.key_vault_private_endpoint_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_sap_hana",
+   "property": "volume.network_features",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_sap_hana",
+   "property": "volume.zone",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_user_assigned_identity",
+   "property": "isolation_scope",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_private_link_service",
+   "property": "nat_ip_configuration.name",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_private_link_service",
+   "property": "nat_ip_configuration.primary",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  }
+ ]
+}

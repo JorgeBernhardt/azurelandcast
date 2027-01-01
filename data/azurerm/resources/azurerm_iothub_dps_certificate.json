@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_iothub_dps_certificate",
+ "properties": {
+  "certificate_content": {
+   "effect": "update"
+  },
+  "iot_dps_name": {
+   "effect": "replace"
+  },
+  "is_verified": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_virtual_hub_ip",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "private_ip_address": {
+   "effect": "update"
+  },
+  "private_ip_allocation_method": {
+   "effect": "update"
+  },
+  "public_ip_address_id": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "replace"
+  },
+  "virtual_hub_id": {
+   "effect": "replace"
+  }
+ }
+}

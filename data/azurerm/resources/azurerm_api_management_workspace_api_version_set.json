@@ -1,0 +1,27 @@
+{
+ "name": "azurerm_api_management_workspace_api_version_set",
+ "since": "4.52.0",
+ "properties": {
+  "api_management_workspace_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "version_header_name": {
+   "effect": "update"
+  },
+  "version_query_name": {
+   "effect": "update"
+  },
+  "versioning_scheme": {
+   "effect": "update"
+  }
+ }
+}

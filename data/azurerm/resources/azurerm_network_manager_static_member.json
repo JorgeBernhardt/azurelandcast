@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_network_manager_static_member",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "network_group_id": {
+   "effect": "replace"
+  },
+  "target_virtual_network_id": {
+   "effect": "replace"
+  }
+ }
+}

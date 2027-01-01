@@ -1,0 +1,50 @@
+{
+ "name": "azurerm_kubernetes_cluster_extension",
+ "properties": {
+  "cluster_id": {
+   "effect": "replace"
+  },
+  "configuration_protected_settings": {
+   "effect": "update"
+  },
+  "configuration_settings": {
+   "effect": "update"
+  },
+  "extension_type": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "plan": {
+   "effect": "replace"
+  },
+  "plan.name": {
+   "effect": "replace"
+  },
+  "plan.product": {
+   "effect": "replace"
+  },
+  "plan.promotion_code": {
+   "effect": "replace"
+  },
+  "plan.publisher": {
+   "effect": "replace"
+  },
+  "plan.version": {
+   "effect": "replace"
+  },
+  "release_namespace": {
+   "effect": "replace"
+  },
+  "release_train": {
+   "effect": "replace"
+  },
+  "target_namespace": {
+   "effect": "replace"
+  },
+  "version": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_spring_cloud_elastic_application_performance_monitoring",
+ "properties": {
+  "application_packages": {
+   "effect": "update"
+  },
+  "globally_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "server_url": {
+   "effect": "update"
+  },
+  "service_name": {
+   "effect": "update"
+  },
+  "spring_cloud_service_id": {
+   "effect": "replace"
+  }
+ }
+}

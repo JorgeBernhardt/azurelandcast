@@ -1,0 +1,122 @@
+{
+ "name": "azurerm_monitor_activity_log_alert",
+ "properties": {
+  "action": {
+   "effect": "update"
+  },
+  "action.action_group_id": {
+   "effect": "update"
+  },
+  "action.webhook_properties": {
+   "effect": "update"
+  },
+  "criteria": {
+   "effect": "update"
+  },
+  "criteria.caller": {
+   "effect": "update"
+  },
+  "criteria.category": {
+   "effect": "update"
+  },
+  "criteria.level": {
+   "effect": "update"
+  },
+  "criteria.levels": {
+   "effect": "update"
+  },
+  "criteria.operation_name": {
+   "effect": "update"
+  },
+  "criteria.recommendation_category": {
+   "effect": "update"
+  },
+  "criteria.recommendation_impact": {
+   "effect": "update"
+  },
+  "criteria.recommendation_type": {
+   "effect": "update"
+  },
+  "criteria.resource_group": {
+   "effect": "update"
+  },
+  "criteria.resource_groups": {
+   "effect": "update"
+  },
+  "criteria.resource_health": {
+   "effect": "update"
+  },
+  "criteria.resource_id": {
+   "effect": "update"
+  },
+  "criteria.resource_ids": {
+   "effect": "update"
+  },
+  "criteria.resource_provider": {
+   "effect": "update"
+  },
+  "criteria.resource_providers": {
+   "effect": "update"
+  },
+  "criteria.resource_type": {
+   "effect": "update"
+  },
+  "criteria.resource_types": {
+   "effect": "update"
+  },
+  "criteria.service_health": {
+   "effect": "update"
+  },
+  "criteria.status": {
+   "effect": "update"
+  },
+  "criteria.statuses": {
+   "effect": "update"
+  },
+  "criteria.sub_status": {
+   "effect": "update"
+  },
+  "criteria.sub_statuses": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "resource_health.current": {
+   "effect": "update"
+  },
+  "resource_health.previous": {
+   "effect": "update"
+  },
+  "resource_health.reason": {
+   "effect": "update"
+  },
+  "scopes": {
+   "effect": "update"
+  },
+  "service_health.events": {
+   "effect": "update"
+  },
+  "service_health.locations": {
+   "effect": "update"
+  },
+  "service_health.services": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

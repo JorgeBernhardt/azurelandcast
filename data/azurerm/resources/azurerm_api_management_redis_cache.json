@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_api_management_redis_cache",
+ "properties": {
+  "api_management_id": {
+   "effect": "replace"
+  },
+  "cache_location": {
+   "effect": "update"
+  },
+  "connection_string": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "redis_cache_id": {
+   "effect": "update"
+  }
+ }
+}

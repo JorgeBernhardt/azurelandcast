@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_iothub_shared_access_policy",
+ "properties": {
+  "device_connect": {
+   "effect": "update"
+  },
+  "iothub_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "registry_read": {
+   "effect": "update"
+  },
+  "registry_write": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "service_connect": {
+   "effect": "update"
+  }
+ }
+}

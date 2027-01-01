@@ -1,0 +1,132 @@
+{
+ "name": "azurerm_workloads_sap_single_node_virtual_instance",
+ "properties": {
+  "app_location": {
+   "effect": "replace"
+  },
+  "data_disk.names": {
+   "effect": "replace"
+  },
+  "data_disk.volume_name": {
+   "effect": "replace"
+  },
+  "disk_volume_configuration.number_of_disks": {
+   "effect": "replace"
+  },
+  "disk_volume_configuration.size_in_gb": {
+   "effect": "replace"
+  },
+  "disk_volume_configuration.sku_name": {
+   "effect": "replace"
+  },
+  "disk_volume_configuration.volume_name": {
+   "effect": "replace"
+  },
+  "environment": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "image.offer": {
+   "effect": "replace"
+  },
+  "image.publisher": {
+   "effect": "replace"
+  },
+  "image.sku": {
+   "effect": "replace"
+  },
+  "image.version": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_resource_group_name": {
+   "effect": "replace"
+  },
+  "managed_resources_network_access_type": {
+   "effect": "update",
+   "since": "4.22.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "os_profile.admin_username": {
+   "effect": "replace"
+  },
+  "os_profile.ssh_private_key": {
+   "effect": "replace"
+  },
+  "os_profile.ssh_public_key": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sap_fqdn": {
+   "effect": "replace"
+  },
+  "sap_product": {
+   "effect": "replace"
+  },
+  "single_server_configuration": {
+   "effect": "replace"
+  },
+  "single_server_configuration.app_resource_group_name": {
+   "effect": "replace"
+  },
+  "single_server_configuration.database_type": {
+   "effect": "replace"
+  },
+  "single_server_configuration.disk_volume_configuration": {
+   "effect": "replace"
+  },
+  "single_server_configuration.secondary_ip_enabled": {
+   "effect": "replace"
+  },
+  "single_server_configuration.subnet_id": {
+   "effect": "replace"
+  },
+  "single_server_configuration.virtual_machine_configuration": {
+   "effect": "replace"
+  },
+  "single_server_configuration.virtual_machine_resource_names": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_machine_configuration.image": {
+   "effect": "replace"
+  },
+  "virtual_machine_configuration.os_profile": {
+   "effect": "replace"
+  },
+  "virtual_machine_configuration.virtual_machine_size": {
+   "effect": "replace"
+  },
+  "virtual_machine_resource_names.data_disk": {
+   "effect": "replace"
+  },
+  "virtual_machine_resource_names.host_name": {
+   "effect": "replace"
+  },
+  "virtual_machine_resource_names.network_interface_names": {
+   "effect": "replace"
+  },
+  "virtual_machine_resource_names.os_disk_name": {
+   "effect": "replace"
+  },
+  "virtual_machine_resource_names.virtual_machine_name": {
+   "effect": "replace"
+  }
+ }
+}

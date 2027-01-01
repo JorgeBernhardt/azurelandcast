@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_bot_connection",
+ "properties": {
+  "bot_name": {
+   "effect": "replace"
+  },
+  "client_id": {
+   "effect": "update"
+  },
+  "client_secret": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "scopes": {
+   "effect": "update"
+  },
+  "service_provider_name": {
+   "effect": "replace"
+  }
+ }
+}

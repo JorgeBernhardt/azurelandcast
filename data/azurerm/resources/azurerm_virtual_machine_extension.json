@@ -1,0 +1,50 @@
+{
+ "name": "azurerm_virtual_machine_extension",
+ "properties": {
+  "auto_upgrade_minor_version": {
+   "effect": "update"
+  },
+  "automatic_upgrade_enabled": {
+   "effect": "update"
+  },
+  "failure_suppression_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "protected_settings": {
+   "effect": "update"
+  },
+  "protected_settings_from_key_vault": {
+   "effect": "update"
+  },
+  "protected_settings_from_key_vault.secret_url": {
+   "effect": "update"
+  },
+  "protected_settings_from_key_vault.source_vault_id": {
+   "effect": "update"
+  },
+  "provision_after_extensions": {
+   "effect": "update"
+  },
+  "publisher": {
+   "effect": "replace"
+  },
+  "settings": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "update"
+  },
+  "type_handler_version": {
+   "effect": "update"
+  },
+  "virtual_machine_id": {
+   "effect": "replace"
+  }
+ }
+}

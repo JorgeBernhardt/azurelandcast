@@ -1,0 +1,55 @@
+{
+ "name": "azurerm_container_app_environment_dapr_component",
+ "properties": {
+  "component_type": {
+   "effect": "replace"
+  },
+  "container_app_environment_id": {
+   "effect": "replace"
+  },
+  "ignore_errors": {
+   "effect": "update"
+  },
+  "init_timeout": {
+   "effect": "update"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "metadata.name": {
+   "effect": "update"
+  },
+  "metadata.secret_name": {
+   "effect": "update"
+  },
+  "metadata.value": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "scopes": {
+   "effect": "update"
+  },
+  "secret": {
+   "effect": "update"
+  },
+  "secret.identity": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "secret.key_vault_secret_id": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "secret.name": {
+   "effect": "update"
+  },
+  "secret.value": {
+   "effect": "update"
+  },
+  "version": {
+   "effect": "update"
+  }
+ }
+}

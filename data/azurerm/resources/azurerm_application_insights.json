@@ -1,0 +1,65 @@
+{
+ "name": "azurerm_application_insights",
+ "properties": {
+  "application_type": {
+   "effect": "replace"
+  },
+  "daily_data_cap_in_gb": {
+   "effect": "update"
+  },
+  "daily_data_cap_notifications_disabled": {
+   "effect": "update",
+   "removed": "4.78.0"
+  },
+  "daily_data_cap_notifications_enabled": {
+   "effect": "update",
+   "since": "4.78.0"
+  },
+  "disable_ip_masking": {
+   "effect": "update",
+   "removed": "4.78.0"
+  },
+  "force_customer_storage_for_profiler": {
+   "effect": "update"
+  },
+  "internet_ingestion_enabled": {
+   "effect": "update"
+  },
+  "internet_query_enabled": {
+   "effect": "update"
+  },
+  "ip_masking_enabled": {
+   "effect": "update",
+   "since": "4.78.0"
+  },
+  "local_authentication_disabled": {
+   "effect": "update",
+   "removed": "4.78.0"
+  },
+  "local_authentication_enabled": {
+   "effect": "update",
+   "since": "4.78.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "retention_in_days": {
+   "effect": "update"
+  },
+  "sampling_percentage": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "update"
+  }
+ }
+}

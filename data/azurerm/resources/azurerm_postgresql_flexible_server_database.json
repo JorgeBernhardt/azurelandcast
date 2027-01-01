@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_postgresql_flexible_server_database",
+ "properties": {
+  "charset": {
+   "effect": "replace"
+  },
+  "collation": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "server_id": {
+   "effect": "replace"
+  }
+ }
+}

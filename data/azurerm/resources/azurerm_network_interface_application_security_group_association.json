@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_network_interface_application_security_group_association",
+ "properties": {
+  "application_security_group_id": {
+   "effect": "replace"
+  },
+  "network_interface_id": {
+   "effect": "replace"
+  }
+ }
+}

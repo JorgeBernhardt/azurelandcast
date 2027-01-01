@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_spring_cloud_java_deployment",
+ "properties": {
+  "environment_variables": {
+   "effect": "update"
+  },
+  "instance_count": {
+   "effect": "update"
+  },
+  "jvm_options": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "quota": {
+   "effect": "update"
+  },
+  "quota.cpu": {
+   "effect": "update"
+  },
+  "quota.memory": {
+   "effect": "update"
+  },
+  "runtime_version": {
+   "effect": "update"
+  },
+  "spring_cloud_app_id": {
+   "effect": "replace"
+  }
+ }
+}

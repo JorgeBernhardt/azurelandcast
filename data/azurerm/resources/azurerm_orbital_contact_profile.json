@@ -1,0 +1,78 @@
+{
+ "name": "azurerm_orbital_contact_profile",
+ "properties": {
+  "auto_tracking": {
+   "effect": "update"
+  },
+  "channels.bandwidth_mhz": {
+   "effect": "update"
+  },
+  "channels.center_frequency_mhz": {
+   "effect": "update"
+  },
+  "channels.demodulation_configuration": {
+   "effect": "update"
+  },
+  "channels.end_point": {
+   "effect": "update"
+  },
+  "channels.modulation_configuration": {
+   "effect": "update"
+  },
+  "channels.name": {
+   "effect": "update"
+  },
+  "end_point.end_point_name": {
+   "effect": "update"
+  },
+  "end_point.ip_address": {
+   "effect": "update"
+  },
+  "end_point.port": {
+   "effect": "update"
+  },
+  "end_point.protocol": {
+   "effect": "update"
+  },
+  "event_hub_uri": {
+   "effect": "update"
+  },
+  "links": {
+   "effect": "replace"
+  },
+  "links.channels": {
+   "effect": "update"
+  },
+  "links.direction": {
+   "effect": "update"
+  },
+  "links.name": {
+   "effect": "update"
+  },
+  "links.polarization": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "minimum_elevation_degrees": {
+   "effect": "update"
+  },
+  "minimum_variable_contact_duration": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_configuration_subnet_id": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ },
+ "removed": "5.0.0"
+}

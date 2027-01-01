@@ -1,0 +1,29 @@
+{
+ "version": "4.44.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "bootstrap_profile",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "bootstrap_profile.artifact_source",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "bootstrap_profile.container_registry_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "accept_grow_capacity_pool_for_short_term_clone_split",
+   "to": "replace"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

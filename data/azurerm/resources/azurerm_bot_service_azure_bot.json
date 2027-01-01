@@ -1,0 +1,68 @@
+{
+ "name": "azurerm_bot_service_azure_bot",
+ "properties": {
+  "cmk_key_vault_key_url": {
+   "effect": "update"
+  },
+  "developer_app_insights_api_key": {
+   "effect": "update"
+  },
+  "developer_app_insights_application_id": {
+   "effect": "update"
+  },
+  "developer_app_insights_key": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "endpoint": {
+   "effect": "update"
+  },
+  "icon_url": {
+   "effect": "update"
+  },
+  "local_authentication_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "luis_app_ids": {
+   "effect": "update"
+  },
+  "luis_key": {
+   "effect": "update"
+  },
+  "microsoft_app_id": {
+   "effect": "replace"
+  },
+  "microsoft_app_msi_id": {
+   "effect": "replace"
+  },
+  "microsoft_app_tenant_id": {
+   "effect": "replace"
+  },
+  "microsoft_app_type": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "replace"
+  },
+  "streaming_endpoint_enabled": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

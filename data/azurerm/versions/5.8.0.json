@@ -1,0 +1,18 @@
+{
+ "version": "5.8.0",
+ "newResources": [
+  "azurerm_oracle_autonomous_database_cross_region_disaster_recovery"
+ ],
+ "removedResources": [],
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_public_ip_prefix",
+   "property": "sku",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "name": "azurerm_managed_application_definition",
+ "properties": {
+  "authorization": {
+   "effect": "update"
+  },
+  "authorization.role_definition_id": {
+   "effect": "update"
+  },
+  "authorization.service_principal_id": {
+   "effect": "update"
+  },
+  "create_ui_definition": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "lock_level": {
+   "effect": "replace"
+  },
+  "main_template": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "package_enabled": {
+   "effect": "update"
+  },
+  "package_file_uri": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

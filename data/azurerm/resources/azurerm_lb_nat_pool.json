@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_lb_nat_pool",
+ "properties": {
+  "backend_port": {
+   "effect": "update"
+  },
+  "floating_ip_enabled": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration_name": {
+   "effect": "update"
+  },
+  "frontend_port_end": {
+   "effect": "update"
+  },
+  "frontend_port_start": {
+   "effect": "update"
+  },
+  "idle_timeout_in_minutes": {
+   "effect": "update"
+  },
+  "loadbalancer_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "protocol": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tcp_reset_enabled": {
+   "effect": "update"
+  }
+ }
+}

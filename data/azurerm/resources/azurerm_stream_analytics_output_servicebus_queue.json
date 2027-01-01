@@ -1,0 +1,50 @@
+{
+ "name": "azurerm_stream_analytics_output_servicebus_queue",
+ "properties": {
+  "authentication_mode": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "property_columns": {
+   "effect": "update"
+  },
+  "queue_name": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "serialization": {
+   "effect": "update"
+  },
+  "serialization.encoding": {
+   "effect": "update"
+  },
+  "serialization.field_delimiter": {
+   "effect": "update"
+  },
+  "serialization.format": {
+   "effect": "update"
+  },
+  "serialization.type": {
+   "effect": "update"
+  },
+  "servicebus_namespace": {
+   "effect": "update"
+  },
+  "shared_access_policy_key": {
+   "effect": "update"
+  },
+  "shared_access_policy_name": {
+   "effect": "update"
+  },
+  "stream_analytics_job_name": {
+   "effect": "replace"
+  },
+  "system_property_columns": {
+   "effect": "update"
+  }
+ }
+}

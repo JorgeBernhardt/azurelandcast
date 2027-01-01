@@ -1,0 +1,47 @@
+{
+ "name": "azurerm_spring_cloud_container_deployment",
+ "properties": {
+  "addon_json": {
+   "effect": "update"
+  },
+  "application_performance_monitoring_ids": {
+   "effect": "update"
+  },
+  "arguments": {
+   "effect": "update"
+  },
+  "commands": {
+   "effect": "update"
+  },
+  "environment_variables": {
+   "effect": "update"
+  },
+  "image": {
+   "effect": "update"
+  },
+  "instance_count": {
+   "effect": "update"
+  },
+  "language_framework": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "quota": {
+   "effect": "update"
+  },
+  "quota.cpu": {
+   "effect": "update"
+  },
+  "quota.memory": {
+   "effect": "update"
+  },
+  "server": {
+   "effect": "update"
+  },
+  "spring_cloud_app_id": {
+   "effect": "replace"
+  }
+ }
+}

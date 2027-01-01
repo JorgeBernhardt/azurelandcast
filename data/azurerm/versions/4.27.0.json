@@ -1,0 +1,273 @@
+{
+ "version": "4.27.0",
+ "newResources": [
+  "azurerm_eventgrid_partner_configuration"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_api_management",
+   "property": "developer_portal.key_vault_certificate_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "management.key_vault_certificate_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "portal.key_vault_certificate_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "protocols.http2_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "proxy.key_vault_certificate_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "scm.key_vault_certificate_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "security.backend_ssl30_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "security.backend_tls10_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "security.backend_tls11_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "security.frontend_ssl30_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "security.frontend_tls10_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "security.frontend_tls11_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_custom_domain",
+   "property": "developer_portal.key_vault_certificate_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_custom_domain",
+   "property": "gateway.key_vault_certificate_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_custom_domain",
+   "property": "management.key_vault_certificate_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_custom_domain",
+   "property": "portal.key_vault_certificate_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_custom_domain",
+   "property": "scm.key_vault_certificate_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_dev_center_project",
+   "property": "identity",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_dev_center_project",
+   "property": "identity.identity_ids",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_dev_center_project",
+   "property": "identity.type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mysql_flexible_server",
+   "property": "storage.log_on_disk_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_api_management",
+   "property": "developer_portal.key_vault_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "management.key_vault_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "portal.key_vault_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "protocols.enable_http2",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "proxy.key_vault_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "scm.key_vault_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "security.enable_backend_ssl30",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "security.enable_backend_tls10",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "security.enable_backend_tls11",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "security.enable_frontend_ssl30",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "security.enable_frontend_tls10",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management",
+   "property": "security.enable_frontend_tls11",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management_custom_domain",
+   "property": "developer_portal.key_vault_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management_custom_domain",
+   "property": "gateway.key_vault_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management_custom_domain",
+   "property": "management.key_vault_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management_custom_domain",
+   "property": "portal.key_vault_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_api_management_custom_domain",
+   "property": "scm.key_vault_id",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_dynatrace_tag_rules",
+   "property": "filtering_tag.action",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_dynatrace_tag_rules",
+   "property": "filtering_tag.name",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_dynatrace_tag_rules",
+   "property": "filtering_tag.value",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_dynatrace_tag_rules",
+   "property": "log_rule",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_dynatrace_tag_rules",
+   "property": "log_rule.filtering_tag",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_dynatrace_tag_rules",
+   "property": "log_rule.send_activity_logs_enabled",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_dynatrace_tag_rules",
+   "property": "log_rule.send_azure_active_directory_logs_enabled",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_dynatrace_tag_rules",
+   "property": "log_rule.send_subscription_logs_enabled",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_dynatrace_tag_rules",
+   "property": "metric_rule",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_postgresql_flexible_server",
+   "property": "create_mode",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  }
+ ]
+}

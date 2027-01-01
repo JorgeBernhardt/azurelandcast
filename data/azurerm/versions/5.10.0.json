@@ -1,0 +1,114 @@
+{
+ "version": "5.10.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_cognitive_deployment",
+   "property": "spillover_deployment_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_domain",
+   "property": "data_residency_boundary",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_domain",
+   "property": "minimum_tls_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_topic",
+   "property": "data_residency_boundary",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_topic",
+   "property": "minimum_tls_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "unix_permissions",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "additional_signatures.db",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "additional_signatures.dbx",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "additional_signatures.kek",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "additional_signatures.pk",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "db.type",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "db.values_base64",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "dbx.type",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "dbx.values_base64",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "kek.type",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "kek.values_base64",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "pk.type",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "pk.values_base64",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "uefi",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "uefi.additional_signatures",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_shared_image_version",
+   "property": "uefi.signature_template_names",
+   "to": "replace"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

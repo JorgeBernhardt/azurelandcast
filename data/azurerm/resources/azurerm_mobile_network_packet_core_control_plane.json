@@ -1,0 +1,92 @@
+{
+ "name": "azurerm_mobile_network_packet_core_control_plane",
+ "properties": {
+  "control_plane_access_ipv4_address": {
+   "effect": "update"
+  },
+  "control_plane_access_ipv4_gateway": {
+   "effect": "update"
+  },
+  "control_plane_access_ipv4_subnet": {
+   "effect": "update"
+  },
+  "control_plane_access_name": {
+   "effect": "update"
+  },
+  "core_network_technology": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "interoperability_settings_json": {
+   "effect": "update"
+  },
+  "local_diagnostics_access": {
+   "effect": "update"
+  },
+  "local_diagnostics_access.authentication_type": {
+   "effect": "update"
+  },
+  "local_diagnostics_access.https_server_certificate_url": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "platform": {
+   "effect": "update"
+  },
+  "platform.arc_kubernetes_cluster_id": {
+   "effect": "update"
+  },
+  "platform.custom_location_id": {
+   "effect": "update"
+  },
+  "platform.edge_device_id": {
+   "effect": "update"
+  },
+  "platform.stack_hci_cluster_id": {
+   "effect": "update"
+  },
+  "platform.type": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "site_ids": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.36.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": true
+    }
+   ]
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "software_version": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "user_equipment_mtu_in_bytes": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.57.0"
+}

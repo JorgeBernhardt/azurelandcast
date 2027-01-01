@@ -1,0 +1,54 @@
+{
+ "name": "azurerm_media_services_account_filter",
+ "properties": {
+  "first_quality_bitrate": {
+   "effect": "update"
+  },
+  "media_services_account_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "presentation_time_range": {
+   "effect": "update"
+  },
+  "presentation_time_range.end_in_units": {
+   "effect": "update"
+  },
+  "presentation_time_range.force_end": {
+   "effect": "update"
+  },
+  "presentation_time_range.live_backoff_in_units": {
+   "effect": "update"
+  },
+  "presentation_time_range.presentation_window_in_units": {
+   "effect": "update"
+  },
+  "presentation_time_range.start_in_units": {
+   "effect": "update"
+  },
+  "presentation_time_range.unit_timescale_in_milliseconds": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "selection.operation": {
+   "effect": "update"
+  },
+  "selection.property": {
+   "effect": "update"
+  },
+  "selection.value": {
+   "effect": "update"
+  },
+  "track_selection": {
+   "effect": "update"
+  },
+  "track_selection.condition": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.1.0"
+}

@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_site_recovery_hyperv_replication_policy_association",
+ "properties": {
+  "hyperv_site_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "policy_id": {
+   "effect": "replace"
+  }
+ }
+}

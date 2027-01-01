@@ -7,6 +7,7 @@
 <h2>Related tools</h2>
 <ul>{{ range . }}{{ with site.GetPage (printf "/tools/%s" .) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}{{ end }}</ul>
 {{ end }}
+{{ with .Params.data }}<script type="application/json" id="data">{{ (resources.Get .).Content | safeJS }}</script>{{ end }}
 {{ $src := resources.Get (printf "tools/%s/main.ts" .Params.tool) }}
 {{ if not $src }}{{ errorf "Missing assets/tools/%s/main.ts (%s)" .Params.tool .File.Path }}{{ end }}
 {{ with $src | js.Build (dict "minify" true "format" "esm" "target" "es2020") | fingerprint }}

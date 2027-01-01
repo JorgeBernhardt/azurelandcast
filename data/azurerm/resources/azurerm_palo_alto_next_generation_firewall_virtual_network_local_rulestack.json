@@ -1,0 +1,85 @@
+{
+ "name": "azurerm_palo_alto_next_generation_firewall_virtual_network_local_rulestack",
+ "properties": {
+  "backend_config.port": {
+   "effect": "update"
+  },
+  "backend_config.public_ip_address": {
+   "effect": "update"
+  },
+  "destination_nat": {
+   "effect": "update"
+  },
+  "destination_nat.backend_config": {
+   "effect": "update"
+  },
+  "destination_nat.frontend_config": {
+   "effect": "update"
+  },
+  "destination_nat.name": {
+   "effect": "update"
+  },
+  "destination_nat.protocol": {
+   "effect": "update"
+  },
+  "dns_settings": {
+   "effect": "update"
+  },
+  "dns_settings.dns_servers": {
+   "effect": "update"
+  },
+  "dns_settings.use_azure_dns": {
+   "effect": "update"
+  },
+  "frontend_config.port": {
+   "effect": "update"
+  },
+  "frontend_config.public_ip_address_id": {
+   "effect": "update"
+  },
+  "marketplace_offer_id": {
+   "effect": "replace",
+   "since": "4.18.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_profile": {
+   "effect": "update"
+  },
+  "network_profile.egress_nat_ip_address_ids": {
+   "effect": "update"
+  },
+  "network_profile.public_ip_address_ids": {
+   "effect": "update"
+  },
+  "network_profile.trusted_address_ranges": {
+   "effect": "update"
+  },
+  "network_profile.vnet_configuration": {
+   "effect": "update"
+  },
+  "plan_id": {
+   "effect": "update",
+   "since": "4.18.0"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "rulestack_id": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "vnet_configuration.trusted_subnet_id": {
+   "effect": "update"
+  },
+  "vnet_configuration.untrusted_subnet_id": {
+   "effect": "update"
+  },
+  "vnet_configuration.virtual_network_id": {
+   "effect": "update"
+  }
+ }
+}

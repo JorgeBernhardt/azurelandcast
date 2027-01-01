@@ -1,0 +1,72 @@
+{
+ "name": "azurerm_data_factory_tumbling_window",
+ "properties": {
+  "activated": {
+   "effect": "update"
+  },
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "delay": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "end_time": {
+   "effect": "update"
+  },
+  "frequency": {
+   "effect": "replace"
+  },
+  "interval": {
+   "effect": "replace"
+  },
+  "max_concurrency": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "pipeline": {
+   "effect": "update"
+  },
+  "pipeline.name": {
+   "effect": "update"
+  },
+  "pipeline.parameters": {
+   "effect": "update"
+  },
+  "retry": {
+   "effect": "update"
+  },
+  "retry.count": {
+   "effect": "update"
+  },
+  "retry.interval": {
+   "effect": "update"
+  },
+  "start_time": {
+   "effect": "replace"
+  },
+  "trigger_dependency": {
+   "effect": "update"
+  },
+  "trigger_dependency.offset": {
+   "effect": "update"
+  },
+  "trigger_dependency.size": {
+   "effect": "update"
+  },
+  "trigger_dependency.trigger_name": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.29.0"
+}

@@ -1,0 +1,111 @@
+{
+ "version": "4.55.0",
+ "newResources": [
+  "azurerm_cognitive_account_project",
+  "azurerm_log_analytics_workspace_table_custom_log",
+  "azurerm_mongo_cluster_user",
+  "azurerm_palo_alto_next_generation_firewall_virtual_hub_strata_cloud_manager",
+  "azurerm_palo_alto_next_generation_firewall_virtual_network_strata_cloud_manager"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_container_app_environment_certificate",
+   "property": "certificate_key_vault",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_container_app_environment_certificate",
+   "property": "certificate_key_vault.identity",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_container_app_environment_certificate",
+   "property": "certificate_key_vault.key_vault_secret_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "authentication_methods",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "customer_managed_key",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "customer_managed_key.key_vault_key_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "customer_managed_key.user_assigned_identity_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "data_api_mode_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "identity",
+   "to": "conditional"
+  },
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "identity.identity_ids",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "identity.type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "restore",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "restore.point_in_time_utc",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "restore.source_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "storage_type",
+   "to": "replace"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_dns_zone",
+   "property": "soa_record.host_name",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "create_mode",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "admin_password",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  }
+ ]
+}

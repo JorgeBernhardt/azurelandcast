@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_cosmosdb_sql_function",
+ "properties": {
+  "body": {
+   "effect": "update"
+  },
+  "container_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

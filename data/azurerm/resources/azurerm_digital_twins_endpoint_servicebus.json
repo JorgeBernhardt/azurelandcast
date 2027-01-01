@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_digital_twins_endpoint_servicebus",
+ "properties": {
+  "dead_letter_storage_secret": {
+   "effect": "update"
+  },
+  "digital_twins_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "servicebus_primary_connection_string": {
+   "effect": "update"
+  },
+  "servicebus_secondary_connection_string": {
+   "effect": "update"
+  }
+ }
+}

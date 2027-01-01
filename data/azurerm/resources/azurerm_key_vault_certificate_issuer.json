@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_key_vault_certificate_issuer",
+ "properties": {
+  "account_id": {
+   "effect": "update"
+  },
+  "admin": {
+   "effect": "update"
+  },
+  "admin.email_address": {
+   "effect": "update"
+  },
+  "admin.first_name": {
+   "effect": "update"
+  },
+  "admin.last_name": {
+   "effect": "update"
+  },
+  "admin.phone": {
+   "effect": "update"
+  },
+  "key_vault_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "org_id": {
+   "effect": "update"
+  },
+  "password": {
+   "effect": "update"
+  },
+  "provider_name": {
+   "effect": "update"
+  }
+ }
+}

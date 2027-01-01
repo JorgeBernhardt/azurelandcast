@@ -1,0 +1,66 @@
+{
+ "name": "azurerm_static_web_app",
+ "properties": {
+  "app_settings": {
+   "effect": "update"
+  },
+  "basic_auth": {
+   "effect": "update"
+  },
+  "basic_auth.environments": {
+   "effect": "update"
+  },
+  "basic_auth.password": {
+   "effect": "update"
+  },
+  "configuration_file_changes_enabled": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "preview_environments_enabled": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update",
+   "since": "4.3.0"
+  },
+  "repository_branch": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "repository_token": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "repository_url": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_size": {
+   "effect": "update"
+  },
+  "sku_tier": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

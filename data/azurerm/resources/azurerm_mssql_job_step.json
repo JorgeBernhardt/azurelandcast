@@ -1,0 +1,62 @@
+{
+ "name": "azurerm_mssql_job_step",
+ "since": "4.19.0",
+ "properties": {
+  "initial_retry_interval_seconds": {
+   "effect": "update"
+  },
+  "job_credential_id": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.37.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "job_id": {
+   "effect": "replace"
+  },
+  "job_step_index": {
+   "effect": "update"
+  },
+  "job_target_group_id": {
+   "effect": "update"
+  },
+  "maximum_retry_interval_seconds": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "output_target": {
+   "effect": "update"
+  },
+  "output_target.job_credential_id": {
+   "effect": "update"
+  },
+  "output_target.mssql_database_id": {
+   "effect": "update"
+  },
+  "output_target.schema_name": {
+   "effect": "update"
+  },
+  "output_target.table_name": {
+   "effect": "update"
+  },
+  "retry_attempts": {
+   "effect": "update"
+  },
+  "retry_interval_backoff_multiplier": {
+   "effect": "update"
+  },
+  "sql_script": {
+   "effect": "update"
+  },
+  "timeout_seconds": {
+   "effect": "update"
+  }
+ }
+}

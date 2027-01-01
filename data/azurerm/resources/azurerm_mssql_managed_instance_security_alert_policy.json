@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_mssql_managed_instance_security_alert_policy",
+ "properties": {
+  "disabled_alerts": {
+   "effect": "update"
+  },
+  "email_account_admins_enabled": {
+   "effect": "update"
+  },
+  "email_addresses": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "managed_instance_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "retention_days": {
+   "effect": "update"
+  },
+  "storage_account_access_key": {
+   "effect": "update"
+  },
+  "storage_endpoint": {
+   "effect": "update"
+  }
+ }
+}

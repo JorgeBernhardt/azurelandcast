@@ -1,0 +1,189 @@
+{
+ "name": "azurerm_managed_devops_pool",
+ "since": "4.68.0",
+ "properties": {
+  "administrator_account.groups": {
+   "effect": "replace"
+  },
+  "administrator_account.users": {
+   "effect": "replace"
+  },
+  "automatic_resource_prediction.prediction_preference": {
+   "effect": "update"
+  },
+  "azure_devops_organization": {
+   "effect": "update"
+  },
+  "azure_devops_organization.organization": {
+   "effect": "update"
+  },
+  "azure_devops_organization.permission": {
+   "effect": "replace"
+  },
+  "daily_schedule.count": {
+   "effect": "update"
+  },
+  "daily_schedule.time": {
+   "effect": "update"
+  },
+  "dev_center_project_id": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "image.aliases": {
+   "effect": "update"
+  },
+  "image.buffer": {
+   "effect": "update"
+  },
+  "image.id": {
+   "effect": "update"
+  },
+  "image.well_known_image_name": {
+   "effect": "update"
+  },
+  "key_vault_management.certificate_store_location": {
+   "effect": "update"
+  },
+  "key_vault_management.certificate_store_name": {
+   "effect": "update"
+  },
+  "key_vault_management.key_export_enabled": {
+   "effect": "update"
+  },
+  "key_vault_management.key_vault_certificate_ids": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "manual_resource_prediction.all_week_schedule": {
+   "effect": "update"
+  },
+  "manual_resource_prediction.friday_schedule": {
+   "effect": "update"
+  },
+  "manual_resource_prediction.monday_schedule": {
+   "effect": "update"
+  },
+  "manual_resource_prediction.saturday_schedule": {
+   "effect": "update"
+  },
+  "manual_resource_prediction.sunday_schedule": {
+   "effect": "update"
+  },
+  "manual_resource_prediction.thursday_schedule": {
+   "effect": "update"
+  },
+  "manual_resource_prediction.time_zone_name": {
+   "effect": "update"
+  },
+  "manual_resource_prediction.tuesday_schedule": {
+   "effect": "update"
+  },
+  "manual_resource_prediction.wednesday_schedule": {
+   "effect": "update"
+  },
+  "maximum_concurrency": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "organization.parallelism": {
+   "effect": "update"
+  },
+  "organization.projects": {
+   "effect": "update"
+  },
+  "organization.url": {
+   "effect": "update"
+  },
+  "permission.administrator_account": {
+   "effect": "replace"
+  },
+  "permission.kind": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "security.interactive_logon_enabled": {
+   "effect": "update"
+  },
+  "security.key_vault_management": {
+   "effect": "update"
+  },
+  "stateful_agent": {
+   "effect": "update"
+  },
+  "stateful_agent.automatic_resource_prediction": {
+   "effect": "update"
+  },
+  "stateful_agent.grace_period_time_span": {
+   "effect": "update"
+  },
+  "stateful_agent.manual_resource_prediction": {
+   "effect": "update"
+  },
+  "stateful_agent.maximum_agent_lifetime": {
+   "effect": "update"
+  },
+  "stateless_agent": {
+   "effect": "update"
+  },
+  "stateless_agent.automatic_resource_prediction": {
+   "effect": "update"
+  },
+  "stateless_agent.manual_resource_prediction": {
+   "effect": "update"
+  },
+  "storage.caching": {
+   "effect": "update"
+  },
+  "storage.disk_size_in_gb": {
+   "effect": "update"
+  },
+  "storage.drive_letter": {
+   "effect": "update"
+  },
+  "storage.storage_account_type": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_machine_scale_set_fabric": {
+   "effect": "update"
+  },
+  "virtual_machine_scale_set_fabric.image": {
+   "effect": "update"
+  },
+  "virtual_machine_scale_set_fabric.os_disk_storage_account_type": {
+   "effect": "update"
+  },
+  "virtual_machine_scale_set_fabric.security": {
+   "effect": "update"
+  },
+  "virtual_machine_scale_set_fabric.sku_name": {
+   "effect": "update"
+  },
+  "virtual_machine_scale_set_fabric.storage": {
+   "effect": "update"
+  },
+  "virtual_machine_scale_set_fabric.subnet_id": {
+   "effect": "update"
+  },
+  "work_folder": {
+   "effect": "update"
+  }
+ }
+}

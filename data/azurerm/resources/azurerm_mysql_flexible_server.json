@@ -1,0 +1,145 @@
+{
+ "name": "azurerm_mysql_flexible_server",
+ "properties": {
+  "administrator_login": {
+   "effect": "replace"
+  },
+  "administrator_password": {
+   "effect": "update"
+  },
+  "administrator_password_wo": {
+   "effect": "update",
+   "since": "4.21.0"
+  },
+  "administrator_password_wo_version": {
+   "effect": "update",
+   "since": "4.21.0"
+  },
+  "backup_retention_days": {
+   "effect": "update"
+  },
+  "create_mode": {
+   "effect": "replace"
+  },
+  "customer_managed_key": {
+   "effect": "update"
+  },
+  "customer_managed_key.geo_backup_key_vault_key_id": {
+   "effect": "update"
+  },
+  "customer_managed_key.geo_backup_user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "customer_managed_key.key_vault_key_id": {
+   "effect": "update"
+  },
+  "customer_managed_key.managed_hsm_key_id": {
+   "effect": "update",
+   "since": "4.46.0",
+   "removed": "5.0.0"
+  },
+  "customer_managed_key.primary_user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "delegated_subnet_id": {
+   "effect": "replace"
+  },
+  "geo_redundant_backup_enabled": {
+   "effect": "replace"
+  },
+  "high_availability": {
+   "effect": "update"
+  },
+  "high_availability.mode": {
+   "effect": "update"
+  },
+  "high_availability.standby_availability_zone": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "maintenance_window": {
+   "effect": "update"
+  },
+  "maintenance_window.day_of_week": {
+   "effect": "update"
+  },
+  "maintenance_window.start_hour": {
+   "effect": "update"
+  },
+  "maintenance_window.start_minute": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "point_in_time_restore_time_in_utc": {
+   "effect": "replace"
+  },
+  "private_dns_zone_id": {
+   "effect": "replace"
+  },
+  "public_network_access": {
+   "effect": "update",
+   "since": "4.26.0"
+  },
+  "replication_role": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "source_server_id": {
+   "effect": "replace"
+  },
+  "storage": {
+   "effect": "update"
+  },
+  "storage.auto_grow_enabled": {
+   "effect": "update"
+  },
+  "storage.io_scaling_enabled": {
+   "effect": "update"
+  },
+  "storage.iops": {
+   "effect": "update"
+  },
+  "storage.log_on_disk_enabled": {
+   "effect": "update",
+   "since": "4.27.0"
+  },
+  "storage.size_gb": {
+   "effect": "conditional"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "version": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.34.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "zone": {
+   "effect": "update"
+  }
+ }
+}

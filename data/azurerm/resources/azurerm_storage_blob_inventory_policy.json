@@ -1,0 +1,54 @@
+{
+ "name": "azurerm_storage_blob_inventory_policy",
+ "properties": {
+  "filter.blob_types": {
+   "effect": "update"
+  },
+  "filter.created_within_days": {
+   "effect": "update",
+   "since": "5.9.0"
+  },
+  "filter.exclude_prefixes": {
+   "effect": "update"
+  },
+  "filter.include_blob_versions": {
+   "effect": "update"
+  },
+  "filter.include_deleted": {
+   "effect": "update"
+  },
+  "filter.include_snapshots": {
+   "effect": "update"
+  },
+  "filter.prefix_match": {
+   "effect": "update"
+  },
+  "rules": {
+   "effect": "update"
+  },
+  "rules.filter": {
+   "effect": "update"
+  },
+  "rules.format": {
+   "effect": "update"
+  },
+  "rules.name": {
+   "effect": "update"
+  },
+  "rules.schedule": {
+   "effect": "update"
+  },
+  "rules.schema_fields": {
+   "effect": "update"
+  },
+  "rules.scope": {
+   "effect": "update"
+  },
+  "rules.storage_container_name": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "version": "4.65.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_federated_identity_credential",
+   "property": "user_assigned_identity_id",
+   "to": "replace"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_federated_identity_credential",
+   "property": "parent_id",
+   "from": "replace"
+  }
+ ],
+ "changed": []
+}

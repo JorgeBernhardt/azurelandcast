@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_automation_connection_classic_certificate",
+ "properties": {
+  "automation_account_name": {
+   "effect": "replace"
+  },
+  "certificate_asset_name": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "subscription_id": {
+   "effect": "update"
+  },
+  "subscription_name": {
+   "effect": "update"
+  }
+ }
+}

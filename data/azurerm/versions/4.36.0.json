@@ -1,0 +1,148 @@
+{
+ "version": "4.36.0",
+ "newResources": [
+  "azurerm_apimanagement_workspace",
+  "azurerm_network_manager_verifier_workspace_reachability_analysis_intent"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_data_protection_backup_instance_disk",
+   "property": "snapshot_subscription_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_dev_center_dev_box_definition",
+   "property": "hibernate_support_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "custom_ca_trust_certificates_base64",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "linux_os_config.transparent_huge_page",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "web_app_routing.default_nginx_controller",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "linux_os_config.transparent_huge_page",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "network_interface.auxiliary_mode",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "network_interface.auxiliary_sku",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_web_app",
+   "property": "vnet_image_pull_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_web_app_slot",
+   "property": "vnet_image_pull_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "cool_access",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "cool_access.coolness_period_in_days",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "cool_access.retrieval_policy",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "cool_access.tiering_policy",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "allowed_ips",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "database_server_type",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "storage_server_type",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_zone_virtual_network_link",
+   "property": "resolution_policy",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_public_ip_prefix",
+   "property": "custom_ip_prefix_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_virtual_hub",
+   "property": "branch_to_branch_traffic_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "network_interface.auxiliary_mode",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "network_interface.auxiliary_sku",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "linux_os_config.transparent_huge_page_enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "linux_os_config.transparent_huge_page_enabled",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "default_node_pool.fips_enabled",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_mobile_network_packet_core_control_plane",
+   "property": "site_ids",
+   "from": "update",
+   "to": "replace",
+   "confirmed": true
+  }
+ ]
+}

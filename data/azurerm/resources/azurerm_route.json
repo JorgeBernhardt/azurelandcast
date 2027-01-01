@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_route",
+ "properties": {
+  "address_prefix": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "next_hop_in_ip_address": {
+   "effect": "update"
+  },
+  "next_hop_type": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "route_table_name": {
+   "effect": "replace"
+  }
+ }
+}

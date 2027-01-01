@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_logic_app_trigger_custom",
+ "properties": {
+  "body": {
+   "effect": "update"
+  },
+  "logic_app_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

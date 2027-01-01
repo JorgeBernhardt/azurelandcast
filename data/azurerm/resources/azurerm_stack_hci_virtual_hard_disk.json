@@ -1,0 +1,45 @@
+{
+ "name": "azurerm_stack_hci_virtual_hard_disk",
+ "since": "4.5.0",
+ "properties": {
+  "block_size_in_bytes": {
+   "effect": "replace"
+  },
+  "custom_location_id": {
+   "effect": "replace"
+  },
+  "disk_file_format": {
+   "effect": "replace"
+  },
+  "disk_size_in_gb": {
+   "effect": "replace"
+  },
+  "dynamic_enabled": {
+   "effect": "replace"
+  },
+  "hyperv_generation": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "logical_sector_in_bytes": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "physical_sector_in_bytes": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "storage_path_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

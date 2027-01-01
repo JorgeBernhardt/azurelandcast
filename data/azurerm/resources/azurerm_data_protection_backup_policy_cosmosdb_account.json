@@ -1,0 +1,57 @@
+{
+ "name": "azurerm_data_protection_backup_policy_cosmosdb_account",
+ "since": "5.11.0",
+ "properties": {
+  "backup_frequency": {
+   "effect": "replace"
+  },
+  "backup_schedule": {
+   "effect": "replace"
+  },
+  "data_protection_backup_vault_id": {
+   "effect": "replace"
+  },
+  "default_retention_duration": {
+   "effect": "replace"
+  },
+  "monthly_retention_rule": {
+   "effect": "replace"
+  },
+  "monthly_retention_rule.days_of_week": {
+   "effect": "replace"
+  },
+  "monthly_retention_rule.duration": {
+   "effect": "replace"
+  },
+  "monthly_retention_rule.weeks_of_month": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "weekly_retention_rule": {
+   "effect": "replace"
+  },
+  "weekly_retention_rule.days_of_week": {
+   "effect": "replace"
+  },
+  "weekly_retention_rule.duration": {
+   "effect": "replace"
+  },
+  "yearly_retention_rule": {
+   "effect": "replace"
+  },
+  "yearly_retention_rule.days_of_week": {
+   "effect": "replace"
+  },
+  "yearly_retention_rule.duration": {
+   "effect": "replace"
+  },
+  "yearly_retention_rule.months_of_year": {
+   "effect": "replace"
+  },
+  "yearly_retention_rule.weeks_of_month": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_sentinel_alert_rule_ms_security_incident",
+ "properties": {
+  "alert_rule_template_guid": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "display_name_exclude_filter": {
+   "effect": "update"
+  },
+  "display_name_filter": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "product_filter": {
+   "effect": "update"
+  },
+  "severity_filter": {
+   "effect": "update"
+  }
+ }
+}

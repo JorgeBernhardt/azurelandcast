@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_cognitive_account_project",
+ "since": "4.55.0",
+ "properties": {
+  "cognitive_account_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

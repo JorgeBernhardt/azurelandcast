@@ -1,0 +1,100 @@
+{
+ "version": "4.37.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_container_app_environment",
+   "property": "identity",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_app_environment",
+   "property": "identity.identity_ids",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_app_environment",
+   "property": "identity.type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventhub",
+   "property": "retention_description",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventhub",
+   "property": "retention_description.cleanup_policy",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventhub",
+   "property": "retention_description.retention_time_in_hours",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventhub",
+   "property": "retention_description.tombstone_retention_time_in_hours",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_flux_configuration",
+   "property": "git_repository.provider",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "export_policy_rule.protocol",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "network_api_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "network_interface.auxiliary_mode",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "network_interface.auxiliary_sku",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "provisioned_billing_model_version",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_vpn_gateway_connection",
+   "property": "vpn_link.dpd_timeout_seconds",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "export_policy_rule.protocols_enabled",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_mssql_job_step",
+   "property": "job_credential_id",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_policy_definition",
+   "property": "parameters",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": false
+  }
+ ]
+}

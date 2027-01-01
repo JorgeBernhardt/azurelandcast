@@ -1,0 +1,83 @@
+{
+ "name": "azurerm_mssql_server",
+ "properties": {
+  "administrator_login": {
+   "effect": "replace"
+  },
+  "administrator_login_password": {
+   "effect": "update"
+  },
+  "administrator_login_password_wo": {
+   "effect": "update",
+   "since": "4.21.0"
+  },
+  "administrator_login_password_wo_version": {
+   "effect": "update",
+   "since": "4.21.0"
+  },
+  "azuread_administrator": {
+   "effect": "update",
+   "changelog": [
+    "4.48.0"
+   ]
+  },
+  "azuread_administrator.azuread_authentication_only": {
+   "effect": "update"
+  },
+  "azuread_administrator.login_username": {
+   "effect": "update"
+  },
+  "azuread_administrator.object_id": {
+   "effect": "update"
+  },
+  "azuread_administrator.tenant_id": {
+   "effect": "update"
+  },
+  "connection_policy": {
+   "effect": "update"
+  },
+  "express_vulnerability_assessment_enabled": {
+   "effect": "update",
+   "since": "4.26.0"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "minimum_tls_version": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "outbound_network_restriction_enabled": {
+   "effect": "update"
+  },
+  "primary_user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "transparent_data_encryption_key_vault_key_id": {
+   "effect": "update"
+  },
+  "version": {
+   "effect": "replace"
+  }
+ }
+}

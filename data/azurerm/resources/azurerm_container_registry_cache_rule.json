@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_container_registry_cache_rule",
+ "properties": {
+  "container_registry_id": {
+   "effect": "replace"
+  },
+  "credential_set_id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "source_repo": {
+   "effect": "replace"
+  },
+  "target_repo": {
+   "effect": "replace"
+  }
+ }
+}

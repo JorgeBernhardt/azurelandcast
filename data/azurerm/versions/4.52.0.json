@@ -1,0 +1,28 @@
+{
+ "version": "4.52.0",
+ "newResources": [
+  "azurerm_api_management_workspace_api_version_set"
+ ],
+ "removedResources": [
+  "azurerm_spatial_anchors_account"
+ ],
+ "added": [
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "backend_http_settings.dedicated_backend_connection_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_web_app",
+   "property": "virtual_network_image_pull_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_web_app_slot",
+   "property": "virtual_network_image_pull_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

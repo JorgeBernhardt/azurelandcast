@@ -1,0 +1,71 @@
+{
+ "name": "azurerm_vpn_site",
+ "properties": {
+  "address_cidrs": {
+   "effect": "update"
+  },
+  "bgp.asn": {
+   "effect": "update"
+  },
+  "bgp.peering_address": {
+   "effect": "update"
+  },
+  "device_model": {
+   "effect": "update"
+  },
+  "device_vendor": {
+   "effect": "update"
+  },
+  "link": {
+   "effect": "update"
+  },
+  "link.bgp": {
+   "effect": "update"
+  },
+  "link.fqdn": {
+   "effect": "update"
+  },
+  "link.ip_address": {
+   "effect": "update"
+  },
+  "link.name": {
+   "effect": "update"
+  },
+  "link.provider_name": {
+   "effect": "update"
+  },
+  "link.speed_in_mbps": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "o365_policy": {
+   "effect": "update"
+  },
+  "o365_policy.traffic_category": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "traffic_category.allow_endpoint_enabled": {
+   "effect": "update"
+  },
+  "traffic_category.default_endpoint_enabled": {
+   "effect": "update"
+  },
+  "traffic_category.optimize_endpoint_enabled": {
+   "effect": "update"
+  },
+  "virtual_wan_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "name": "azurerm_web_pubsub",
+ "properties": {
+  "aad_auth_enabled": {
+   "effect": "update"
+  },
+  "capacity": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "live_trace": {
+   "effect": "update"
+  },
+  "live_trace.connectivity_logs_enabled": {
+   "effect": "update"
+  },
+  "live_trace.enabled": {
+   "effect": "update"
+  },
+  "live_trace.http_request_logs_enabled": {
+   "effect": "update"
+  },
+  "live_trace.messaging_logs_enabled": {
+   "effect": "update"
+  },
+  "local_auth_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "tls_client_cert_enabled": {
+   "effect": "update"
+  }
+ }
+}

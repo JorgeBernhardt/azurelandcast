@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_elastic_san",
+ "properties": {
+  "base_size_in_tib": {
+   "effect": "update"
+  },
+  "extended_size_in_tib": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "sku.name": {
+   "effect": "replace"
+  },
+  "sku.tier": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

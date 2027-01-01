@@ -1,0 +1,158 @@
+{
+ "name": "azurerm_firewall_policy",
+ "properties": {
+  "auto_learn_private_ranges_enabled": {
+   "effect": "update"
+  },
+  "base_policy_id": {
+   "effect": "update"
+  },
+  "dns": {
+   "effect": "update"
+  },
+  "dns.proxy_enabled": {
+   "effect": "update"
+  },
+  "dns.servers": {
+   "effect": "update"
+  },
+  "explicit_proxy": {
+   "effect": "update"
+  },
+  "explicit_proxy.enable_pac_file": {
+   "effect": "update"
+  },
+  "explicit_proxy.enabled": {
+   "effect": "update"
+  },
+  "explicit_proxy.http_port": {
+   "effect": "update"
+  },
+  "explicit_proxy.https_port": {
+   "effect": "update"
+  },
+  "explicit_proxy.pac_file": {
+   "effect": "update"
+  },
+  "explicit_proxy.pac_file_port": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "insights": {
+   "effect": "update"
+  },
+  "insights.default_log_analytics_workspace_id": {
+   "effect": "update"
+  },
+  "insights.enabled": {
+   "effect": "update"
+  },
+  "insights.log_analytics_workspace": {
+   "effect": "update"
+  },
+  "insights.retention_in_days": {
+   "effect": "update"
+  },
+  "intrusion_detection": {
+   "effect": "update"
+  },
+  "intrusion_detection.mode": {
+   "effect": "update"
+  },
+  "intrusion_detection.private_ranges": {
+   "effect": "update"
+  },
+  "intrusion_detection.signature_overrides": {
+   "effect": "update"
+  },
+  "intrusion_detection.traffic_bypass": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "log_analytics_workspace.firewall_location": {
+   "effect": "update"
+  },
+  "log_analytics_workspace.id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "private_ip_ranges": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "signature_overrides.id": {
+   "effect": "update"
+  },
+  "signature_overrides.state": {
+   "effect": "update"
+  },
+  "sku": {
+   "effect": "replace"
+  },
+  "sql_redirect_allowed": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "threat_intelligence_allowlist": {
+   "effect": "update"
+  },
+  "threat_intelligence_allowlist.fqdns": {
+   "effect": "update"
+  },
+  "threat_intelligence_allowlist.ip_addresses": {
+   "effect": "update"
+  },
+  "threat_intelligence_mode": {
+   "effect": "update"
+  },
+  "tls_certificate": {
+   "effect": "update"
+  },
+  "tls_certificate.key_vault_secret_id": {
+   "effect": "update"
+  },
+  "tls_certificate.name": {
+   "effect": "update"
+  },
+  "traffic_bypass.description": {
+   "effect": "update"
+  },
+  "traffic_bypass.destination_addresses": {
+   "effect": "update"
+  },
+  "traffic_bypass.destination_ip_groups": {
+   "effect": "update"
+  },
+  "traffic_bypass.destination_ports": {
+   "effect": "update"
+  },
+  "traffic_bypass.name": {
+   "effect": "update"
+  },
+  "traffic_bypass.protocol": {
+   "effect": "update"
+  },
+  "traffic_bypass.source_addresses": {
+   "effect": "update"
+  },
+  "traffic_bypass.source_ip_groups": {
+   "effect": "update"
+  }
+ }
+}

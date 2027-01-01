@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_iothub_endpoint_servicebus_queue",
+ "properties": {
+  "authentication_type": {
+   "effect": "update"
+  },
+  "connection_string": {
+   "effect": "update"
+  },
+  "endpoint_uri": {
+   "effect": "update"
+  },
+  "entity_path": {
+   "effect": "update"
+  },
+  "identity_id": {
+   "effect": "update"
+  },
+  "iothub_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "subscription_id": {
+   "effect": "update",
+   "since": "4.42.0"
+  }
+ }
+}

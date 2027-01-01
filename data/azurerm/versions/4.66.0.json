@@ -1,0 +1,36 @@
+{
+ "version": "4.66.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_cognitive_account_rai_blocklist",
+   "property": "tags",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "network_profile.network_plugin",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "network_profile.pod_cidr",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "network_profile.pod_cidrs",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": false
+  }
+ ]
+}

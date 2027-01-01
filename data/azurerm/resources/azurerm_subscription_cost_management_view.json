@@ -1,0 +1,74 @@
+{
+ "name": "azurerm_subscription_cost_management_view",
+ "properties": {
+  "accumulated": {
+   "effect": "replace"
+  },
+  "aggregation.column_name": {
+   "effect": "replace"
+  },
+  "aggregation.name": {
+   "effect": "replace"
+  },
+  "chart_type": {
+   "effect": "update"
+  },
+  "dataset": {
+   "effect": "update"
+  },
+  "dataset.aggregation": {
+   "effect": "update"
+  },
+  "dataset.granularity": {
+   "effect": "update"
+  },
+  "dataset.grouping": {
+   "effect": "update"
+  },
+  "dataset.sorting": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "grouping.name": {
+   "effect": "update"
+  },
+  "grouping.type": {
+   "effect": "update"
+  },
+  "kpi": {
+   "effect": "update"
+  },
+  "kpi.type": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "pivot": {
+   "effect": "update"
+  },
+  "pivot.name": {
+   "effect": "update"
+  },
+  "pivot.type": {
+   "effect": "update"
+  },
+  "report_type": {
+   "effect": "update"
+  },
+  "sorting.direction": {
+   "effect": "update"
+  },
+  "sorting.name": {
+   "effect": "update"
+  },
+  "subscription_id": {
+   "effect": "replace"
+  },
+  "timeframe": {
+   "effect": "update"
+  }
+ }
+}

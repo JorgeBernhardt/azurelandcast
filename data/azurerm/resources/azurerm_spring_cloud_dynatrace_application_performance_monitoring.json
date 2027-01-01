@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_spring_cloud_dynatrace_application_performance_monitoring",
+ "properties": {
+  "api_token": {
+   "effect": "update"
+  },
+  "api_url": {
+   "effect": "update"
+  },
+  "connection_point": {
+   "effect": "update"
+  },
+  "environment_id": {
+   "effect": "update"
+  },
+  "globally_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "spring_cloud_service_id": {
+   "effect": "replace"
+  },
+  "tenant": {
+   "effect": "update"
+  },
+  "tenant_token": {
+   "effect": "update"
+  }
+ }
+}

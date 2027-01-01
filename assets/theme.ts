@@ -17,7 +17,12 @@ paintBar();
 document.addEventListener("DOMContentLoaded", () => {
   const button = document.querySelector<HTMLButtonElement>("#theme");
   if (!button) return;
-  const label = () => { button.textContent = current() === "dark" ? "Light mode" : "Dark mode"; };
+  // The icon shows the current theme (moon or sun, drawn in CSS); the label says what a click does.
+  const label = () => {
+    const text = current() === "dark" ? "Switch to light mode" : "Switch to dark mode";
+    button.setAttribute("aria-label", text);
+    button.title = text;
+  };
   button.onclick = () => {
     const next: Theme = current() === "dark" ? "light" : "dark";
     root.dataset.theme = next;

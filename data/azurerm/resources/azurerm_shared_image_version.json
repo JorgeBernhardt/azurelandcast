@@ -1,0 +1,125 @@
+{
+ "name": "azurerm_shared_image_version",
+ "properties": {
+  "additional_signatures.db": {
+   "effect": "replace",
+   "since": "5.10.0"
+  },
+  "additional_signatures.dbx": {
+   "effect": "replace",
+   "since": "5.10.0"
+  },
+  "additional_signatures.kek": {
+   "effect": "replace",
+   "since": "5.10.0"
+  },
+  "additional_signatures.pk": {
+   "effect": "replace",
+   "since": "5.10.0"
+  },
+  "blob_uri": {
+   "effect": "replace"
+  },
+  "db.type": {
+   "effect": "replace",
+   "since": "5.10.0"
+  },
+  "db.values_base64": {
+   "effect": "replace",
+   "since": "5.10.0"
+  },
+  "dbx.type": {
+   "effect": "replace",
+   "since": "5.10.0"
+  },
+  "dbx.values_base64": {
+   "effect": "replace",
+   "since": "5.10.0"
+  },
+  "deletion_of_replicated_locations_enabled": {
+   "effect": "replace"
+  },
+  "end_of_life_date": {
+   "effect": "update"
+  },
+  "exclude_from_latest": {
+   "effect": "update"
+  },
+  "gallery_name": {
+   "effect": "replace"
+  },
+  "image_name": {
+   "effect": "replace"
+  },
+  "kek.type": {
+   "effect": "replace",
+   "since": "5.10.0"
+  },
+  "kek.values_base64": {
+   "effect": "replace",
+   "since": "5.10.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_image_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "os_disk_snapshot_id": {
+   "effect": "replace"
+  },
+  "pk.type": {
+   "effect": "replace",
+   "since": "5.10.0"
+  },
+  "pk.values_base64": {
+   "effect": "replace",
+   "since": "5.10.0"
+  },
+  "replication_mode": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "target_region": {
+   "effect": "update"
+  },
+  "target_region.disk_encryption_set_id": {
+   "effect": "replace"
+  },
+  "target_region.exclude_from_latest_enabled": {
+   "effect": "update"
+  },
+  "target_region.name": {
+   "effect": "update"
+  },
+  "target_region.regional_replica_count": {
+   "effect": "update"
+  },
+  "target_region.storage_account_type": {
+   "effect": "update"
+  },
+  "uefi": {
+   "effect": "replace",
+   "since": "5.10.0"
+  },
+  "uefi.additional_signatures": {
+   "effect": "replace",
+   "since": "5.10.0"
+  },
+  "uefi.signature_template_names": {
+   "effect": "replace",
+   "since": "5.10.0"
+  }
+ }
+}

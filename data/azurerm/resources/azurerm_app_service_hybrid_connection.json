@@ -1,0 +1,24 @@
+{
+ "name": "azurerm_app_service_hybrid_connection",
+ "properties": {
+  "app_service_name": {
+   "effect": "replace"
+  },
+  "hostname": {
+   "effect": "update"
+  },
+  "port": {
+   "effect": "update"
+  },
+  "relay_id": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "send_key_name": {
+   "effect": "update"
+  }
+ },
+ "removed": "5.0.0"
+}

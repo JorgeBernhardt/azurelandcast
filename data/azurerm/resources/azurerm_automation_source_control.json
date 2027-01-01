@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_automation_source_control",
+ "properties": {
+  "automatic_sync": {
+   "effect": "update"
+  },
+  "automation_account_id": {
+   "effect": "replace"
+  },
+  "branch": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "folder_path": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "publish_runbook_enabled": {
+   "effect": "update"
+  },
+  "repository_url": {
+   "effect": "update"
+  },
+  "security": {
+   "effect": "update"
+  },
+  "security.refresh_token": {
+   "effect": "update"
+  },
+  "security.token": {
+   "effect": "update"
+  },
+  "security.token_type": {
+   "effect": "update"
+  },
+  "source_control_type": {
+   "effect": "update"
+  }
+ }
+}

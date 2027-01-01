@@ -1,0 +1,8 @@
+{
+ "name": "azurerm_palo_alto_local_rulestack_outbound_trust_certificate_association",
+ "properties": {
+  "certificate_id": {
+   "effect": "replace"
+  }
+ }
+}

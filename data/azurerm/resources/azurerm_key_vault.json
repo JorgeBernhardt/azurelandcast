@@ -1,0 +1,104 @@
+{
+ "name": "azurerm_key_vault",
+ "properties": {
+  "access_policy": {
+   "effect": "update"
+  },
+  "access_policy.application_id": {
+   "effect": "update"
+  },
+  "access_policy.certificate_permissions": {
+   "effect": "update"
+  },
+  "access_policy.key_permissions": {
+   "effect": "update"
+  },
+  "access_policy.object_id": {
+   "effect": "update"
+  },
+  "access_policy.secret_permissions": {
+   "effect": "update"
+  },
+  "access_policy.storage_permissions": {
+   "effect": "update"
+  },
+  "access_policy.tenant_id": {
+   "effect": "update"
+  },
+  "contact": {
+   "effect": "update",
+   "removed": "4.17.0"
+  },
+  "contact.email": {
+   "effect": "update",
+   "removed": "4.42.0"
+  },
+  "contact.name": {
+   "effect": "update",
+   "removed": "4.42.0"
+  },
+  "contact.phone": {
+   "effect": "update",
+   "removed": "4.42.0"
+  },
+  "enable_rbac_authorization": {
+   "effect": "update",
+   "removed": "4.42.0"
+  },
+  "enabled_for_deployment": {
+   "effect": "update"
+  },
+  "enabled_for_disk_encryption": {
+   "effect": "update"
+  },
+  "enabled_for_template_deployment": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_acls": {
+   "effect": "update"
+  },
+  "network_acls.bypass": {
+   "effect": "update"
+  },
+  "network_acls.default_action": {
+   "effect": "update"
+  },
+  "network_acls.ip_rules": {
+   "effect": "update"
+  },
+  "network_acls.virtual_network_subnet_ids": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "purge_protection_enabled": {
+   "effect": "update"
+  },
+  "rbac_authorization_enabled": {
+   "effect": "update",
+   "since": "4.42.0"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "soft_delete_retention_days": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "tenant_id": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_spring_cloud_storage",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "spring_cloud_service_id": {
+   "effect": "replace"
+  },
+  "storage_account_key": {
+   "effect": "update"
+  },
+  "storage_account_name": {
+   "effect": "update"
+  }
+ }
+}

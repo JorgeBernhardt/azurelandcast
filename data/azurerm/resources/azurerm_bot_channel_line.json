@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_bot_channel_line",
+ "properties": {
+  "bot_name": {
+   "effect": "replace"
+  },
+  "line_channel": {
+   "effect": "update"
+  },
+  "line_channel.access_token": {
+   "effect": "update"
+  },
+  "line_channel.secret": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

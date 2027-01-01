@@ -1,0 +1,83 @@
+{
+ "name": "azurerm_synapse_spark_pool",
+ "properties": {
+  "auto_pause": {
+   "effect": "update"
+  },
+  "auto_pause.delay_in_minutes": {
+   "effect": "update"
+  },
+  "auto_scale": {
+   "effect": "update"
+  },
+  "auto_scale.max_node_count": {
+   "effect": "update"
+  },
+  "auto_scale.min_node_count": {
+   "effect": "update"
+  },
+  "cache_size": {
+   "effect": "update"
+  },
+  "compute_isolation_enabled": {
+   "effect": "update"
+  },
+  "dynamic_executor_allocation_enabled": {
+   "effect": "update"
+  },
+  "library_requirement": {
+   "effect": "update"
+  },
+  "library_requirement.content": {
+   "effect": "update"
+  },
+  "library_requirement.filename": {
+   "effect": "update"
+  },
+  "max_executors": {
+   "effect": "update"
+  },
+  "min_executors": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "node_count": {
+   "effect": "update"
+  },
+  "node_size": {
+   "effect": "update"
+  },
+  "node_size_family": {
+   "effect": "update"
+  },
+  "session_level_packages_enabled": {
+   "effect": "update"
+  },
+  "spark_config": {
+   "effect": "update"
+  },
+  "spark_config.content": {
+   "effect": "update"
+  },
+  "spark_config.filename": {
+   "effect": "update"
+  },
+  "spark_events_folder": {
+   "effect": "update"
+  },
+  "spark_log_folder": {
+   "effect": "update"
+  },
+  "spark_version": {
+   "effect": "update"
+  },
+  "synapse_workspace_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "name": "azurerm_cosmosdb_account",
+ "properties": {
+  "access_key_metadata_writes_enabled": {
+   "effect": "update"
+  },
+  "analytical_storage": {
+   "effect": "update"
+  },
+  "analytical_storage.schema_type": {
+   "effect": "update"
+  },
+  "analytical_storage_enabled": {
+   "effect": "conditional"
+  },
+  "automatic_failover_enabled": {
+   "effect": "update"
+  },
+  "backup": {
+   "effect": "update"
+  },
+  "backup.interval_in_minutes": {
+   "effect": "update"
+  },
+  "backup.retention_in_hours": {
+   "effect": "update"
+  },
+  "backup.storage_redundancy": {
+   "effect": "update"
+  },
+  "backup.tier": {
+   "effect": "update"
+  },
+  "backup.type": {
+   "effect": "conditional"
+  },
+  "burst_capacity_enabled": {
+   "effect": "update"
+  },
+  "capabilities": {
+   "effect": "update"
+  },
+  "capacity": {
+   "effect": "update"
+  },
+  "capacity.total_throughput_limit": {
+   "effect": "update"
+  },
+  "consistency_policy": {
+   "effect": "update"
+  },
+  "consistency_policy.consistency_level": {
+   "effect": "update"
+  },
+  "consistency_policy.max_interval_in_seconds": {
+   "effect": "update"
+  },
+  "consistency_policy.max_staleness_prefix": {
+   "effect": "update"
+  },
+  "cors_rule": {
+   "effect": "update"
+  },
+  "cors_rule.allowed_headers": {
+   "effect": "update"
+  },
+  "cors_rule.allowed_methods": {
+   "effect": "update"
+  },
+  "cors_rule.allowed_origins": {
+   "effect": "update"
+  },
+  "cors_rule.exposed_headers": {
+   "effect": "update"
+  },
+  "cors_rule.max_age_in_seconds": {
+   "effect": "update"
+  },
+  "create_mode": {
+   "effect": "replace"
+  },
+  "database.collection_names": {
+   "effect": "replace"
+  },
+  "database.name": {
+   "effect": "replace"
+  },
+  "default_identity_type": {
+   "effect": "update"
+  },
+  "free_tier_enabled": {
+   "effect": "replace"
+  },
+  "geo_location": {
+   "effect": "update"
+  },
+  "geo_location.failover_priority": {
+   "effect": "update"
+  },
+  "geo_location.location": {
+   "effect": "update"
+  },
+  "geo_location.name": {
+   "effect": "update"
+  },
+  "geo_location.zone_redundant": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.78.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "gremlin_database.graph_names": {
+   "effect": "replace"
+  },
+  "gremlin_database.name": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "ip_range_filter": {
+   "effect": "update"
+  },
+  "is_virtual_network_filter_enabled": {
+   "effect": "update"
+  },
+  "key_vault_key_id": {
+   "effect": "replace"
+  },
+  "kind": {
+   "effect": "replace"
+  },
+  "local_authentication_disabled": {
+   "effect": "update",
+   "removed": "4.78.0"
+  },
+  "local_authentication_enabled": {
+   "effect": "update",
+   "since": "4.78.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_hsm_key_id": {
+   "effect": "replace",
+   "since": "4.8.0",
+   "removed": "4.67.0"
+  },
+  "minimal_tls_version": {
+   "effect": "update"
+  },
+  "mongo_server_version": {
+   "effect": "update"
+  },
+  "multiple_write_locations_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_acl_bypass_for_azure_services": {
+   "effect": "update"
+  },
+  "network_acl_bypass_ids": {
+   "effect": "update"
+  },
+  "offer_type": {
+   "effect": "update"
+  },
+  "partition_merge_enabled": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "restore": {
+   "effect": "update"
+  },
+  "restore.database": {
+   "effect": "replace"
+  },
+  "restore.gremlin_database": {
+   "effect": "replace"
+  },
+  "restore.restore_timestamp_in_utc": {
+   "effect": "replace"
+  },
+  "restore.source_cosmosdb_account_id": {
+   "effect": "replace"
+  },
+  "restore.tables_to_restore": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_network_rule": {
+   "effect": "update"
+  },
+  "virtual_network_rule.id": {
+   "effect": "update"
+  },
+  "virtual_network_rule.ignore_missing_vnet_service_endpoint": {
+   "effect": "update"
+  }
+ }
+}

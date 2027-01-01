@@ -1,0 +1,128 @@
+{
+ "name": "azurerm_sentinel_alert_rule_nrt",
+ "properties": {
+  "alert_details_override": {
+   "effect": "update"
+  },
+  "alert_details_override.description_format": {
+   "effect": "update"
+  },
+  "alert_details_override.display_name_format": {
+   "effect": "update"
+  },
+  "alert_details_override.dynamic_property": {
+   "effect": "update"
+  },
+  "alert_details_override.severity_column_name": {
+   "effect": "update"
+  },
+  "alert_details_override.tactics_column_name": {
+   "effect": "update"
+  },
+  "alert_rule_template_guid": {
+   "effect": "replace"
+  },
+  "alert_rule_template_version": {
+   "effect": "replace"
+  },
+  "custom_details": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "dynamic_property.name": {
+   "effect": "update"
+  },
+  "dynamic_property.value": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "entity_mapping": {
+   "effect": "update"
+  },
+  "entity_mapping.entity_type": {
+   "effect": "update"
+  },
+  "entity_mapping.field_mapping": {
+   "effect": "update"
+  },
+  "event_grouping": {
+   "effect": "update"
+  },
+  "event_grouping.aggregation_method": {
+   "effect": "update"
+  },
+  "field_mapping.column_name": {
+   "effect": "update"
+  },
+  "field_mapping.identifier": {
+   "effect": "update"
+  },
+  "grouping.by_alert_details": {
+   "effect": "update"
+  },
+  "grouping.by_custom_details": {
+   "effect": "update"
+  },
+  "grouping.by_entities": {
+   "effect": "update"
+  },
+  "grouping.enabled": {
+   "effect": "update"
+  },
+  "grouping.entity_matching_method": {
+   "effect": "update"
+  },
+  "grouping.lookback_duration": {
+   "effect": "update"
+  },
+  "grouping.reopen_closed_incidents": {
+   "effect": "update"
+  },
+  "incident": {
+   "effect": "update"
+  },
+  "incident.create_incident_enabled": {
+   "effect": "update"
+  },
+  "incident.grouping": {
+   "effect": "update"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "query": {
+   "effect": "update"
+  },
+  "sentinel_entity_mapping": {
+   "effect": "update"
+  },
+  "sentinel_entity_mapping.column_name": {
+   "effect": "update"
+  },
+  "severity": {
+   "effect": "update"
+  },
+  "suppression_duration": {
+   "effect": "update"
+  },
+  "suppression_enabled": {
+   "effect": "update"
+  },
+  "tactics": {
+   "effect": "update"
+  },
+  "techniques": {
+   "effect": "update"
+  }
+ }
+}

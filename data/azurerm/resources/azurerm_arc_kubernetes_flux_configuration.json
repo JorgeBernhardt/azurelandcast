@@ -1,0 +1,152 @@
+{
+ "name": "azurerm_arc_kubernetes_flux_configuration",
+ "properties": {
+  "blob_storage": {
+   "effect": "update"
+  },
+  "blob_storage.account_key": {
+   "effect": "update"
+  },
+  "blob_storage.container_id": {
+   "effect": "update"
+  },
+  "blob_storage.local_auth_reference": {
+   "effect": "update"
+  },
+  "blob_storage.sas_token": {
+   "effect": "update"
+  },
+  "blob_storage.service_principal": {
+   "effect": "update"
+  },
+  "blob_storage.sync_interval_in_seconds": {
+   "effect": "update"
+  },
+  "blob_storage.timeout_in_seconds": {
+   "effect": "update"
+  },
+  "bucket": {
+   "effect": "update"
+  },
+  "bucket.access_key": {
+   "effect": "update"
+  },
+  "bucket.bucket_name": {
+   "effect": "update"
+  },
+  "bucket.local_auth_reference": {
+   "effect": "update"
+  },
+  "bucket.secret_key_base64": {
+   "effect": "update"
+  },
+  "bucket.sync_interval_in_seconds": {
+   "effect": "update"
+  },
+  "bucket.timeout_in_seconds": {
+   "effect": "update"
+  },
+  "bucket.tls_enabled": {
+   "effect": "update"
+  },
+  "bucket.url": {
+   "effect": "update"
+  },
+  "cluster_id": {
+   "effect": "replace"
+  },
+  "continuous_reconciliation_enabled": {
+   "effect": "update"
+  },
+  "git_repository": {
+   "effect": "update"
+  },
+  "git_repository.https_ca_cert_base64": {
+   "effect": "update"
+  },
+  "git_repository.https_key_base64": {
+   "effect": "update"
+  },
+  "git_repository.https_user": {
+   "effect": "update"
+  },
+  "git_repository.local_auth_reference": {
+   "effect": "update"
+  },
+  "git_repository.reference_type": {
+   "effect": "update"
+  },
+  "git_repository.reference_value": {
+   "effect": "update"
+  },
+  "git_repository.ssh_known_hosts_base64": {
+   "effect": "update"
+  },
+  "git_repository.ssh_private_key_base64": {
+   "effect": "update"
+  },
+  "git_repository.sync_interval_in_seconds": {
+   "effect": "update"
+  },
+  "git_repository.timeout_in_seconds": {
+   "effect": "update"
+  },
+  "git_repository.url": {
+   "effect": "update"
+  },
+  "kustomizations": {
+   "effect": "update"
+  },
+  "kustomizations.depends_on": {
+   "effect": "update"
+  },
+  "kustomizations.garbage_collection_enabled": {
+   "effect": "update"
+  },
+  "kustomizations.name": {
+   "effect": "update"
+  },
+  "kustomizations.path": {
+   "effect": "update"
+  },
+  "kustomizations.recreating_enabled": {
+   "effect": "update"
+  },
+  "kustomizations.retry_interval_in_seconds": {
+   "effect": "update"
+  },
+  "kustomizations.sync_interval_in_seconds": {
+   "effect": "update"
+  },
+  "kustomizations.timeout_in_seconds": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "namespace": {
+   "effect": "replace"
+  },
+  "scope": {
+   "effect": "replace"
+  },
+  "service_principal.client_certificate_base64": {
+   "effect": "update"
+  },
+  "service_principal.client_certificate_password": {
+   "effect": "update"
+  },
+  "service_principal.client_certificate_send_chain": {
+   "effect": "update"
+  },
+  "service_principal.client_id": {
+   "effect": "update"
+  },
+  "service_principal.client_secret": {
+   "effect": "update"
+  },
+  "service_principal.tenant_id": {
+   "effect": "update"
+  }
+ }
+}

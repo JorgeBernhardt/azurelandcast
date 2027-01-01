@@ -1,0 +1,68 @@
+{
+ "name": "azurerm_traffic_manager_profile",
+ "properties": {
+  "custom_header.name": {
+   "effect": "update"
+  },
+  "custom_header.value": {
+   "effect": "update"
+  },
+  "dns_config": {
+   "effect": "update"
+  },
+  "dns_config.relative_name": {
+   "effect": "replace"
+  },
+  "dns_config.ttl": {
+   "effect": "update"
+  },
+  "max_return": {
+   "effect": "update"
+  },
+  "monitor_config": {
+   "effect": "update"
+  },
+  "monitor_config.custom_header": {
+   "effect": "update"
+  },
+  "monitor_config.expected_status_code_ranges": {
+   "effect": "update"
+  },
+  "monitor_config.interval_in_seconds": {
+   "effect": "update"
+  },
+  "monitor_config.path": {
+   "effect": "update"
+  },
+  "monitor_config.port": {
+   "effect": "update"
+  },
+  "monitor_config.protocol": {
+   "effect": "update"
+  },
+  "monitor_config.timeout_in_seconds": {
+   "effect": "update"
+  },
+  "monitor_config.tolerated_number_of_failures": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "profile_status": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "traffic_routing_method": {
+   "effect": "update"
+  },
+  "traffic_view_enabled": {
+   "effect": "update"
+  }
+ }
+}

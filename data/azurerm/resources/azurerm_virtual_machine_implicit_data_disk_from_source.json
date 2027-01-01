@@ -1,0 +1,37 @@
+{
+ "name": "azurerm_virtual_machine_implicit_data_disk_from_source",
+ "properties": {
+  "caching": {
+   "effect": "update"
+  },
+  "create_option": {
+   "effect": "replace"
+  },
+  "disk_size_gb": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.29.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": true
+    }
+   ]
+  },
+  "lun": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "source_resource_id": {
+   "effect": "replace"
+  },
+  "virtual_machine_id": {
+   "effect": "replace"
+  },
+  "write_accelerator_enabled": {
+   "effect": "update"
+  }
+ }
+}

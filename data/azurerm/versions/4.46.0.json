@@ -1,0 +1,101 @@
+{
+ "version": "4.46.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_cdn_frontdoor_firewall_policy",
+   "property": "captcha_cookie_expiration_in_minutes",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "http_concurrency",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "api_server_access_profile.subnet_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "api_server_access_profile.virtual_network_integration_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_machine_learning_workspace",
+   "property": "service_side_encryption_enabled",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_mysql_flexible_server",
+   "property": "customer_managed_key.managed_hsm_key_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_storage_queue",
+   "property": "storage_account_id",
+   "to": "replace"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_cdn_frontdoor_security_policy",
+   "property": "association.domain",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_security_policy",
+   "property": "domain.cdn_frontdoor_domain_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_security_policy",
+   "property": "firewall.association",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_security_policy",
+   "property": "security_policies",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_security_policy",
+   "property": "security_policies.firewall",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "protocols",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_oracle",
+   "property": "volume.protocols",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_netapp_volume_group_sap_hana",
+   "property": "volume.protocols",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  }
+ ]
+}

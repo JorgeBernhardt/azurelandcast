@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_subscription_template_deployment",
+ "properties": {
+  "debug_level": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters_content": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "template_content": {
+   "effect": "update"
+  },
+  "template_spec_version_id": {
+   "effect": "update"
+  }
+ }
+}

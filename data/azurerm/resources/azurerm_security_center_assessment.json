@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_security_center_assessment",
+ "properties": {
+  "additional_data": {
+   "effect": "update"
+  },
+  "assessment_policy_id": {
+   "effect": "replace"
+  },
+  "status": {
+   "effect": "update"
+  },
+  "status.cause": {
+   "effect": "update"
+  },
+  "status.code": {
+   "effect": "update"
+  },
+  "status.description": {
+   "effect": "update"
+  },
+  "target_resource_id": {
+   "effect": "replace"
+  }
+ }
+}

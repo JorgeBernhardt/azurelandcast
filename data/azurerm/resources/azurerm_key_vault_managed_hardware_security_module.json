@@ -1,0 +1,58 @@
+{
+ "name": "azurerm_key_vault_managed_hardware_security_module",
+ "properties": {
+  "admin_object_ids": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_acls": {
+   "effect": "update"
+  },
+  "network_acls.bypass": {
+   "effect": "update"
+  },
+  "network_acls.default_action": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.39.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "purge_protection_enabled": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "security_domain_key_vault_certificate_ids": {
+   "effect": "update"
+  },
+  "security_domain_quorum": {
+   "effect": "update"
+  },
+  "sku_name": {
+   "effect": "replace"
+  },
+  "soft_delete_retention_days": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "tenant_id": {
+   "effect": "replace"
+  }
+ }
+}

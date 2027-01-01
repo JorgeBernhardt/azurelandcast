@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_netapp_backup_policy",
+ "since": "4.10.0",
+ "properties": {
+  "account_name": {
+   "effect": "replace"
+  },
+  "daily_backups_to_keep": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "monthly_backups_to_keep": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "weekly_backups_to_keep": {
+   "effect": "update"
+  }
+ }
+}

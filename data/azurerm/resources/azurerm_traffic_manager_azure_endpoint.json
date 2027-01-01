@@ -1,0 +1,50 @@
+{
+ "name": "azurerm_traffic_manager_azure_endpoint",
+ "properties": {
+  "always_serve_enabled": {
+   "effect": "update"
+  },
+  "custom_header": {
+   "effect": "update"
+  },
+  "custom_header.name": {
+   "effect": "update"
+  },
+  "custom_header.value": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "geo_mappings": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "priority": {
+   "effect": "update"
+  },
+  "profile_id": {
+   "effect": "replace"
+  },
+  "subnet": {
+   "effect": "replace"
+  },
+  "subnet.first": {
+   "effect": "update"
+  },
+  "subnet.last": {
+   "effect": "update"
+  },
+  "subnet.scope": {
+   "effect": "update"
+  },
+  "target_resource_id": {
+   "effect": "update"
+  },
+  "weight": {
+   "effect": "update"
+  }
+ }
+}

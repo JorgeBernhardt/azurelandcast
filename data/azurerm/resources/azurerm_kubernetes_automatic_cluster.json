@@ -1,0 +1,99 @@
+{
+ "name": "azurerm_kubernetes_automatic_cluster",
+ "since": "4.81.0",
+ "properties": {
+  "api_server_access": {
+   "effect": "update"
+  },
+  "api_server_access.authorized_ip_ranges": {
+   "effect": "update"
+  },
+  "api_server_access.subnet_id": {
+   "effect": "update"
+  },
+  "certificate_authority.certificate_chain_object_name": {
+   "effect": "update"
+  },
+  "certificate_authority.certificate_object_name": {
+   "effect": "update"
+  },
+  "certificate_authority.key_object_name": {
+   "effect": "update"
+  },
+  "certificate_authority.key_vault_id": {
+   "effect": "update"
+  },
+  "certificate_authority.root_certificate_object_name": {
+   "effect": "update"
+  },
+  "hosted_system": {
+   "effect": "update"
+  },
+  "hosted_system.node_subnet_id": {
+   "effect": "update"
+  },
+  "hosted_system.system_node_subnet_id": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "private_cluster": {
+   "effect": "update"
+  },
+  "private_cluster.private_dns_zone_id": {
+   "effect": "replace"
+  },
+  "private_cluster.public_fully_qualified_domain_name_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "service_mesh": {
+   "effect": "update"
+  },
+  "service_mesh.certificate_authority": {
+   "effect": "update"
+  },
+  "service_mesh.external_ingress_gateway_enabled": {
+   "effect": "update"
+  },
+  "service_mesh.internal_ingress_gateway_enabled": {
+   "effect": "update"
+  },
+  "service_mesh.proxy_redirect_mechanism": {
+   "effect": "update"
+  },
+  "service_mesh.revisions": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "web_app_routing_ingress": {
+   "effect": "update"
+  },
+  "web_app_routing_ingress.default_nginx_controller": {
+   "effect": "update"
+  },
+  "web_app_routing_ingress.dns_zone_ids": {
+   "effect": "update"
+  },
+  "web_app_routing_ingress.istio_enabled": {
+   "effect": "update"
+  }
+ }
+}

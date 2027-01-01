@@ -1,0 +1,39 @@
+{
+ "name": "azurerm_hpc_cache_access_policy",
+ "properties": {
+  "access_rule": {
+   "effect": "update"
+  },
+  "access_rule.access": {
+   "effect": "update"
+  },
+  "access_rule.anonymous_gid": {
+   "effect": "update"
+  },
+  "access_rule.anonymous_uid": {
+   "effect": "update"
+  },
+  "access_rule.filter": {
+   "effect": "update"
+  },
+  "access_rule.root_squash_enabled": {
+   "effect": "update"
+  },
+  "access_rule.scope": {
+   "effect": "update"
+  },
+  "access_rule.submount_access_enabled": {
+   "effect": "update"
+  },
+  "access_rule.suid_enabled": {
+   "effect": "update"
+  },
+  "hpc_cache_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ },
+ "removed": "5.0.0"
+}

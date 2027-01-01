@@ -1,0 +1,81 @@
+{
+ "name": "azurerm_media_streaming_endpoint",
+ "properties": {
+  "access_control": {
+   "effect": "update"
+  },
+  "access_control.akamai_signature_header_authentication_key": {
+   "effect": "update"
+  },
+  "access_control.ip_allow": {
+   "effect": "update"
+  },
+  "akamai_signature_header_authentication_key.base64_key": {
+   "effect": "update"
+  },
+  "akamai_signature_header_authentication_key.expiration": {
+   "effect": "update"
+  },
+  "akamai_signature_header_authentication_key.identifier": {
+   "effect": "update"
+  },
+  "auto_start_enabled": {
+   "effect": "update"
+  },
+  "cdn_enabled": {
+   "effect": "update"
+  },
+  "cdn_profile": {
+   "effect": "update"
+  },
+  "cdn_provider": {
+   "effect": "update"
+  },
+  "cross_site_access_policy": {
+   "effect": "update"
+  },
+  "cross_site_access_policy.client_access_policy": {
+   "effect": "update"
+  },
+  "cross_site_access_policy.cross_domain_policy": {
+   "effect": "update"
+  },
+  "custom_host_names": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "ip_allow.address": {
+   "effect": "update"
+  },
+  "ip_allow.name": {
+   "effect": "update"
+  },
+  "ip_allow.subnet_prefix_length": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "max_cache_age_seconds": {
+   "effect": "update"
+  },
+  "media_services_account_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "scale_units": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.1.0"
+}

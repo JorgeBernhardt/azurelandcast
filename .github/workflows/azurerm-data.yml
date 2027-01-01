@@ -1,0 +1,41 @@
+name: Update azurerm data
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: azurerm-data
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: dev
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run data:azurerm
+      - run: npm run verify
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data/azurerm
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          title="Update azurerm data to $(node -p 'JSON.parse(fs.readFileSync("data/azurerm/index.json")).versions.at(-1)')"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C data/azurerm
+          git commit -m "$title"
+          git push --force origin data/azurerm
+          if [ -n "$(gh pr list --head data/azurerm --base dev --state open --json number --jq '.[].number')" ]; then
+            gh pr edit data/azurerm --title "$title" --body-file summary.md
+          else
+            gh pr create --base dev --head data/azurerm --title "$title" --body-file summary.md
+          fi

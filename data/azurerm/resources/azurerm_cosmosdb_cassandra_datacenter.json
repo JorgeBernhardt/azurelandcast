@@ -1,0 +1,41 @@
+{
+ "name": "azurerm_cosmosdb_cassandra_datacenter",
+ "properties": {
+  "availability_zones_enabled": {
+   "effect": "update"
+  },
+  "backup_storage_customer_key_uri": {
+   "effect": "update"
+  },
+  "base64_encoded_yaml_fragment": {
+   "effect": "update"
+  },
+  "cassandra_cluster_id": {
+   "effect": "replace"
+  },
+  "delegated_management_subnet_id": {
+   "effect": "replace"
+  },
+  "disk_count": {
+   "effect": "update"
+  },
+  "disk_sku": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_disk_customer_key_uri": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "node_count": {
+   "effect": "update"
+  },
+  "sku_name": {
+   "effect": "update"
+  }
+ }
+}

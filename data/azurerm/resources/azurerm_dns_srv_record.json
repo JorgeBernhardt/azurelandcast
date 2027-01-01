@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_dns_srv_record",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "record": {
+   "effect": "update"
+  },
+  "record.port": {
+   "effect": "update"
+  },
+  "record.priority": {
+   "effect": "update"
+  },
+  "record.target": {
+   "effect": "update"
+  },
+  "record.weight": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "ttl": {
+   "effect": "update"
+  },
+  "zone_name": {
+   "effect": "replace"
+  }
+ }
+}

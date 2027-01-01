@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_api_management_openid_connect_provider",
+ "properties": {
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "client_id": {
+   "effect": "update"
+  },
+  "client_secret": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "metadata_endpoint": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

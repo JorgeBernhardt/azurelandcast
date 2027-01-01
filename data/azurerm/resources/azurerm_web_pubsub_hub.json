@@ -1,0 +1,47 @@
+{
+ "name": "azurerm_web_pubsub_hub",
+ "properties": {
+  "anonymous_connections_enabled": {
+   "effect": "update"
+  },
+  "auth.managed_identity_id": {
+   "effect": "update"
+  },
+  "event_handler": {
+   "effect": "update"
+  },
+  "event_handler.auth": {
+   "effect": "update"
+  },
+  "event_handler.system_events": {
+   "effect": "update"
+  },
+  "event_handler.url_template": {
+   "effect": "update"
+  },
+  "event_handler.user_event_pattern": {
+   "effect": "update"
+  },
+  "event_listener": {
+   "effect": "update"
+  },
+  "event_listener.eventhub_name": {
+   "effect": "update"
+  },
+  "event_listener.eventhub_namespace_name": {
+   "effect": "update"
+  },
+  "event_listener.system_event_name_filter": {
+   "effect": "update"
+  },
+  "event_listener.user_event_name_filter": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "web_pubsub_id": {
+   "effect": "replace"
+  }
+ }
+}

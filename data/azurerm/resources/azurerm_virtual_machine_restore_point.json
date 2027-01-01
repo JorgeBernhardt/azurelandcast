@@ -1,0 +1,22 @@
+{
+ "name": "azurerm_virtual_machine_restore_point",
+ "properties": {
+  "crash_consistency_mode_enabled": {
+   "effect": "replace"
+  },
+  "excluded_disks": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "restore_point_collection_id": {
+   "effect": "replace",
+   "removed": "4.23.0"
+  },
+  "virtual_machine_restore_point_collection_id": {
+   "effect": "replace",
+   "since": "4.23.0"
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "name": "azurerm_automation_software_update_configuration",
+ "properties": {
+  "automation_account_id": {
+   "effect": "replace"
+  },
+  "azure_query.locations": {
+   "effect": "update"
+  },
+  "azure_query.scope": {
+   "effect": "update"
+  },
+  "azure_query.tag_filter": {
+   "effect": "update"
+  },
+  "azure_query.tags": {
+   "effect": "update"
+  },
+  "duration": {
+   "effect": "update"
+  },
+  "linux": {
+   "effect": "update"
+  },
+  "linux.classifications_included": {
+   "effect": "update"
+  },
+  "linux.excluded_packages": {
+   "effect": "update"
+  },
+  "linux.included_packages": {
+   "effect": "update"
+  },
+  "linux.reboot": {
+   "effect": "update"
+  },
+  "monthly_occurrence.day": {
+   "effect": "update"
+  },
+  "monthly_occurrence.occurrence": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "non_azure_computer_names": {
+   "effect": "update"
+  },
+  "non_azure_query.function_alias": {
+   "effect": "update"
+  },
+  "non_azure_query.workspace_id": {
+   "effect": "update"
+  },
+  "post_task": {
+   "effect": "update"
+  },
+  "post_task.parameters": {
+   "effect": "update"
+  },
+  "post_task.source": {
+   "effect": "update"
+  },
+  "pre_task": {
+   "effect": "update"
+  },
+  "pre_task.parameters": {
+   "effect": "update"
+  },
+  "pre_task.source": {
+   "effect": "update"
+  },
+  "schedule": {
+   "effect": "update"
+  },
+  "schedule.advanced_month_days": {
+   "effect": "update"
+  },
+  "schedule.advanced_week_days": {
+   "effect": "update"
+  },
+  "schedule.description": {
+   "effect": "update"
+  },
+  "schedule.expiry_time": {
+   "effect": "update"
+  },
+  "schedule.expiry_time_offset_minutes": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "schedule.frequency": {
+   "effect": "update"
+  },
+  "schedule.interval": {
+   "effect": "update"
+  },
+  "schedule.is_enabled": {
+   "effect": "update"
+  },
+  "schedule.monthly_occurrence": {
+   "effect": "update"
+  },
+  "schedule.next_run_offset_minutes": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "schedule.start_time": {
+   "effect": "update"
+  },
+  "schedule.start_time_offset_minutes": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "schedule.time_zone": {
+   "effect": "update"
+  },
+  "tags.tag": {
+   "effect": "update"
+  },
+  "tags.values": {
+   "effect": "update"
+  },
+  "target": {
+   "effect": "update"
+  },
+  "target.azure_query": {
+   "effect": "update"
+  },
+  "target.non_azure_query": {
+   "effect": "update"
+  },
+  "virtual_machine_ids": {
+   "effect": "update"
+  },
+  "windows": {
+   "effect": "update"
+  },
+  "windows.classifications_included": {
+   "effect": "update"
+  },
+  "windows.excluded_knowledge_base_numbers": {
+   "effect": "update"
+  },
+  "windows.included_knowledge_base_numbers": {
+   "effect": "update"
+  },
+  "windows.reboot": {
+   "effect": "update"
+  }
+ },
+ "removed": "5.0.0"
+}

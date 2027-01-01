@@ -1,0 +1,93 @@
+{
+ "name": "azurerm_application_insights_standard_web_test",
+ "properties": {
+  "application_insights_id": {
+   "effect": "replace"
+  },
+  "content.content_match": {
+   "effect": "update"
+  },
+  "content.ignore_case": {
+   "effect": "update"
+  },
+  "content.pass_if_text_found": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "frequency": {
+   "effect": "update"
+  },
+  "geo_locations": {
+   "effect": "update"
+  },
+  "header.name": {
+   "effect": "update"
+  },
+  "header.value": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "request": {
+   "effect": "update"
+  },
+  "request.body": {
+   "effect": "update"
+  },
+  "request.follow_redirects_enabled": {
+   "effect": "update"
+  },
+  "request.header": {
+   "effect": "update"
+  },
+  "request.http_verb": {
+   "effect": "update"
+  },
+  "request.parse_dependent_requests_enabled": {
+   "effect": "update"
+  },
+  "request.url": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "retry_enabled": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "timeout": {
+   "effect": "update"
+  },
+  "validation_rules": {
+   "effect": "update"
+  },
+  "validation_rules.content": {
+   "effect": "update"
+  },
+  "validation_rules.expected_status_code": {
+   "effect": "update"
+  },
+  "validation_rules.ignore_status_code": {
+   "effect": "update",
+   "since": "5.12.0"
+  },
+  "validation_rules.ssl_cert_remaining_lifetime": {
+   "effect": "update"
+  },
+  "validation_rules.ssl_check_enabled": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "version": "4.73.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_container_app_job",
+   "property": "rules.identity_id",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

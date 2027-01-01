@@ -1,0 +1,221 @@
+{
+ "name": "azurerm_container_registry_task",
+ "properties": {
+  "agent_pool_name": {
+   "effect": "update"
+  },
+  "agent_setting": {
+   "effect": "update"
+  },
+  "agent_setting.cpu": {
+   "effect": "update"
+  },
+  "authentication.expire_in_seconds": {
+   "effect": "update"
+  },
+  "authentication.refresh_token": {
+   "effect": "update"
+  },
+  "authentication.scope": {
+   "effect": "update"
+  },
+  "authentication.token": {
+   "effect": "update"
+  },
+  "authentication.token_type": {
+   "effect": "update"
+  },
+  "base_image_trigger": {
+   "effect": "update"
+  },
+  "base_image_trigger.enabled": {
+   "effect": "update"
+  },
+  "base_image_trigger.name": {
+   "effect": "update"
+  },
+  "base_image_trigger.type": {
+   "effect": "update"
+  },
+  "base_image_trigger.update_trigger_endpoint": {
+   "effect": "update"
+  },
+  "base_image_trigger.update_trigger_payload_type": {
+   "effect": "update"
+  },
+  "container_registry_id": {
+   "effect": "replace"
+  },
+  "custom.identity": {
+   "effect": "update"
+  },
+  "custom.login_server": {
+   "effect": "update"
+  },
+  "custom.password": {
+   "effect": "update"
+  },
+  "custom.username": {
+   "effect": "update"
+  },
+  "docker_step": {
+   "effect": "update"
+  },
+  "docker_step.arguments": {
+   "effect": "update"
+  },
+  "docker_step.cache_enabled": {
+   "effect": "update"
+  },
+  "docker_step.context_access_token": {
+   "effect": "update"
+  },
+  "docker_step.context_path": {
+   "effect": "update"
+  },
+  "docker_step.dockerfile_path": {
+   "effect": "update"
+  },
+  "docker_step.image_names": {
+   "effect": "update"
+  },
+  "docker_step.push_enabled": {
+   "effect": "update"
+  },
+  "docker_step.secret_arguments": {
+   "effect": "update"
+  },
+  "docker_step.target": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "encoded_step": {
+   "effect": "update"
+  },
+  "encoded_step.context_access_token": {
+   "effect": "update"
+  },
+  "encoded_step.context_path": {
+   "effect": "update"
+  },
+  "encoded_step.secret_values": {
+   "effect": "update"
+  },
+  "encoded_step.task_content": {
+   "effect": "update"
+  },
+  "encoded_step.value_content": {
+   "effect": "update"
+  },
+  "encoded_step.values": {
+   "effect": "update"
+  },
+  "file_step": {
+   "effect": "update"
+  },
+  "file_step.context_access_token": {
+   "effect": "update"
+  },
+  "file_step.context_path": {
+   "effect": "update"
+  },
+  "file_step.secret_values": {
+   "effect": "update"
+  },
+  "file_step.task_file_path": {
+   "effect": "update"
+  },
+  "file_step.value_file_path": {
+   "effect": "update"
+  },
+  "file_step.values": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "is_system_task": {
+   "effect": "replace"
+  },
+  "log_template": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "platform": {
+   "effect": "update"
+  },
+  "platform.architecture": {
+   "effect": "update"
+  },
+  "platform.os": {
+   "effect": "update"
+  },
+  "platform.variant": {
+   "effect": "update"
+  },
+  "registry_credential": {
+   "effect": "update"
+  },
+  "registry_credential.custom": {
+   "effect": "update"
+  },
+  "registry_credential.source": {
+   "effect": "update"
+  },
+  "source.login_mode": {
+   "effect": "update"
+  },
+  "source_trigger": {
+   "effect": "update"
+  },
+  "source_trigger.authentication": {
+   "effect": "update"
+  },
+  "source_trigger.branch": {
+   "effect": "update"
+  },
+  "source_trigger.enabled": {
+   "effect": "update"
+  },
+  "source_trigger.events": {
+   "effect": "update"
+  },
+  "source_trigger.name": {
+   "effect": "update"
+  },
+  "source_trigger.repository_url": {
+   "effect": "update"
+  },
+  "source_trigger.source_type": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "timeout_in_seconds": {
+   "effect": "update"
+  },
+  "timer_trigger": {
+   "effect": "update"
+  },
+  "timer_trigger.enabled": {
+   "effect": "update"
+  },
+  "timer_trigger.name": {
+   "effect": "update"
+  },
+  "timer_trigger.schedule": {
+   "effect": "update"
+  }
+ }
+}

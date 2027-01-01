@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_synapse_managed_private_endpoint",
+ "properties": {
+  "fully_qualified_domain_names": {
+   "effect": "replace",
+   "since": "4.70.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "subresource_name": {
+   "effect": "replace"
+  },
+  "synapse_workspace_id": {
+   "effect": "replace"
+  },
+  "target_resource_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_logic_app_integration_account_certificate",
+ "properties": {
+  "integration_account_name": {
+   "effect": "replace"
+  },
+  "key_vault_key": {
+   "effect": "update"
+  },
+  "key_vault_key.key_name": {
+   "effect": "update"
+  },
+  "key_vault_key.key_vault_id": {
+   "effect": "update"
+  },
+  "key_vault_key.key_version": {
+   "effect": "update"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_certificate": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

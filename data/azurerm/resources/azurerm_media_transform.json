@@ -1,0 +1,468 @@
+{
+ "name": "azurerm_media_transform",
+ "properties": {
+  "aac_audio.bitrate": {
+   "effect": "update"
+  },
+  "aac_audio.channels": {
+   "effect": "update"
+  },
+  "aac_audio.label": {
+   "effect": "update"
+  },
+  "aac_audio.profile": {
+   "effect": "update"
+  },
+  "aac_audio.sampling_rate": {
+   "effect": "update"
+  },
+  "audio.audio_gain_level": {
+   "effect": "update"
+  },
+  "audio.end": {
+   "effect": "update"
+  },
+  "audio.fade_in_duration": {
+   "effect": "update"
+  },
+  "audio.fade_out_duration": {
+   "effect": "update"
+  },
+  "audio.input_label": {
+   "effect": "update"
+  },
+  "audio.start": {
+   "effect": "update"
+  },
+  "audio_analyzer_preset.audio_analysis_mode": {
+   "effect": "update"
+  },
+  "audio_analyzer_preset.audio_language": {
+   "effect": "update"
+  },
+  "audio_analyzer_preset.experimental_options": {
+   "effect": "update"
+  },
+  "builtin_preset.preset_configuration": {
+   "effect": "update"
+  },
+  "builtin_preset.preset_name": {
+   "effect": "update"
+  },
+  "codec.aac_audio": {
+   "effect": "update"
+  },
+  "codec.copy_audio": {
+   "effect": "update"
+  },
+  "codec.copy_video": {
+   "effect": "update"
+  },
+  "codec.dd_audio": {
+   "effect": "update"
+  },
+  "codec.h264_video": {
+   "effect": "update"
+  },
+  "codec.h265_video": {
+   "effect": "update"
+  },
+  "codec.jpg_image": {
+   "effect": "update"
+  },
+  "codec.png_image": {
+   "effect": "update"
+  },
+  "copy_audio.label": {
+   "effect": "update"
+  },
+  "copy_video.label": {
+   "effect": "update"
+  },
+  "crop_rectangle.height": {
+   "effect": "update"
+  },
+  "crop_rectangle.left": {
+   "effect": "update"
+  },
+  "crop_rectangle.top": {
+   "effect": "update"
+  },
+  "crop_rectangle.width": {
+   "effect": "update"
+  },
+  "custom_preset.codec": {
+   "effect": "update"
+  },
+  "custom_preset.experimental_options": {
+   "effect": "update"
+  },
+  "custom_preset.filter": {
+   "effect": "update"
+  },
+  "custom_preset.format": {
+   "effect": "update"
+  },
+  "dd_audio.bitrate": {
+   "effect": "update"
+  },
+  "dd_audio.channels": {
+   "effect": "update"
+  },
+  "dd_audio.label": {
+   "effect": "update"
+  },
+  "dd_audio.sampling_rate": {
+   "effect": "update"
+  },
+  "deinterlace.mode": {
+   "effect": "update"
+  },
+  "deinterlace.parity": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "face_detector_preset.analysis_resolution": {
+   "effect": "update"
+  },
+  "face_detector_preset.blur_type": {
+   "effect": "update"
+  },
+  "face_detector_preset.experimental_options": {
+   "effect": "update"
+  },
+  "face_detector_preset.face_redactor_mode": {
+   "effect": "update"
+  },
+  "fade_in.duration": {
+   "effect": "update"
+  },
+  "fade_in.fade_color": {
+   "effect": "update"
+  },
+  "fade_in.start": {
+   "effect": "update"
+  },
+  "fade_out.duration": {
+   "effect": "update"
+  },
+  "fade_out.fade_color": {
+   "effect": "update"
+  },
+  "fade_out.start": {
+   "effect": "update"
+  },
+  "filter.crop_rectangle": {
+   "effect": "update"
+  },
+  "filter.deinterlace": {
+   "effect": "update"
+  },
+  "filter.fade_in": {
+   "effect": "update"
+  },
+  "filter.fade_out": {
+   "effect": "update"
+  },
+  "filter.overlay": {
+   "effect": "update"
+  },
+  "filter.rotation": {
+   "effect": "update"
+  },
+  "format.jpg": {
+   "effect": "update"
+  },
+  "format.mp4": {
+   "effect": "update"
+  },
+  "format.png": {
+   "effect": "update"
+  },
+  "format.transport_stream": {
+   "effect": "update"
+  },
+  "h264_video.complexity": {
+   "effect": "update"
+  },
+  "h264_video.key_frame_interval": {
+   "effect": "update"
+  },
+  "h264_video.label": {
+   "effect": "update"
+  },
+  "h264_video.layer": {
+   "effect": "update"
+  },
+  "h264_video.rate_control_mode": {
+   "effect": "update"
+  },
+  "h264_video.scene_change_detection_enabled": {
+   "effect": "update"
+  },
+  "h264_video.stretch_mode": {
+   "effect": "update"
+  },
+  "h264_video.sync_mode": {
+   "effect": "update"
+  },
+  "h265_video.complexity": {
+   "effect": "update"
+  },
+  "h265_video.key_frame_interval": {
+   "effect": "update"
+  },
+  "h265_video.label": {
+   "effect": "update"
+  },
+  "h265_video.layer": {
+   "effect": "update"
+  },
+  "h265_video.scene_change_detection_enabled": {
+   "effect": "update"
+  },
+  "h265_video.stretch_mode": {
+   "effect": "update"
+  },
+  "h265_video.sync_mode": {
+   "effect": "update"
+  },
+  "jpg.filename_pattern": {
+   "effect": "update"
+  },
+  "jpg_image.key_frame_interval": {
+   "effect": "update"
+  },
+  "jpg_image.label": {
+   "effect": "update"
+  },
+  "jpg_image.layer": {
+   "effect": "update"
+  },
+  "jpg_image.range": {
+   "effect": "update"
+  },
+  "jpg_image.sprite_column": {
+   "effect": "update"
+  },
+  "jpg_image.start": {
+   "effect": "update"
+  },
+  "jpg_image.step": {
+   "effect": "update"
+  },
+  "jpg_image.stretch_mode": {
+   "effect": "update"
+  },
+  "jpg_image.sync_mode": {
+   "effect": "update"
+  },
+  "layer.adaptive_b_frame_enabled": {
+   "effect": "update"
+  },
+  "layer.b_frames": {
+   "effect": "update"
+  },
+  "layer.bitrate": {
+   "effect": "update"
+  },
+  "layer.buffer_window": {
+   "effect": "update"
+  },
+  "layer.crf": {
+   "effect": "update"
+  },
+  "layer.entropy_mode": {
+   "effect": "update"
+  },
+  "layer.frame_rate": {
+   "effect": "update"
+  },
+  "layer.height": {
+   "effect": "update"
+  },
+  "layer.label": {
+   "effect": "update"
+  },
+  "layer.level": {
+   "effect": "update"
+  },
+  "layer.max_bitrate": {
+   "effect": "update"
+  },
+  "layer.profile": {
+   "effect": "update"
+  },
+  "layer.quality": {
+   "effect": "update"
+  },
+  "layer.reference_frames": {
+   "effect": "update"
+  },
+  "layer.slices": {
+   "effect": "update"
+  },
+  "layer.width": {
+   "effect": "update"
+  },
+  "media_services_account_name": {
+   "effect": "replace"
+  },
+  "mp4.filename_pattern": {
+   "effect": "update"
+  },
+  "mp4.output_file": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "output": {
+   "effect": "update"
+  },
+  "output.audio_analyzer_preset": {
+   "effect": "update"
+  },
+  "output.builtin_preset": {
+   "effect": "update"
+  },
+  "output.custom_preset": {
+   "effect": "update"
+  },
+  "output.face_detector_preset": {
+   "effect": "update"
+  },
+  "output.on_error_action": {
+   "effect": "update"
+  },
+  "output.relative_priority": {
+   "effect": "update"
+  },
+  "output.video_analyzer_preset": {
+   "effect": "update"
+  },
+  "output_file.labels": {
+   "effect": "update"
+  },
+  "overlay.audio": {
+   "effect": "update"
+  },
+  "overlay.video": {
+   "effect": "update"
+  },
+  "png.filename_pattern": {
+   "effect": "update"
+  },
+  "png_image.key_frame_interval": {
+   "effect": "update"
+  },
+  "png_image.label": {
+   "effect": "update"
+  },
+  "png_image.layer": {
+   "effect": "update"
+  },
+  "png_image.range": {
+   "effect": "update"
+  },
+  "png_image.start": {
+   "effect": "update"
+  },
+  "png_image.step": {
+   "effect": "update"
+  },
+  "png_image.stretch_mode": {
+   "effect": "update"
+  },
+  "png_image.sync_mode": {
+   "effect": "update"
+  },
+  "position.height": {
+   "effect": "update"
+  },
+  "position.left": {
+   "effect": "update"
+  },
+  "position.top": {
+   "effect": "update"
+  },
+  "position.width": {
+   "effect": "update"
+  },
+  "preset_configuration.complexity": {
+   "effect": "update"
+  },
+  "preset_configuration.interleave_output": {
+   "effect": "update"
+  },
+  "preset_configuration.key_frame_interval_in_seconds": {
+   "effect": "update"
+  },
+  "preset_configuration.max_bitrate_bps": {
+   "effect": "update"
+  },
+  "preset_configuration.max_height": {
+   "effect": "update"
+  },
+  "preset_configuration.max_layers": {
+   "effect": "update"
+  },
+  "preset_configuration.min_bitrate_bps": {
+   "effect": "update"
+  },
+  "preset_configuration.min_height": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "transport_stream.filename_pattern": {
+   "effect": "update"
+  },
+  "transport_stream.output_file": {
+   "effect": "update"
+  },
+  "video.audio_gain_level": {
+   "effect": "update"
+  },
+  "video.crop_rectangle": {
+   "effect": "update"
+  },
+  "video.end": {
+   "effect": "update"
+  },
+  "video.fade_in_duration": {
+   "effect": "update"
+  },
+  "video.fade_out_duration": {
+   "effect": "update"
+  },
+  "video.input_label": {
+   "effect": "update"
+  },
+  "video.opacity": {
+   "effect": "update"
+  },
+  "video.position": {
+   "effect": "update"
+  },
+  "video.start": {
+   "effect": "update"
+  },
+  "video_analyzer_preset.audio_analysis_mode": {
+   "effect": "update"
+  },
+  "video_analyzer_preset.audio_language": {
+   "effect": "update"
+  },
+  "video_analyzer_preset.experimental_options": {
+   "effect": "update"
+  },
+  "video_analyzer_preset.insights_type": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.1.0"
+}

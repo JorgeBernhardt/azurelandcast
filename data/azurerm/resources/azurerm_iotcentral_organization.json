@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_iotcentral_organization",
+ "properties": {
+  "display_name": {
+   "effect": "update"
+  },
+  "iotcentral_application_id": {
+   "effect": "replace"
+  },
+  "organization_id": {
+   "effect": "replace"
+  },
+  "parent_organization_id": {
+   "effect": "replace"
+  }
+ }
+}

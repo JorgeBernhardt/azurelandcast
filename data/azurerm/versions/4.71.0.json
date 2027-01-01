@@ -1,0 +1,58 @@
+{
+ "version": "4.71.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_eventhub",
+   "property": "destination.storage_authentication_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventhub",
+   "property": "destination.storage_authentication_type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "kubelet_config.container_log_max_files",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "kubelet_config.container_log_max_files",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_cdn_frontdoor_security_policy",
+   "property": "domain.active",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "kubelet_config.container_log_max_line",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "kubelet_config.container_log_max_line",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_database",
+   "property": "long_term_retention_policy.immutable_backups_enabled",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_bot_channel_direct_line_speech",
+   "property": "cognitive_account_id",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": false
+  }
+ ]
+}

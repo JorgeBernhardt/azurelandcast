@@ -1,0 +1,164 @@
+{
+ "name": "azurerm_cdn_frontdoor_firewall_policy",
+ "properties": {
+  "captcha_cookie_expiration_in_minutes": {
+   "effect": "update",
+   "since": "4.46.0"
+  },
+  "custom_block_response_body": {
+   "effect": "update"
+  },
+  "custom_block_response_status_code": {
+   "effect": "update"
+  },
+  "custom_rule": {
+   "effect": "update"
+  },
+  "custom_rule.action": {
+   "effect": "update"
+  },
+  "custom_rule.enabled": {
+   "effect": "update"
+  },
+  "custom_rule.match_condition": {
+   "effect": "update"
+  },
+  "custom_rule.name": {
+   "effect": "update"
+  },
+  "custom_rule.priority": {
+   "effect": "update"
+  },
+  "custom_rule.rate_limit_duration_in_minutes": {
+   "effect": "update"
+  },
+  "custom_rule.rate_limit_threshold": {
+   "effect": "update"
+  },
+  "custom_rule.type": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "exclusion.match_variable": {
+   "effect": "update"
+  },
+  "exclusion.operator": {
+   "effect": "update"
+  },
+  "exclusion.selector": {
+   "effect": "update"
+  },
+  "js_challenge_cookie_expiration_in_minutes": {
+   "effect": "update",
+   "since": "4.18.0"
+  },
+  "log_scrubbing": {
+   "effect": "update",
+   "since": "4.22.0"
+  },
+  "log_scrubbing.enabled": {
+   "effect": "update",
+   "since": "4.22.0"
+  },
+  "log_scrubbing.scrubbing_rule": {
+   "effect": "update",
+   "since": "4.22.0"
+  },
+  "managed_rule": {
+   "effect": "update"
+  },
+  "managed_rule.action": {
+   "effect": "update"
+  },
+  "managed_rule.exclusion": {
+   "effect": "update"
+  },
+  "managed_rule.override": {
+   "effect": "update"
+  },
+  "managed_rule.type": {
+   "effect": "update"
+  },
+  "managed_rule.version": {
+   "effect": "update"
+  },
+  "match_condition.match_values": {
+   "effect": "update"
+  },
+  "match_condition.match_variable": {
+   "effect": "update"
+  },
+  "match_condition.negation_condition": {
+   "effect": "update"
+  },
+  "match_condition.operator": {
+   "effect": "update"
+  },
+  "match_condition.selector": {
+   "effect": "update"
+  },
+  "match_condition.transforms": {
+   "effect": "update"
+  },
+  "mode": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "override.exclusion": {
+   "effect": "update"
+  },
+  "override.rule": {
+   "effect": "update"
+  },
+  "override.rule_group_name": {
+   "effect": "update"
+  },
+  "redirect_url": {
+   "effect": "update"
+  },
+  "request_body_check_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "rule.action": {
+   "effect": "update"
+  },
+  "rule.enabled": {
+   "effect": "update"
+  },
+  "rule.exclusion": {
+   "effect": "update"
+  },
+  "rule.rule_id": {
+   "effect": "update"
+  },
+  "scrubbing_rule.enabled": {
+   "effect": "update",
+   "since": "4.22.0"
+  },
+  "scrubbing_rule.match_variable": {
+   "effect": "update",
+   "since": "4.22.0"
+  },
+  "scrubbing_rule.operator": {
+   "effect": "update",
+   "since": "4.22.0"
+  },
+  "scrubbing_rule.selector": {
+   "effect": "update",
+   "since": "4.22.0"
+  },
+  "sku_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

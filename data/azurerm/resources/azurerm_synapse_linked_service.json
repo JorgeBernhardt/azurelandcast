@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_synapse_linked_service",
+ "properties": {
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "integration_runtime": {
+   "effect": "update"
+  },
+  "integration_runtime.name": {
+   "effect": "update"
+  },
+  "integration_runtime.parameters": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "synapse_workspace_id": {
+   "effect": "replace"
+  },
+  "type": {
+   "effect": "replace"
+  },
+  "type_properties_json": {
+   "effect": "update"
+  }
+ }
+}

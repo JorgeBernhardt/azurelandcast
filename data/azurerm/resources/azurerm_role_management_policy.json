@@ -1,0 +1,102 @@
+{
+ "name": "azurerm_role_management_policy",
+ "properties": {
+  "activation_rules": {
+   "effect": "update"
+  },
+  "activation_rules.approval_stage": {
+   "effect": "update"
+  },
+  "activation_rules.maximum_duration": {
+   "effect": "update"
+  },
+  "activation_rules.require_approval": {
+   "effect": "update"
+  },
+  "activation_rules.require_justification": {
+   "effect": "update"
+  },
+  "activation_rules.require_multifactor_authentication": {
+   "effect": "update"
+  },
+  "activation_rules.require_ticket_info": {
+   "effect": "update"
+  },
+  "activation_rules.required_conditional_access_authentication_context": {
+   "effect": "update"
+  },
+  "active_assignment_rules": {
+   "effect": "update"
+  },
+  "active_assignment_rules.expiration_required": {
+   "effect": "update"
+  },
+  "active_assignment_rules.expire_after": {
+   "effect": "update"
+  },
+  "active_assignment_rules.require_justification": {
+   "effect": "update"
+  },
+  "active_assignment_rules.require_multifactor_authentication": {
+   "effect": "update"
+  },
+  "active_assignment_rules.require_ticket_info": {
+   "effect": "update"
+  },
+  "approval_stage.primary_approver": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "eligible_assignment_rules": {
+   "effect": "update"
+  },
+  "eligible_assignment_rules.expiration_required": {
+   "effect": "update"
+  },
+  "eligible_assignment_rules.expire_after": {
+   "effect": "update"
+  },
+  "notification_rules": {
+   "effect": "update"
+  },
+  "notification_rules.active_assignments": {
+   "effect": "update"
+  },
+  "notification_rules.eligible_activations": {
+   "effect": "update"
+  },
+  "notification_rules.eligible_assignments": {
+   "effect": "update"
+  },
+  "notification_settings.additional_recipients": {
+   "effect": "update"
+  },
+  "notification_settings.default_recipients": {
+   "effect": "update"
+  },
+  "notification_settings.notification_level": {
+   "effect": "update"
+  },
+  "notification_target.admin_notifications": {
+   "effect": "update"
+  },
+  "notification_target.approver_notifications": {
+   "effect": "update"
+  },
+  "notification_target.assignee_notifications": {
+   "effect": "update"
+  },
+  "primary_approver.object_id": {
+   "effect": "update"
+  },
+  "primary_approver.type": {
+   "effect": "update"
+  },
+  "role_definition_id": {
+   "effect": "replace"
+  },
+  "scope": {
+   "effect": "replace"
+  }
+ }
+}

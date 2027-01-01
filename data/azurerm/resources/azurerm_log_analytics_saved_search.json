@@ -1,0 +1,77 @@
+{
+ "name": "azurerm_log_analytics_saved_search",
+ "properties": {
+  "category": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "5.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "display_name": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "5.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "function_alias": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "5.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "function_parameters": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "5.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "query": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "5.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "tags": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "5.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  }
+ }
+}

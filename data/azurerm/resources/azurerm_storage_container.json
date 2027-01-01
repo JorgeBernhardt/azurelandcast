@@ -1,0 +1,50 @@
+{
+ "name": "azurerm_storage_container",
+ "properties": {
+  "container_access_type": {
+   "effect": "update"
+  },
+  "default_encryption_scope": {
+   "effect": "replace"
+  },
+  "encryption_scope_override_enabled": {
+   "effect": "replace"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "storage_account_id": {
+   "effect": "replace",
+   "since": "4.9.0",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    },
+    {
+     "version": "5.0.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "storage_account_name": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ],
+   "removed": "5.0.0"
+  }
+ }
+}

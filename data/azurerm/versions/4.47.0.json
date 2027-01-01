@@ -1,0 +1,46 @@
+{
+ "version": "4.47.0",
+ "newResources": [
+  "azurerm_api_management_workspace_policy"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_cognitive_account",
+   "property": "network_injection",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cognitive_account",
+   "property": "network_injection.scenario",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cognitive_account",
+   "property": "network_injection.subnet_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cognitive_account",
+   "property": "project_management_enabled",
+   "to": "replace"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_cognitive_account",
+   "property": "custom_subdomain_name",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_cognitive_account",
+   "property": "customer_managed_key.identity_client_id",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": false
+  }
+ ]
+}

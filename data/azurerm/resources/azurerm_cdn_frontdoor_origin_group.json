@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_cdn_frontdoor_origin_group",
+ "properties": {
+  "cdn_frontdoor_profile_id": {
+   "effect": "replace"
+  },
+  "health_probe": {
+   "effect": "update"
+  },
+  "health_probe.interval_in_seconds": {
+   "effect": "update"
+  },
+  "health_probe.path": {
+   "effect": "update"
+  },
+  "health_probe.protocol": {
+   "effect": "update"
+  },
+  "health_probe.request_type": {
+   "effect": "update"
+  },
+  "load_balancing": {
+   "effect": "update"
+  },
+  "load_balancing.additional_latency_in_milliseconds": {
+   "effect": "update"
+  },
+  "load_balancing.sample_size": {
+   "effect": "update"
+  },
+  "load_balancing.successful_samples_required": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "restore_traffic_time_to_healed_or_new_endpoint_in_minutes": {
+   "effect": "update"
+  },
+  "session_affinity_enabled": {
+   "effect": "update"
+  }
+ }
+}

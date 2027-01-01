@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_storage_encryption_scope",
+ "properties": {
+  "infrastructure_encryption_required": {
+   "effect": "replace"
+  },
+  "key_vault_key_id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "source": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  }
+ }
+}

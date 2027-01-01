@@ -1,0 +1,24 @@
+{
+ "name": "azurerm_kusto_cluster_customer_managed_key",
+ "properties": {
+  "cluster_id": {
+   "effect": "replace"
+  },
+  "key_name": {
+   "effect": "update"
+  },
+  "key_vault_id": {
+   "effect": "update"
+  },
+  "key_version": {
+   "effect": "update"
+  },
+  "managed_hsm_key_id": {
+   "effect": "update",
+   "since": "4.34.0"
+  },
+  "user_identity": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "version": "4.34.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_kusto_cluster_customer_managed_key",
+   "property": "managed_hsm_key_id",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_mysql_flexible_server",
+   "property": "version",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  }
+ ]
+}

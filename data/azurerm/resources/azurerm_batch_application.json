@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_batch_application",
+ "properties": {
+  "account_name": {
+   "effect": "replace"
+  },
+  "allow_updates": {
+   "effect": "update"
+  },
+  "default_version": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

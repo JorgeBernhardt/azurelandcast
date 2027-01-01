@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_api_management_api_schema",
+ "properties": {
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "api_name": {
+   "effect": "replace"
+  },
+  "components": {
+   "effect": "update"
+  },
+  "content_type": {
+   "effect": "update"
+  },
+  "definitions": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "schema_id": {
+   "effect": "replace"
+  },
+  "value": {
+   "effect": "update"
+  }
+ }
+}

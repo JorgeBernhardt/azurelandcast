@@ -1,0 +1,77 @@
+{
+ "name": "azurerm_monitor_alert_prometheus_rule_group",
+ "properties": {
+  "action.action_group_id": {
+   "effect": "update"
+  },
+  "action.action_properties": {
+   "effect": "update"
+  },
+  "alert_resolution.auto_resolved": {
+   "effect": "update"
+  },
+  "alert_resolution.time_to_resolve": {
+   "effect": "update"
+  },
+  "cluster_name": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "interval": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "rule": {
+   "effect": "update"
+  },
+  "rule.action": {
+   "effect": "update"
+  },
+  "rule.alert": {
+   "effect": "update"
+  },
+  "rule.alert_resolution": {
+   "effect": "update"
+  },
+  "rule.annotations": {
+   "effect": "update"
+  },
+  "rule.enabled": {
+   "effect": "update"
+  },
+  "rule.expression": {
+   "effect": "update"
+  },
+  "rule.for": {
+   "effect": "update"
+  },
+  "rule.labels": {
+   "effect": "update"
+  },
+  "rule.record": {
+   "effect": "update"
+  },
+  "rule.severity": {
+   "effect": "update"
+  },
+  "rule_group_enabled": {
+   "effect": "update"
+  },
+  "scopes": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

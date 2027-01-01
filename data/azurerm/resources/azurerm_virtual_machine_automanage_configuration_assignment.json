@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_virtual_machine_automanage_configuration_assignment",
+ "properties": {
+  "configuration_id": {
+   "effect": "replace"
+  },
+  "virtual_machine_id": {
+   "effect": "replace"
+  }
+ }
+}

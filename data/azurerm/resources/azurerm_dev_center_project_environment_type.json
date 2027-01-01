@@ -1,0 +1,41 @@
+{
+ "name": "azurerm_dev_center_project_environment_type",
+ "properties": {
+  "creator_role_assignment_roles": {
+   "effect": "update"
+  },
+  "deployment_target_id": {
+   "effect": "update"
+  },
+  "dev_center_project_id": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "user_role_assignment": {
+   "effect": "update"
+  },
+  "user_role_assignment.roles": {
+   "effect": "update"
+  },
+  "user_role_assignment.user_id": {
+   "effect": "update"
+  }
+ }
+}

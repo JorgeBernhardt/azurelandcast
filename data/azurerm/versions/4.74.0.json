@@ -1,0 +1,59 @@
+{
+ "version": "4.74.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_data_factory_integration_runtime_azure",
+   "property": "interactive_authoring_time_to_live_in_minutes",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_function_app",
+   "property": "site_config.minimum_tls_cipher_suite",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_function_app_slot",
+   "property": "site_config.minimum_tls_cipher_suite",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_web_app",
+   "property": "site_config.minimum_tls_cipher_suite",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_web_app_slot",
+   "property": "site_config.minimum_tls_cipher_suite",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_logic_app_standard",
+   "property": "key_vault_reference_identity_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_function_app",
+   "property": "site_config.minimum_tls_cipher_suite",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_function_app_slot",
+   "property": "site_config.minimum_tls_cipher_suite",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_web_app",
+   "property": "site_config.minimum_tls_cipher_suite",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_web_app_slot",
+   "property": "site_config.minimum_tls_cipher_suite",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

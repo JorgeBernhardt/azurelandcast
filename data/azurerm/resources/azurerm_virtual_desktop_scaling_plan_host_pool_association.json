@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_virtual_desktop_scaling_plan_host_pool_association",
+ "properties": {
+  "enabled": {
+   "effect": "update"
+  },
+  "host_pool_id": {
+   "effect": "replace"
+  },
+  "scaling_plan_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "name": "azurerm_oracle_autonomous_database",
+ "since": "4.8.0",
+ "properties": {
+  "admin_password": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    },
+    {
+     "version": "4.55.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "allowed_ips": {
+   "effect": "update",
+   "since": "4.36.0"
+  },
+  "auto_scaling_enabled": {
+   "effect": "update"
+  },
+  "auto_scaling_for_storage_enabled": {
+   "effect": "update"
+  },
+  "backup_retention_period_in_days": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    },
+    {
+     "version": "4.35.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "character_set": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "compute_count": {
+   "effect": "update"
+  },
+  "compute_model": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "customer_contacts": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "data_storage_size_in_tbs": {
+   "effect": "update"
+  },
+  "db_version": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "db_workload": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "display_name": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "license_model": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "long_term_backup_schedule": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "long_term_backup_schedule.enabled": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "long_term_backup_schedule.repeat_cadence": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "long_term_backup_schedule.retention_period_in_days": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "long_term_backup_schedule.time_of_backup": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "maintenance_patch_level": {
+   "effect": "update",
+   "since": "5.14.0"
+  },
+  "mtls_connection_required": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "name": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "national_character_set": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "resource_group_name": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "subnet_id": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_network_id": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  }
+ }
+}

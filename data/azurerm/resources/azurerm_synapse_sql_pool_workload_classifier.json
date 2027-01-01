@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_synapse_sql_pool_workload_classifier",
+ "properties": {
+  "context": {
+   "effect": "update"
+  },
+  "end_time": {
+   "effect": "update"
+  },
+  "importance": {
+   "effect": "update"
+  },
+  "label": {
+   "effect": "update"
+  },
+  "member_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "start_time": {
+   "effect": "update"
+  },
+  "workload_group_id": {
+   "effect": "replace"
+  }
+ }
+}

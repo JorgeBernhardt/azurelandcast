@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_sentinel_data_connector_threat_intelligence",
+ "properties": {
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "lookback_date": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tenant_id": {
+   "effect": "replace"
+  }
+ }
+}

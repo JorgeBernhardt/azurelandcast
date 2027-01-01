@@ -1,0 +1,141 @@
+{
+ "name": "azurerm_media_streaming_policy",
+ "properties": {
+  "clear_key_encryption.custom_keys_acquisition_url_template": {
+   "effect": "replace"
+  },
+  "clear_track.condition": {
+   "effect": "replace"
+  },
+  "common_encryption_cbcs": {
+   "effect": "replace"
+  },
+  "common_encryption_cbcs.clear_key_encryption": {
+   "effect": "replace"
+  },
+  "common_encryption_cbcs.default_content_key": {
+   "effect": "replace"
+  },
+  "common_encryption_cbcs.drm_fairplay": {
+   "effect": "replace"
+  },
+  "common_encryption_cbcs.enabled_protocols": {
+   "effect": "replace"
+  },
+  "common_encryption_cenc": {
+   "effect": "replace"
+  },
+  "common_encryption_cenc.clear_key_encryption": {
+   "effect": "replace"
+  },
+  "common_encryption_cenc.clear_track": {
+   "effect": "replace"
+  },
+  "common_encryption_cenc.content_key_to_track_mapping": {
+   "effect": "replace"
+  },
+  "common_encryption_cenc.default_content_key": {
+   "effect": "replace"
+  },
+  "common_encryption_cenc.drm_playready": {
+   "effect": "replace"
+  },
+  "common_encryption_cenc.drm_widevine_custom_license_acquisition_url_template": {
+   "effect": "replace"
+  },
+  "common_encryption_cenc.enabled_protocols": {
+   "effect": "replace"
+  },
+  "condition.operation": {
+   "effect": "replace"
+  },
+  "condition.property": {
+   "effect": "replace"
+  },
+  "condition.value": {
+   "effect": "replace"
+  },
+  "content_key_to_track_mapping.label": {
+   "effect": "replace"
+  },
+  "content_key_to_track_mapping.policy_name": {
+   "effect": "replace"
+  },
+  "content_key_to_track_mapping.track": {
+   "effect": "replace"
+  },
+  "default_content_key.label": {
+   "effect": "replace"
+  },
+  "default_content_key.policy_name": {
+   "effect": "replace"
+  },
+  "default_content_key_policy_name": {
+   "effect": "replace"
+  },
+  "drm_fairplay.allow_persistent_license": {
+   "effect": "replace"
+  },
+  "drm_fairplay.custom_license_acquisition_url_template": {
+   "effect": "replace"
+  },
+  "drm_playready.custom_attributes": {
+   "effect": "replace"
+  },
+  "drm_playready.custom_license_acquisition_url_template": {
+   "effect": "replace"
+  },
+  "enabled_protocols.dash": {
+   "effect": "replace"
+  },
+  "enabled_protocols.download": {
+   "effect": "replace"
+  },
+  "enabled_protocols.hls": {
+   "effect": "replace"
+  },
+  "enabled_protocols.smooth_streaming": {
+   "effect": "replace"
+  },
+  "envelope_encryption": {
+   "effect": "replace"
+  },
+  "envelope_encryption.custom_keys_acquisition_url_template": {
+   "effect": "replace"
+  },
+  "envelope_encryption.default_content_key": {
+   "effect": "replace"
+  },
+  "envelope_encryption.enabled_protocols": {
+   "effect": "replace"
+  },
+  "media_services_account_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "no_encryption_enabled_protocols": {
+   "effect": "replace"
+  },
+  "no_encryption_enabled_protocols.dash": {
+   "effect": "replace"
+  },
+  "no_encryption_enabled_protocols.download": {
+   "effect": "replace"
+  },
+  "no_encryption_enabled_protocols.hls": {
+   "effect": "replace"
+  },
+  "no_encryption_enabled_protocols.smooth_streaming": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "track.condition": {
+   "effect": "replace"
+  }
+ },
+ "removed": "4.1.0"
+}

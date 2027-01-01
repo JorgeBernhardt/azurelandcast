@@ -1,0 +1,121 @@
+{
+ "name": "azurerm_managed_redis",
+ "since": "4.50.0",
+ "properties": {
+  "customer_managed_key": {
+   "effect": "update"
+  },
+  "customer_managed_key.key_vault_key_id": {
+   "effect": "update"
+  },
+  "customer_managed_key.user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "default_database": {
+   "effect": "conditional"
+  },
+  "default_database.access_keys_authentication_enabled": {
+   "effect": "update"
+  },
+  "default_database.client_protocol": {
+   "effect": "update"
+  },
+  "default_database.clustering_policy": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "default_database.eviction_policy": {
+   "effect": "update"
+  },
+  "default_database.geo_replication_group_name": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "default_database.module": {
+   "effect": "update"
+  },
+  "default_database.persistence_append_only_file_backup_frequency": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "default_database.persistence_redis_database_backup_frequency": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "high_availability_enabled": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "module.args": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "module.name": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access": {
+   "effect": "update",
+   "since": "4.53.0"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.61.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": true
+    }
+   ]
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

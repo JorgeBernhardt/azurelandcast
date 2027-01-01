@@ -1,0 +1,56 @@
+{
+ "name": "azurerm_express_route_connection",
+ "properties": {
+  "authorization_key": {
+   "effect": "update"
+  },
+  "enable_internet_security": {
+   "effect": "update",
+   "removed": "4.62.0"
+  },
+  "express_route_circuit_peering_id": {
+   "effect": "replace"
+  },
+  "express_route_gateway_bypass_enabled": {
+   "effect": "update"
+  },
+  "express_route_gateway_id": {
+   "effect": "replace"
+  },
+  "internet_security_enabled": {
+   "effect": "update",
+   "since": "4.62.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "private_link_fast_path_enabled": {
+   "effect": "update",
+   "removed": "4.15.0"
+  },
+  "propagated_route_table.labels": {
+   "effect": "update"
+  },
+  "propagated_route_table.route_table_ids": {
+   "effect": "update"
+  },
+  "routing": {
+   "effect": "update"
+  },
+  "routing.associated_route_table_id": {
+   "effect": "update"
+  },
+  "routing.inbound_route_map_id": {
+   "effect": "update"
+  },
+  "routing.outbound_route_map_id": {
+   "effect": "update"
+  },
+  "routing.propagated_route_table": {
+   "effect": "update"
+  },
+  "routing_weight": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_database_migration_project",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "service_name": {
+   "effect": "replace"
+  },
+  "source_platform": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "target_platform": {
+   "effect": "replace"
+  }
+ }
+}

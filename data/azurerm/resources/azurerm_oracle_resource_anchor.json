@@ -1,0 +1,15 @@
+{
+ "name": "azurerm_oracle_resource_anchor",
+ "since": "4.51.0",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

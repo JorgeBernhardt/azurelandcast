@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_function_app_function",
+ "properties": {
+  "config_json": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "file": {
+   "effect": "replace"
+  },
+  "file.content": {
+   "effect": "replace"
+  },
+  "file.name": {
+   "effect": "replace"
+  },
+  "function_app_id": {
+   "effect": "replace"
+  },
+  "language": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "test_data": {
+   "effect": "update"
+  }
+ }
+}

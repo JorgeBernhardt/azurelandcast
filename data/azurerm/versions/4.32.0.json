@@ -1,0 +1,53 @@
+{
+ "version": "4.32.0",
+ "newResources": [
+  "azurerm_qumulo_file_system"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "large_volume_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_virtual_network",
+   "property": "ip_address_pool",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_virtual_network",
+   "property": "ip_address_pool.id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_virtual_network",
+   "property": "ip_address_pool.number_of_ip_addresses",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "kerberos_enabled",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "smb3_protocol_encryption_enabled",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "smb_continuous_availability_enabled",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  }
+ ]
+}

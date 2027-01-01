@@ -1,0 +1,241 @@
+{
+ "name": "azurerm_eventgrid_system_topic_event_subscription",
+ "properties": {
+  "advanced_filter": {
+   "effect": "update"
+  },
+  "advanced_filter.bool_equals": {
+   "effect": "update"
+  },
+  "advanced_filter.is_not_null": {
+   "effect": "update"
+  },
+  "advanced_filter.is_null_or_undefined": {
+   "effect": "update"
+  },
+  "advanced_filter.key": {
+   "effect": "update"
+  },
+  "advanced_filter.number_greater_than": {
+   "effect": "update"
+  },
+  "advanced_filter.number_greater_than_or_equals": {
+   "effect": "update"
+  },
+  "advanced_filter.number_in": {
+   "effect": "update"
+  },
+  "advanced_filter.number_in_range": {
+   "effect": "update"
+  },
+  "advanced_filter.number_less_than": {
+   "effect": "update"
+  },
+  "advanced_filter.number_less_than_or_equals": {
+   "effect": "update"
+  },
+  "advanced_filter.number_not_in": {
+   "effect": "update"
+  },
+  "advanced_filter.number_not_in_range": {
+   "effect": "update"
+  },
+  "advanced_filter.string_begins_with": {
+   "effect": "update"
+  },
+  "advanced_filter.string_contains": {
+   "effect": "update"
+  },
+  "advanced_filter.string_ends_with": {
+   "effect": "update"
+  },
+  "advanced_filter.string_in": {
+   "effect": "update"
+  },
+  "advanced_filter.string_not_begins_with": {
+   "effect": "update"
+  },
+  "advanced_filter.string_not_contains": {
+   "effect": "update"
+  },
+  "advanced_filter.string_not_ends_with": {
+   "effect": "update"
+  },
+  "advanced_filter.string_not_in": {
+   "effect": "update"
+  },
+  "advanced_filter.value": {
+   "effect": "update"
+  },
+  "advanced_filter.values": {
+   "effect": "update"
+  },
+  "advanced_filtering_on_arrays_enabled": {
+   "effect": "update"
+  },
+  "azure_function_endpoint": {
+   "effect": "update"
+  },
+  "azure_function_endpoint.function_id": {
+   "effect": "update"
+  },
+  "azure_function_endpoint.max_events_per_batch": {
+   "effect": "update"
+  },
+  "azure_function_endpoint.preferred_batch_size_in_kilobytes": {
+   "effect": "update"
+  },
+  "dead_letter_identity": {
+   "effect": "update"
+  },
+  "dead_letter_identity.type": {
+   "effect": "update"
+  },
+  "dead_letter_identity.user_assigned_identity": {
+   "effect": "update"
+  },
+  "delivery_identity": {
+   "effect": "update"
+  },
+  "delivery_identity.type": {
+   "effect": "update"
+  },
+  "delivery_identity.user_assigned_identity": {
+   "effect": "update"
+  },
+  "delivery_property": {
+   "effect": "update"
+  },
+  "delivery_property.header_name": {
+   "effect": "update"
+  },
+  "delivery_property.secret": {
+   "effect": "update"
+  },
+  "delivery_property.source_field": {
+   "effect": "update"
+  },
+  "delivery_property.type": {
+   "effect": "update"
+  },
+  "delivery_property.value": {
+   "effect": "update"
+  },
+  "event_delivery_schema": {
+   "effect": "replace"
+  },
+  "eventhub_endpoint_id": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "eventhub_id": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "expiration_time_utc": {
+   "effect": "update"
+  },
+  "hybrid_connection_endpoint_id": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "hybrid_connection_id": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "included_event_types": {
+   "effect": "update"
+  },
+  "labels": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "retry_policy": {
+   "effect": "update"
+  },
+  "retry_policy.event_time_to_live": {
+   "effect": "update"
+  },
+  "retry_policy.max_delivery_attempts": {
+   "effect": "update"
+  },
+  "service_bus_queue_endpoint_id": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "service_bus_queue_id": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "service_bus_topic_endpoint_id": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "service_bus_topic_id": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "storage_blob_dead_letter_destination": {
+   "effect": "update"
+  },
+  "storage_blob_dead_letter_destination.storage_account_id": {
+   "effect": "update"
+  },
+  "storage_blob_dead_letter_destination.storage_blob_container_name": {
+   "effect": "update"
+  },
+  "storage_queue_endpoint": {
+   "effect": "update"
+  },
+  "storage_queue_endpoint.queue_message_time_to_live_in_seconds": {
+   "effect": "update"
+  },
+  "storage_queue_endpoint.queue_name": {
+   "effect": "update"
+  },
+  "storage_queue_endpoint.storage_account_id": {
+   "effect": "update"
+  },
+  "subject_filter": {
+   "effect": "update"
+  },
+  "subject_filter.case_sensitive": {
+   "effect": "update"
+  },
+  "subject_filter.subject_begins_with": {
+   "effect": "update"
+  },
+  "subject_filter.subject_ends_with": {
+   "effect": "update"
+  },
+  "system_topic": {
+   "effect": "replace"
+  },
+  "webhook_endpoint": {
+   "effect": "update"
+  },
+  "webhook_endpoint.active_directory_app_id_or_uri": {
+   "effect": "update"
+  },
+  "webhook_endpoint.active_directory_tenant_id": {
+   "effect": "update"
+  },
+  "webhook_endpoint.base_url": {
+   "effect": "update"
+  },
+  "webhook_endpoint.max_events_per_batch": {
+   "effect": "update"
+  },
+  "webhook_endpoint.preferred_batch_size_in_kilobytes": {
+   "effect": "update"
+  },
+  "webhook_endpoint.url": {
+   "effect": "update"
+  }
+ }
+}

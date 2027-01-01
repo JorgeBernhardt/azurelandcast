@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_marketplace_agreement",
+ "properties": {
+  "offer": {
+   "effect": "replace"
+  },
+  "plan": {
+   "effect": "replace"
+  },
+  "publisher": {
+   "effect": "replace"
+  }
+ }
+}

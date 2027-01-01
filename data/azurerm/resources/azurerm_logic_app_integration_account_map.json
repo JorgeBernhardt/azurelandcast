@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_logic_app_integration_account_map",
+ "properties": {
+  "content": {
+   "effect": "update"
+  },
+  "integration_account_name": {
+   "effect": "replace"
+  },
+  "map_type": {
+   "effect": "update"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

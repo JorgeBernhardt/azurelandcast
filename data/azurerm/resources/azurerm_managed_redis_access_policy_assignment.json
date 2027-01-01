@@ -1,0 +1,12 @@
+{
+ "name": "azurerm_managed_redis_access_policy_assignment",
+ "since": "4.60.0",
+ "properties": {
+  "managed_redis_id": {
+   "effect": "replace"
+  },
+  "object_id": {
+   "effect": "replace"
+  }
+ }
+}

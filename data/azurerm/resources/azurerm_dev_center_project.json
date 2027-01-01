@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_dev_center_project",
+ "properties": {
+  "description": {
+   "effect": "replace"
+  },
+  "dev_center_id": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update",
+   "since": "4.27.0"
+  },
+  "identity.identity_ids": {
+   "effect": "update",
+   "since": "4.27.0"
+  },
+  "identity.type": {
+   "effect": "update",
+   "since": "4.27.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "maximum_dev_boxes_per_user": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

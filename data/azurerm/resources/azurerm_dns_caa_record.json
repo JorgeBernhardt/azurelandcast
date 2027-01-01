@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_dns_caa_record",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "record": {
+   "effect": "update"
+  },
+  "record.flags": {
+   "effect": "update"
+  },
+  "record.tag": {
+   "effect": "update"
+  },
+  "record.value": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "ttl": {
+   "effect": "update"
+  },
+  "zone_name": {
+   "effect": "replace"
+  }
+ }
+}

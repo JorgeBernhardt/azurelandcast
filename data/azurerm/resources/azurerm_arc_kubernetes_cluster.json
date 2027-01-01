@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_arc_kubernetes_cluster",
+ "properties": {
+  "agent_public_key_certificate": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "replace"
+  },
+  "identity.type": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

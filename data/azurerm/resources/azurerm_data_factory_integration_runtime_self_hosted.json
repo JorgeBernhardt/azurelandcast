@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_data_factory_integration_runtime_self_hosted",
+ "properties": {
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "rbac_authorization": {
+   "effect": "replace"
+  },
+  "rbac_authorization.resource_id": {
+   "effect": "update"
+  },
+  "self_contained_interactive_authoring_enabled": {
+   "effect": "update"
+  }
+ }
+}

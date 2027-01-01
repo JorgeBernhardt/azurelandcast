@@ -1,0 +1,87 @@
+{
+ "name": "azurerm_horizondb_cluster",
+ "since": "5.15.0",
+ "properties": {
+  "administrator_login": {
+   "effect": "replace"
+  },
+  "administrator_password": {
+   "effect": "update"
+  },
+  "administrator_password_wo": {
+   "effect": "update"
+  },
+  "administrator_password_wo_version": {
+   "effect": "update"
+  },
+  "backup_retention_in_days": {
+   "effect": "update"
+  },
+  "compute.generation": {
+   "effect": "update"
+  },
+  "compute.processor": {
+   "effect": "update"
+  },
+  "compute.vcores": {
+   "effect": "update"
+  },
+  "geo_redundant_backup_enabled": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "point_in_time_restore": {
+   "effect": "replace"
+  },
+  "point_in_time_restore.point_in_time_utc": {
+   "effect": "replace"
+  },
+  "point_in_time_restore.source_horizondb_cluster_id": {
+   "effect": "replace"
+  },
+  "point_in_time_restore.source_location": {
+   "effect": "replace"
+  },
+  "postgresql_version": {
+   "effect": "replace"
+  },
+  "public_network_access": {
+   "effect": "update"
+  },
+  "read_write_pool": {
+   "effect": "update"
+  },
+  "read_write_pool.compute": {
+   "effect": "update"
+  },
+  "read_write_pool.high_availability_mode": {
+   "effect": "update"
+  },
+  "read_write_pool.name": {
+   "effect": "replace"
+  },
+  "read_write_pool.node_count": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

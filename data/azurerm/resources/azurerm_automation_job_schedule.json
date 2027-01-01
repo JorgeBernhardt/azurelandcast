@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_automation_job_schedule",
+ "properties": {
+  "automation_account_name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "run_on": {
+   "effect": "replace"
+  },
+  "runbook_name": {
+   "effect": "replace"
+  },
+  "schedule_name": {
+   "effect": "replace"
+  }
+ }
+}

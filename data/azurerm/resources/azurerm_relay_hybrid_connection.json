@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_relay_hybrid_connection",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "relay_namespace_name": {
+   "effect": "replace"
+  },
+  "requires_client_authorization": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "user_metadata": {
+   "effect": "update"
+  }
+ }
+}

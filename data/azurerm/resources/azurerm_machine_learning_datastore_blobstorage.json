@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_machine_learning_datastore_blobstorage",
+ "properties": {
+  "account_key": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "replace"
+  },
+  "is_default": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "service_data_auth_identity": {
+   "effect": "update"
+  },
+  "shared_access_signature": {
+   "effect": "update"
+  },
+  "storage_container_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "replace"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

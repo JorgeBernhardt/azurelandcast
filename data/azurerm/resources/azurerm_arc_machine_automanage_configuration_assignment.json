@@ -1,0 +1,12 @@
+{
+ "name": "azurerm_arc_machine_automanage_configuration_assignment",
+ "since": "4.2.0",
+ "properties": {
+  "arc_machine_id": {
+   "effect": "replace"
+  },
+  "configuration_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_app_service_slot_virtual_network_swift_connection",
+ "properties": {
+  "app_service_id": {
+   "effect": "replace"
+  },
+  "slot_name": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "update"
+  }
+ }
+}

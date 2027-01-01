@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_dev_test_global_vm_shutdown_schedule",
+ "properties": {
+  "daily_recurrence_time": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "notification_settings": {
+   "effect": "update"
+  },
+  "notification_settings.email": {
+   "effect": "update"
+  },
+  "notification_settings.enabled": {
+   "effect": "update"
+  },
+  "notification_settings.time_in_minutes": {
+   "effect": "update"
+  },
+  "notification_settings.webhook_url": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "timezone": {
+   "effect": "update"
+  },
+  "virtual_machine_id": {
+   "effect": "replace"
+  }
+ }
+}

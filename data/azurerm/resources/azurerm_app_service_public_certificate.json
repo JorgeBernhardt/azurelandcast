@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_app_service_public_certificate",
+ "properties": {
+  "app_service_name": {
+   "effect": "replace"
+  },
+  "blob": {
+   "effect": "replace"
+  },
+  "certificate_location": {
+   "effect": "replace"
+  },
+  "certificate_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

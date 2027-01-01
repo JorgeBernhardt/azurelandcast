@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_synapse_sql_pool_workload_group",
+ "properties": {
+  "importance": {
+   "effect": "update"
+  },
+  "max_resource_percent": {
+   "effect": "update"
+  },
+  "max_resource_percent_per_request": {
+   "effect": "update"
+  },
+  "min_resource_percent": {
+   "effect": "update"
+  },
+  "min_resource_percent_per_request": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "query_execution_timeout_in_seconds": {
+   "effect": "update"
+  },
+  "sql_pool_id": {
+   "effect": "replace"
+  }
+ }
+}

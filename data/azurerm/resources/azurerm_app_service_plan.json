@@ -1,0 +1,51 @@
+{
+ "name": "azurerm_app_service_plan",
+ "properties": {
+  "app_service_environment_id": {
+   "effect": "conditional"
+  },
+  "is_xenon": {
+   "effect": "update"
+  },
+  "kind": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "maximum_elastic_worker_count": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "per_site_scaling": {
+   "effect": "update"
+  },
+  "reserved": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "sku.capacity": {
+   "effect": "update"
+  },
+  "sku.size": {
+   "effect": "update"
+  },
+  "sku.tier": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zone_redundant": {
+   "effect": "replace"
+  }
+ },
+ "removed": "5.0.0"
+}

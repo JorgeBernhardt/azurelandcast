@@ -1,0 +1,42 @@
+{
+ "name": "azurerm_media_job",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "input_asset": {
+   "effect": "replace"
+  },
+  "input_asset.label": {
+   "effect": "replace"
+  },
+  "input_asset.name": {
+   "effect": "replace"
+  },
+  "media_services_account_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "output_asset": {
+   "effect": "replace"
+  },
+  "output_asset.label": {
+   "effect": "replace"
+  },
+  "output_asset.name": {
+   "effect": "replace"
+  },
+  "priority": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "transform_name": {
+   "effect": "replace"
+  }
+ },
+ "removed": "4.1.0"
+}

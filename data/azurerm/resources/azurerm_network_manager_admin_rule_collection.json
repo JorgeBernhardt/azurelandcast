@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_network_manager_admin_rule_collection",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_group_ids": {
+   "effect": "update"
+  },
+  "security_admin_configuration_id": {
+   "effect": "replace"
+  }
+ }
+}

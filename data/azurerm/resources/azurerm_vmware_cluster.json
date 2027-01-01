@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_vmware_cluster",
+ "properties": {
+  "cluster_node_count": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "replace"
+  },
+  "vmware_cloud_id": {
+   "effect": "replace"
+  }
+ }
+}

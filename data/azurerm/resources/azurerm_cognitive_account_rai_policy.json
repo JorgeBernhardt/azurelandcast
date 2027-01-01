@@ -1,0 +1,39 @@
+{
+ "name": "azurerm_cognitive_account_rai_policy",
+ "since": "4.17.0",
+ "properties": {
+  "base_policy_name": {
+   "effect": "replace"
+  },
+  "cognitive_account_id": {
+   "effect": "replace"
+  },
+  "content_filter": {
+   "effect": "update"
+  },
+  "content_filter.block_enabled": {
+   "effect": "update"
+  },
+  "content_filter.filter_enabled": {
+   "effect": "update"
+  },
+  "content_filter.name": {
+   "effect": "update"
+  },
+  "content_filter.severity_threshold": {
+   "effect": "update"
+  },
+  "content_filter.source": {
+   "effect": "update"
+  },
+  "mode": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

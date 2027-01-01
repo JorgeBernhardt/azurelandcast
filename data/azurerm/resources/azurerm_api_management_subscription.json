@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_api_management_subscription",
+ "properties": {
+  "allow_tracing": {
+   "effect": "update"
+  },
+  "api_id": {
+   "effect": "replace"
+  },
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "primary_key": {
+   "effect": "update"
+  },
+  "product_id": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "secondary_key": {
+   "effect": "update"
+  },
+  "state": {
+   "effect": "update"
+  },
+  "subscription_id": {
+   "effect": "replace"
+  },
+  "user_id": {
+   "effect": "replace"
+  }
+ }
+}

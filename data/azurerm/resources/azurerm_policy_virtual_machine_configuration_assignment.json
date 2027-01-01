@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_policy_virtual_machine_configuration_assignment",
+ "properties": {
+  "configuration": {
+   "effect": "update"
+  },
+  "configuration.assignment_type": {
+   "effect": "update"
+  },
+  "configuration.content_hash": {
+   "effect": "update"
+  },
+  "configuration.content_uri": {
+   "effect": "update"
+  },
+  "configuration.parameter": {
+   "effect": "update"
+  },
+  "configuration.version": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameter.name": {
+   "effect": "update"
+  },
+  "parameter.value": {
+   "effect": "update"
+  },
+  "virtual_machine_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "name": "azurerm_machine_learning_inference_cluster",
+ "properties": {
+  "cluster_purpose": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "replace"
+  },
+  "identity.identity_ids": {
+   "effect": "replace"
+  },
+  "identity.type": {
+   "effect": "replace"
+  },
+  "kubernetes_cluster_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "machine_learning_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "ssl": {
+   "effect": "replace"
+  },
+  "ssl.cert": {
+   "effect": "replace"
+  },
+  "ssl.cname": {
+   "effect": "replace"
+  },
+  "ssl.key": {
+   "effect": "replace"
+  },
+  "ssl.leaf_domain_label": {
+   "effect": "replace"
+  },
+  "ssl.overwrite_existing_domain": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "replace"
+  }
+ }
+}

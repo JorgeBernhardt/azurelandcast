@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_eventhub_namespace_schema_group",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "namespace_id": {
+   "effect": "replace"
+  },
+  "schema_compatibility": {
+   "effect": "replace"
+  },
+  "schema_type": {
+   "effect": "replace"
+  }
+ }
+}

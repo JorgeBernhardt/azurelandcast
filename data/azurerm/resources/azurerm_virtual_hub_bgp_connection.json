@@ -1,0 +1,28 @@
+{
+ "name": "azurerm_virtual_hub_bgp_connection",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "peer_asn": {
+   "effect": "replace"
+  },
+  "peer_ip": {
+   "effect": "replace"
+  },
+  "virtual_hub_id": {
+   "effect": "replace"
+  },
+  "virtual_network_connection_id": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.68.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  }
+ }
+}

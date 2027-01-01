@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_signalr_shared_private_link_resource",
+ "since": "4.29.0",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "request_message": {
+   "effect": "update"
+  },
+  "signalr_service_id": {
+   "effect": "replace"
+  },
+  "sub_resource_name": {
+   "effect": "replace"
+  },
+  "target_resource_id": {
+   "effect": "replace"
+  }
+ }
+}

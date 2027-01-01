@@ -1,0 +1,12 @@
+{
+ "name": "azurerm_resource_provider_feature_registration",
+ "since": "4.67.0",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "provider_name": {
+   "effect": "replace"
+  }
+ }
+}

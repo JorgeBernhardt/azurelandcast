@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_log_analytics_query_pack_query",
+ "properties": {
+  "additional_settings_json": {
+   "effect": "update"
+  },
+  "body": {
+   "effect": "update"
+  },
+  "categories": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "query_pack_id": {
+   "effect": "replace"
+  },
+  "resource_types": {
+   "effect": "update"
+  },
+  "solutions": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

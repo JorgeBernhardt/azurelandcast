@@ -1,0 +1,306 @@
+{
+ "name": "azurerm_function_app",
+ "properties": {
+  "active_directory.allowed_audiences": {
+   "effect": "update"
+  },
+  "active_directory.client_id": {
+   "effect": "update"
+  },
+  "active_directory.client_secret": {
+   "effect": "update"
+  },
+  "app_service_plan_id": {
+   "effect": "update"
+  },
+  "app_settings": {
+   "effect": "update"
+  },
+  "auth_settings": {
+   "effect": "update"
+  },
+  "auth_settings.active_directory": {
+   "effect": "update"
+  },
+  "auth_settings.additional_login_params": {
+   "effect": "update"
+  },
+  "auth_settings.allowed_external_redirect_urls": {
+   "effect": "update"
+  },
+  "auth_settings.default_provider": {
+   "effect": "update"
+  },
+  "auth_settings.enabled": {
+   "effect": "update"
+  },
+  "auth_settings.facebook": {
+   "effect": "update"
+  },
+  "auth_settings.google": {
+   "effect": "update"
+  },
+  "auth_settings.issuer": {
+   "effect": "update"
+  },
+  "auth_settings.microsoft": {
+   "effect": "update"
+  },
+  "auth_settings.runtime_version": {
+   "effect": "update"
+  },
+  "auth_settings.token_refresh_extension_hours": {
+   "effect": "update"
+  },
+  "auth_settings.token_store_enabled": {
+   "effect": "update"
+  },
+  "auth_settings.twitter": {
+   "effect": "update"
+  },
+  "auth_settings.unauthenticated_client_action": {
+   "effect": "update"
+  },
+  "client_cert_mode": {
+   "effect": "update"
+  },
+  "connection_string": {
+   "effect": "update"
+  },
+  "connection_string.name": {
+   "effect": "update"
+  },
+  "connection_string.type": {
+   "effect": "update"
+  },
+  "connection_string.value": {
+   "effect": "update"
+  },
+  "cors.allowed_origins": {
+   "effect": "update"
+  },
+  "cors.support_credentials": {
+   "effect": "update"
+  },
+  "daily_memory_time_quota": {
+   "effect": "update"
+  },
+  "enable_builtin_logging": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "facebook.app_id": {
+   "effect": "update"
+  },
+  "facebook.app_secret": {
+   "effect": "update"
+  },
+  "facebook.oauth_scopes": {
+   "effect": "update"
+  },
+  "google.client_id": {
+   "effect": "update"
+  },
+  "google.client_secret": {
+   "effect": "update"
+  },
+  "google.oauth_scopes": {
+   "effect": "update"
+  },
+  "headers.x_azure_fdid": {
+   "effect": "update"
+  },
+  "headers.x_fd_health_probe": {
+   "effect": "update"
+  },
+  "headers.x_forwarded_for": {
+   "effect": "update"
+  },
+  "headers.x_forwarded_host": {
+   "effect": "update"
+  },
+  "https_only": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "ip_restriction.action": {
+   "effect": "update"
+  },
+  "ip_restriction.headers": {
+   "effect": "update"
+  },
+  "ip_restriction.ip_address": {
+   "effect": "update"
+  },
+  "ip_restriction.name": {
+   "effect": "update"
+  },
+  "ip_restriction.priority": {
+   "effect": "update"
+  },
+  "ip_restriction.service_tag": {
+   "effect": "update"
+  },
+  "ip_restriction.virtual_network_subnet_id": {
+   "effect": "update"
+  },
+  "key_vault_reference_identity_id": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "microsoft.client_id": {
+   "effect": "update"
+  },
+  "microsoft.client_secret": {
+   "effect": "update"
+  },
+  "microsoft.oauth_scopes": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "os_type": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "scm_ip_restriction.action": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.headers": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.ip_address": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.name": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.priority": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.service_tag": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.virtual_network_subnet_id": {
+   "effect": "update"
+  },
+  "site_config": {
+   "effect": "update"
+  },
+  "site_config.always_on": {
+   "effect": "update"
+  },
+  "site_config.app_scale_limit": {
+   "effect": "update"
+  },
+  "site_config.auto_swap_slot_name": {
+   "effect": "update"
+  },
+  "site_config.cors": {
+   "effect": "update"
+  },
+  "site_config.dotnet_framework_version": {
+   "effect": "update"
+  },
+  "site_config.elastic_instance_minimum": {
+   "effect": "update"
+  },
+  "site_config.ftps_state": {
+   "effect": "update"
+  },
+  "site_config.health_check_path": {
+   "effect": "update"
+  },
+  "site_config.http2_enabled": {
+   "effect": "update"
+  },
+  "site_config.ip_restriction": {
+   "effect": "update"
+  },
+  "site_config.java_version": {
+   "effect": "update"
+  },
+  "site_config.linux_fx_version": {
+   "effect": "update"
+  },
+  "site_config.min_tls_version": {
+   "effect": "update"
+  },
+  "site_config.pre_warmed_instance_count": {
+   "effect": "update"
+  },
+  "site_config.runtime_scale_monitoring_enabled": {
+   "effect": "update"
+  },
+  "site_config.scm_ip_restriction": {
+   "effect": "update"
+  },
+  "site_config.scm_type": {
+   "effect": "update"
+  },
+  "site_config.scm_use_main_ip_restriction": {
+   "effect": "update"
+  },
+  "site_config.use_32_bit_worker_process": {
+   "effect": "update"
+  },
+  "site_config.vnet_route_all_enabled": {
+   "effect": "update"
+  },
+  "site_config.websockets_enabled": {
+   "effect": "update"
+  },
+  "source_control": {
+   "effect": "update"
+  },
+  "source_control.branch": {
+   "effect": "update"
+  },
+  "source_control.manual_integration": {
+   "effect": "update"
+  },
+  "source_control.repo_url": {
+   "effect": "update"
+  },
+  "source_control.rollback_enabled": {
+   "effect": "update"
+  },
+  "source_control.use_mercurial": {
+   "effect": "update"
+  },
+  "storage_account_access_key": {
+   "effect": "update"
+  },
+  "storage_account_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "twitter.consumer_key": {
+   "effect": "update"
+  },
+  "twitter.consumer_secret": {
+   "effect": "update"
+  },
+  "version": {
+   "effect": "update"
+  }
+ },
+ "removed": "5.0.0"
+}

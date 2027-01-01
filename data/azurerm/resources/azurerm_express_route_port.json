@@ -1,0 +1,59 @@
+{
+ "name": "azurerm_express_route_port",
+ "properties": {
+  "bandwidth_in_gbps": {
+   "effect": "replace"
+  },
+  "billing_type": {
+   "effect": "update"
+  },
+  "encapsulation": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "link.admin_enabled": {
+   "effect": "update"
+  },
+  "link.macsec_cak_keyvault_secret_id": {
+   "effect": "update"
+  },
+  "link.macsec_cipher": {
+   "effect": "update"
+  },
+  "link.macsec_ckn_keyvault_secret_id": {
+   "effect": "update"
+  },
+  "link.macsec_sci_enabled": {
+   "effect": "update"
+  },
+  "link1": {
+   "effect": "update"
+  },
+  "link2": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "peering_location": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

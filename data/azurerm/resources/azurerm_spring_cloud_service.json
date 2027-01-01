@@ -1,0 +1,164 @@
+{
+ "name": "azurerm_spring_cloud_service",
+ "properties": {
+  "build_agent_pool_size": {
+   "effect": "update"
+  },
+  "config_server_git_setting": {
+   "effect": "update"
+  },
+  "config_server_git_setting.http_basic_auth": {
+   "effect": "update"
+  },
+  "config_server_git_setting.label": {
+   "effect": "update"
+  },
+  "config_server_git_setting.repository": {
+   "effect": "update"
+  },
+  "config_server_git_setting.search_paths": {
+   "effect": "update"
+  },
+  "config_server_git_setting.ssh_auth": {
+   "effect": "update"
+  },
+  "config_server_git_setting.uri": {
+   "effect": "update"
+  },
+  "container_registry": {
+   "effect": "update"
+  },
+  "container_registry.name": {
+   "effect": "update"
+  },
+  "container_registry.password": {
+   "effect": "update"
+  },
+  "container_registry.server": {
+   "effect": "update"
+  },
+  "container_registry.username": {
+   "effect": "update"
+  },
+  "default_build_service": {
+   "effect": "update"
+  },
+  "default_build_service.container_registry_name": {
+   "effect": "update"
+  },
+  "http_basic_auth.password": {
+   "effect": "update"
+  },
+  "http_basic_auth.username": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "log_stream_public_endpoint_enabled": {
+   "effect": "update"
+  },
+  "managed_environment_id": {
+   "effect": "update"
+  },
+  "marketplace": {
+   "effect": "update"
+  },
+  "marketplace.plan": {
+   "effect": "update"
+  },
+  "marketplace.product": {
+   "effect": "update"
+  },
+  "marketplace.publisher": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network": {
+   "effect": "replace"
+  },
+  "network.app_network_resource_group": {
+   "effect": "replace"
+  },
+  "network.app_subnet_id": {
+   "effect": "replace"
+  },
+  "network.cidr_ranges": {
+   "effect": "replace"
+  },
+  "network.outbound_type": {
+   "effect": "replace"
+  },
+  "network.read_timeout_seconds": {
+   "effect": "update"
+  },
+  "network.service_runtime_network_resource_group": {
+   "effect": "replace"
+  },
+  "network.service_runtime_subnet_id": {
+   "effect": "replace"
+  },
+  "repository.http_basic_auth": {
+   "effect": "update"
+  },
+  "repository.label": {
+   "effect": "update"
+  },
+  "repository.name": {
+   "effect": "update"
+  },
+  "repository.pattern": {
+   "effect": "update"
+  },
+  "repository.search_paths": {
+   "effect": "update"
+  },
+  "repository.ssh_auth": {
+   "effect": "update"
+  },
+  "repository.uri": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "service_registry_enabled": {
+   "effect": "update"
+  },
+  "sku_name": {
+   "effect": "replace"
+  },
+  "sku_tier": {
+   "effect": "replace"
+  },
+  "ssh_auth.host_key": {
+   "effect": "update"
+  },
+  "ssh_auth.host_key_algorithm": {
+   "effect": "update"
+  },
+  "ssh_auth.private_key": {
+   "effect": "update"
+  },
+  "ssh_auth.strict_host_key_checking_enabled": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "trace": {
+   "effect": "update"
+  },
+  "trace.connection_string": {
+   "effect": "update"
+  },
+  "trace.sample_rate": {
+   "effect": "update"
+  },
+  "zone_redundant": {
+   "effect": "update"
+  }
+ }
+}

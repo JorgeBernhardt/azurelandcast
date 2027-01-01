@@ -1,0 +1,71 @@
+{
+ "name": "azurerm_dev_test_windows_virtual_machine",
+ "properties": {
+  "allow_claim": {
+   "effect": "update"
+  },
+  "disallow_public_ip_address": {
+   "effect": "replace"
+  },
+  "gallery_image_reference": {
+   "effect": "update"
+  },
+  "gallery_image_reference.offer": {
+   "effect": "replace"
+  },
+  "gallery_image_reference.publisher": {
+   "effect": "replace"
+  },
+  "gallery_image_reference.sku": {
+   "effect": "replace"
+  },
+  "gallery_image_reference.version": {
+   "effect": "replace"
+  },
+  "inbound_nat_rule": {
+   "effect": "replace"
+  },
+  "inbound_nat_rule.backend_port": {
+   "effect": "replace"
+  },
+  "inbound_nat_rule.protocol": {
+   "effect": "update"
+  },
+  "lab_name": {
+   "effect": "replace"
+  },
+  "lab_subnet_name": {
+   "effect": "replace"
+  },
+  "lab_virtual_network_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "notes": {
+   "effect": "update"
+  },
+  "password": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "size": {
+   "effect": "replace"
+  },
+  "storage_type": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "username": {
+   "effect": "replace"
+  }
+ }
+}

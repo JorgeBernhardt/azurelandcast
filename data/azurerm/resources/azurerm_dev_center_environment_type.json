@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_dev_center_environment_type",
+ "properties": {
+  "dev_center_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

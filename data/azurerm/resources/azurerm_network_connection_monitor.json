@@ -1,0 +1,149 @@
+{
+ "name": "azurerm_network_connection_monitor",
+ "properties": {
+  "endpoint": {
+   "effect": "update"
+  },
+  "endpoint.address": {
+   "effect": "update"
+  },
+  "endpoint.coverage_level": {
+   "effect": "update"
+  },
+  "endpoint.excluded_ip_addresses": {
+   "effect": "update"
+  },
+  "endpoint.filter": {
+   "effect": "update"
+  },
+  "endpoint.included_ip_addresses": {
+   "effect": "update"
+  },
+  "endpoint.name": {
+   "effect": "update"
+  },
+  "endpoint.target_resource_id": {
+   "effect": "update"
+  },
+  "endpoint.target_resource_type": {
+   "effect": "update"
+  },
+  "filter.item": {
+   "effect": "update"
+  },
+  "filter.type": {
+   "effect": "update"
+  },
+  "http_configuration.method": {
+   "effect": "update"
+  },
+  "http_configuration.path": {
+   "effect": "update"
+  },
+  "http_configuration.port": {
+   "effect": "update"
+  },
+  "http_configuration.prefer_https": {
+   "effect": "update"
+  },
+  "http_configuration.request_header": {
+   "effect": "update"
+  },
+  "http_configuration.valid_status_code_ranges": {
+   "effect": "update"
+  },
+  "icmp_configuration.trace_route_enabled": {
+   "effect": "update"
+  },
+  "item.address": {
+   "effect": "update"
+  },
+  "item.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_watcher_id": {
+   "effect": "replace"
+  },
+  "notes": {
+   "effect": "update"
+  },
+  "output_workspace_resource_ids": {
+   "effect": "update"
+  },
+  "request_header.name": {
+   "effect": "update"
+  },
+  "request_header.value": {
+   "effect": "update"
+  },
+  "success_threshold.checks_failed_percent": {
+   "effect": "update"
+  },
+  "success_threshold.round_trip_time_ms": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "tcp_configuration.destination_port_behavior": {
+   "effect": "update"
+  },
+  "tcp_configuration.port": {
+   "effect": "update"
+  },
+  "tcp_configuration.trace_route_enabled": {
+   "effect": "update"
+  },
+  "test_configuration": {
+   "effect": "update"
+  },
+  "test_configuration.http_configuration": {
+   "effect": "update"
+  },
+  "test_configuration.icmp_configuration": {
+   "effect": "update"
+  },
+  "test_configuration.name": {
+   "effect": "update"
+  },
+  "test_configuration.preferred_ip_version": {
+   "effect": "update"
+  },
+  "test_configuration.protocol": {
+   "effect": "update"
+  },
+  "test_configuration.success_threshold": {
+   "effect": "update"
+  },
+  "test_configuration.tcp_configuration": {
+   "effect": "update"
+  },
+  "test_configuration.test_frequency_in_seconds": {
+   "effect": "update"
+  },
+  "test_group": {
+   "effect": "update"
+  },
+  "test_group.destination_endpoints": {
+   "effect": "update"
+  },
+  "test_group.enabled": {
+   "effect": "update"
+  },
+  "test_group.name": {
+   "effect": "update"
+  },
+  "test_group.source_endpoints": {
+   "effect": "update"
+  },
+  "test_group.test_configuration_names": {
+   "effect": "update"
+  }
+ }
+}

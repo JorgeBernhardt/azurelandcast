@@ -1,0 +1,9 @@
+{
+ "name": "azurerm_security_center_auto_provisioning",
+ "properties": {
+  "auto_provision": {
+   "effect": "update"
+  }
+ },
+ "removed": "5.0.0"
+}

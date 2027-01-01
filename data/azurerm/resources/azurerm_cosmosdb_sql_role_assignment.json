@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_cosmosdb_sql_role_assignment",
+ "properties": {
+  "account_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "principal_id": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "role_definition_id": {
+   "effect": "update"
+  },
+  "scope": {
+   "effect": "replace"
+  }
+ }
+}

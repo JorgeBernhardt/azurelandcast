@@ -1,0 +1,36 @@
+{
+ "name": "azurerm_sentinel_alert_rule_anomaly_built_in",
+ "properties": {
+  "display_name": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "5.0.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "mode": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "5.0.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "name": "azurerm_network_security_perimeter_access_rule",
+ "since": "4.58.0",
+ "properties": {
+  "address_prefixes": {
+   "effect": "update"
+  },
+  "direction": {
+   "effect": "replace"
+  },
+  "fqdns": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_security_perimeter_profile_id": {
+   "effect": "replace"
+  },
+  "service_tags": {
+   "effect": "update"
+  },
+  "subscription_ids": {
+   "effect": "update"
+  }
+ }
+}

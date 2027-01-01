@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_network_interface_nat_rule_association",
+ "properties": {
+  "ip_configuration_name": {
+   "effect": "replace"
+  },
+  "nat_rule_id": {
+   "effect": "replace"
+  },
+  "network_interface_id": {
+   "effect": "replace"
+  }
+ }
+}

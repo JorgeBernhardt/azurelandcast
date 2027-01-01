@@ -1,0 +1,22 @@
+{
+ "name": "azurerm_log_analytics_linked_storage_account",
+ "properties": {
+  "data_source_type": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "storage_account_ids": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "replace",
+   "since": "4.35.0"
+  },
+  "workspace_resource_id": {
+   "effect": "replace",
+   "removed": "4.35.0"
+  }
+ }
+}

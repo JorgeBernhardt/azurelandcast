@@ -1,0 +1,68 @@
+{
+ "name": "azurerm_new_relic_monitor",
+ "properties": {
+  "account_creation_source": {
+   "effect": "replace"
+  },
+  "account_id": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "replace"
+  },
+  "identity.type": {
+   "effect": "replace"
+  },
+  "ingestion_key": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "org_creation_source": {
+   "effect": "replace"
+  },
+  "organization_id": {
+   "effect": "replace"
+  },
+  "plan": {
+   "effect": "replace"
+  },
+  "plan.billing_cycle": {
+   "effect": "replace"
+  },
+  "plan.effective_date": {
+   "effect": "replace"
+  },
+  "plan.plan_id": {
+   "effect": "replace"
+  },
+  "plan.usage_type": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "user": {
+   "effect": "replace"
+  },
+  "user.email": {
+   "effect": "replace"
+  },
+  "user.first_name": {
+   "effect": "replace"
+  },
+  "user.last_name": {
+   "effect": "replace"
+  },
+  "user.phone_number": {
+   "effect": "replace"
+  },
+  "user_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "name": "azurerm_dynatrace_monitor",
+ "since": "4.29.0",
+ "properties": {
+  "environment_info.environment_id": {
+   "effect": "update",
+   "since": "4.38.0"
+  },
+  "environment_properties": {
+   "effect": "update",
+   "since": "4.38.0"
+  },
+  "environment_properties.environment_info": {
+   "effect": "update",
+   "since": "4.38.0"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "marketplace_subscription": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "monitoring_enabled": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "plan": {
+   "effect": "replace"
+  },
+  "plan.billing_cycle": {
+   "effect": "update"
+  },
+  "plan.effective_date": {
+   "effect": "update"
+  },
+  "plan.plan": {
+   "effect": "update"
+  },
+  "plan.usage_type": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "user": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "user.country": {
+   "effect": "update"
+  },
+  "user.email": {
+   "effect": "update"
+  },
+  "user.first_name": {
+   "effect": "update"
+  },
+  "user.last_name": {
+   "effect": "update"
+  },
+  "user.phone_number": {
+   "effect": "update"
+  }
+ }
+}

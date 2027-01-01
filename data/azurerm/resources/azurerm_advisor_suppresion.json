@@ -1,0 +1,19 @@
+{
+ "name": "azurerm_advisor_suppresion",
+ "since": "4.3.0",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "recommendation_id": {
+   "effect": "replace"
+  },
+  "resource_id": {
+   "effect": "replace"
+  },
+  "ttl": {
+   "effect": "replace"
+  }
+ },
+ "removed": "4.29.0"
+}

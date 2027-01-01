@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_backup_protected_vm",
+ "properties": {
+  "backup_policy_id": {
+   "effect": "update"
+  },
+  "exclude_disk_luns": {
+   "effect": "update"
+  },
+  "include_disk_luns": {
+   "effect": "update"
+  },
+  "protection_state": {
+   "effect": "update"
+  },
+  "recovery_vault_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "source_vm_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_api_management_gateway",
+ "properties": {
+  "api_management_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "location_data": {
+   "effect": "update"
+  },
+  "location_data.city": {
+   "effect": "update"
+  },
+  "location_data.district": {
+   "effect": "update"
+  },
+  "location_data.name": {
+   "effect": "update"
+  },
+  "location_data.region": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

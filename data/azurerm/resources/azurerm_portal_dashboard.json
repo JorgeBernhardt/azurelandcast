@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_portal_dashboard",
+ "properties": {
+  "dashboard_properties": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

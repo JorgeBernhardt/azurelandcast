@@ -1,0 +1,327 @@
+{
+ "name": "azurerm_cdn_frontdoor_batch_rule_set",
+ "since": "4.81.0",
+ "properties": {
+  "actions.modify_request_header": {
+   "effect": "update"
+  },
+  "actions.modify_response_header": {
+   "effect": "update"
+  },
+  "actions.route_configuration_override": {
+   "effect": "update"
+  },
+  "actions.url_redirect": {
+   "effect": "update"
+  },
+  "actions.url_rewrite": {
+   "effect": "update"
+  },
+  "caching.behaviour": {
+   "effect": "update"
+  },
+  "caching.compression_enabled": {
+   "effect": "update"
+  },
+  "caching.duration": {
+   "effect": "update"
+  },
+  "caching.query_string_behaviour": {
+   "effect": "update"
+  },
+  "caching.query_string_parameters": {
+   "effect": "update"
+  },
+  "cdn_frontdoor_profile_id": {
+   "effect": "replace"
+  },
+  "client_port.operator": {
+   "effect": "update"
+  },
+  "client_port.values": {
+   "effect": "update"
+  },
+  "conditions.client_port": {
+   "effect": "update"
+  },
+  "conditions.device_type": {
+   "effect": "update"
+  },
+  "conditions.host_name": {
+   "effect": "update"
+  },
+  "conditions.http_version": {
+   "effect": "update"
+  },
+  "conditions.post_argument": {
+   "effect": "update"
+  },
+  "conditions.query_string": {
+   "effect": "update"
+  },
+  "conditions.remote_address": {
+   "effect": "update"
+  },
+  "conditions.request_body": {
+   "effect": "update"
+  },
+  "conditions.request_cookies": {
+   "effect": "update"
+  },
+  "conditions.request_file_extension": {
+   "effect": "update"
+  },
+  "conditions.request_filename": {
+   "effect": "update"
+  },
+  "conditions.request_header": {
+   "effect": "update"
+  },
+  "conditions.request_method": {
+   "effect": "update"
+  },
+  "conditions.request_path": {
+   "effect": "update"
+  },
+  "conditions.request_scheme": {
+   "effect": "update"
+  },
+  "conditions.request_url": {
+   "effect": "update"
+  },
+  "conditions.server_port": {
+   "effect": "update"
+  },
+  "conditions.socket_address": {
+   "effect": "update"
+  },
+  "conditions.ssl_protocol": {
+   "effect": "update"
+  },
+  "device_type.operator": {
+   "effect": "update"
+  },
+  "device_type.values": {
+   "effect": "update"
+  },
+  "host_name.operator": {
+   "effect": "update"
+  },
+  "host_name.transforms": {
+   "effect": "update"
+  },
+  "host_name.values": {
+   "effect": "update"
+  },
+  "http_version.operator": {
+   "effect": "update"
+  },
+  "http_version.values": {
+   "effect": "update"
+  },
+  "modify_request_header.header_name": {
+   "effect": "update"
+  },
+  "modify_request_header.header_value": {
+   "effect": "update"
+  },
+  "modify_request_header.operator": {
+   "effect": "update"
+  },
+  "modify_response_header.header_name": {
+   "effect": "update"
+  },
+  "modify_response_header.header_value": {
+   "effect": "update"
+  },
+  "modify_response_header.operator": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "origin_group.cdn_frontdoor_origin_group_id": {
+   "effect": "update"
+  },
+  "origin_group.forwarding_protocol": {
+   "effect": "update"
+  },
+  "post_argument.name": {
+   "effect": "update"
+  },
+  "post_argument.operator": {
+   "effect": "update"
+  },
+  "post_argument.transforms": {
+   "effect": "update"
+  },
+  "post_argument.values": {
+   "effect": "update"
+  },
+  "query_string.operator": {
+   "effect": "update"
+  },
+  "query_string.transforms": {
+   "effect": "update"
+  },
+  "query_string.values": {
+   "effect": "update"
+  },
+  "remote_address.operator": {
+   "effect": "update"
+  },
+  "remote_address.values": {
+   "effect": "update"
+  },
+  "request_body.operator": {
+   "effect": "update"
+  },
+  "request_body.transforms": {
+   "effect": "update"
+  },
+  "request_body.values": {
+   "effect": "update"
+  },
+  "request_cookies.name": {
+   "effect": "update"
+  },
+  "request_cookies.operator": {
+   "effect": "update"
+  },
+  "request_cookies.transforms": {
+   "effect": "update"
+  },
+  "request_cookies.values": {
+   "effect": "update"
+  },
+  "request_file_extension.operator": {
+   "effect": "update"
+  },
+  "request_file_extension.transforms": {
+   "effect": "update"
+  },
+  "request_file_extension.values": {
+   "effect": "update"
+  },
+  "request_filename.operator": {
+   "effect": "update"
+  },
+  "request_filename.transforms": {
+   "effect": "update"
+  },
+  "request_filename.values": {
+   "effect": "update"
+  },
+  "request_header.name": {
+   "effect": "update"
+  },
+  "request_header.operator": {
+   "effect": "update"
+  },
+  "request_header.transforms": {
+   "effect": "update"
+  },
+  "request_header.values": {
+   "effect": "update"
+  },
+  "request_method.operator": {
+   "effect": "update"
+  },
+  "request_method.values": {
+   "effect": "update"
+  },
+  "request_path.operator": {
+   "effect": "update"
+  },
+  "request_path.transforms": {
+   "effect": "update"
+  },
+  "request_path.values": {
+   "effect": "update"
+  },
+  "request_scheme.operator": {
+   "effect": "update"
+  },
+  "request_scheme.values": {
+   "effect": "update"
+  },
+  "request_url.operator": {
+   "effect": "update"
+  },
+  "request_url.transforms": {
+   "effect": "update"
+  },
+  "request_url.values": {
+   "effect": "update"
+  },
+  "route_configuration_override.caching": {
+   "effect": "update"
+  },
+  "route_configuration_override.origin_group": {
+   "effect": "update"
+  },
+  "rule": {
+   "effect": "update"
+  },
+  "rule.actions": {
+   "effect": "update"
+  },
+  "rule.behaviour_on_match": {
+   "effect": "update"
+  },
+  "rule.conditions": {
+   "effect": "update"
+  },
+  "rule.name": {
+   "effect": "update"
+  },
+  "rule.order": {
+   "effect": "update"
+  },
+  "server_port.operator": {
+   "effect": "update"
+  },
+  "server_port.values": {
+   "effect": "update"
+  },
+  "socket_address.operator": {
+   "effect": "update"
+  },
+  "socket_address.values": {
+   "effect": "update"
+  },
+  "ssl_protocol.operator": {
+   "effect": "update"
+  },
+  "ssl_protocol.values": {
+   "effect": "update"
+  },
+  "url_redirect.destination_fragment": {
+   "effect": "update"
+  },
+  "url_redirect.destination_host_name": {
+   "effect": "update"
+  },
+  "url_redirect.destination_path": {
+   "effect": "update"
+  },
+  "url_redirect.query_string": {
+   "effect": "update"
+  },
+  "url_redirect.redirect_protocol": {
+   "effect": "update"
+  },
+  "url_redirect.redirect_type": {
+   "effect": "update"
+  },
+  "url_rewrite.destination_path": {
+   "effect": "update"
+  },
+  "url_rewrite.preserve_unmatched_path_enabled": {
+   "effect": "update"
+  },
+  "url_rewrite.source_pattern": {
+   "effect": "update"
+  }
+ }
+}

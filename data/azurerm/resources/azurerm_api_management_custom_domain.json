@@ -1,0 +1,141 @@
+{
+ "name": "azurerm_api_management_custom_domain",
+ "properties": {
+  "api_management_id": {
+   "effect": "replace"
+  },
+  "developer_portal": {
+   "effect": "update"
+  },
+  "developer_portal.certificate": {
+   "effect": "update"
+  },
+  "developer_portal.certificate_password": {
+   "effect": "update"
+  },
+  "developer_portal.host_name": {
+   "effect": "update"
+  },
+  "developer_portal.key_vault_certificate_id": {
+   "effect": "update",
+   "since": "4.27.0"
+  },
+  "developer_portal.key_vault_id": {
+   "effect": "update",
+   "removed": "4.27.0"
+  },
+  "developer_portal.negotiate_client_certificate": {
+   "effect": "update"
+  },
+  "developer_portal.ssl_keyvault_identity_client_id": {
+   "effect": "update"
+  },
+  "gateway": {
+   "effect": "update"
+  },
+  "gateway.certificate": {
+   "effect": "update"
+  },
+  "gateway.certificate_password": {
+   "effect": "update"
+  },
+  "gateway.default_ssl_binding": {
+   "effect": "update"
+  },
+  "gateway.host_name": {
+   "effect": "update"
+  },
+  "gateway.key_vault_certificate_id": {
+   "effect": "update",
+   "since": "4.27.0"
+  },
+  "gateway.key_vault_id": {
+   "effect": "update",
+   "removed": "4.27.0"
+  },
+  "gateway.negotiate_client_certificate": {
+   "effect": "update"
+  },
+  "gateway.ssl_keyvault_identity_client_id": {
+   "effect": "update"
+  },
+  "management": {
+   "effect": "update"
+  },
+  "management.certificate": {
+   "effect": "update"
+  },
+  "management.certificate_password": {
+   "effect": "update"
+  },
+  "management.host_name": {
+   "effect": "update"
+  },
+  "management.key_vault_certificate_id": {
+   "effect": "update",
+   "since": "4.27.0"
+  },
+  "management.key_vault_id": {
+   "effect": "update",
+   "removed": "4.27.0"
+  },
+  "management.negotiate_client_certificate": {
+   "effect": "update"
+  },
+  "management.ssl_keyvault_identity_client_id": {
+   "effect": "update"
+  },
+  "portal": {
+   "effect": "update"
+  },
+  "portal.certificate": {
+   "effect": "update"
+  },
+  "portal.certificate_password": {
+   "effect": "update"
+  },
+  "portal.host_name": {
+   "effect": "update"
+  },
+  "portal.key_vault_certificate_id": {
+   "effect": "update",
+   "since": "4.27.0"
+  },
+  "portal.key_vault_id": {
+   "effect": "update",
+   "removed": "4.27.0"
+  },
+  "portal.negotiate_client_certificate": {
+   "effect": "update"
+  },
+  "portal.ssl_keyvault_identity_client_id": {
+   "effect": "update"
+  },
+  "scm": {
+   "effect": "update"
+  },
+  "scm.certificate": {
+   "effect": "update"
+  },
+  "scm.certificate_password": {
+   "effect": "update"
+  },
+  "scm.host_name": {
+   "effect": "update"
+  },
+  "scm.key_vault_certificate_id": {
+   "effect": "update",
+   "since": "4.27.0"
+  },
+  "scm.key_vault_id": {
+   "effect": "update",
+   "removed": "4.27.0"
+  },
+  "scm.negotiate_client_certificate": {
+   "effect": "update"
+  },
+  "scm.ssl_keyvault_identity_client_id": {
+   "effect": "update"
+  }
+ }
+}

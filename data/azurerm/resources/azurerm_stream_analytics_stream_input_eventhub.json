@@ -1,0 +1,47 @@
+{
+ "name": "azurerm_stream_analytics_stream_input_eventhub",
+ "properties": {
+  "authentication_mode": {
+   "effect": "update"
+  },
+  "eventhub_consumer_group_name": {
+   "effect": "update"
+  },
+  "eventhub_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "partition_key": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "serialization": {
+   "effect": "update"
+  },
+  "serialization.encoding": {
+   "effect": "update"
+  },
+  "serialization.field_delimiter": {
+   "effect": "update"
+  },
+  "serialization.type": {
+   "effect": "update"
+  },
+  "servicebus_namespace": {
+   "effect": "update"
+  },
+  "shared_access_policy_key": {
+   "effect": "update"
+  },
+  "shared_access_policy_name": {
+   "effect": "update"
+  },
+  "stream_analytics_job_name": {
+   "effect": "replace"
+  }
+ }
+}

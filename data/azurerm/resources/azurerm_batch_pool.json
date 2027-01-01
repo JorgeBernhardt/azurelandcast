@@ -1,0 +1,450 @@
+{
+ "name": "azurerm_batch_pool",
+ "properties": {
+  "account_name": {
+   "effect": "replace"
+  },
+  "auto_scale": {
+   "effect": "update"
+  },
+  "auto_scale.evaluation_interval": {
+   "effect": "update"
+  },
+  "auto_scale.formula": {
+   "effect": "update"
+  },
+  "auto_user.elevation_level": {
+   "effect": "update"
+  },
+  "auto_user.scope": {
+   "effect": "update"
+  },
+  "azure_blob_file_system.account_key": {
+   "effect": "update"
+  },
+  "azure_blob_file_system.account_name": {
+   "effect": "update"
+  },
+  "azure_blob_file_system.blobfuse_options": {
+   "effect": "update"
+  },
+  "azure_blob_file_system.container_name": {
+   "effect": "update"
+  },
+  "azure_blob_file_system.identity_id": {
+   "effect": "update"
+  },
+  "azure_blob_file_system.relative_mount_path": {
+   "effect": "update"
+  },
+  "azure_blob_file_system.sas_key": {
+   "effect": "update"
+  },
+  "azure_file_share.account_key": {
+   "effect": "update"
+  },
+  "azure_file_share.account_name": {
+   "effect": "update"
+  },
+  "azure_file_share.azure_file_url": {
+   "effect": "update"
+  },
+  "azure_file_share.mount_options": {
+   "effect": "update"
+  },
+  "azure_file_share.relative_mount_path": {
+   "effect": "update"
+  },
+  "certificate": {
+   "effect": "update",
+   "removed": "4.58.0"
+  },
+  "certificate.id": {
+   "effect": "update",
+   "removed": "4.58.0"
+  },
+  "certificate.store_location": {
+   "effect": "update",
+   "removed": "4.58.0"
+  },
+  "certificate.store_name": {
+   "effect": "update",
+   "removed": "4.58.0"
+  },
+  "certificate.visibility": {
+   "effect": "update",
+   "removed": "4.58.0"
+  },
+  "cifs_mount.mount_options": {
+   "effect": "update"
+  },
+  "cifs_mount.password": {
+   "effect": "update"
+  },
+  "cifs_mount.relative_mount_path": {
+   "effect": "update"
+  },
+  "cifs_mount.source": {
+   "effect": "update"
+  },
+  "cifs_mount.user_name": {
+   "effect": "update"
+  },
+  "container.image_name": {
+   "effect": "update"
+  },
+  "container.registry": {
+   "effect": "update"
+  },
+  "container.run_options": {
+   "effect": "update"
+  },
+  "container.working_directory": {
+   "effect": "update"
+  },
+  "container_configuration": {
+   "effect": "update"
+  },
+  "container_configuration.container_image_names": {
+   "effect": "replace"
+  },
+  "container_configuration.container_registries": {
+   "effect": "replace"
+  },
+  "container_configuration.type": {
+   "effect": "update"
+  },
+  "container_registries.password": {
+   "effect": "replace"
+  },
+  "container_registries.registry_server": {
+   "effect": "replace"
+  },
+  "container_registries.user_assigned_identity_id": {
+   "effect": "replace"
+  },
+  "container_registries.user_name": {
+   "effect": "replace"
+  },
+  "data_disks": {
+   "effect": "update"
+  },
+  "data_disks.caching": {
+   "effect": "update"
+  },
+  "data_disks.disk_size_gb": {
+   "effect": "update"
+  },
+  "data_disks.lun": {
+   "effect": "update"
+  },
+  "data_disks.storage_account_type": {
+   "effect": "update"
+  },
+  "disk_encryption": {
+   "effect": "update"
+  },
+  "disk_encryption.disk_encryption_target": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "replace"
+  },
+  "endpoint_configuration.backend_port": {
+   "effect": "replace"
+  },
+  "endpoint_configuration.frontend_port_range": {
+   "effect": "replace"
+  },
+  "endpoint_configuration.name": {
+   "effect": "replace"
+  },
+  "endpoint_configuration.network_security_group_rules": {
+   "effect": "replace"
+  },
+  "endpoint_configuration.protocol": {
+   "effect": "replace"
+  },
+  "extensions": {
+   "effect": "update"
+  },
+  "extensions.auto_upgrade_minor_version": {
+   "effect": "update"
+  },
+  "extensions.automatic_upgrade_enabled": {
+   "effect": "update"
+  },
+  "extensions.name": {
+   "effect": "update"
+  },
+  "extensions.protected_settings": {
+   "effect": "update"
+  },
+  "extensions.provision_after_extensions": {
+   "effect": "update"
+  },
+  "extensions.publisher": {
+   "effect": "update"
+  },
+  "extensions.settings_json": {
+   "effect": "update"
+  },
+  "extensions.type": {
+   "effect": "update"
+  },
+  "extensions.type_handler_version": {
+   "effect": "update"
+  },
+  "fixed_scale": {
+   "effect": "update"
+  },
+  "fixed_scale.node_deallocation_method": {
+   "effect": "update"
+  },
+  "fixed_scale.resize_timeout": {
+   "effect": "update"
+  },
+  "fixed_scale.target_dedicated_nodes": {
+   "effect": "update"
+  },
+  "fixed_scale.target_low_priority_nodes": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "inter_node_communication": {
+   "effect": "update"
+  },
+  "license_type": {
+   "effect": "update"
+  },
+  "linux_user_configuration.gid": {
+   "effect": "update"
+  },
+  "linux_user_configuration.ssh_private_key": {
+   "effect": "update"
+  },
+  "linux_user_configuration.uid": {
+   "effect": "update"
+  },
+  "max_tasks_per_node": {
+   "effect": "replace"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "mount": {
+   "effect": "update"
+  },
+  "mount.azure_blob_file_system": {
+   "effect": "update"
+  },
+  "mount.azure_file_share": {
+   "effect": "update"
+  },
+  "mount.cifs_mount": {
+   "effect": "update"
+  },
+  "mount.nfs_mount": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_configuration": {
+   "effect": "replace"
+  },
+  "network_configuration.accelerated_networking_enabled": {
+   "effect": "replace"
+  },
+  "network_configuration.dynamic_vnet_assignment_scope": {
+   "effect": "replace"
+  },
+  "network_configuration.endpoint_configuration": {
+   "effect": "replace"
+  },
+  "network_configuration.public_address_provisioning_type": {
+   "effect": "update"
+  },
+  "network_configuration.public_ips": {
+   "effect": "replace"
+  },
+  "network_configuration.subnet_id": {
+   "effect": "replace"
+  },
+  "network_security_group_rules.access": {
+   "effect": "replace"
+  },
+  "network_security_group_rules.priority": {
+   "effect": "replace"
+  },
+  "network_security_group_rules.source_address_prefix": {
+   "effect": "replace"
+  },
+  "network_security_group_rules.source_port_ranges": {
+   "effect": "replace"
+  },
+  "nfs_mount.mount_options": {
+   "effect": "update"
+  },
+  "nfs_mount.relative_mount_path": {
+   "effect": "update"
+  },
+  "nfs_mount.source": {
+   "effect": "update"
+  },
+  "node_agent_sku_id": {
+   "effect": "replace"
+  },
+  "node_placement": {
+   "effect": "update"
+  },
+  "node_placement.policy": {
+   "effect": "update"
+  },
+  "os_disk_placement": {
+   "effect": "update"
+  },
+  "resource_file.auto_storage_container_name": {
+   "effect": "update"
+  },
+  "resource_file.blob_prefix": {
+   "effect": "update"
+  },
+  "resource_file.file_mode": {
+   "effect": "update"
+  },
+  "resource_file.file_path": {
+   "effect": "update"
+  },
+  "resource_file.http_url": {
+   "effect": "update"
+  },
+  "resource_file.storage_container_url": {
+   "effect": "update"
+  },
+  "resource_file.user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "security_profile": {
+   "effect": "replace",
+   "since": "4.15.0"
+  },
+  "security_profile.host_encryption_enabled": {
+   "effect": "replace",
+   "since": "4.15.0"
+  },
+  "security_profile.secure_boot_enabled": {
+   "effect": "replace",
+   "since": "4.15.0"
+  },
+  "security_profile.security_type": {
+   "effect": "replace",
+   "since": "4.15.0"
+  },
+  "security_profile.vtpm_enabled": {
+   "effect": "replace",
+   "since": "4.15.0"
+  },
+  "start_task": {
+   "effect": "update"
+  },
+  "start_task.command_line": {
+   "effect": "update"
+  },
+  "start_task.common_environment_properties": {
+   "effect": "update"
+  },
+  "start_task.container": {
+   "effect": "update"
+  },
+  "start_task.resource_file": {
+   "effect": "update"
+  },
+  "start_task.task_retry_maximum": {
+   "effect": "update"
+  },
+  "start_task.user_identity": {
+   "effect": "update"
+  },
+  "start_task.wait_for_success": {
+   "effect": "update"
+  },
+  "stop_pending_resize_operation": {
+   "effect": "update"
+  },
+  "storage_image_reference": {
+   "effect": "replace"
+  },
+  "storage_image_reference.id": {
+   "effect": "replace"
+  },
+  "storage_image_reference.offer": {
+   "effect": "replace"
+  },
+  "storage_image_reference.publisher": {
+   "effect": "replace"
+  },
+  "storage_image_reference.sku": {
+   "effect": "replace"
+  },
+  "storage_image_reference.version": {
+   "effect": "replace"
+  },
+  "target_node_communication_mode": {
+   "effect": "update"
+  },
+  "task_scheduling_policy": {
+   "effect": "update"
+  },
+  "task_scheduling_policy.node_fill_type": {
+   "effect": "update"
+  },
+  "user_accounts": {
+   "effect": "update"
+  },
+  "user_accounts.elevation_level": {
+   "effect": "update"
+  },
+  "user_accounts.linux_user_configuration": {
+   "effect": "update"
+  },
+  "user_accounts.name": {
+   "effect": "update"
+  },
+  "user_accounts.password": {
+   "effect": "update"
+  },
+  "user_accounts.windows_user_configuration": {
+   "effect": "update"
+  },
+  "user_identity.auto_user": {
+   "effect": "update"
+  },
+  "user_identity.user_name": {
+   "effect": "update"
+  },
+  "vm_size": {
+   "effect": "replace"
+  },
+  "windows": {
+   "effect": "update"
+  },
+  "windows.enable_automatic_updates": {
+   "effect": "update"
+  },
+  "windows_user_configuration.login_mode": {
+   "effect": "update"
+  }
+ }
+}

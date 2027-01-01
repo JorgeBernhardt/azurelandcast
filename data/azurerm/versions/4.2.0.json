@@ -1,0 +1,33 @@
+{
+ "version": "4.2.0",
+ "newResources": [
+  "azurerm_arc_machine",
+  "azurerm_arc_machine_automanage_configuration_assignment"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_data_protection_backup_vault",
+   "property": "cross_region_restore_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "service_principal_type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_web_application_firewall_policy",
+   "property": "policy_settings.request_body_enforcement",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "waf_configuration.request_body_enforcement",
+   "from": "update"
+  }
+ ],
+ "changed": []
+}

@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_kusto_cosmosdb_data_connection",
+ "properties": {
+  "cosmosdb_container_id": {
+   "effect": "replace"
+  },
+  "kusto_database_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_identity_id": {
+   "effect": "replace"
+  },
+  "mapping_rule_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "retrieval_start_date": {
+   "effect": "replace"
+  },
+  "table_name": {
+   "effect": "replace"
+  }
+ }
+}

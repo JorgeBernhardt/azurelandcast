@@ -1,0 +1,51 @@
+{
+ "name": "azurerm_mssql_managed_database",
+ "properties": {
+  "long_term_retention_policy": {
+   "effect": "update"
+  },
+  "long_term_retention_policy.immutable_backups_enabled": {
+   "effect": "update",
+   "since": "4.54.0",
+   "removed": "4.71.0"
+  },
+  "long_term_retention_policy.monthly_retention": {
+   "effect": "update"
+  },
+  "long_term_retention_policy.week_of_year": {
+   "effect": "update"
+  },
+  "long_term_retention_policy.weekly_retention": {
+   "effect": "update"
+  },
+  "long_term_retention_policy.yearly_retention": {
+   "effect": "update"
+  },
+  "managed_instance_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "point_in_time_restore": {
+   "effect": "replace"
+  },
+  "point_in_time_restore.restore_point_in_time": {
+   "effect": "replace"
+  },
+  "point_in_time_restore.source_database_id": {
+   "effect": "replace"
+  },
+  "recover_database_id": {
+   "effect": "replace",
+   "since": "5.12.0"
+  },
+  "short_term_retention_days": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update",
+   "since": "4.9.0"
+  }
+ }
+}

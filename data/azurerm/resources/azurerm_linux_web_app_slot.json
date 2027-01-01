@@ -1,0 +1,823 @@
+{
+ "name": "azurerm_linux_web_app_slot",
+ "properties": {
+  "action.action_type": {
+   "effect": "update"
+  },
+  "action.minimum_process_execution_time": {
+   "effect": "update"
+  },
+  "active_directory.allowed_audiences": {
+   "effect": "update"
+  },
+  "active_directory.client_id": {
+   "effect": "update"
+  },
+  "active_directory.client_secret": {
+   "effect": "update"
+  },
+  "active_directory.client_secret_setting_name": {
+   "effect": "update"
+  },
+  "active_directory_v2.allowed_applications": {
+   "effect": "update"
+  },
+  "active_directory_v2.allowed_audiences": {
+   "effect": "update"
+  },
+  "active_directory_v2.allowed_groups": {
+   "effect": "update"
+  },
+  "active_directory_v2.allowed_identities": {
+   "effect": "update"
+  },
+  "active_directory_v2.client_id": {
+   "effect": "update"
+  },
+  "active_directory_v2.client_secret_certificate_thumbprint": {
+   "effect": "update"
+  },
+  "active_directory_v2.client_secret_setting_name": {
+   "effect": "update"
+  },
+  "active_directory_v2.jwt_allowed_client_applications": {
+   "effect": "update"
+  },
+  "active_directory_v2.jwt_allowed_groups": {
+   "effect": "update"
+  },
+  "active_directory_v2.login_parameters": {
+   "effect": "update"
+  },
+  "active_directory_v2.tenant_auth_endpoint": {
+   "effect": "update"
+  },
+  "active_directory_v2.www_authentication_disabled": {
+   "effect": "update"
+  },
+  "app_service_id": {
+   "effect": "update"
+  },
+  "app_settings": {
+   "effect": "update"
+  },
+  "apple_v2.client_id": {
+   "effect": "update"
+  },
+  "apple_v2.client_secret_setting_name": {
+   "effect": "update"
+  },
+  "apple_v2.login_scopes": {
+   "effect": "update"
+  },
+  "application_logs.azure_blob_storage": {
+   "effect": "update"
+  },
+  "application_logs.file_system_level": {
+   "effect": "update"
+  },
+  "application_stack.docker_image_name": {
+   "effect": "update"
+  },
+  "application_stack.docker_registry_password": {
+   "effect": "update"
+  },
+  "application_stack.docker_registry_url": {
+   "effect": "update"
+  },
+  "application_stack.docker_registry_username": {
+   "effect": "update"
+  },
+  "application_stack.dotnet_version": {
+   "effect": "update"
+  },
+  "application_stack.go_version": {
+   "effect": "update"
+  },
+  "application_stack.java_server": {
+   "effect": "update"
+  },
+  "application_stack.java_server_version": {
+   "effect": "update"
+  },
+  "application_stack.java_version": {
+   "effect": "update"
+  },
+  "application_stack.node_version": {
+   "effect": "update"
+  },
+  "application_stack.php_version": {
+   "effect": "update"
+  },
+  "application_stack.python_version": {
+   "effect": "update"
+  },
+  "application_stack.ruby_version": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "auth_settings": {
+   "effect": "update"
+  },
+  "auth_settings.active_directory": {
+   "effect": "update"
+  },
+  "auth_settings.additional_login_parameters": {
+   "effect": "update"
+  },
+  "auth_settings.allowed_external_redirect_urls": {
+   "effect": "update"
+  },
+  "auth_settings.default_provider": {
+   "effect": "update"
+  },
+  "auth_settings.enabled": {
+   "effect": "update"
+  },
+  "auth_settings.facebook": {
+   "effect": "update"
+  },
+  "auth_settings.github": {
+   "effect": "update"
+  },
+  "auth_settings.google": {
+   "effect": "update"
+  },
+  "auth_settings.issuer": {
+   "effect": "update"
+  },
+  "auth_settings.microsoft": {
+   "effect": "update"
+  },
+  "auth_settings.runtime_version": {
+   "effect": "update"
+  },
+  "auth_settings.token_refresh_extension_hours": {
+   "effect": "update"
+  },
+  "auth_settings.token_store_enabled": {
+   "effect": "update"
+  },
+  "auth_settings.twitter": {
+   "effect": "update"
+  },
+  "auth_settings.unauthenticated_client_action": {
+   "effect": "update"
+  },
+  "auth_settings_v2": {
+   "effect": "update"
+  },
+  "auth_settings_v2.active_directory_v2": {
+   "effect": "update"
+  },
+  "auth_settings_v2.apple_v2": {
+   "effect": "update"
+  },
+  "auth_settings_v2.auth_enabled": {
+   "effect": "update"
+  },
+  "auth_settings_v2.azure_static_web_app_v2": {
+   "effect": "update"
+  },
+  "auth_settings_v2.config_file_path": {
+   "effect": "update"
+  },
+  "auth_settings_v2.custom_oidc_v2": {
+   "effect": "update"
+  },
+  "auth_settings_v2.default_provider": {
+   "effect": "update"
+  },
+  "auth_settings_v2.excluded_paths": {
+   "effect": "update"
+  },
+  "auth_settings_v2.facebook_v2": {
+   "effect": "update"
+  },
+  "auth_settings_v2.forward_proxy_convention": {
+   "effect": "update"
+  },
+  "auth_settings_v2.forward_proxy_custom_host_header_name": {
+   "effect": "update"
+  },
+  "auth_settings_v2.forward_proxy_custom_scheme_header_name": {
+   "effect": "update"
+  },
+  "auth_settings_v2.github_v2": {
+   "effect": "update"
+  },
+  "auth_settings_v2.google_v2": {
+   "effect": "update"
+  },
+  "auth_settings_v2.http_route_api_prefix": {
+   "effect": "update"
+  },
+  "auth_settings_v2.login": {
+   "effect": "update"
+  },
+  "auth_settings_v2.microsoft_v2": {
+   "effect": "update"
+  },
+  "auth_settings_v2.require_authentication": {
+   "effect": "update"
+  },
+  "auth_settings_v2.require_https": {
+   "effect": "update"
+  },
+  "auth_settings_v2.runtime_version": {
+   "effect": "update"
+  },
+  "auth_settings_v2.twitter_v2": {
+   "effect": "update"
+  },
+  "auth_settings_v2.unauthenticated_action": {
+   "effect": "update"
+  },
+  "auto_heal_setting.action": {
+   "effect": "update"
+  },
+  "auto_heal_setting.trigger": {
+   "effect": "update"
+  },
+  "azure_blob_storage.level": {
+   "effect": "update"
+  },
+  "azure_blob_storage.retention_in_days": {
+   "effect": "update"
+  },
+  "azure_blob_storage.sas_url": {
+   "effect": "update"
+  },
+  "azure_blob_storage_http.retention_in_days": {
+   "effect": "update"
+  },
+  "azure_blob_storage_http.sas_url": {
+   "effect": "update"
+  },
+  "azure_static_web_app_v2.client_id": {
+   "effect": "update"
+  },
+  "backup": {
+   "effect": "update"
+  },
+  "backup.enabled": {
+   "effect": "update"
+  },
+  "backup.name": {
+   "effect": "update"
+  },
+  "backup.schedule": {
+   "effect": "update"
+  },
+  "backup.storage_account_url": {
+   "effect": "update"
+  },
+  "client_affinity_enabled": {
+   "effect": "update"
+  },
+  "client_certificate_enabled": {
+   "effect": "update"
+  },
+  "client_certificate_exclusion_paths": {
+   "effect": "update"
+  },
+  "client_certificate_mode": {
+   "effect": "update"
+  },
+  "connection_string": {
+   "effect": "update"
+  },
+  "connection_string.name": {
+   "effect": "update"
+  },
+  "connection_string.type": {
+   "effect": "update"
+  },
+  "connection_string.value": {
+   "effect": "update"
+  },
+  "cors.allowed_origins": {
+   "effect": "update"
+  },
+  "cors.support_credentials": {
+   "effect": "update"
+  },
+  "custom_oidc_v2.authorisation_endpoint": {
+   "effect": "update"
+  },
+  "custom_oidc_v2.certification_uri": {
+   "effect": "update"
+  },
+  "custom_oidc_v2.client_credential_method": {
+   "effect": "update"
+  },
+  "custom_oidc_v2.client_id": {
+   "effect": "update"
+  },
+  "custom_oidc_v2.client_secret_setting_name": {
+   "effect": "update"
+  },
+  "custom_oidc_v2.issuer_endpoint": {
+   "effect": "update"
+  },
+  "custom_oidc_v2.name": {
+   "effect": "update"
+  },
+  "custom_oidc_v2.name_claim_type": {
+   "effect": "update"
+  },
+  "custom_oidc_v2.openid_configuration_endpoint": {
+   "effect": "update"
+  },
+  "custom_oidc_v2.scopes": {
+   "effect": "update"
+  },
+  "custom_oidc_v2.token_endpoint": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "end_to_end_tls_encryption_enabled": {
+   "effect": "update",
+   "since": "5.6.0"
+  },
+  "facebook.app_id": {
+   "effect": "update"
+  },
+  "facebook.app_secret": {
+   "effect": "update"
+  },
+  "facebook.app_secret_setting_name": {
+   "effect": "update"
+  },
+  "facebook.oauth_scopes": {
+   "effect": "update"
+  },
+  "facebook_v2.app_id": {
+   "effect": "update"
+  },
+  "facebook_v2.app_secret_setting_name": {
+   "effect": "update"
+  },
+  "facebook_v2.graph_api_version": {
+   "effect": "update"
+  },
+  "facebook_v2.login_scopes": {
+   "effect": "update"
+  },
+  "file_system.retention_in_days": {
+   "effect": "update"
+  },
+  "file_system.retention_in_mb": {
+   "effect": "update"
+  },
+  "ftp_publish_basic_authentication_enabled": {
+   "effect": "update"
+  },
+  "github.client_id": {
+   "effect": "update"
+  },
+  "github.client_secret": {
+   "effect": "update"
+  },
+  "github.client_secret_setting_name": {
+   "effect": "update"
+  },
+  "github.oauth_scopes": {
+   "effect": "update"
+  },
+  "github_v2.client_id": {
+   "effect": "update"
+  },
+  "github_v2.client_secret_setting_name": {
+   "effect": "update"
+  },
+  "github_v2.login_scopes": {
+   "effect": "update"
+  },
+  "google.client_id": {
+   "effect": "update"
+  },
+  "google.client_secret": {
+   "effect": "update"
+  },
+  "google.client_secret_setting_name": {
+   "effect": "update"
+  },
+  "google.oauth_scopes": {
+   "effect": "update"
+  },
+  "google_v2.allowed_audiences": {
+   "effect": "update"
+  },
+  "google_v2.client_id": {
+   "effect": "update"
+  },
+  "google_v2.client_secret_setting_name": {
+   "effect": "update"
+  },
+  "google_v2.login_scopes": {
+   "effect": "update"
+  },
+  "headers.x_azure_fdid": {
+   "effect": "update"
+  },
+  "headers.x_fd_health_probe": {
+   "effect": "update"
+  },
+  "headers.x_forwarded_for": {
+   "effect": "update"
+  },
+  "headers.x_forwarded_host": {
+   "effect": "update"
+  },
+  "http_logs.azure_blob_storage": {
+   "effect": "update"
+  },
+  "http_logs.file_system": {
+   "effect": "update"
+  },
+  "https_only": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "ip_restriction.action": {
+   "effect": "update"
+  },
+  "ip_restriction.description": {
+   "effect": "update"
+  },
+  "ip_restriction.headers": {
+   "effect": "update"
+  },
+  "ip_restriction.ip_address": {
+   "effect": "update"
+  },
+  "ip_restriction.name": {
+   "effect": "update"
+  },
+  "ip_restriction.priority": {
+   "effect": "update"
+  },
+  "ip_restriction.service_tag": {
+   "effect": "update"
+  },
+  "ip_restriction.virtual_network_backup_restore_enabled": {
+   "effect": "update",
+   "since": "4.24.0",
+   "removed": "4.54.0"
+  },
+  "ip_restriction.virtual_network_subnet_id": {
+   "effect": "update"
+  },
+  "key_vault_reference_identity_id": {
+   "effect": "update"
+  },
+  "login.allowed_external_redirect_urls": {
+   "effect": "update"
+  },
+  "login.cookie_expiration_convention": {
+   "effect": "update"
+  },
+  "login.cookie_expiration_time": {
+   "effect": "update"
+  },
+  "login.logout_endpoint": {
+   "effect": "update"
+  },
+  "login.nonce_expiration_time": {
+   "effect": "update"
+  },
+  "login.preserve_url_fragments_for_logins": {
+   "effect": "update"
+  },
+  "login.token_refresh_extension_time": {
+   "effect": "update"
+  },
+  "login.token_store_enabled": {
+   "effect": "update"
+  },
+  "login.token_store_path": {
+   "effect": "update"
+  },
+  "login.token_store_sas_setting_name": {
+   "effect": "update"
+  },
+  "login.validate_nonce": {
+   "effect": "update"
+  },
+  "logs": {
+   "effect": "update"
+  },
+  "logs.application_logs": {
+   "effect": "update"
+  },
+  "logs.detailed_error_messages": {
+   "effect": "update"
+  },
+  "logs.failed_request_tracing": {
+   "effect": "update"
+  },
+  "logs.http_logs": {
+   "effect": "update"
+  },
+  "microsoft.client_id": {
+   "effect": "update"
+  },
+  "microsoft.client_secret": {
+   "effect": "update"
+  },
+  "microsoft.client_secret_setting_name": {
+   "effect": "update"
+  },
+  "microsoft.oauth_scopes": {
+   "effect": "update"
+  },
+  "microsoft_v2.allowed_audiences": {
+   "effect": "update"
+  },
+  "microsoft_v2.client_id": {
+   "effect": "update"
+  },
+  "microsoft_v2.client_secret_setting_name": {
+   "effect": "update"
+  },
+  "microsoft_v2.login_scopes": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "requests.count": {
+   "effect": "update"
+  },
+  "requests.interval": {
+   "effect": "update"
+  },
+  "schedule.frequency_interval": {
+   "effect": "update"
+  },
+  "schedule.frequency_unit": {
+   "effect": "update"
+  },
+  "schedule.keep_at_least_one_backup": {
+   "effect": "update"
+  },
+  "schedule.retention_period_days": {
+   "effect": "update"
+  },
+  "schedule.start_time": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.action": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.description": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.headers": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.ip_address": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.name": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.priority": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.service_tag": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.virtual_network_subnet_id": {
+   "effect": "update"
+  },
+  "service_plan_id": {
+   "effect": "update"
+  },
+  "site_config": {
+   "effect": "update"
+  },
+  "site_config.always_on": {
+   "effect": "update"
+  },
+  "site_config.api_definition_url": {
+   "effect": "update"
+  },
+  "site_config.api_management_api_id": {
+   "effect": "update"
+  },
+  "site_config.app_command_line": {
+   "effect": "update"
+  },
+  "site_config.application_stack": {
+   "effect": "update"
+  },
+  "site_config.auto_heal_setting": {
+   "effect": "update"
+  },
+  "site_config.auto_swap_slot_name": {
+   "effect": "update"
+  },
+  "site_config.container_registry_managed_identity_client_id": {
+   "effect": "update"
+  },
+  "site_config.container_registry_use_managed_identity": {
+   "effect": "update"
+  },
+  "site_config.cors": {
+   "effect": "update"
+  },
+  "site_config.default_documents": {
+   "effect": "update"
+  },
+  "site_config.ftps_state": {
+   "effect": "update"
+  },
+  "site_config.health_check_eviction_time_in_min": {
+   "effect": "update"
+  },
+  "site_config.health_check_path": {
+   "effect": "update"
+  },
+  "site_config.http2_enabled": {
+   "effect": "update"
+  },
+  "site_config.ip_restriction": {
+   "effect": "update"
+  },
+  "site_config.ip_restriction_default_action": {
+   "effect": "update"
+  },
+  "site_config.load_balancing_mode": {
+   "effect": "update"
+  },
+  "site_config.local_mysql_enabled": {
+   "effect": "update"
+  },
+  "site_config.managed_pipeline_mode": {
+   "effect": "update"
+  },
+  "site_config.minimum_tls_cipher_suite": {
+   "effect": "update",
+   "since": "4.74.0"
+  },
+  "site_config.minimum_tls_version": {
+   "effect": "update"
+  },
+  "site_config.remote_debugging_enabled": {
+   "effect": "update"
+  },
+  "site_config.remote_debugging_version": {
+   "effect": "update"
+  },
+  "site_config.scm_ip_restriction": {
+   "effect": "update"
+  },
+  "site_config.scm_ip_restriction_default_action": {
+   "effect": "update"
+  },
+  "site_config.scm_minimum_tls_version": {
+   "effect": "update"
+  },
+  "site_config.scm_use_main_ip_restriction": {
+   "effect": "update"
+  },
+  "site_config.use_32_bit_worker": {
+   "effect": "update"
+  },
+  "site_config.vnet_route_all_enabled": {
+   "effect": "update"
+  },
+  "site_config.websockets_enabled": {
+   "effect": "update"
+  },
+  "site_config.worker_count": {
+   "effect": "update"
+  },
+  "slow_request.count": {
+   "effect": "update"
+  },
+  "slow_request.interval": {
+   "effect": "update"
+  },
+  "slow_request.path": {
+   "effect": "update",
+   "removed": "4.25.0"
+  },
+  "slow_request.time_taken": {
+   "effect": "update"
+  },
+  "slow_request_with_path.count": {
+   "effect": "update"
+  },
+  "slow_request_with_path.interval": {
+   "effect": "update"
+  },
+  "slow_request_with_path.path": {
+   "effect": "update"
+  },
+  "slow_request_with_path.time_taken": {
+   "effect": "update"
+  },
+  "status_code.count": {
+   "effect": "update"
+  },
+  "status_code.interval": {
+   "effect": "update"
+  },
+  "status_code.path": {
+   "effect": "update"
+  },
+  "status_code.status_code_range": {
+   "effect": "update"
+  },
+  "status_code.sub_status": {
+   "effect": "update"
+  },
+  "status_code.win32_status_code": {
+   "effect": "update"
+  },
+  "storage_account": {
+   "effect": "update"
+  },
+  "storage_account.access_key": {
+   "effect": "update"
+  },
+  "storage_account.account_name": {
+   "effect": "update"
+  },
+  "storage_account.mount_path": {
+   "effect": "update"
+  },
+  "storage_account.name": {
+   "effect": "update"
+  },
+  "storage_account.share_name": {
+   "effect": "update"
+  },
+  "storage_account.type": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "trigger.requests": {
+   "effect": "update"
+  },
+  "trigger.slow_request": {
+   "effect": "update"
+  },
+  "trigger.slow_request_with_path": {
+   "effect": "update"
+  },
+  "trigger.status_code": {
+   "effect": "update"
+  },
+  "twitter.consumer_key": {
+   "effect": "update"
+  },
+  "twitter.consumer_secret": {
+   "effect": "update"
+  },
+  "twitter.consumer_secret_setting_name": {
+   "effect": "update"
+  },
+  "twitter_v2.consumer_key": {
+   "effect": "update"
+  },
+  "twitter_v2.consumer_secret_setting_name": {
+   "effect": "update"
+  },
+  "virtual_network_backup_restore_enabled": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "virtual_network_subnet_id": {
+   "effect": "update"
+  },
+  "vnet_image_pull_enabled": {
+   "effect": "update",
+   "since": "4.36.0"
+  },
+  "webdeploy_publish_basic_authentication_enabled": {
+   "effect": "update"
+  },
+  "zip_deploy_file": {
+   "effect": "update"
+  }
+ }
+}

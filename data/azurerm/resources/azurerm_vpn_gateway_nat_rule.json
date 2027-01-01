@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_vpn_gateway_nat_rule",
+ "properties": {
+  "external_mapping": {
+   "effect": "update"
+  },
+  "external_mapping.address_space": {
+   "effect": "update"
+  },
+  "external_mapping.port_range": {
+   "effect": "update"
+  },
+  "internal_mapping": {
+   "effect": "update"
+  },
+  "internal_mapping.address_space": {
+   "effect": "update"
+  },
+  "internal_mapping.port_range": {
+   "effect": "update"
+  },
+  "ip_configuration_id": {
+   "effect": "update"
+  },
+  "mode": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "type": {
+   "effect": "replace"
+  },
+  "vpn_gateway_id": {
+   "effect": "replace"
+  }
+ }
+}

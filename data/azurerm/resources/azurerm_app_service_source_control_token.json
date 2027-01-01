@@ -1,0 +1,15 @@
+{
+ "name": "azurerm_app_service_source_control_token",
+ "properties": {
+  "token": {
+   "effect": "update"
+  },
+  "token_secret": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "update"
+  }
+ },
+ "removed": "5.0.0"
+}

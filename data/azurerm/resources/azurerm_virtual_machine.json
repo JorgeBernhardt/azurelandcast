@@ -1,0 +1,242 @@
+{
+ "name": "azurerm_virtual_machine",
+ "properties": {
+  "additional_capabilities": {
+   "effect": "update"
+  },
+  "additional_capabilities.ultra_ssd_enabled": {
+   "effect": "replace"
+  },
+  "additional_unattend_config.component": {
+   "effect": "update"
+  },
+  "additional_unattend_config.content": {
+   "effect": "update"
+  },
+  "additional_unattend_config.pass": {
+   "effect": "update"
+  },
+  "additional_unattend_config.setting_name": {
+   "effect": "update"
+  },
+  "availability_set_id": {
+   "effect": "replace"
+  },
+  "boot_diagnostics": {
+   "effect": "update"
+  },
+  "boot_diagnostics.enabled": {
+   "effect": "update"
+  },
+  "boot_diagnostics.storage_uri": {
+   "effect": "update"
+  },
+  "delete_data_disks_on_termination": {
+   "effect": "update"
+  },
+  "delete_os_disk_on_termination": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "license_type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_interface_ids": {
+   "effect": "update"
+  },
+  "os_profile": {
+   "effect": "update"
+  },
+  "os_profile.admin_password": {
+   "effect": "update"
+  },
+  "os_profile.admin_username": {
+   "effect": "update"
+  },
+  "os_profile.computer_name": {
+   "effect": "replace"
+  },
+  "os_profile.custom_data": {
+   "effect": "replace"
+  },
+  "os_profile_linux_config": {
+   "effect": "update"
+  },
+  "os_profile_linux_config.disable_password_authentication": {
+   "effect": "update"
+  },
+  "os_profile_linux_config.ssh_keys": {
+   "effect": "update"
+  },
+  "os_profile_secrets": {
+   "effect": "update"
+  },
+  "os_profile_secrets.source_vault_id": {
+   "effect": "update"
+  },
+  "os_profile_secrets.vault_certificates": {
+   "effect": "update"
+  },
+  "os_profile_windows_config": {
+   "effect": "update"
+  },
+  "os_profile_windows_config.additional_unattend_config": {
+   "effect": "update"
+  },
+  "os_profile_windows_config.enable_automatic_upgrades": {
+   "effect": "update"
+  },
+  "os_profile_windows_config.provision_vm_agent": {
+   "effect": "update"
+  },
+  "os_profile_windows_config.timezone": {
+   "effect": "replace"
+  },
+  "os_profile_windows_config.winrm": {
+   "effect": "update"
+  },
+  "plan": {
+   "effect": "update"
+  },
+  "plan.name": {
+   "effect": "update"
+  },
+  "plan.product": {
+   "effect": "update"
+  },
+  "plan.publisher": {
+   "effect": "update"
+  },
+  "primary_network_interface_id": {
+   "effect": "update"
+  },
+  "proximity_placement_group_id": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "ssh_keys.key_data": {
+   "effect": "update"
+  },
+  "ssh_keys.path": {
+   "effect": "update"
+  },
+  "storage_data_disk": {
+   "effect": "update"
+  },
+  "storage_data_disk.caching": {
+   "effect": "update"
+  },
+  "storage_data_disk.create_option": {
+   "effect": "update"
+  },
+  "storage_data_disk.disk_size_gb": {
+   "effect": "update"
+  },
+  "storage_data_disk.lun": {
+   "effect": "update"
+  },
+  "storage_data_disk.managed_disk_id": {
+   "effect": "update"
+  },
+  "storage_data_disk.managed_disk_type": {
+   "effect": "update"
+  },
+  "storage_data_disk.name": {
+   "effect": "update"
+  },
+  "storage_data_disk.vhd_uri": {
+   "effect": "update"
+  },
+  "storage_data_disk.write_accelerator_enabled": {
+   "effect": "update"
+  },
+  "storage_image_reference": {
+   "effect": "replace"
+  },
+  "storage_image_reference.id": {
+   "effect": "replace"
+  },
+  "storage_image_reference.offer": {
+   "effect": "replace"
+  },
+  "storage_image_reference.publisher": {
+   "effect": "replace"
+  },
+  "storage_image_reference.sku": {
+   "effect": "replace"
+  },
+  "storage_image_reference.version": {
+   "effect": "replace"
+  },
+  "storage_os_disk": {
+   "effect": "update"
+  },
+  "storage_os_disk.caching": {
+   "effect": "update"
+  },
+  "storage_os_disk.create_option": {
+   "effect": "update"
+  },
+  "storage_os_disk.disk_size_gb": {
+   "effect": "update"
+  },
+  "storage_os_disk.image_uri": {
+   "effect": "update"
+  },
+  "storage_os_disk.managed_disk_id": {
+   "effect": "replace"
+  },
+  "storage_os_disk.managed_disk_type": {
+   "effect": "update"
+  },
+  "storage_os_disk.name": {
+   "effect": "update"
+  },
+  "storage_os_disk.os_type": {
+   "effect": "update"
+  },
+  "storage_os_disk.vhd_uri": {
+   "effect": "replace"
+  },
+  "storage_os_disk.write_accelerator_enabled": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "vault_certificates.certificate_store": {
+   "effect": "update"
+  },
+  "vault_certificates.certificate_url": {
+   "effect": "update"
+  },
+  "vm_size": {
+   "effect": "update"
+  },
+  "winrm.certificate_url": {
+   "effect": "update"
+  },
+  "winrm.protocol": {
+   "effect": "update"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

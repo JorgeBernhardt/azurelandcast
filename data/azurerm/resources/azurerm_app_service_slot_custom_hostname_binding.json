@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_app_service_slot_custom_hostname_binding",
+ "properties": {
+  "app_service_slot_id": {
+   "effect": "replace"
+  },
+  "hostname": {
+   "effect": "replace"
+  },
+  "ssl_state": {
+   "effect": "replace"
+  },
+  "thumbprint": {
+   "effect": "replace"
+  }
+ }
+}

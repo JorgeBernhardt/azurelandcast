@@ -1,0 +1,24 @@
+{
+ "name": "azurerm_mssql_job_schedule",
+ "since": "4.16.0",
+ "properties": {
+  "enabled": {
+   "effect": "update"
+  },
+  "end_time": {
+   "effect": "update"
+  },
+  "interval": {
+   "effect": "update"
+  },
+  "job_id": {
+   "effect": "replace"
+  },
+  "start_time": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "name": "azurerm_mssql_virtual_machine_group",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sql_image_offer": {
+   "effect": "replace"
+  },
+  "sql_image_sku": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "wsfc_domain_profile": {
+   "effect": "update"
+  },
+  "wsfc_domain_profile.cluster_bootstrap_account_name": {
+   "effect": "replace"
+  },
+  "wsfc_domain_profile.cluster_operator_account_name": {
+   "effect": "replace"
+  },
+  "wsfc_domain_profile.cluster_subnet_type": {
+   "effect": "replace"
+  },
+  "wsfc_domain_profile.fqdn": {
+   "effect": "replace"
+  },
+  "wsfc_domain_profile.organizational_unit_path": {
+   "effect": "replace"
+  },
+  "wsfc_domain_profile.sql_service_account_name": {
+   "effect": "replace"
+  },
+  "wsfc_domain_profile.storage_account_primary_key": {
+   "effect": "update"
+  },
+  "wsfc_domain_profile.storage_account_url": {
+   "effect": "replace"
+  }
+ }
+}

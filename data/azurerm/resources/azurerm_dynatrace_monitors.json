@@ -1,0 +1,64 @@
+{
+ "name": "azurerm_dynatrace_monitors",
+ "since": "4.9.0",
+ "properties": {
+  "identity": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "marketplace_subscription": {
+   "effect": "update"
+  },
+  "monitoring_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "plan": {
+   "effect": "replace"
+  },
+  "plan.billing_cycle": {
+   "effect": "update"
+  },
+  "plan.effective_date": {
+   "effect": "update"
+  },
+  "plan.plan": {
+   "effect": "update"
+  },
+  "plan.usage_type": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "user": {
+   "effect": "update"
+  },
+  "user.country": {
+   "effect": "update"
+  },
+  "user.email": {
+   "effect": "update"
+  },
+  "user.first_name": {
+   "effect": "update"
+  },
+  "user.last_name": {
+   "effect": "update"
+  },
+  "user.phone_number": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.29.0"
+}

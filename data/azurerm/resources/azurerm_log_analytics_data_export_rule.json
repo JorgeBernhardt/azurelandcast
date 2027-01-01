@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_log_analytics_data_export_rule",
+ "properties": {
+  "destination_resource_id": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "table_names": {
+   "effect": "update"
+  },
+  "workspace_resource_id": {
+   "effect": "replace"
+  }
+ }
+}

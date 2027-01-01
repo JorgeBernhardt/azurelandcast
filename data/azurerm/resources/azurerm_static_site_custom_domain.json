@@ -1,0 +1,15 @@
+{
+ "name": "azurerm_static_site_custom_domain",
+ "properties": {
+  "domain_name": {
+   "effect": "replace"
+  },
+  "static_site_id": {
+   "effect": "replace"
+  },
+  "validation_type": {
+   "effect": "replace"
+  }
+ },
+ "removed": "5.0.0"
+}

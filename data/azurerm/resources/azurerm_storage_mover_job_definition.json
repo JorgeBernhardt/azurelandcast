@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_storage_mover_job_definition",
+ "properties": {
+  "agent_name": {
+   "effect": "update"
+  },
+  "copy_mode": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "source_name": {
+   "effect": "replace"
+  },
+  "source_sub_path": {
+   "effect": "replace"
+  },
+  "storage_mover_project_id": {
+   "effect": "replace"
+  },
+  "target_name": {
+   "effect": "replace"
+  },
+  "target_sub_path": {
+   "effect": "replace"
+  }
+ }
+}

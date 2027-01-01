@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_api_management_workspace_named_value",
+ "since": "4.60.0",
+ "properties": {
+  "api_management_workspace_id": {
+   "effect": "replace"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "secret": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "value": {
+   "effect": "update"
+  },
+  "value_from_key_vault": {
+   "effect": "update"
+  },
+  "value_from_key_vault.identity_client_id": {
+   "effect": "update"
+  },
+  "value_from_key_vault.secret_id": {
+   "effect": "update"
+  }
+ }
+}

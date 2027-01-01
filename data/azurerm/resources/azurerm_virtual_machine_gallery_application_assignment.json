@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_virtual_machine_gallery_application_assignment",
+ "properties": {
+  "configuration_blob_uri": {
+   "effect": "replace"
+  },
+  "gallery_application_version_id": {
+   "effect": "replace"
+  },
+  "order": {
+   "effect": "update"
+  },
+  "tag": {
+   "effect": "replace"
+  },
+  "virtual_machine_id": {
+   "effect": "replace"
+  }
+ }
+}

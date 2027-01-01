@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_subnet_route_table_association",
+ "properties": {
+  "route_table_id": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "replace"
+  }
+ }
+}

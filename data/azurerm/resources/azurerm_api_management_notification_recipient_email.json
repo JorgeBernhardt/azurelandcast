@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_api_management_notification_recipient_email",
+ "properties": {
+  "api_management_id": {
+   "effect": "replace"
+  },
+  "email": {
+   "effect": "replace"
+  },
+  "notification_type": {
+   "effect": "replace"
+  }
+ }
+}

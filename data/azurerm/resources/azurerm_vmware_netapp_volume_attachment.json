@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_vmware_netapp_volume_attachment",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "netapp_volume_id": {
+   "effect": "replace"
+  },
+  "vmware_cluster_id": {
+   "effect": "replace"
+  }
+ }
+}

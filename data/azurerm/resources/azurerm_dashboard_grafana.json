@@ -1,0 +1,95 @@
+{
+ "name": "azurerm_dashboard_grafana",
+ "properties": {
+  "api_key_enabled": {
+   "effect": "update"
+  },
+  "auto_generated_domain_name_label_scope": {
+   "effect": "update"
+  },
+  "azure_monitor_workspace_integrations": {
+   "effect": "update"
+  },
+  "azure_monitor_workspace_integrations.resource_id": {
+   "effect": "update"
+  },
+  "deterministic_outbound_ip_enabled": {
+   "effect": "update"
+  },
+  "grafana_major_version": {
+   "effect": "update",
+   "changelog": [
+    "4.26.0"
+   ],
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "identity": {
+   "effect": "replace"
+  },
+  "identity.identity_ids": {
+   "effect": "replace"
+  },
+  "identity.type": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "replace"
+  },
+  "sku_size": {
+   "effect": "replace",
+   "since": "4.70.0"
+  },
+  "smtp": {
+   "effect": "update"
+  },
+  "smtp.enabled": {
+   "effect": "update"
+  },
+  "smtp.from_address": {
+   "effect": "update"
+  },
+  "smtp.from_name": {
+   "effect": "update"
+  },
+  "smtp.host": {
+   "effect": "update"
+  },
+  "smtp.password": {
+   "effect": "update"
+  },
+  "smtp.start_tls_policy": {
+   "effect": "update"
+  },
+  "smtp.user": {
+   "effect": "update"
+  },
+  "smtp.verification_skip_enabled": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zone_redundancy_enabled": {
+   "effect": "replace"
+  }
+ }
+}

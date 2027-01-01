@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_bot_channel_alexa",
+ "properties": {
+  "bot_name": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "skill_id": {
+   "effect": "update"
+  }
+ }
+}

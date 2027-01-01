@@ -1,0 +1,194 @@
+{
+ "name": "azurerm_mssql_database",
+ "properties": {
+  "auto_pause_delay_in_minutes": {
+   "effect": "update"
+  },
+  "collation": {
+   "effect": "replace"
+  },
+  "create_mode": {
+   "effect": "replace"
+  },
+  "creation_source_database_id": {
+   "effect": "replace"
+  },
+  "elastic_pool_id": {
+   "effect": "update"
+  },
+  "enclave_type": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.17.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "geo_backup_enabled": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "import": {
+   "effect": "update"
+  },
+  "import.administrator_login": {
+   "effect": "update"
+  },
+  "import.administrator_login_password": {
+   "effect": "update"
+  },
+  "import.authentication_type": {
+   "effect": "update"
+  },
+  "import.storage_account_id": {
+   "effect": "update"
+  },
+  "import.storage_key": {
+   "effect": "update"
+  },
+  "import.storage_key_type": {
+   "effect": "update"
+  },
+  "import.storage_uri": {
+   "effect": "update"
+  },
+  "ledger_enabled": {
+   "effect": "replace"
+  },
+  "license_type": {
+   "effect": "update"
+  },
+  "long_term_retention_policy": {
+   "effect": "update"
+  },
+  "long_term_retention_policy.immutable_backups_enabled": {
+   "effect": "update",
+   "since": "4.54.0",
+   "removed": "5.0.1"
+  },
+  "long_term_retention_policy.monthly_retention": {
+   "effect": "update"
+  },
+  "long_term_retention_policy.week_of_year": {
+   "effect": "update"
+  },
+  "long_term_retention_policy.weekly_retention": {
+   "effect": "update"
+  },
+  "long_term_retention_policy.yearly_retention": {
+   "effect": "update"
+  },
+  "maintenance_configuration_name": {
+   "effect": "update"
+  },
+  "max_size_gb": {
+   "effect": "update"
+  },
+  "min_capacity": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "read_replica_count": {
+   "effect": "update"
+  },
+  "read_scale": {
+   "effect": "update"
+  },
+  "recover_database_id": {
+   "effect": "update"
+  },
+  "recovery_point_id": {
+   "effect": "update"
+  },
+  "restore_dropped_database_id": {
+   "effect": "update"
+  },
+  "restore_long_term_retention_backup_id": {
+   "effect": "update"
+  },
+  "restore_point_in_time": {
+   "effect": "update"
+  },
+  "sample_name": {
+   "effect": "update"
+  },
+  "secondary_type": {
+   "effect": "replace"
+  },
+  "server_id": {
+   "effect": "replace"
+  },
+  "short_term_retention_policy": {
+   "effect": "update"
+  },
+  "short_term_retention_policy.backup_interval_in_hours": {
+   "effect": "update"
+  },
+  "short_term_retention_policy.retention_days": {
+   "effect": "update"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "storage_account_type": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "threat_detection_policy": {
+   "effect": "update"
+  },
+  "threat_detection_policy.disabled_alerts": {
+   "effect": "update"
+  },
+  "threat_detection_policy.email_account_admins": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "threat_detection_policy.email_account_admins_enabled": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "threat_detection_policy.email_addresses": {
+   "effect": "update"
+  },
+  "threat_detection_policy.retention_days": {
+   "effect": "update"
+  },
+  "threat_detection_policy.state": {
+   "effect": "update"
+  },
+  "threat_detection_policy.storage_account_access_key": {
+   "effect": "update"
+  },
+  "threat_detection_policy.storage_endpoint": {
+   "effect": "update"
+  },
+  "transparent_data_encryption_enabled": {
+   "effect": "update"
+  },
+  "transparent_data_encryption_key_automatic_rotation_enabled": {
+   "effect": "update"
+  },
+  "transparent_data_encryption_key_vault_key_id": {
+   "effect": "update"
+  },
+  "zone_redundant": {
+   "effect": "update"
+  }
+ }
+}

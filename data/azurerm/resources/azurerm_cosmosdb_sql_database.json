@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_cosmosdb_sql_database",
+ "properties": {
+  "account_name": {
+   "effect": "replace"
+  },
+  "autoscale_settings": {
+   "effect": "update"
+  },
+  "autoscale_settings.max_throughput": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "throughput": {
+   "effect": "update"
+  }
+ }
+}

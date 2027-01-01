@@ -1,0 +1,62 @@
+{
+ "name": "azurerm_dev_test_schedule",
+ "properties": {
+  "daily_recurrence": {
+   "effect": "update"
+  },
+  "daily_recurrence.time": {
+   "effect": "update"
+  },
+  "hourly_recurrence": {
+   "effect": "update"
+  },
+  "hourly_recurrence.minute": {
+   "effect": "update"
+  },
+  "lab_name": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "notification_settings": {
+   "effect": "update"
+  },
+  "notification_settings.status": {
+   "effect": "update"
+  },
+  "notification_settings.time_in_minutes": {
+   "effect": "update"
+  },
+  "notification_settings.webhook_url": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "status": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "task_type": {
+   "effect": "update"
+  },
+  "time_zone_id": {
+   "effect": "update"
+  },
+  "weekly_recurrence": {
+   "effect": "update"
+  },
+  "weekly_recurrence.time": {
+   "effect": "update"
+  },
+  "weekly_recurrence.week_days": {
+   "effect": "update"
+  }
+ }
+}

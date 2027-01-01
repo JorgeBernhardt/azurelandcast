@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_synapse_sql_pool",
+ "properties": {
+  "collation": {
+   "effect": "replace"
+  },
+  "create_mode": {
+   "effect": "replace"
+  },
+  "data_encrypted": {
+   "effect": "update"
+  },
+  "geo_backup_policy_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "recovery_database_id": {
+   "effect": "replace"
+  },
+  "restore": {
+   "effect": "replace"
+  },
+  "restore.point_in_time": {
+   "effect": "replace"
+  },
+  "restore.source_database_id": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "storage_account_type": {
+   "effect": "replace"
+  },
+  "synapse_workspace_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_local_network_gateway",
+ "properties": {
+  "address_space": {
+   "effect": "update"
+  },
+  "bgp_settings": {
+   "effect": "update"
+  },
+  "bgp_settings.asn": {
+   "effect": "update"
+  },
+  "bgp_settings.bgp_peering_address": {
+   "effect": "update"
+  },
+  "bgp_settings.peer_weight": {
+   "effect": "update"
+  },
+  "gateway_address": {
+   "effect": "update"
+  },
+  "gateway_fqdn": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

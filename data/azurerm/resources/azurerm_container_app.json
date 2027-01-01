@@ -1,0 +1,453 @@
+{
+ "name": "azurerm_container_app",
+ "properties": {
+  "authentication.secret_name": {
+   "effect": "update"
+  },
+  "authentication.trigger_parameter": {
+   "effect": "update"
+  },
+  "azure_queue_scale_rule.authentication": {
+   "effect": "update"
+  },
+  "azure_queue_scale_rule.name": {
+   "effect": "update"
+  },
+  "azure_queue_scale_rule.queue_length": {
+   "effect": "update"
+  },
+  "azure_queue_scale_rule.queue_name": {
+   "effect": "update"
+  },
+  "container.args": {
+   "effect": "update"
+  },
+  "container.command": {
+   "effect": "update"
+  },
+  "container.cpu": {
+   "effect": "update"
+  },
+  "container.env": {
+   "effect": "update"
+  },
+  "container.ephemeral_storage": {
+   "effect": "update"
+  },
+  "container.image": {
+   "effect": "update"
+  },
+  "container.liveness_probe": {
+   "effect": "update"
+  },
+  "container.memory": {
+   "effect": "update"
+  },
+  "container.name": {
+   "effect": "update"
+  },
+  "container.readiness_probe": {
+   "effect": "update"
+  },
+  "container.startup_probe": {
+   "effect": "update"
+  },
+  "container.volume_mounts": {
+   "effect": "update"
+  },
+  "container_app_environment_id": {
+   "effect": "replace"
+  },
+  "cors.allow_credentials_enabled": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "cors.allowed_headers": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "cors.allowed_methods": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "cors.allowed_origins": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "cors.exposed_headers": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "cors.max_age_in_seconds": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "custom_scale_rule.authentication": {
+   "effect": "update"
+  },
+  "custom_scale_rule.custom_rule_type": {
+   "effect": "update"
+  },
+  "custom_scale_rule.metadata": {
+   "effect": "update"
+  },
+  "custom_scale_rule.name": {
+   "effect": "update"
+  },
+  "dapr": {
+   "effect": "update"
+  },
+  "dapr.app_id": {
+   "effect": "update"
+  },
+  "dapr.app_port": {
+   "effect": "update"
+  },
+  "dapr.app_protocol": {
+   "effect": "update"
+  },
+  "env.name": {
+   "effect": "update"
+  },
+  "env.secret_name": {
+   "effect": "update"
+  },
+  "env.value": {
+   "effect": "update"
+  },
+  "header.name": {
+   "effect": "update"
+  },
+  "header.value": {
+   "effect": "update"
+  },
+  "http_scale_rule.authentication": {
+   "effect": "update"
+  },
+  "http_scale_rule.concurrent_requests": {
+   "effect": "update"
+  },
+  "http_scale_rule.name": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "ingress": {
+   "effect": "update"
+  },
+  "ingress.allow_insecure_connections": {
+   "effect": "update"
+  },
+  "ingress.client_certificate_mode": {
+   "effect": "update",
+   "since": "4.19.0"
+  },
+  "ingress.cors": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "ingress.exposed_port": {
+   "effect": "update"
+  },
+  "ingress.external_enabled": {
+   "effect": "update"
+  },
+  "ingress.fqdn": {
+   "effect": "update"
+  },
+  "ingress.ip_security_restriction": {
+   "effect": "update"
+  },
+  "ingress.session_affinity_enabled": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "ingress.target_port": {
+   "effect": "update"
+  },
+  "ingress.traffic_weight": {
+   "effect": "update"
+  },
+  "ingress.transport": {
+   "effect": "update"
+  },
+  "init_container.args": {
+   "effect": "update"
+  },
+  "init_container.command": {
+   "effect": "update"
+  },
+  "init_container.cpu": {
+   "effect": "update"
+  },
+  "init_container.env": {
+   "effect": "update"
+  },
+  "init_container.ephemeral_storage": {
+   "effect": "update"
+  },
+  "init_container.image": {
+   "effect": "update"
+  },
+  "init_container.memory": {
+   "effect": "update"
+  },
+  "init_container.name": {
+   "effect": "update"
+  },
+  "init_container.volume_mounts": {
+   "effect": "update"
+  },
+  "ip_security_restriction.action": {
+   "effect": "update"
+  },
+  "ip_security_restriction.description": {
+   "effect": "update"
+  },
+  "ip_security_restriction.ip_address_range": {
+   "effect": "update"
+  },
+  "ip_security_restriction.name": {
+   "effect": "update"
+  },
+  "liveness_probe.failure_count_threshold": {
+   "effect": "update"
+  },
+  "liveness_probe.header": {
+   "effect": "update"
+  },
+  "liveness_probe.host": {
+   "effect": "update"
+  },
+  "liveness_probe.initial_delay": {
+   "effect": "update"
+  },
+  "liveness_probe.interval_seconds": {
+   "effect": "update"
+  },
+  "liveness_probe.path": {
+   "effect": "update"
+  },
+  "liveness_probe.port": {
+   "effect": "update"
+  },
+  "liveness_probe.termination_grace_period_seconds": {
+   "effect": "update",
+   "removed": "4.17.0"
+  },
+  "liveness_probe.timeout": {
+   "effect": "update"
+  },
+  "liveness_probe.transport": {
+   "effect": "update"
+  },
+  "max_inactive_revisions": {
+   "effect": "update",
+   "since": "4.6.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "readiness_probe.failure_count_threshold": {
+   "effect": "update"
+  },
+  "readiness_probe.header": {
+   "effect": "update"
+  },
+  "readiness_probe.host": {
+   "effect": "update"
+  },
+  "readiness_probe.initial_delay": {
+   "effect": "update",
+   "since": "4.7.0"
+  },
+  "readiness_probe.interval_seconds": {
+   "effect": "update"
+  },
+  "readiness_probe.path": {
+   "effect": "update"
+  },
+  "readiness_probe.port": {
+   "effect": "update"
+  },
+  "readiness_probe.success_count_threshold": {
+   "effect": "update"
+  },
+  "readiness_probe.timeout": {
+   "effect": "update"
+  },
+  "readiness_probe.transport": {
+   "effect": "update"
+  },
+  "registry": {
+   "effect": "update"
+  },
+  "registry.identity": {
+   "effect": "update"
+  },
+  "registry.password_secret_name": {
+   "effect": "update"
+  },
+  "registry.server": {
+   "effect": "update"
+  },
+  "registry.username": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "revision_mode": {
+   "effect": "update"
+  },
+  "secret": {
+   "effect": "update"
+  },
+  "secret.identity": {
+   "effect": "update"
+  },
+  "secret.key_vault_secret_id": {
+   "effect": "update"
+  },
+  "secret.name": {
+   "effect": "update"
+  },
+  "secret.value": {
+   "effect": "update"
+  },
+  "startup_probe.failure_count_threshold": {
+   "effect": "update"
+  },
+  "startup_probe.header": {
+   "effect": "update"
+  },
+  "startup_probe.host": {
+   "effect": "update"
+  },
+  "startup_probe.initial_delay": {
+   "effect": "update",
+   "since": "4.7.0"
+  },
+  "startup_probe.interval_seconds": {
+   "effect": "update"
+  },
+  "startup_probe.path": {
+   "effect": "update"
+  },
+  "startup_probe.port": {
+   "effect": "update"
+  },
+  "startup_probe.termination_grace_period_seconds": {
+   "effect": "update",
+   "removed": "4.17.0"
+  },
+  "startup_probe.timeout": {
+   "effect": "update"
+  },
+  "startup_probe.transport": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "tcp_scale_rule.authentication": {
+   "effect": "update"
+  },
+  "tcp_scale_rule.concurrent_requests": {
+   "effect": "update"
+  },
+  "tcp_scale_rule.name": {
+   "effect": "update"
+  },
+  "template": {
+   "effect": "update"
+  },
+  "template.azure_queue_scale_rule": {
+   "effect": "update"
+  },
+  "template.container": {
+   "effect": "update"
+  },
+  "template.cooldown_period_in_seconds": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "template.custom_scale_rule": {
+   "effect": "update"
+  },
+  "template.http_scale_rule": {
+   "effect": "update"
+  },
+  "template.init_container": {
+   "effect": "update"
+  },
+  "template.max_replicas": {
+   "effect": "update"
+  },
+  "template.min_replicas": {
+   "effect": "update"
+  },
+  "template.polling_interval_in_seconds": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "template.revision_suffix": {
+   "effect": "update"
+  },
+  "template.tcp_scale_rule": {
+   "effect": "update"
+  },
+  "template.termination_grace_period_seconds": {
+   "effect": "update",
+   "since": "4.16.0"
+  },
+  "template.volume": {
+   "effect": "update"
+  },
+  "traffic_weight.label": {
+   "effect": "update"
+  },
+  "traffic_weight.latest_revision": {
+   "effect": "update"
+  },
+  "traffic_weight.percentage": {
+   "effect": "update"
+  },
+  "traffic_weight.revision_suffix": {
+   "effect": "update"
+  },
+  "volume.mount_options": {
+   "effect": "update",
+   "since": "4.22.0"
+  },
+  "volume.name": {
+   "effect": "update"
+  },
+  "volume.storage_name": {
+   "effect": "update"
+  },
+  "volume.storage_type": {
+   "effect": "update"
+  },
+  "volume_mounts.name": {
+   "effect": "update"
+  },
+  "volume_mounts.path": {
+   "effect": "update"
+  },
+  "volume_mounts.sub_path": {
+   "effect": "update",
+   "since": "4.18.0"
+  },
+  "workload_profile_name": {
+   "effect": "update"
+  }
+ }
+}

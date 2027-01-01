@@ -1,0 +1,24 @@
+{
+ "name": "azurerm_stack_hci_storage_path",
+ "since": "4.3.0",
+ "properties": {
+  "custom_location_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "path": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

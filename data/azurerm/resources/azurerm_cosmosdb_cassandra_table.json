@@ -1,0 +1,53 @@
+{
+ "name": "azurerm_cosmosdb_cassandra_table",
+ "properties": {
+  "analytical_storage_ttl": {
+   "effect": "replace"
+  },
+  "autoscale_settings": {
+   "effect": "update"
+  },
+  "autoscale_settings.max_throughput": {
+   "effect": "update"
+  },
+  "cassandra_keyspace_id": {
+   "effect": "replace"
+  },
+  "cluster_key.name": {
+   "effect": "update"
+  },
+  "cluster_key.order_by": {
+   "effect": "update"
+  },
+  "column.name": {
+   "effect": "update"
+  },
+  "column.type": {
+   "effect": "update"
+  },
+  "default_ttl": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "partition_key.name": {
+   "effect": "update"
+  },
+  "schema": {
+   "effect": "update"
+  },
+  "schema.cluster_key": {
+   "effect": "update"
+  },
+  "schema.column": {
+   "effect": "update"
+  },
+  "schema.partition_key": {
+   "effect": "update"
+  },
+  "throughput": {
+   "effect": "update"
+  }
+ }
+}

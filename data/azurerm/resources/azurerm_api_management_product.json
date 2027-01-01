@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_api_management_product",
+ "properties": {
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "approval_required": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "product_id": {
+   "effect": "replace"
+  },
+  "published": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "subscription_required": {
+   "effect": "update"
+  },
+  "subscriptions_limit": {
+   "effect": "update"
+  },
+  "terms": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_maintenance_assignment_virtual_machine_scale_set",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "maintenance_configuration_id": {
+   "effect": "replace"
+  },
+  "virtual_machine_scale_set_id": {
+   "effect": "replace"
+  }
+ }
+}

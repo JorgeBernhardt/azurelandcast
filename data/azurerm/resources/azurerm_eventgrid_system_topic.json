@@ -1,0 +1,42 @@
+{
+ "name": "azurerm_eventgrid_system_topic",
+ "properties": {
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.tags": {
+   "effect": "update",
+   "removed": "4.39.0"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "source_arm_resource_id": {
+   "effect": "replace",
+   "removed": "4.40.0"
+  },
+  "source_resource_id": {
+   "effect": "replace",
+   "since": "4.40.0"
+  },
+  "tags": {
+   "effect": "update",
+   "since": "4.39.0"
+  },
+  "topic_type": {
+   "effect": "replace"
+  }
+ }
+}

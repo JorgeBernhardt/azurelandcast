@@ -1,0 +1,84 @@
+{
+ "name": "azurerm_recovery_services_vault",
+ "properties": {
+  "classic_vmware_replication_enabled": {
+   "effect": "replace"
+  },
+  "cross_region_restore_enabled": {
+   "effect": "conditional"
+  },
+  "encryption": {
+   "effect": "update"
+  },
+  "encryption.infrastructure_encryption_enabled": {
+   "effect": "update"
+  },
+  "encryption.key_id": {
+   "effect": "update"
+  },
+  "encryption.use_system_assigned_identity": {
+   "effect": "update"
+  },
+  "encryption.user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "immutability": {
+   "effect": "conditional"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "monitoring": {
+   "effect": "update"
+  },
+  "monitoring.alerts_for_all_failover_issues_enabled": {
+   "effect": "update",
+   "since": "4.75.0"
+  },
+  "monitoring.alerts_for_all_job_failures_enabled": {
+   "effect": "update"
+  },
+  "monitoring.alerts_for_all_replication_issues_enabled": {
+   "effect": "update",
+   "since": "4.75.0"
+  },
+  "monitoring.alerts_for_critical_operation_failures_enabled": {
+   "effect": "update"
+  },
+  "monitoring.email_notifications_for_site_recovery_enabled": {
+   "effect": "update",
+   "since": "4.75.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "soft_delete_enabled": {
+   "effect": "update",
+   "removed": "4.64.0"
+  },
+  "storage_mode_type": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

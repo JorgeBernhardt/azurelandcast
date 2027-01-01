@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_api_management_gateway_certificate_authority",
+ "properties": {
+  "api_management_id": {
+   "effect": "replace"
+  },
+  "certificate_name": {
+   "effect": "replace"
+  },
+  "gateway_name": {
+   "effect": "replace"
+  },
+  "is_trusted": {
+   "effect": "update"
+  }
+ }
+}

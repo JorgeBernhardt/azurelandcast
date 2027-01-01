@@ -1,0 +1,40 @@
+{
+ "name": "azurerm_mssql_server_extended_auditing_policy",
+ "properties": {
+  "audit_actions_and_groups": {
+   "effect": "update"
+  },
+  "blob_storage_endpoint": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "log_monitoring_enabled": {
+   "effect": "update"
+  },
+  "predicate_expression": {
+   "effect": "update"
+  },
+  "retention_in_days": {
+   "effect": "update"
+  },
+  "server_id": {
+   "effect": "replace"
+  },
+  "storage_account_access_key": {
+   "effect": "update"
+  },
+  "storage_account_access_key_is_secondary": {
+   "effect": "update"
+  },
+  "storage_account_subscription_id": {
+   "effect": "update"
+  },
+  "storage_endpoint": {
+   "effect": "update",
+   "removed": "5.0.0"
+  }
+ }
+}

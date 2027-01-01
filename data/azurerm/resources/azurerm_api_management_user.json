@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_api_management_user",
+ "properties": {
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "confirmation": {
+   "effect": "replace"
+  },
+  "email": {
+   "effect": "update"
+  },
+  "first_name": {
+   "effect": "update"
+  },
+  "last_name": {
+   "effect": "update"
+  },
+  "note": {
+   "effect": "update"
+  },
+  "password": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "state": {
+   "effect": "update"
+  },
+  "user_id": {
+   "effect": "replace"
+  }
+ }
+}

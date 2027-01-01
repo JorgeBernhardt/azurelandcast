@@ -1,0 +1,57 @@
+{
+ "name": "azurerm_netapp_volume_bucket_with_server",
+ "since": "4.79.0",
+ "properties": {
+  "file_system_cifs_username": {
+   "effect": "update"
+  },
+  "file_system_nfs_user": {
+   "effect": "update"
+  },
+  "file_system_nfs_user.group_id": {
+   "effect": "update"
+  },
+  "file_system_nfs_user.user_id": {
+   "effect": "update"
+  },
+  "key_vault": {
+   "effect": "update"
+  },
+  "key_vault.certificate_key_vault_uri": {
+   "effect": "update"
+  },
+  "key_vault.certificate_name": {
+   "effect": "update"
+  },
+  "key_vault.credentials_key_vault_uri": {
+   "effect": "update"
+  },
+  "key_vault.credentials_secret_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "path": {
+   "effect": "replace"
+  },
+  "permissions": {
+   "effect": "update"
+  },
+  "server": {
+   "effect": "update"
+  },
+  "server.certificate_pem": {
+   "effect": "update"
+  },
+  "server.fqdn": {
+   "effect": "update"
+  },
+  "server.on_certificate_conflict_action": {
+   "effect": "update"
+  },
+  "volume_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "name": "azurerm_network_manager_verifier_workspace_reachability_analysis_intent",
+ "since": "4.36.0",
+ "properties": {
+  "description": {
+   "effect": "replace"
+  },
+  "destination_resource_id": {
+   "effect": "replace"
+  },
+  "ip_traffic": {
+   "effect": "replace"
+  },
+  "ip_traffic.destination_ips": {
+   "effect": "replace"
+  },
+  "ip_traffic.destination_ports": {
+   "effect": "replace"
+  },
+  "ip_traffic.protocols": {
+   "effect": "replace"
+  },
+  "ip_traffic.source_ips": {
+   "effect": "replace"
+  },
+  "ip_traffic.source_ports": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "source_resource_id": {
+   "effect": "replace"
+  },
+  "verifier_workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

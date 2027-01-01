@@ -1,0 +1,70 @@
+{
+ "name": "azurerm_oracle_autonomous_database_regular",
+ "since": "4.7.0",
+ "properties": {
+  "admin_password": {
+   "effect": "update"
+  },
+  "auto_scaling_enabled": {
+   "effect": "update"
+  },
+  "auto_scaling_for_storage_enabled": {
+   "effect": "update"
+  },
+  "backup_retention_period_in_days": {
+   "effect": "update"
+  },
+  "character_set": {
+   "effect": "update"
+  },
+  "compute_count": {
+   "effect": "update"
+  },
+  "compute_model": {
+   "effect": "update"
+  },
+  "customer_contacts": {
+   "effect": "update"
+  },
+  "data_storage_size_in_tbs": {
+   "effect": "update"
+  },
+  "db_version": {
+   "effect": "update"
+  },
+  "db_workload": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "license_model": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "mtls_connection_required": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "update"
+  },
+  "national_character_set": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "update"
+  },
+  "subnet_id": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_network_id": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.8.0"
+}

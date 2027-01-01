@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_data_share_dataset_kusto_cluster",
+ "properties": {
+  "kusto_cluster_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "share_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_virtual_network_peering",
+ "properties": {
+  "allow_forwarded_traffic": {
+   "effect": "update"
+  },
+  "allow_gateway_transit": {
+   "effect": "update"
+  },
+  "allow_virtual_network_access": {
+   "effect": "update"
+  },
+  "local_subnet_names": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "only_ipv6_peering_enabled": {
+   "effect": "replace"
+  },
+  "peer_complete_virtual_networks_enabled": {
+   "effect": "replace"
+  },
+  "remote_subnet_names": {
+   "effect": "update"
+  },
+  "remote_virtual_network_id": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "triggers": {
+   "effect": "update"
+  },
+  "use_remote_gateways": {
+   "effect": "update"
+  },
+  "virtual_network_name": {
+   "effect": "replace"
+  }
+ }
+}

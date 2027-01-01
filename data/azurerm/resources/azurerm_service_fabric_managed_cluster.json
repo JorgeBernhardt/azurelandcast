@@ -1,0 +1,171 @@
+{
+ "name": "azurerm_service_fabric_managed_cluster",
+ "properties": {
+  "active_directory.client_application_id": {
+   "effect": "update"
+  },
+  "active_directory.cluster_application_id": {
+   "effect": "update"
+  },
+  "active_directory.tenant_id": {
+   "effect": "update"
+  },
+  "authentication": {
+   "effect": "update"
+  },
+  "authentication.active_directory": {
+   "effect": "update"
+  },
+  "authentication.certificate": {
+   "effect": "update"
+  },
+  "backup_service_enabled": {
+   "effect": "update"
+  },
+  "certificate.common_name": {
+   "effect": "update"
+  },
+  "certificate.thumbprint": {
+   "effect": "update"
+  },
+  "certificate.type": {
+   "effect": "update"
+  },
+  "certificates.store": {
+   "effect": "update"
+  },
+  "certificates.url": {
+   "effect": "update"
+  },
+  "client_connection_port": {
+   "effect": "update"
+  },
+  "custom_fabric_setting": {
+   "effect": "update"
+  },
+  "custom_fabric_setting.parameter": {
+   "effect": "update"
+  },
+  "custom_fabric_setting.section": {
+   "effect": "update"
+  },
+  "custom_fabric_setting.value": {
+   "effect": "update"
+  },
+  "dns_name": {
+   "effect": "update"
+  },
+  "dns_service_enabled": {
+   "effect": "update"
+  },
+  "http_gateway_port": {
+   "effect": "update"
+  },
+  "lb_rule": {
+   "effect": "update"
+  },
+  "lb_rule.backend_port": {
+   "effect": "update"
+  },
+  "lb_rule.frontend_port": {
+   "effect": "update"
+  },
+  "lb_rule.probe_protocol": {
+   "effect": "update"
+  },
+  "lb_rule.probe_request_path": {
+   "effect": "update"
+  },
+  "lb_rule.protocol": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "node_type": {
+   "effect": "update"
+  },
+  "node_type.application_port_range": {
+   "effect": "update"
+  },
+  "node_type.capacities": {
+   "effect": "update"
+  },
+  "node_type.data_disk_size_gb": {
+   "effect": "update"
+  },
+  "node_type.data_disk_type": {
+   "effect": "update"
+  },
+  "node_type.ephemeral_port_range": {
+   "effect": "update"
+  },
+  "node_type.multiple_placement_groups_enabled": {
+   "effect": "update"
+  },
+  "node_type.name": {
+   "effect": "update"
+  },
+  "node_type.placement_properties": {
+   "effect": "update"
+  },
+  "node_type.primary": {
+   "effect": "update"
+  },
+  "node_type.stateless": {
+   "effect": "update"
+  },
+  "node_type.vm_image_offer": {
+   "effect": "update"
+  },
+  "node_type.vm_image_publisher": {
+   "effect": "update"
+  },
+  "node_type.vm_image_sku": {
+   "effect": "update"
+  },
+  "node_type.vm_image_version": {
+   "effect": "update"
+  },
+  "node_type.vm_instance_count": {
+   "effect": "update"
+  },
+  "node_type.vm_secrets": {
+   "effect": "update"
+  },
+  "node_type.vm_size": {
+   "effect": "update"
+  },
+  "password": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "replace",
+   "since": "4.31.0"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "upgrade_wave": {
+   "effect": "update"
+  },
+  "username": {
+   "effect": "update"
+  },
+  "vm_secrets.certificates": {
+   "effect": "update"
+  },
+  "vm_secrets.vault_id": {
+   "effect": "update"
+  }
+ }
+}

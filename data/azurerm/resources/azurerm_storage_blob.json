@@ -1,0 +1,81 @@
+{
+ "name": "azurerm_storage_blob",
+ "properties": {
+  "access_tier": {
+   "effect": "update"
+  },
+  "cache_control": {
+   "effect": "update"
+  },
+  "content_md5": {
+   "effect": "replace"
+  },
+  "content_type": {
+   "effect": "update"
+  },
+  "encryption_scope": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parallelism": {
+   "effect": "replace"
+  },
+  "size": {
+   "effect": "replace"
+  },
+  "source": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.3.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    },
+    {
+     "version": "4.4.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "source_content": {
+   "effect": "replace",
+   "changelog": [
+    "4.4.0"
+   ]
+  },
+  "source_uri": {
+   "effect": "replace"
+  },
+  "storage_account_name": {
+   "effect": "replace",
+   "removed": "5.0.0"
+  },
+  "storage_container_id": {
+   "effect": "replace",
+   "since": "4.77.0"
+  },
+  "storage_container_name": {
+   "effect": "replace",
+   "removed": "5.0.0"
+  },
+  "type": {
+   "effect": "replace"
+  }
+ }
+}

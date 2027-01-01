@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_private_dns_resolver_forwarding_rule",
+ "properties": {
+  "dns_forwarding_ruleset_id": {
+   "effect": "replace"
+  },
+  "domain_name": {
+   "effect": "replace"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "target_dns_servers": {
+   "effect": "update"
+  },
+  "target_dns_servers.ip_address": {
+   "effect": "update"
+  },
+  "target_dns_servers.port": {
+   "effect": "update"
+  }
+ }
+}

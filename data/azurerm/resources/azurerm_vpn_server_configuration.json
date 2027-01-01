@@ -1,0 +1,110 @@
+{
+ "name": "azurerm_vpn_server_configuration",
+ "properties": {
+  "azure_active_directory_authentication": {
+   "effect": "update"
+  },
+  "azure_active_directory_authentication.audience": {
+   "effect": "update"
+  },
+  "azure_active_directory_authentication.issuer": {
+   "effect": "update"
+  },
+  "azure_active_directory_authentication.tenant": {
+   "effect": "update"
+  },
+  "client_revoked_certificate": {
+   "effect": "update"
+  },
+  "client_revoked_certificate.name": {
+   "effect": "update"
+  },
+  "client_revoked_certificate.thumbprint": {
+   "effect": "update"
+  },
+  "client_root_certificate": {
+   "effect": "update"
+  },
+  "client_root_certificate.name": {
+   "effect": "update"
+  },
+  "client_root_certificate.public_cert_data": {
+   "effect": "update"
+  },
+  "client_root_certificate.thumbprint": {
+   "effect": "update"
+  },
+  "ipsec_policy": {
+   "effect": "update"
+  },
+  "ipsec_policy.dh_group": {
+   "effect": "update"
+  },
+  "ipsec_policy.ike_encryption": {
+   "effect": "update"
+  },
+  "ipsec_policy.ike_integrity": {
+   "effect": "update"
+  },
+  "ipsec_policy.ipsec_encryption": {
+   "effect": "update"
+  },
+  "ipsec_policy.ipsec_integrity": {
+   "effect": "update"
+  },
+  "ipsec_policy.pfs_group": {
+   "effect": "update"
+  },
+  "ipsec_policy.sa_data_size_kilobytes": {
+   "effect": "update"
+  },
+  "ipsec_policy.sa_lifetime_seconds": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "radius": {
+   "effect": "update"
+  },
+  "radius.client_root_certificate": {
+   "effect": "update"
+  },
+  "radius.server": {
+   "effect": "update"
+  },
+  "radius.server_root_certificate": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "server.address": {
+   "effect": "update"
+  },
+  "server.score": {
+   "effect": "update"
+  },
+  "server.secret": {
+   "effect": "update"
+  },
+  "server_root_certificate.name": {
+   "effect": "update"
+  },
+  "server_root_certificate.public_cert_data": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "vpn_authentication_types": {
+   "effect": "update"
+  },
+  "vpn_protocols": {
+   "effect": "update"
+  }
+ }
+}

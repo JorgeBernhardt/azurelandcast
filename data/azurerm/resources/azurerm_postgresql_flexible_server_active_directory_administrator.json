@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_postgresql_flexible_server_active_directory_administrator",
+ "properties": {
+  "object_id": {
+   "effect": "replace"
+  },
+  "principal_name": {
+   "effect": "replace"
+  },
+  "principal_type": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "server_name": {
+   "effect": "replace"
+  },
+  "tenant_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_dedicated_host",
+ "properties": {
+  "auto_replace_on_failure": {
+   "effect": "update"
+  },
+  "dedicated_host_group_id": {
+   "effect": "replace"
+  },
+  "license_type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "platform_fault_domain": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

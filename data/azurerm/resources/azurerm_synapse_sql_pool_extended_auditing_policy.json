@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_synapse_sql_pool_extended_auditing_policy",
+ "properties": {
+  "log_monitoring_enabled": {
+   "effect": "update"
+  },
+  "retention_in_days": {
+   "effect": "update"
+  },
+  "sql_pool_id": {
+   "effect": "replace"
+  },
+  "storage_account_access_key": {
+   "effect": "update"
+  },
+  "storage_account_access_key_is_secondary": {
+   "effect": "update"
+  },
+  "storage_endpoint": {
+   "effect": "update"
+  }
+ }
+}

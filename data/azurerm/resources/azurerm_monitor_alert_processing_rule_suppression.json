@@ -1,0 +1,173 @@
+{
+ "name": "azurerm_monitor_alert_processing_rule_suppression",
+ "properties": {
+  "alert_context.operator": {
+   "effect": "update"
+  },
+  "alert_context.values": {
+   "effect": "update"
+  },
+  "alert_rule_id.operator": {
+   "effect": "update"
+  },
+  "alert_rule_id.values": {
+   "effect": "update"
+  },
+  "alert_rule_name.operator": {
+   "effect": "update"
+  },
+  "alert_rule_name.values": {
+   "effect": "update"
+  },
+  "condition": {
+   "effect": "update"
+  },
+  "condition.alert_context": {
+   "effect": "update"
+  },
+  "condition.alert_rule_id": {
+   "effect": "update"
+  },
+  "condition.alert_rule_name": {
+   "effect": "update"
+  },
+  "condition.description": {
+   "effect": "update"
+  },
+  "condition.monitor_condition": {
+   "effect": "update"
+  },
+  "condition.monitor_service": {
+   "effect": "update"
+  },
+  "condition.severity": {
+   "effect": "update"
+  },
+  "condition.signal_type": {
+   "effect": "update"
+  },
+  "condition.target_resource": {
+   "effect": "update"
+  },
+  "condition.target_resource_group": {
+   "effect": "update"
+  },
+  "condition.target_resource_type": {
+   "effect": "update"
+  },
+  "daily.end_time": {
+   "effect": "update"
+  },
+  "daily.start_time": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "description.operator": {
+   "effect": "update"
+  },
+  "description.values": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "monitor_condition.operator": {
+   "effect": "update"
+  },
+  "monitor_condition.values": {
+   "effect": "update"
+  },
+  "monitor_service.operator": {
+   "effect": "update"
+  },
+  "monitor_service.values": {
+   "effect": "update"
+  },
+  "monthly.days_of_month": {
+   "effect": "update"
+  },
+  "monthly.end_time": {
+   "effect": "update"
+  },
+  "monthly.start_time": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "recurrence.daily": {
+   "effect": "update"
+  },
+  "recurrence.monthly": {
+   "effect": "update"
+  },
+  "recurrence.weekly": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "schedule": {
+   "effect": "update"
+  },
+  "schedule.effective_from": {
+   "effect": "update"
+  },
+  "schedule.effective_until": {
+   "effect": "update"
+  },
+  "schedule.recurrence": {
+   "effect": "update"
+  },
+  "schedule.time_zone": {
+   "effect": "update"
+  },
+  "scopes": {
+   "effect": "update"
+  },
+  "severity.operator": {
+   "effect": "update"
+  },
+  "severity.values": {
+   "effect": "update"
+  },
+  "signal_type.operator": {
+   "effect": "update"
+  },
+  "signal_type.values": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "target_resource.operator": {
+   "effect": "update"
+  },
+  "target_resource.values": {
+   "effect": "update"
+  },
+  "target_resource_group.operator": {
+   "effect": "update"
+  },
+  "target_resource_group.values": {
+   "effect": "update"
+  },
+  "target_resource_type.operator": {
+   "effect": "update"
+  },
+  "target_resource_type.values": {
+   "effect": "update"
+  },
+  "weekly.days_of_week": {
+   "effect": "update"
+  },
+  "weekly.end_time": {
+   "effect": "update"
+  },
+  "weekly.start_time": {
+   "effect": "update"
+  }
+ }
+}

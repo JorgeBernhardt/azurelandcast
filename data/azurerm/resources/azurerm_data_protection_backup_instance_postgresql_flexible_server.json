@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_data_protection_backup_instance_postgresql_flexible_server",
+ "properties": {
+  "backup_policy_id": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "server_id": {
+   "effect": "replace"
+  },
+  "vault_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "name": "azurerm_data_factory_dataset_delimited_text",
+ "properties": {
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "azure_blob_fs_location": {
+   "effect": "update"
+  },
+  "azure_blob_fs_location.dynamic_file_system_enabled": {
+   "effect": "update"
+  },
+  "azure_blob_fs_location.dynamic_filename_enabled": {
+   "effect": "update"
+  },
+  "azure_blob_fs_location.dynamic_path_enabled": {
+   "effect": "update"
+  },
+  "azure_blob_fs_location.file_system": {
+   "effect": "update"
+  },
+  "azure_blob_fs_location.filename": {
+   "effect": "update"
+  },
+  "azure_blob_fs_location.path": {
+   "effect": "update"
+  },
+  "azure_blob_storage_location": {
+   "effect": "update"
+  },
+  "azure_blob_storage_location.container": {
+   "effect": "update"
+  },
+  "azure_blob_storage_location.dynamic_container_enabled": {
+   "effect": "update"
+  },
+  "azure_blob_storage_location.dynamic_filename_enabled": {
+   "effect": "update"
+  },
+  "azure_blob_storage_location.dynamic_path_enabled": {
+   "effect": "update"
+  },
+  "azure_blob_storage_location.filename": {
+   "effect": "update"
+  },
+  "azure_blob_storage_location.path": {
+   "effect": "update"
+  },
+  "column_delimiter": {
+   "effect": "update"
+  },
+  "compression_codec": {
+   "effect": "update"
+  },
+  "compression_level": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "encoding": {
+   "effect": "update"
+  },
+  "escape_character": {
+   "effect": "update"
+  },
+  "first_row_as_header": {
+   "effect": "update"
+  },
+  "folder": {
+   "effect": "update"
+  },
+  "http_server_location": {
+   "effect": "update"
+  },
+  "http_server_location.dynamic_filename_enabled": {
+   "effect": "update"
+  },
+  "http_server_location.dynamic_path_enabled": {
+   "effect": "update"
+  },
+  "http_server_location.filename": {
+   "effect": "update"
+  },
+  "http_server_location.path": {
+   "effect": "update"
+  },
+  "http_server_location.relative_url": {
+   "effect": "update"
+  },
+  "linked_service_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "null_value": {
+   "effect": "update"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "quote_character": {
+   "effect": "update"
+  },
+  "row_delimiter": {
+   "effect": "update"
+  },
+  "schema_column": {
+   "effect": "update"
+  },
+  "schema_column.description": {
+   "effect": "update"
+  },
+  "schema_column.name": {
+   "effect": "update"
+  },
+  "schema_column.type": {
+   "effect": "update"
+  }
+ }
+}

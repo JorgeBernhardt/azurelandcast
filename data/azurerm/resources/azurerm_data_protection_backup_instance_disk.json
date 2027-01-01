@@ -1,0 +1,27 @@
+{
+ "name": "azurerm_data_protection_backup_instance_disk",
+ "properties": {
+  "backup_policy_id": {
+   "effect": "update"
+  },
+  "disk_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "snapshot_resource_group_name": {
+   "effect": "replace"
+  },
+  "snapshot_subscription_id": {
+   "effect": "replace",
+   "since": "4.36.0"
+  },
+  "vault_id": {
+   "effect": "replace"
+  }
+ }
+}

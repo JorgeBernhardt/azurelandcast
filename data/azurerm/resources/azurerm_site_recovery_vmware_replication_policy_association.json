@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_site_recovery_vmware_replication_policy_association",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "policy_id": {
+   "effect": "replace"
+  },
+  "recovery_vault_id": {
+   "effect": "replace"
+  }
+ }
+}

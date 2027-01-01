@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_data_factory_linked_service_data_lake_storage_gen2",
+ "properties": {
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "integration_runtime_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "service_principal_id": {
+   "effect": "update"
+  },
+  "service_principal_key": {
+   "effect": "update"
+  },
+  "storage_account_key": {
+   "effect": "update"
+  },
+  "tenant": {
+   "effect": "update"
+  },
+  "url": {
+   "effect": "update"
+  },
+  "use_managed_identity": {
+   "effect": "update"
+  }
+ }
+}

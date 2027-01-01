@@ -1,0 +1,30 @@
+{
+ "name": "azurerm_mobile_network_sim_group",
+ "properties": {
+  "encryption_key_url": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "mobile_network_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.57.0"
+}

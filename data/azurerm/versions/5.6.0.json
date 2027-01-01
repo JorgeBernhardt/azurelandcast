@@ -1,0 +1,74 @@
+{
+ "version": "5.6.0",
+ "newResources": [
+  "azurerm_storage_discovery_workspace"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_iothub_device_update_instance",
+   "property": "diagnostic_storage_account.connection_string_wo",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iothub_device_update_instance",
+   "property": "diagnostic_storage_account.connection_string_wo_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_function_app",
+   "property": "end_to_end_tls_encryption_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_function_app_slot",
+   "property": "end_to_end_tls_encryption_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_web_app",
+   "property": "end_to_end_tls_encryption_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_web_app_slot",
+   "property": "end_to_end_tls_encryption_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mongo_cluster",
+   "property": "cosmos_db_network_bypass_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_function_app",
+   "property": "end_to_end_tls_encryption_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_function_app_slot",
+   "property": "end_to_end_tls_encryption_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_web_app",
+   "property": "end_to_end_tls_encryption_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_web_app_slot",
+   "property": "end_to_end_tls_encryption_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_playwright_workspace",
+   "property": "name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  }
+ ]
+}

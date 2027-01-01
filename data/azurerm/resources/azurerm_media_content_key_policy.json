@@ -1,0 +1,198 @@
+{
+ "name": "azurerm_media_content_key_policy",
+ "properties": {
+  "alternate_key.rsa_token_key_exponent": {
+   "effect": "update"
+  },
+  "alternate_key.rsa_token_key_modulus": {
+   "effect": "update"
+  },
+  "alternate_key.symmetric_token_key": {
+   "effect": "update"
+  },
+  "alternate_key.x509_token_key_raw": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "explicit_analog_television_output_restriction.best_effort_enforced": {
+   "effect": "update"
+  },
+  "explicit_analog_television_output_restriction.control_bits": {
+   "effect": "update"
+  },
+  "fairplay_configuration.ask": {
+   "effect": "update"
+  },
+  "fairplay_configuration.offline_rental_configuration": {
+   "effect": "update"
+  },
+  "fairplay_configuration.pfx": {
+   "effect": "update"
+  },
+  "fairplay_configuration.pfx_password": {
+   "effect": "update"
+  },
+  "fairplay_configuration.rental_and_lease_key_type": {
+   "effect": "update"
+  },
+  "fairplay_configuration.rental_duration_seconds": {
+   "effect": "update"
+  },
+  "media_services_account_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "offline_rental_configuration.playback_duration_seconds": {
+   "effect": "update"
+  },
+  "offline_rental_configuration.storage_duration_seconds": {
+   "effect": "update"
+  },
+  "play_right.agc_and_color_stripe_restriction": {
+   "effect": "update"
+  },
+  "play_right.allow_passing_video_content_to_unknown_output": {
+   "effect": "update"
+  },
+  "play_right.analog_video_opl": {
+   "effect": "update"
+  },
+  "play_right.compressed_digital_audio_opl": {
+   "effect": "update"
+  },
+  "play_right.compressed_digital_video_opl": {
+   "effect": "update"
+  },
+  "play_right.digital_video_only_content_restriction": {
+   "effect": "update"
+  },
+  "play_right.explicit_analog_television_output_restriction": {
+   "effect": "update"
+  },
+  "play_right.first_play_expiration": {
+   "effect": "update"
+  },
+  "play_right.image_constraint_for_analog_component_video_restriction": {
+   "effect": "update"
+  },
+  "play_right.image_constraint_for_analog_computer_monitor_restriction": {
+   "effect": "update"
+  },
+  "play_right.scms_restriction": {
+   "effect": "update"
+  },
+  "play_right.uncompressed_digital_audio_opl": {
+   "effect": "update"
+  },
+  "play_right.uncompressed_digital_video_opl": {
+   "effect": "update"
+  },
+  "playready_configuration_license.allow_test_devices": {
+   "effect": "update"
+  },
+  "playready_configuration_license.begin_date": {
+   "effect": "update"
+  },
+  "playready_configuration_license.content_key_location_from_header_enabled": {
+   "effect": "update"
+  },
+  "playready_configuration_license.content_key_location_from_key_id": {
+   "effect": "update"
+  },
+  "playready_configuration_license.content_type": {
+   "effect": "update"
+  },
+  "playready_configuration_license.expiration_date": {
+   "effect": "update"
+  },
+  "playready_configuration_license.grace_period": {
+   "effect": "update"
+  },
+  "playready_configuration_license.license_type": {
+   "effect": "update"
+  },
+  "playready_configuration_license.play_right": {
+   "effect": "update"
+  },
+  "playready_configuration_license.relative_begin_date": {
+   "effect": "update"
+  },
+  "playready_configuration_license.relative_expiration_date": {
+   "effect": "update"
+  },
+  "playready_configuration_license.security_level": {
+   "effect": "update"
+  },
+  "policy_option": {
+   "effect": "update"
+  },
+  "policy_option.clear_key_configuration_enabled": {
+   "effect": "update"
+  },
+  "policy_option.fairplay_configuration": {
+   "effect": "update"
+  },
+  "policy_option.name": {
+   "effect": "update"
+  },
+  "policy_option.open_restriction_enabled": {
+   "effect": "update"
+  },
+  "policy_option.playready_configuration_license": {
+   "effect": "update"
+  },
+  "policy_option.playready_response_custom_data": {
+   "effect": "update"
+  },
+  "policy_option.token_restriction": {
+   "effect": "update"
+  },
+  "policy_option.widevine_configuration_template": {
+   "effect": "update"
+  },
+  "required_claim.type": {
+   "effect": "update"
+  },
+  "required_claim.value": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "token_restriction.alternate_key": {
+   "effect": "update"
+  },
+  "token_restriction.audience": {
+   "effect": "update"
+  },
+  "token_restriction.issuer": {
+   "effect": "update"
+  },
+  "token_restriction.open_id_connect_discovery_document": {
+   "effect": "update"
+  },
+  "token_restriction.primary_rsa_token_key_exponent": {
+   "effect": "update"
+  },
+  "token_restriction.primary_rsa_token_key_modulus": {
+   "effect": "update"
+  },
+  "token_restriction.primary_symmetric_token_key": {
+   "effect": "update"
+  },
+  "token_restriction.primary_x509_token_key_raw": {
+   "effect": "update"
+  },
+  "token_restriction.required_claim": {
+   "effect": "update"
+  },
+  "token_restriction.token_type": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.1.0"
+}

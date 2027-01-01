@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_ip_group_cidr",
+ "properties": {
+  "cidr": {
+   "effect": "replace"
+  },
+  "ip_group_id": {
+   "effect": "replace"
+  }
+ }
+}

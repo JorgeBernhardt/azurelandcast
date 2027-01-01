@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_iothub_consumer_group",
+ "properties": {
+  "eventhub_endpoint_name": {
+   "effect": "replace"
+  },
+  "iothub_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

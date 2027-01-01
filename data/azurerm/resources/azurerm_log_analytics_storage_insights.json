@@ -1,0 +1,34 @@
+{
+ "name": "azurerm_log_analytics_storage_insights",
+ "properties": {
+  "blob_container_names": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "storage_account_id": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "5.0.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "storage_account_key": {
+   "effect": "update"
+  },
+  "table_names": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

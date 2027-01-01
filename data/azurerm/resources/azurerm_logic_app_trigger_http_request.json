@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_logic_app_trigger_http_request",
+ "properties": {
+  "logic_app_id": {
+   "effect": "replace"
+  },
+  "method": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "relative_path": {
+   "effect": "update"
+  },
+  "schema": {
+   "effect": "update"
+  }
+ }
+}

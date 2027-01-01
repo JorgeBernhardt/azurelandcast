@@ -1,0 +1,200 @@
+{
+ "name": "azurerm_monitor_action_group",
+ "properties": {
+  "aad_auth.identifier_uri": {
+   "effect": "update"
+  },
+  "aad_auth.object_id": {
+   "effect": "update"
+  },
+  "aad_auth.tenant_id": {
+   "effect": "update"
+  },
+  "arm_role_receiver": {
+   "effect": "update"
+  },
+  "arm_role_receiver.name": {
+   "effect": "update"
+  },
+  "arm_role_receiver.role_id": {
+   "effect": "update"
+  },
+  "arm_role_receiver.use_common_alert_schema": {
+   "effect": "update"
+  },
+  "automation_runbook_receiver": {
+   "effect": "update"
+  },
+  "automation_runbook_receiver.automation_account_id": {
+   "effect": "update"
+  },
+  "automation_runbook_receiver.is_global_runbook": {
+   "effect": "update"
+  },
+  "automation_runbook_receiver.name": {
+   "effect": "update"
+  },
+  "automation_runbook_receiver.runbook_name": {
+   "effect": "update"
+  },
+  "automation_runbook_receiver.service_uri": {
+   "effect": "update"
+  },
+  "automation_runbook_receiver.use_common_alert_schema": {
+   "effect": "update"
+  },
+  "automation_runbook_receiver.webhook_resource_id": {
+   "effect": "update"
+  },
+  "azure_app_push_receiver": {
+   "effect": "update"
+  },
+  "azure_app_push_receiver.email_address": {
+   "effect": "update"
+  },
+  "azure_app_push_receiver.name": {
+   "effect": "update"
+  },
+  "azure_function_receiver": {
+   "effect": "update"
+  },
+  "azure_function_receiver.function_app_resource_id": {
+   "effect": "update"
+  },
+  "azure_function_receiver.function_name": {
+   "effect": "update"
+  },
+  "azure_function_receiver.http_trigger_url": {
+   "effect": "update"
+  },
+  "azure_function_receiver.name": {
+   "effect": "update"
+  },
+  "azure_function_receiver.use_common_alert_schema": {
+   "effect": "update"
+  },
+  "email_receiver": {
+   "effect": "update"
+  },
+  "email_receiver.email_address": {
+   "effect": "update"
+  },
+  "email_receiver.name": {
+   "effect": "update"
+  },
+  "email_receiver.use_common_alert_schema": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "event_hub_receiver": {
+   "effect": "update"
+  },
+  "event_hub_receiver.event_hub_name": {
+   "effect": "update"
+  },
+  "event_hub_receiver.event_hub_namespace": {
+   "effect": "update"
+  },
+  "event_hub_receiver.name": {
+   "effect": "update"
+  },
+  "event_hub_receiver.subscription_id": {
+   "effect": "update"
+  },
+  "event_hub_receiver.tenant_id": {
+   "effect": "update"
+  },
+  "event_hub_receiver.use_common_alert_schema": {
+   "effect": "update"
+  },
+  "itsm_receiver": {
+   "effect": "update"
+  },
+  "itsm_receiver.connection_id": {
+   "effect": "update"
+  },
+  "itsm_receiver.name": {
+   "effect": "update"
+  },
+  "itsm_receiver.region": {
+   "effect": "update"
+  },
+  "itsm_receiver.ticket_configuration": {
+   "effect": "update"
+  },
+  "itsm_receiver.workspace_id": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "logic_app_receiver": {
+   "effect": "update"
+  },
+  "logic_app_receiver.callback_url": {
+   "effect": "update"
+  },
+  "logic_app_receiver.name": {
+   "effect": "update"
+  },
+  "logic_app_receiver.resource_id": {
+   "effect": "update"
+  },
+  "logic_app_receiver.use_common_alert_schema": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "short_name": {
+   "effect": "update"
+  },
+  "sms_receiver": {
+   "effect": "update"
+  },
+  "sms_receiver.country_code": {
+   "effect": "update"
+  },
+  "sms_receiver.name": {
+   "effect": "update"
+  },
+  "sms_receiver.phone_number": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "voice_receiver": {
+   "effect": "update"
+  },
+  "voice_receiver.country_code": {
+   "effect": "update"
+  },
+  "voice_receiver.name": {
+   "effect": "update"
+  },
+  "voice_receiver.phone_number": {
+   "effect": "update"
+  },
+  "webhook_receiver": {
+   "effect": "update"
+  },
+  "webhook_receiver.aad_auth": {
+   "effect": "update"
+  },
+  "webhook_receiver.name": {
+   "effect": "update"
+  },
+  "webhook_receiver.service_uri": {
+   "effect": "update"
+  },
+  "webhook_receiver.use_common_alert_schema": {
+   "effect": "update"
+  }
+ }
+}

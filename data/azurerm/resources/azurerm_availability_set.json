@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_availability_set",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "managed": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "platform_fault_domain_count": {
+   "effect": "replace"
+  },
+  "platform_update_domain_count": {
+   "effect": "replace"
+  },
+  "proximity_placement_group_id": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

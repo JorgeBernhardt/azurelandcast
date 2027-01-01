@@ -1,0 +1,40 @@
+{
+ "name": "azurerm_netapp_pool",
+ "properties": {
+  "account_name": {
+   "effect": "replace"
+  },
+  "cool_access_enabled": {
+   "effect": "conditional",
+   "since": "4.29.0"
+  },
+  "custom_throughput_mibps": {
+   "effect": "update",
+   "since": "4.41.0"
+  },
+  "encryption_type": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "qos_type": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "service_level": {
+   "effect": "replace"
+  },
+  "size_in_tb": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

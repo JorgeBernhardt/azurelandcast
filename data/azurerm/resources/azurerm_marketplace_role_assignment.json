@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_marketplace_role_assignment",
+ "since": "4.29.0",
+ "properties": {
+  "condition": {
+   "effect": "replace"
+  },
+  "condition_version": {
+   "effect": "replace"
+  },
+  "delegated_managed_identity_resource_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "principal_id": {
+   "effect": "replace"
+  },
+  "role_definition_id": {
+   "effect": "replace"
+  },
+  "role_definition_name": {
+   "effect": "replace"
+  },
+  "skip_service_principal_aad_check": {
+   "effect": "replace"
+  }
+ }
+}

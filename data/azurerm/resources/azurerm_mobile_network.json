@@ -1,0 +1,24 @@
+{
+ "name": "azurerm_mobile_network",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "mobile_country_code": {
+   "effect": "replace"
+  },
+  "mobile_network_code": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.57.0"
+}

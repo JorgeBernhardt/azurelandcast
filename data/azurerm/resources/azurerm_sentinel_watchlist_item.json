@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_sentinel_watchlist_item",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "properties": {
+   "effect": "update"
+  },
+  "watchlist_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_servicebus_topic_authorization_rule",
+ "properties": {
+  "listen": {
+   "effect": "update"
+  },
+  "manage": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "send": {
+   "effect": "update"
+  },
+  "topic_id": {
+   "effect": "replace"
+  }
+ }
+}

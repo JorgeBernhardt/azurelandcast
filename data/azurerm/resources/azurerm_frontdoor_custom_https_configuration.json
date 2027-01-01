@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_frontdoor_custom_https_configuration",
+ "properties": {
+  "custom_https_configuration": {
+   "effect": "update"
+  },
+  "custom_https_configuration.azure_key_vault_certificate_secret_name": {
+   "effect": "update"
+  },
+  "custom_https_configuration.azure_key_vault_certificate_secret_version": {
+   "effect": "update"
+  },
+  "custom_https_configuration.azure_key_vault_certificate_vault_id": {
+   "effect": "update"
+  },
+  "custom_https_configuration.certificate_source": {
+   "effect": "update"
+  },
+  "custom_https_provisioning_enabled": {
+   "effect": "update"
+  },
+  "frontend_endpoint_id": {
+   "effect": "replace"
+  }
+ }
+}
