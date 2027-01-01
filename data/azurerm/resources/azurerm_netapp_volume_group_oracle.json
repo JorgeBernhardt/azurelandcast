@@ -1,6 +1,7 @@
 {
  "name": "azurerm_netapp_volume_group_oracle",
  "since": "4.19.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mytest-rg/providers/Microsoft.NetApp/netAppAccounts/netapp-account-test/volumeGroups/netapp-volumegroup-test",
  "properties": {
   "account_name": {
    "effect": "replace"
@@ -140,5 +141,28 @@
   "volume.zone": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.46.0",
+   "text": "add support for updating `protocols`",
+   "issue": 30643
+  },
+  {
+   "version": "4.58.0",
+   "text": "`service_level` now supports `Flexible`",
+   "issue": 31508
+  },
+  {
+   "version": "4.76.0",
+   "text": "fix validation for the `application_identifier` property",
+   "issue": 32499,
+   "fix": true
+  },
+  {
+   "version": "5.8.0",
+   "text": "allow `volume.storage_quota_in_gb` minimum of 50 (previously 100)",
+   "issue": 33518
+  }
+ ]
 }

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_servicebus_namespace_customer_managed_key",
  "since": "4.24.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.ServiceBus/namespaces/sbns1",
  "properties": {
   "infrastructure_encryption_enabled": {
    "effect": "replace"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_lb_nat_rule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/loadBalancers/lb1/inboundNatRules/rule1",
  "properties": {
   "backend_address_pool_id": {
    "effect": "update"
@@ -50,5 +51,13 @@
    "effect": "update",
    "since": "4.42.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.55.0",
+   "text": "fix an issue that prevented changing `floating_ip_enabled` and `tcp_reset_enabled` from `true` to `false`",
+   "issue": 31244,
+   "fix": true
+  }
+ ]
 }

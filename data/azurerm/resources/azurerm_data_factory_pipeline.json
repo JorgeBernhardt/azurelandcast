@@ -1,5 +1,6 @@
 {
  "name": "azurerm_data_factory_pipeline",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.DataFactory/factories/example/pipelines/example",
  "properties": {
   "activities_json": {
    "effect": "update"
@@ -36,5 +37,13 @@
   "variables": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.20.0",
+   "text": "fix error when unmarshaling the headers for a web activity",
+   "issue": 28768,
+   "fix": true
+  }
+ ]
 }

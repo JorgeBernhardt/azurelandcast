@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cosmosdb_cassandra_keyspace",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.DocumentDB/databaseAccounts/account1/cassandraKeyspaces/ks1",
  "properties": {
   "account_name": {
    "effect": "replace"

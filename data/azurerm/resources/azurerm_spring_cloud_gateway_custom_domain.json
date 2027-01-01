@@ -1,5 +1,6 @@
 {
  "name": "azurerm_spring_cloud_gateway_custom_domain",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.AppPlatform/spring/service1/gateways/gateway1/domains/domain1",
  "properties": {
   "name": {
    "effect": "replace"

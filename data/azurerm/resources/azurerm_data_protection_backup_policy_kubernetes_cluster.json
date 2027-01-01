@@ -1,5 +1,6 @@
 {
  "name": "azurerm_data_protection_backup_policy_kubernetes_cluster",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DataProtection/backupVaults/vault1/backupPolicies/backupPolicy1",
  "properties": {
   "backup_repeating_time_intervals": {
    "effect": "replace"
@@ -58,5 +59,17 @@
   "vault_name": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.9.0",
+   "text": "add support for `VaultStore` to the `default_retention_rule.life_cycle.data_store_type` property",
+   "issue": 32356
+  },
+  {
+   "version": "5.9.0",
+   "text": "add support for `VaultStore` to the `retention_rule.life_cycle.data_store_type` property",
+   "issue": 32356
+  }
+ ]
 }

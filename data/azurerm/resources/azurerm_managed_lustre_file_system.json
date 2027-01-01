@@ -1,5 +1,6 @@
 {
  "name": "azurerm_managed_lustre_file_system",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.StorageCache/amlFilesystems/amlFilesystem1",
  "properties": {
   "encryption_key": {
    "effect": "conditional"
@@ -84,5 +85,12 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "add support for the `root_squash` block",
+   "issue": 29876
+  }
+ ]
 }

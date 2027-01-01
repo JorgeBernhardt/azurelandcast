@@ -1,5 +1,6 @@
 {
  "name": "azurerm_application_insights_standard_web_test",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.Insights/webTests/appinsightswebtest",
  "properties": {
   "application_insights_id": {
    "effect": "replace"
@@ -89,5 +90,18 @@
   "validation_rules.ssl_check_enabled": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.44.0",
+   "text": "prevent Resource ID parsing errors when parsing `hidden-link` tags",
+   "issue": 28034,
+   "fix": true
+  },
+  {
+   "version": "5.12.0",
+   "text": "add support for the `ignore_status_code` property",
+   "issue": 29357
+  }
+ ]
 }

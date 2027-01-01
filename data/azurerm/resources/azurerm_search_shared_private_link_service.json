@@ -1,5 +1,6 @@
 {
  "name": "azurerm_search_shared_private_link_service",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Search/searchServices/service1/sharedPrivateLinkResources/resource1",
  "properties": {
   "name": {
    "effect": "replace"
@@ -16,5 +17,13 @@
   "target_resource_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.27.0",
+   "text": "add locks to prevent conflicts when creating multiple instances",
+   "issue": 29294,
+   "fix": true
+  }
+ ]
 }

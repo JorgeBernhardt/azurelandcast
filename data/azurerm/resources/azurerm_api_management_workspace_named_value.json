@@ -1,6 +1,7 @@
 {
  "name": "azurerm_api_management_workspace_named_value",
  "since": "4.60.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.ApiManagement/service/service1/workspaces/workspace1/namedValues/namedValue1",
  "properties": {
   "api_management_workspace_id": {
    "effect": "replace"

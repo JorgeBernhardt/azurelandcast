@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mssql_managed_instance_failover_group",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.Sql/locations/Location/instanceFailoverGroups/failoverGroup1",
  "properties": {
   "location": {
    "effect": "replace"
@@ -29,5 +30,12 @@
    "effect": "update",
    "since": "4.19.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.19.0",
+   "text": "add support for `secondary_type`",
+   "issue": 28633
+  }
+ ]
 }

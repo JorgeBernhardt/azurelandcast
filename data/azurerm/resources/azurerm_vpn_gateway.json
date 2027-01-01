@@ -1,5 +1,6 @@
 {
  "name": "azurerm_vpn_gateway",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/vpnGateways/gateway1",
  "properties": {
   "bgp_route_translation_for_nat_enabled": {
    "effect": "update"
@@ -43,5 +44,12 @@
   "virtual_hub_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.32.0",
+   "text": "export the `ip_configuration` block",
+   "issue": 29186
+  }
+ ]
 }

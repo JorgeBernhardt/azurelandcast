@@ -1,5 +1,6 @@
 {
  "name": "azurerm_palo_alto_local_rulestack_rule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/myLocalRulestack/localRules/myRule1",
  "properties": {
   "action": {
    "effect": "update"
@@ -91,5 +92,17 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.47.0",
+   "text": "increase limit for `priority` to `1000000`",
+   "issue": 30712
+  },
+  {
+   "version": "5.13.0",
+   "text": "support port ranges in the `protocol` and `protocol_ports` properties and `any` in the `protocol` property",
+   "issue": 32758
+  }
+ ]
 }

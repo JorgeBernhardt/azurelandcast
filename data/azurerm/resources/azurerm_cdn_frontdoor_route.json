@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cdn_frontdoor_route",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Cdn/profiles/profile1/afdEndpoints/endpoint1/routes/route1",
  "properties": {
   "cache": {
    "effect": "update"
@@ -55,5 +56,18 @@
   "supported_protocols": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.69.0",
+   "text": "the `cdn_frontdoor_origin_ids` property is now optional, allowing users to use the `depends_on` meta-argument instead",
+   "issue": 29350
+  },
+  {
+   "version": "5.1.0",
+   "text": "parse `cdn_frontdoor_origin_group_id` case-insensitively and normalize the resulting value to prevent diffs",
+   "issue": 32980,
+   "fix": true
+  }
+ ]
 }

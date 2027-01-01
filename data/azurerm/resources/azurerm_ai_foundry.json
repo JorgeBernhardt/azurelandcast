@@ -1,6 +1,7 @@
 {
  "name": "azurerm_ai_foundry",
  "since": "4.19.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.MachineLearningServices/workspaces/hub1",
  "properties": {
   "application_insights_id": {
    "effect": "update"
@@ -68,5 +69,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "no longer crashes when the `key_vault_id` property is nil",
+   "issue": 30252,
+   "fix": true
+  }
+ ]
 }

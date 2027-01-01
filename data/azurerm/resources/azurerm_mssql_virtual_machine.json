@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mssql_virtual_machine",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.SqlVirtualMachine/sqlVirtualMachines/example1",
  "properties": {
   "assessment": {
    "effect": "update"
@@ -203,5 +204,19 @@
   "wsfc_domain_credential.sql_service_account_password": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.20.0",
+   "text": "fix an issue that prevented users from using values only known during apply as the value for `auto_backup.encryption_password`",
+   "issue": 28223,
+   "fix": true
+  },
+  {
+   "version": "4.31.0",
+   "text": "`auto_patching` is now disabled when the block is not specified",
+   "issue": 29723,
+   "fix": true
+  }
+ ]
 }

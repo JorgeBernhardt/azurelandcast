@@ -1,6 +1,7 @@
 {
  "name": "azurerm_search_service_datasource_blob",
  "since": "5.15.0",
+ "importId": "https://searchservice1.search.windows.net/datasources/datasource1",
  "properties": {
   "connection_string_wo": {
    "effect": "update"

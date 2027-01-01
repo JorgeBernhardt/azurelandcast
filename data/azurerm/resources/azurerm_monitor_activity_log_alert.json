@@ -1,5 +1,6 @@
 {
  "name": "azurerm_monitor_activity_log_alert",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Insights/activityLogAlerts/myalertname",
  "properties": {
   "action": {
    "effect": "update"
@@ -118,5 +119,18 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.43.0",
+   "text": "add support for the `Security` value in the `recommendation_category` property",
+   "issue": 30192
+  },
+  {
+   "version": "4.44.0",
+   "text": "fix `name` validation",
+   "issue": 30590,
+   "fix": true
+  }
+ ]
 }

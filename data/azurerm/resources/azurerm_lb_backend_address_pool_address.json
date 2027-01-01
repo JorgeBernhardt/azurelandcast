@@ -1,5 +1,6 @@
 {
  "name": "azurerm_lb_backend_address_pool_address",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/loadBalancers/loadBalancer1/backendAddressPools/backendAddressPool1/addresses/address1",
  "properties": {
   "backend_address_ip_configuration_id": {
    "effect": "update"
@@ -16,5 +17,13 @@
   "virtual_network_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.12.0",
+   "text": "handle a missing parent backend address pool during refresh",
+   "issue": 33719,
+   "fix": true
+  }
+ ]
 }

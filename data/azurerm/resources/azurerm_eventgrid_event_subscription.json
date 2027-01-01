@@ -1,5 +1,6 @@
 {
  "name": "azurerm_eventgrid_event_subscription",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.EventGrid/topics/topic1/providers/Microsoft.EventGrid/eventSubscriptions/eventSubscription1",
  "properties": {
   "advanced_filter": {
    "effect": "update"
@@ -234,5 +235,13 @@
   "webhook_endpoint.url": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.12.0",
+   "text": "fix crash when flattening `advanced_filter`",
+   "issue": 28110,
+   "fix": true
+  }
+ ]
 }

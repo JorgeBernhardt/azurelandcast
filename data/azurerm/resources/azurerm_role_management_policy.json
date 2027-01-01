@@ -1,5 +1,6 @@
 {
  "name": "azurerm_role_management_policy",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Authorization/roleDefinitions/00000000-0000-0000-0000-000000000000|<scope>",
  "properties": {
   "activation_rules": {
    "effect": "update"
@@ -98,5 +99,24 @@
   "scope": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.3.0",
+   "text": "support for resource scope",
+   "issue": 27205
+  },
+  {
+   "version": "4.8.0",
+   "text": "fix panic when unmarshalling the policy into a specific type",
+   "issue": 27731,
+   "fix": true
+  },
+  {
+   "version": "4.38.0",
+   "text": "fix perpetual diff on `activation_rules.approval_stage`",
+   "issue": 29084,
+   "fix": true
+  }
+ ]
 }

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_resource_provider_registration",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.PolicyInsights",
  "properties": {
   "feature": {
    "effect": "update"
@@ -13,5 +14,13 @@
   "name": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.64.0",
+   "text": "add additional polling logic to prevent errors due to inconsistent API behaviour",
+   "issue": 31909,
+   "fix": true
+  }
+ ]
 }

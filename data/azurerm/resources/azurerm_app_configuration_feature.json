@@ -1,11 +1,9 @@
 {
  "name": "azurerm_app_configuration_feature",
+ "importId": "https://appconfname1.azconfig.io/kv/.appconfig.featureflag%2FkeyName?label=labelName",
  "properties": {
   "configuration_store_id": {
-   "effect": "replace",
-   "changelog": [
-    "4.27.0"
-   ]
+   "effect": "replace"
   },
   "custom_filter": {
    "effect": "update",
@@ -78,5 +76,24 @@
   "timewindow_filter.start": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.27.0",
+   "text": "suppress casing differences for `configuration_store_id` to prevent resource recreation",
+   "issue": 29285,
+   "fix": true
+  },
+  {
+   "version": "4.68.0",
+   "text": "Add support for `custom_filter`",
+   "issue": 30160
+  },
+  {
+   "version": "5.9.0",
+   "text": "fix a serialization issue for the `timewindow_filter.start` and `timewindow_filter.end` properties which caused a broken config in Azure",
+   "issue": 32969,
+   "fix": true
+  }
+ ]
 }

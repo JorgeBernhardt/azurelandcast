@@ -1,5 +1,6 @@
 {
  "name": "azurerm_network_interface",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/networkInterfaces/nic1",
  "properties": {
   "accelerated_networking_enabled": {
    "effect": "update"
@@ -61,5 +62,25 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.31.0",
+   "text": "`tags` can now be updated when NIC is attached to a private endpoint",
+   "issue": 29319,
+   "fix": true
+  },
+  {
+   "version": "4.45.1",
+   "text": "ensure identity is set during non-refresh apply operations",
+   "issue": 30667,
+   "fix": true
+  },
+  {
+   "version": "5.10.0",
+   "text": "change resource update lock to `ByID()` to align with locks in other nic resources",
+   "issue": 33625,
+   "fix": true
+  }
+ ]
 }

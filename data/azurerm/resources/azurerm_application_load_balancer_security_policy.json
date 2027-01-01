@@ -1,6 +1,7 @@
 {
  "name": "azurerm_application_load_balancer_security_policy",
  "since": "4.38.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.ServiceNetworking/trafficControllers/alb/securityPolicies/sp1",
  "properties": {
   "application_load_balancer_id": {
    "effect": "replace"

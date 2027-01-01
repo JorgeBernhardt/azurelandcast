@@ -1,5 +1,6 @@
 {
  "name": "azurerm_machine_learning_compute_cluster",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.MachineLearningServices/workspaces/workspace1/computes/cluster1",
  "properties": {
   "description": {
    "effect": "replace"
@@ -123,5 +124,28 @@
   "vm_size": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.18.0",
+   "text": "allow resource creation when `node_public_ip_enabled` is `false` and `subnet_resource_id` has not been specified",
+   "issue": 28673,
+   "fix": true
+  },
+  {
+   "version": "4.35.0",
+   "text": "the `scale_settings` block and its sub-properties are no longer `ForceNew`",
+   "issue": 29878
+  },
+  {
+   "version": "4.35.0",
+   "text": "the `tags` property is no longer `ForceNew`",
+   "issue": 29878
+  },
+  {
+   "version": "4.72.0",
+   "text": "set schema field `ssh.0.admin_password` as sensitive",
+   "issue": 32293
+  }
+ ]
 }

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_api_management_backend",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.ApiManagement/service/instance1/backends/backend1",
  "properties": {
   "api_management_name": {
    "effect": "replace"
@@ -142,5 +143,18 @@
   "url": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.53.0",
+   "text": "add support for the `circuit_breaker_rule` block",
+   "issue": 30471
+  },
+  {
+   "version": "4.75.0",
+   "text": "the `proxy.username` property is now optional",
+   "issue": 32433,
+   "fix": true
+  }
+ ]
 }

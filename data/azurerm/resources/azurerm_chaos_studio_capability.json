@@ -1,5 +1,6 @@
 {
  "name": "azurerm_chaos_studio_capability",
+ "importId": "/{scope}/providers/Microsoft.Chaos/targets/{targetName}/capabilities/{capabilityName}",
  "properties": {
   "capability_type": {
    "effect": "replace"

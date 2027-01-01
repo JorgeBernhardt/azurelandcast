@@ -1,5 +1,6 @@
 {
  "name": "azurerm_private_dns_resolver_forwarding_rule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Network/dnsForwardingRulesets/dnsForwardingRuleset1/forwardingRules/forwardingRule1",
  "properties": {
   "dns_forwarding_ruleset_id": {
    "effect": "replace"
@@ -25,5 +26,12 @@
   "target_dns_servers.port": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.13.0",
+   "text": "improve validation for the `name` property",
+   "issue": 33750
+  }
+ ]
 }

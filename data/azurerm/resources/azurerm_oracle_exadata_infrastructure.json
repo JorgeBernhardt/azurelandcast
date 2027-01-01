@@ -1,6 +1,7 @@
 {
  "name": "azurerm_oracle_exadata_infrastructure",
  "since": "4.6.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup/providers/Oracle.Database/cloudExadataInfrastructures/cloudExadataInfrastructures1",
  "properties": {
   "compute_count": {
    "effect": "replace",
@@ -192,5 +193,23 @@
     }
    ]
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.36.0",
+   "text": "add support for the `database_server_type` property",
+   "issue": 29801
+  },
+  {
+   "version": "4.36.0",
+   "text": "add support for the `storage_server_type` property",
+   "issue": 29801
+  },
+  {
+   "version": "5.2.0",
+   "text": "fix an issue that prevented users from deploying with no `zones` set",
+   "issue": 33011,
+   "fix": true
+  }
+ ]
 }

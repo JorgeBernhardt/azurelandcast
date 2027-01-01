@@ -1,6 +1,7 @@
 {
  "name": "azurerm_network_manager_routing_rule",
  "since": "4.51.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.Network/networkManagers/manager1/routingConfigurations/conf1/ruleCollections/collection1/rules/rule1",
  "properties": {
   "description": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_network_manager_static_member",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Network/networkManagers/networkManager1/networkGroups/networkGroup1/staticMembers/staticMember1",
  "properties": {
   "name": {
    "effect": "replace"
@@ -10,5 +11,12 @@
   "target_virtual_network_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.56.0",
+   "text": "add support for using a subnet as the target resource",
+   "issue": 30672
+  }
+ ]
 }

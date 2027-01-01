@@ -1,5 +1,6 @@
 {
  "name": "azurerm_managed_disk",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Compute/disks/manageddisk1",
  "properties": {
   "create_option": {
    "effect": "replace"
@@ -124,5 +125,29 @@
   "zone": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.22.0",
+   "text": "always set `network_access_policy` into state to allow Terraform to detect drift",
+   "issue": 28934,
+   "fix": true
+  },
+  {
+   "version": "4.25.0",
+   "text": "allow disk expansion without downtime for all `storage_account_type`",
+   "issue": 28730
+  },
+  {
+   "version": "4.53.0",
+   "text": "support expanding Ultra Disks and Premium SSD v2 disk without downtime",
+   "issue": 30593
+  },
+  {
+   "version": "4.65.0",
+   "text": "fix `nil` pointer dereference when updating `disk_access_id`",
+   "issue": 31955,
+   "fix": true
+  }
+ ]
 }

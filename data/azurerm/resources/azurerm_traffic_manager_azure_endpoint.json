@@ -1,5 +1,6 @@
 {
  "name": "azurerm_traffic_manager_azure_endpoint",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example-resources/providers/Microsoft.Network/trafficManagerProfiles/example-profile/AzureEndpoints/example-endpoint",
  "properties": {
   "always_serve_enabled": {
    "effect": "update"
@@ -46,5 +47,13 @@
   "weight": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.10.0",
+   "text": "the value for `priority` will be dynamically assigned by the API",
+   "issue": 27966,
+   "fix": true
+  }
+ ]
 }

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_iothub_device_update_instance",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.DeviceUpdate/accounts/account1/instances/instance1",
  "properties": {
   "device_update_account_id": {
    "effect": "replace"
@@ -33,5 +34,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.6.0",
+   "text": "add support for the `connection_string_wo` and `connection_string_wo_version` properties",
+   "issue": 33448
+  }
+ ]
 }

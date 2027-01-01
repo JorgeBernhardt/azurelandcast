@@ -1,5 +1,6 @@
 {
  "name": "azurerm_api_management_identity_provider_aadb2c",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.ApiManagement/service/service1/identityProviders/aadB2C",
  "properties": {
   "allowed_tenant": {
    "effect": "update"

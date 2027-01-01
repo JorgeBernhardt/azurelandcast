@@ -1,6 +1,7 @@
 {
  "name": "azurerm_netapp_backup_policy",
  "since": "4.10.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.NetApp/netAppAccounts/account1/backupPolicies/backuppolicy1",
  "properties": {
   "account_name": {
    "effect": "replace"
@@ -29,5 +30,13 @@
   "weekly_backups_to_keep": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.35.0",
+   "text": "the `weekly_backups_to_keep` and `monthly_backups_to_keep` properties can now be set to `0`",
+   "issue": 29920,
+   "fix": true
+  }
+ ]
 }

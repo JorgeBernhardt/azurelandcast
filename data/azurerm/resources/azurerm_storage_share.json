@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_share",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Storage/storageAccounts/myAccount/fileServices/default/shares/exampleShare",
  "properties": {
   "access_policy.expiry": {
    "effect": "update"
@@ -64,5 +65,28 @@
    ],
    "removed": "5.0.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.9.0",
+   "text": "support for the `storage_account_id` property",
+   "issue": 27733
+  },
+  {
+   "version": "4.20.0",
+   "text": "add support for migrating from deprecated `storage_account_name` to `storage_account_id`",
+   "issue": 28784
+  },
+  {
+   "version": "4.69.0",
+   "text": "export the `rbac_scope_id` property",
+   "issue": 31194
+  },
+  {
+   "version": "5.1.0",
+   "text": "add a state migration for the `id` field, fixing the upgrade path from 4.x to 5.x",
+   "issue": 33075,
+   "fix": true
+  }
+ ]
 }

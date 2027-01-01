@@ -1,5 +1,6 @@
 {
  "name": "azurerm_private_dns_zone_virtual_network_link",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/privateDnsZones/zone1.com/virtualNetworkLinks/myVnetLink1",
  "properties": {
   "name": {
    "effect": "replace"
@@ -29,5 +30,12 @@
   "virtual_network_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.36.0",
+   "text": "add support for the `resolution_policy` property",
+   "issue": 29861
+  }
+ ]
 }

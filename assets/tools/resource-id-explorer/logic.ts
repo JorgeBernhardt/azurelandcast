@@ -1,4 +1,4 @@
-import types from "./types.json";
+import types from "./types.json" with { type: "json" };
 
 export type Kind = "subscription" | "resourceGroup" | "managementGroup" | "resource";
 export interface Segment { label: string; value: string }
@@ -149,9 +149,9 @@ export function buildResourceId(f: { subscriptionId: string; resourceGroup: stri
   return parseResourceId(id).id;
 }
 
-const hcl = (s: string) =>
+export const hcl = (s: string) =>
   `"${s.replace(/\\/g, "\\\\").replace(/"/g, '\\"').replace(/\$\{/g, "$$${").replace(/%\{/g, "%%{")}"`;
-const label = (name: string) => {
+export const label = (name: string) => {
   const s = name.toLowerCase().replace(/[^a-z0-9_]+/g, "_").replace(/^_+|_+$/g, "") || "this";
   return /^[0-9]/.test(s) ? `r_${s}` : s;
 };

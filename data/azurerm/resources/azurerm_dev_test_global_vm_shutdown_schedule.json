@@ -1,5 +1,6 @@
 {
  "name": "azurerm_dev_test_global_vm_shutdown_schedule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/sample-rg/providers/Microsoft.DevTestLab/schedules/shutdown-computevm-SampleVM",
  "properties": {
   "daily_recurrence_time": {
    "effect": "update"
@@ -34,5 +35,13 @@
   "virtual_machine_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.11.0",
+   "text": "fix `virtual_machine_id` parsing",
+   "issue": 33606,
+   "fix": true
+  }
+ ]
 }

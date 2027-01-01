@@ -1,5 +1,6 @@
 {
  "name": "azurerm_log_analytics_storage_insights",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.OperationalInsights/workspaces/workspace1/storageInsightConfigs/storageInsight1",
  "properties": {
   "blob_container_names": {
    "effect": "update"
@@ -30,5 +31,13 @@
   "workspace_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.17.0",
+   "text": "use subscription from workspace ID when building the resource ID",
+   "issue": 28469,
+   "fix": true
+  }
+ ]
 }

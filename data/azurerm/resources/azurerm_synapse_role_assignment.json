@@ -1,5 +1,6 @@
 {
  "name": "azurerm_synapse_role_assignment",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Synapse/workspaces/workspace1|000000000000",
  "properties": {
   "principal_id": {
    "effect": "replace"

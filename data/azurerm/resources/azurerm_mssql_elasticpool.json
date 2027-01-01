@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mssql_elasticpool",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.Sql/servers/myserver/elasticPools/myelasticpoolname",
  "properties": {
   "enclave_type": {
    "effect": "conditional",
@@ -70,5 +71,33 @@
   "zone_redundant": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "add support for the `HS_MOPRMS` and `MOPRMS` skus",
+   "issue": 27085
+  },
+  {
+   "version": "4.5.0",
+   "text": "allow `PRMS` for the `family` property",
+   "issue": 27615
+  },
+  {
+   "version": "4.13.0",
+   "text": "fix sku tier and family validation that prevented the creation of Hyperscale PRMS pools",
+   "issue": 28178,
+   "fix": true
+  },
+  {
+   "version": "4.17.0",
+   "text": "add support for `MOPRMS` pool type and update validation for `PRMS` and `Gen5` pool types",
+   "issue": 28453
+  },
+  {
+   "version": "4.67.0",
+   "text": "add support for the `high_availability_replica_count` property",
+   "issue": 31761
+  }
+ ]
 }

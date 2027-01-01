@@ -1,5 +1,6 @@
 {
  "name": "azurerm_relay_namespace_authorization_rule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Relay/namespaces/namespace1/authorizationRules/rule1",
  "properties": {
   "listen": {
    "effect": "update"

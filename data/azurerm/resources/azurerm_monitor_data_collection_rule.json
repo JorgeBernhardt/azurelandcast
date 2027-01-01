@@ -1,5 +1,6 @@
 {
  "name": "azurerm_monitor_data_collection_rule",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/group1/providers/Microsoft.Insights/dataCollectionRules/rule1",
  "properties": {
   "azure_monitor_metrics.name": {
    "effect": "update"
@@ -295,5 +296,22 @@
   "windows_firewall_log.streams": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.49.0",
+   "text": "improve validation for `data_sources.*.name`",
+   "issue": 30851
+  },
+  {
+   "version": "5.9.0",
+   "text": "add support for the `logs_ingestion_endpoint` and `metrics_ingestion_endpoint` properties",
+   "issue": 31317
+  },
+  {
+   "version": "5.9.0",
+   "text": "add support for the `Direct` kind",
+   "issue": 31317
+  }
+ ]
 }

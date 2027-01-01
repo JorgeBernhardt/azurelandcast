@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mssql_managed_database",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.Sql/managedInstances/myserver/databases/mydatabase",
  "properties": {
   "long_term_retention_policy": {
    "effect": "update"
@@ -47,5 +48,29 @@
    "effect": "update",
    "since": "4.9.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.9.0",
+   "text": "support for the `tags` property",
+   "issue": 27857
+  },
+  {
+   "version": "4.71.0",
+   "text": "skip retrieval of `long_term_retention_policy` when the database is in a stopped state",
+   "issue": 32246,
+   "fix": true
+  },
+  {
+   "version": "4.71.0",
+   "text": "fix an issue that caused 400 errors when users did not specify `long_term_retention_policy.yearly_retention`",
+   "issue": 32246,
+   "fix": true
+  },
+  {
+   "version": "5.12.0",
+   "text": "add support for cross-region / recovery restore via `recover_database_id`",
+   "issue": 33713
+  }
+ ]
 }

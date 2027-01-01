@@ -1,5 +1,6 @@
 {
  "name": "azurerm_key_vault_managed_hardware_security_module_role_definition",
+ "importId": "https://0000.managedhsm.azure.net///RoleDefinition/00000000-0000-0000-0000-000000000000",
  "properties": {
   "description": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_chaos_studio_experiment",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Chaos/experiments/experiment1",
  "properties": {
   "actions.action_type": {
    "effect": "update"
@@ -58,5 +59,13 @@
   "steps.name": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.10.0",
+   "text": "remove a problematic custom poller in favour of the `go-azure-sdk` built-in poller",
+   "issue": 32703,
+   "fix": true
+  }
+ ]
 }

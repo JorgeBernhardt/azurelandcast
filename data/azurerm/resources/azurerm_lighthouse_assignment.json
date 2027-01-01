@@ -1,5 +1,6 @@
 {
  "name": "azurerm_lighthouse_assignment",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.ManagedServices/registrationAssignments/00000000-0000-0000-0000-000000000000",
  "properties": {
   "lighthouse_definition_id": {
    "effect": "replace"

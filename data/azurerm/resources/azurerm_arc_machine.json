@@ -1,6 +1,7 @@
 {
  "name": "azurerm_arc_machine",
  "since": "4.2.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.HybridCompute/machines/machine1",
  "properties": {
   "identity": {
    "effect": "update",
@@ -31,5 +32,12 @@
    "since": "4.11.0",
    "removed": "4.54.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.11.0",
+   "text": "add support for the `identity` and `tags` properties",
+   "issue": 27987
+  }
+ ]
 }

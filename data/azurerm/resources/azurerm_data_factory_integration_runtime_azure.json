@@ -1,5 +1,6 @@
 {
  "name": "azurerm_data_factory_integration_runtime_azure",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.DataFactory/factories/example/integrationRuntimes/example",
  "properties": {
   "cleanup_enabled": {
    "effect": "update"
@@ -32,5 +33,12 @@
   "virtual_network_enabled": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.74.0",
+   "text": "add support for the `interactive_authoring_time_to_live_in_minutes` property",
+   "issue": 32316
+  }
+ ]
 }

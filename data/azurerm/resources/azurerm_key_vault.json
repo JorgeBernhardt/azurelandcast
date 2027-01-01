@@ -1,5 +1,6 @@
 {
  "name": "azurerm_key_vault",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.KeyVault/vaults/vault1",
  "properties": {
   "access_policy": {
    "effect": "update"
@@ -100,5 +101,17 @@
   "tenant_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.68.0",
+   "text": "improve validation for the `name` field to prevent apply time errors",
+   "issue": 30453
+  },
+  {
+   "version": "4.69.0",
+   "text": "added object-name max length validation for all key vault entries (keys, secrets, certs, etc)",
+   "issue": 30665
+  }
+ ]
 }

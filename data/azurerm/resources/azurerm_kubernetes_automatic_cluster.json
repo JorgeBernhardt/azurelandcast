@@ -1,6 +1,7 @@
 {
  "name": "azurerm_kubernetes_automatic_cluster",
  "since": "4.81.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.ContainerService/managedClusters/cluster1",
  "properties": {
   "api_server_access": {
    "effect": "update"
@@ -95,5 +96,13 @@
   "web_app_routing_ingress.istio_enabled": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.16.0",
+   "text": "fix parsing error when the API returns `private_cluster.private_dns_zone_id` as lowercase `system` or `none`",
+   "issue": 33907,
+   "fix": true
+  }
+ ]
 }

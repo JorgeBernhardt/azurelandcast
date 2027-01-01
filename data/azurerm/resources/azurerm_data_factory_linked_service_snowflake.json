@@ -1,5 +1,6 @@
 {
  "name": "azurerm_data_factory_linked_service_snowflake",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.DataFactory/factories/example/linkedservices/example",
  "properties": {
   "additional_properties": {
    "effect": "update"

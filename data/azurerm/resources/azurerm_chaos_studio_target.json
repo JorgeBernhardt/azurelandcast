@@ -1,5 +1,6 @@
 {
  "name": "azurerm_chaos_studio_target",
+ "importId": "/{scope}/providers/Microsoft.Chaos/targets/{targetName}",
  "properties": {
   "location": {
    "effect": "replace"

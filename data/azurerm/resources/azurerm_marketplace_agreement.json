@@ -1,5 +1,6 @@
 {
  "name": "azurerm_marketplace_agreement",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.MarketplaceOrdering/agreements/publisher1/offers/offer1/plans/plan1",
  "properties": {
   "offer": {
    "effect": "replace"

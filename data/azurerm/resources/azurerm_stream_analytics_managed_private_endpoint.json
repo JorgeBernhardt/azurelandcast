@@ -1,5 +1,6 @@
 {
  "name": "azurerm_stream_analytics_managed_private_endpoint",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.StreamAnalytics/clusters/cluster1/privateEndpoints/endpoint1",
  "properties": {
   "name": {
    "effect": "replace"

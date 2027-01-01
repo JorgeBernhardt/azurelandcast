@@ -1,5 +1,6 @@
 {
  "name": "azurerm_logic_app_standard",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Web/sites/logicapp1",
  "properties": {
   "app_service_plan_id": {
    "effect": "update"
@@ -252,5 +253,76 @@
    "effect": "update",
    "since": "4.21.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.12.0",
+   "text": "add support for the `public_network_access` property",
+   "issue": 27913
+  },
+  {
+   "version": "4.16.0",
+   "text": "fix setting `public_network_access` for conflicting API properties",
+   "issue": 28465,
+   "fix": true
+  },
+  {
+   "version": "4.20.0",
+   "text": "add support for the `ftp_publish_basic_authentication_enabled` and `scm_publish_basic_authentication_enabled` properties",
+   "issue": 28763
+  },
+  {
+   "version": "4.21.0",
+   "text": "add support for the `vnet_content_share_enabled` property",
+   "issue": 28879
+  },
+  {
+   "version": "4.40.0",
+   "text": "refactored to leverage shared code with other `appservice` apps",
+   "issue": 30272
+  },
+  {
+   "version": "4.67.0",
+   "text": "add support for the `site_config.scm_ip_restriction_default_action` property",
+   "issue": 32043
+  },
+  {
+   "version": "4.67.0",
+   "text": "add support for the `site_config.ip_restriction_default_action` property",
+   "issue": 31816
+  },
+  {
+   "version": "4.74.0",
+   "text": "add support for `key_vault_reference_identity_id`",
+   "issue": 30010
+  },
+  {
+   "version": "4.74.0",
+   "text": "fix the update path for the `app_service_plan_id` property",
+   "issue": 32421,
+   "fix": true
+  },
+  {
+   "version": "4.81.0",
+   "text": "add attribute `storage_key_vault_secret_id` which can be used in place of `storage_account_name` and `storage_account_key`, allowing the app service property \"AzureWebJobsStorage\" to reference a key vault secret in the format \"@Microsoft.KeyVault(SecretUri=...)\"",
+   "issue": 32571
+  },
+  {
+   "version": "5.2.0",
+   "text": "add support for `v10.0` to `site_config.dotnet_framework_version`",
+   "issue": 33116
+  },
+  {
+   "version": "5.10.0",
+   "text": "correctly update `public_network_access` in the site configuration",
+   "issue": 33618,
+   "fix": true
+  },
+  {
+   "version": "5.12.0",
+   "text": "correctly remove all deleted `app_settings` in a single apply",
+   "issue": 33698,
+   "fix": true
+  }
+ ]
 }

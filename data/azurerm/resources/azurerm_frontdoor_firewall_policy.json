@@ -1,5 +1,6 @@
 {
  "name": "azurerm_frontdoor_firewall_policy",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example-rg/providers/Microsoft.Network/frontDoorWebApplicationFirewallPolicies/examplefdwafpolicy",
  "properties": {
   "custom_block_response_body": {
    "effect": "update"
@@ -115,5 +116,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.35.0",
+   "text": "block new resource creation while allowing existing resources to be updated",
+   "issue": 29257
+  }
+ ]
 }

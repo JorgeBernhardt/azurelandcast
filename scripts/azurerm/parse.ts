@@ -1,6 +1,6 @@
 /** Reads an azurerm resource page (Markdown) and returns what it documents about replacement. */
 export type Effect = "replace" | "conditional" | "update";
-export interface ParsedDoc { name: string; properties: Record<string, Effect> }
+export interface ParsedDoc { name: string; importId?: string; properties: Record<string, Effect> }
 
 // "Changing this forces a new X to be created" and close variants: always replaces.
 const ALWAYS = /^(?:changing|modifying|updating) (?:this(?: (?:field|value|property|setting|block))?|the [\w/]+|`[^`]+`) (?:forces?|will force) (?:a|an|the) (?:new\b|replacement|recreation)/i;
@@ -41,6 +41,12 @@ export function effectOf(description: string, notes: string[] = []): Effect {
   return conditional ? "conditional" : "update";
 }
 
+/** The ID in the example of the Import section: `terraform import azurerm_x.example /subscriptions/…` */
+export function importIdOf(markdown: string, name: string): string | undefined {
+  for (const [, type, , id] of markdown.matchAll(/^\s*terraform import +['"]?(azurerm_\w+)\.[^\s]+ +(['"]?)(.+?)\2[ \t]*$/gm)) if (type === name) return id;
+  return undefined;
+}
+
 /** `path` gives the name: some pages carry the title of another resource. */
 export function parseDoc(markdown: string, path: string): ParsedDoc | undefined {
   const name = `azurerm_${path.split("/").at(-1)!.split(".")[0]}`;
@@ -76,8 +82,9 @@ export function parseDoc(markdown: string, path: string): ParsedDoc | undefined 
     for (const path of current) found.get(path)!.notes.push(line);
   }
   if (!found.size) return undefined;
+  const importId = importIdOf(markdown, name);
   return {
-    name,
+    name, ...(importId ? { importId } : {}),
     properties: Object.fromEntries([...found].sort(([a], [b]) => (a < b ? -1 : 1)).map(([k, v]) => [k, effectOf(v.description, v.notes)])),
   };
 }

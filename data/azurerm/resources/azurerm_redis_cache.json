@@ -1,5 +1,6 @@
 {
  "name": "azurerm_redis_cache",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Cache/redis/cache1",
  "properties": {
   "access_keys_authentication_enabled": {
    "effect": "update"
@@ -130,5 +131,23 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "add support for the `access_keys_authentication_enabled` property",
+   "issue": 27039
+  },
+  {
+   "version": "4.16.0",
+   "text": "`data_persistence_authentication_method` can now be unset",
+   "issue": 27932,
+   "fix": true
+  },
+  {
+   "version": "4.24.0",
+   "text": "tighten validation for `sku_name`, `family`, `capacity`",
+   "issue": 29079
+  }
+ ]
 }

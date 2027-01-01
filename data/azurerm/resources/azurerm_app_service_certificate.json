@@ -1,5 +1,6 @@
 {
  "name": "azurerm_app_service_certificate",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Web/certificates/certificate1",
  "properties": {
   "app_service_plan_id": {
    "effect": "replace"
@@ -28,5 +29,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.4.0",
+   "text": "`key_vault_secret_id` can now be versionless",
+   "issue": 27537,
+   "fix": true
+  }
+ ]
 }

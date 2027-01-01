@@ -1,5 +1,6 @@
 {
  "name": "azurerm_network_manager_network_group",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Network/networkManagers/networkManager1/networkGroups/networkGroup1",
  "properties": {
   "description": {
    "effect": "update"
@@ -14,5 +15,11 @@
   "network_manager_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.56.0",
+   "text": "add support for the `member_type` property [GH-30672"
+  }
+ ]
 }

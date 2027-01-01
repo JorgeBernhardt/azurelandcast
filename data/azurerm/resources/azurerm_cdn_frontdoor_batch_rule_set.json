@@ -1,6 +1,7 @@
 {
  "name": "azurerm_cdn_frontdoor_batch_rule_set",
  "since": "4.81.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Cdn/profiles/profile1/ruleSets/ruleSet1",
  "properties": {
   "actions.modify_request_header": {
    "effect": "update"
@@ -323,5 +324,12 @@
   "url_rewrite.source_pattern": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.2.0",
+   "text": "allow `/` as an input to `rule.conditions.request_path.values`",
+   "issue": 33023
+  }
+ ]
 }

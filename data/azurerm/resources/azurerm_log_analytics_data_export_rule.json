@@ -1,5 +1,6 @@
 {
  "name": "azurerm_log_analytics_data_export_rule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.OperationalInsights/workspaces/workspace1/dataExports/dataExport1",
  "properties": {
   "destination_resource_id": {
    "effect": "update"
@@ -19,5 +20,13 @@
   "workspace_resource_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.15.0",
+   "text": "now creates successfully without returning `404`",
+   "issue": 27876,
+   "fix": true
+  }
+ ]
 }

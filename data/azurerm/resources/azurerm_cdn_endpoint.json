@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cdn_endpoint",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Cdn/profiles/myprofile1/endpoints/myendpoint1",
  "properties": {
   "cache_expiration_action.behavior": {
    "effect": "update"
@@ -379,5 +380,12 @@
   "url_rewrite_action.source_pattern": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.35.0",
+   "text": "block creation of all Azure CDN(classic) resources while allowing existing resources to be updated",
+   "issue": 29299
+  }
+ ]
 }

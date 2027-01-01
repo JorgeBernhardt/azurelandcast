@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cognitive_account",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.CognitiveServices/accounts/account1",
  "properties": {
   "custom_question_answering_search_service_id": {
    "effect": "update"
@@ -161,5 +162,53 @@
   "virtual_network_rules.subnet_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.17.0",
+   "text": "support for the `bypass` property",
+   "issue": 28221
+  },
+  {
+   "version": "4.24.0",
+   "text": "`customer_managed_key` can now be removed",
+   "issue": 28368,
+   "fix": true
+  },
+  {
+   "version": "4.46.0",
+   "text": "add support for `C2`, `C3`, `C4`, `D3`, and `S1` to `sku_name`",
+   "issue": 30655
+  },
+  {
+   "version": "4.47.0",
+   "text": "add support for value `AIServices` to `kind` property",
+   "issue": 30423
+  },
+  {
+   "version": "4.47.0",
+   "text": "add the `project_management_enabled` property",
+   "issue": 30423
+  },
+  {
+   "version": "4.47.0",
+   "text": "add the `network_injection` property",
+   "issue": 30423
+  },
+  {
+   "version": "4.51.0",
+   "text": "add `TextAnalytics` to allowed `kind` validation for `network_acls.bypass`",
+   "issue": 30887
+  },
+  {
+   "version": "4.55.0",
+   "text": "update validation for `customer_managed_key.key_vault_key_id` to allow managed HSM keys as input",
+   "issue": 31147
+  },
+  {
+   "version": "4.56.0",
+   "text": "add support for the `kind` property to rollback or upgrade from `OpenAI` to `AIServices`",
+   "issue": 31063
+  }
+ ]
 }

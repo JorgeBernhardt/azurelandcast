@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mssql_database_extended_auditing_policy",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Sql/servers/sqlServer1/databases/db1/extendedAuditingSettings/default",
  "properties": {
   "blob_storage_endpoint": {
    "effect": "update",

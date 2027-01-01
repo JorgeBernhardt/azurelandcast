@@ -1,5 +1,6 @@
 {
  "name": "azurerm_hdinsight_hadoop_cluster",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.HDInsight/clusters/cluster1",
  "properties": {
   "ambari.database_name": {
    "effect": "replace"
@@ -467,5 +468,13 @@
   "zookeeper_node.vm_size": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.31.0",
+   "text": "changing the `script_action` property now forces a new resource to be created instead of silenty failing to update",
+   "issue": 28262,
+   "fix": true
+  }
+ ]
 }

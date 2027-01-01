@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mssql_server_microsoft_support_auditing_policy",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Sql/servers/sqlServer1/devOpsAuditingSettings/default",
  "properties": {
   "blob_storage_endpoint": {
    "effect": "update"

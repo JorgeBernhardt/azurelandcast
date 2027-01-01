@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mssql_virtual_machine_group",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.SqlVirtualMachine/sqlVirtualMachineGroups/vmgroup1",
  "properties": {
   "location": {
    "effect": "replace"

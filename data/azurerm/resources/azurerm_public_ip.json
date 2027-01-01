@@ -1,5 +1,6 @@
 {
  "name": "azurerm_public_ip",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/publicIPAddresses/myPublicIpAddress1",
  "properties": {
   "allocation_method": {
    "effect": "update"
@@ -64,5 +65,23 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.9.0",
+   "text": "support for the `domain_name_label_scope` property",
+   "issue": 27748
+  },
+  {
+   "version": "4.67.0",
+   "text": "add support for the `StandardV2` SKU",
+   "issue": 31197
+  },
+  {
+   "version": "4.68.0",
+   "text": "`domain_name_label`, `reverse_fqdn`, `domain_name_label_scope` can now be set to empty",
+   "issue": 31699,
+   "fix": true
+  }
+ ]
 }

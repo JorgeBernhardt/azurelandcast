@@ -1,5 +1,6 @@
 {
  "name": "azurerm_log_analytics_saved_search",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.OperationalInsights/workspaces/workspace1/savedSearches/search1",
  "properties": {
   "category": {
    "effect": "update",
@@ -73,5 +74,12 @@
     }
    ]
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.16.0",
+   "text": "add support for updating the resource without recreating it",
+   "issue": 33981
+  }
+ ]
 }

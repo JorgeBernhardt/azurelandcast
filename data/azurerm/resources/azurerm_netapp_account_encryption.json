@@ -1,5 +1,6 @@
 {
  "name": "azurerm_netapp_account_encryption",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.NetApp/netAppAccounts/account1",
  "properties": {
   "cross_tenant_key_vault_resource_id": {
    "effect": "update",
@@ -21,5 +22,12 @@
   "user_assigned_identity_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.41.0",
+   "text": "add support for `federated_client_id` and `cross_tenant_key_vault_resource_id`",
+   "issue": 30373
+  }
+ ]
 }

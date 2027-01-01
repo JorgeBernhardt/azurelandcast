@@ -1,5 +1,6 @@
 {
  "name": "azurerm_elastic_cloud_elasticsearch",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Elastic/monitors/monitor1",
  "properties": {
   "elastic_cloud_email_address": {
    "effect": "replace"

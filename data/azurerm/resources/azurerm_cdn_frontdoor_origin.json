@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cdn_frontdoor_origin",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Cdn/profiles/profile1/originGroups/originGroup1/origins/origin1",
  "properties": {
   "cdn_frontdoor_origin_group_id": {
    "effect": "replace"
@@ -46,5 +47,23 @@
   "weight": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.27.0",
+   "text": "support `managedEnvironments` value for `private_link.target_type`",
+   "issue": 28239
+  },
+  {
+   "version": "4.27.0",
+   "text": "add support for the `web_secondary` `Gateway` values in the `private_link.target_type` property",
+   "issue": 29380
+  },
+  {
+   "version": "5.0.1",
+   "text": "fix a regression that prevented valid values as input to `private_link.private_link_target_id`",
+   "issue": 32912,
+   "fix": true
+  }
+ ]
 }

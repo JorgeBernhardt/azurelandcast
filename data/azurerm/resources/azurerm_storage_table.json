@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_table",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.Storage/storageAccounts/myaccount/tableServices/default/tables/table1",
  "properties": {
   "access_policy.expiry": {
    "effect": "update"
@@ -30,5 +31,22 @@
    "effect": "replace",
    "removed": "5.0.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.20.0",
+   "text": "add attribute `resource_manager_id`",
+   "issue": 28809
+  },
+  {
+   "version": "4.77.0",
+   "text": "the `storage_account_name` property has been deprecated in favour of the `storage_account_id` property",
+   "issue": 32235
+  },
+  {
+   "version": "5.4.0",
+   "text": "add support for AAD authentication",
+   "issue": 32997
+  }
+ ]
 }

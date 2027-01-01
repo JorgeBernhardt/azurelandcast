@@ -1,5 +1,6 @@
 {
  "name": "azurerm_container_app_custom_domain",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.App/containerApps/myContainerApp/customDomainName/mycustomdomain.example.com",
  "properties": {
   "certificate_binding_type": {
    "effect": "replace"
@@ -13,5 +14,18 @@
   "name": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.3.0",
+   "text": "support other certificate types",
+   "issue": 25972
+  },
+  {
+   "version": "4.58.0",
+   "text": "no longer error during read when container app is deleted outside of Terraform",
+   "issue": 31523,
+   "fix": true
+  }
+ ]
 }

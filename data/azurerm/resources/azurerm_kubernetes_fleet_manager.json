@@ -1,5 +1,6 @@
 {
  "name": "azurerm_kubernetes_fleet_manager",
+ "importId": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/fleets/{fleetName}",
  "properties": {
   "location": {
    "effect": "replace"

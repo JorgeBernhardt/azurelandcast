@@ -1,5 +1,6 @@
 {
  "name": "azurerm_linux_virtual_machine",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Compute/virtualMachines/machine1",
  "properties": {
   "additional_capabilities": {
    "effect": "update"
@@ -272,5 +273,67 @@
   "zone": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.1.0",
+   "text": "the `admin_ssh_key.public_key` property now supports ed25519 ssh keys",
+   "issue": 27202,
+   "fix": true
+  },
+  {
+   "version": "4.6.0",
+   "text": "support the `UBUNTU_PRO` value for the `license_type` property",
+   "issue": 27534
+  },
+  {
+   "version": "4.15.0",
+   "text": "export the `os_disk.0.id` attribute",
+   "issue": 28352
+  },
+  {
+   "version": "4.25.0",
+   "text": "fix issue where a user assigned identity couldn't be removed from the resource",
+   "issue": 29157,
+   "fix": true
+  },
+  {
+   "version": "4.26.0",
+   "text": "the `vm_agent_platform_updates_enabled` property is now read-only due to a recent API breaking change",
+   "issue": 29211
+  },
+  {
+   "version": "4.26.0",
+   "text": "`license_type` can now be updated to None",
+   "issue": 28786,
+   "fix": true
+  },
+  {
+   "version": "4.31.0",
+   "text": "fix update for `identity` when VM has VMExtensions configured",
+   "issue": 29717,
+   "fix": true
+  },
+  {
+   "version": "4.42.0",
+   "text": "add support for `os_managed_disk_id` property",
+   "issue": 30394
+  },
+  {
+   "version": "4.69.0",
+   "text": "parse `os_managed_disk_id` insensitively as Azure returns static segments cased inconsistently",
+   "issue": 32145,
+   "fix": true
+  },
+  {
+   "version": "5.1.0",
+   "text": "`encryption_at_host_enabled` can now be set to `true` when `os_disk.security_encryption_type` is set to `DiskWithVMGuestState`",
+   "issue": 32885
+  },
+  {
+   "version": "5.13.0",
+   "text": "support in-place association of `capacity_reservation_group_id` for zonal VMs",
+   "issue": 33172
+  }
+ ]
 }

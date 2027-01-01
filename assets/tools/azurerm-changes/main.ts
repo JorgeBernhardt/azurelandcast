@@ -1,28 +1,23 @@
 import { el, svg } from "../../lib/dom";
-import { changeMap, compare, MAP_ROWS, resourcesIn, tally, type ChangeData, type Effect, type Impact, type Kind, type Move } from "./logic";
+import { adviseResource, countOf, type Advice, type Group } from "./advice";
+import { annotate } from "./code";
+import { changeMap, compare, exists, MAP_ROWS, resourcesIn, type ChangeData, type Move, type ResourceData } from "./logic";
+import { adviceGroups, barsView, codeView, GROUP, GROUPS, key, link, rangePicker, saveCode, savedCode, savedView, viewPicker, type View } from "./views";
 
 const data = JSON.parse(document.getElementById("data")!.textContent!) as ChangeData;
 const { versions } = data;
 const last = versions.length - 1;
-const PAGE = 30;
-const EFFECT: Record<Effect, string> = { replace: "Replaces", conditional: "Sometimes replaces", update: "In place" };
-const KIND: Record<Kind, string> = { replace: "Now replaces", conditional: "Now replaces in some cases", gone: "Removed", update: "No longer replaces", new: "New" };
+const PAGE = 20;
 const ROW: Record<(typeof MAP_ROWS)[number], string> = { replace: "Replaces", conditional: "Sometimes", gone: "Removed", update: "In place" };
+const KIND: Record<(typeof MAP_ROWS)[number], string> = { replace: "now replace", conditional: "now replace in some cases", gone: "removed", update: "no longer replace" };
+const byName = new Map(data.resources.map((r) => [r[0], r]));
 
-let from = versions.findLastIndex((v) => v.startsWith("4."));
-let to = last;
-const shown = new Set<Kind>(["replace", "conditional", "gone", "update"]);
-let mine = new Set<string>();
+const views: View[] = ["advice", "code", "bars"];
+let view = savedView(views);
+const shown = new Set<Group>(["edit", "careful", "easier"]);
+let code = savedCode();
 let limit = PAGE;
-
-const fromHash = new URLSearchParams(location.hash.slice(1));
-const pick = (key: string, other: number) => { const i = versions.indexOf(fromHash.get(key) ?? ""); return i < 0 ? other : i; };
-[from, to] = [pick("from", from), pick("to", to)].sort((a, b) => a - b) as [number, number];
-
-const key = (kind: string) => el("i", { className: `key ${kind}` });
-const versionSelect = (id: string) => el("select", { id }, ...versions.toReversed().map((v) => el("option", { value: String(versions.indexOf(v)) }, v)));
-const fromSelect = versionSelect("from");
-const toSelect = versionSelect("to");
+const range = rangePicker(versions, () => { limit = PAGE; render(); });
 
 // The map: one column per version, one row per kind of change. Drag across it to choose the range.
 const counts = changeMap(data);
@@ -38,7 +33,7 @@ versions.forEach((v, x) => { if (x && v.endsWith(".0.0")) map.append(svg("rect",
 map.append(cursor);
 const readout = el("p", { className: "readout" });
 const describe = (x: number) => {
-  const parts = MAP_ROWS.filter((r) => counts[r][x]).map((r) => `${counts[r][x]} ${KIND[r].toLowerCase()}`);
+  const parts = MAP_ROWS.filter((r) => counts[r][x]).map((r) => `${counts[r][x]} ${KIND[r]}`);
   return [el("b", {}, versions[x]!), ` ${parts.length ? parts.join(", ") : "no changes of this kind"}`];
 };
 const column = (e: PointerEvent) => { const b = map.getBoundingClientRect(); return Math.min(last, Math.max(0, Math.floor(((e.clientX - b.left) / b.width) * versions.length))); };
@@ -48,7 +43,7 @@ map.addEventListener("pointermove", (e) => {
   const x = column(e);
   cursor.setAttribute("x", String(x));
   readout.replaceChildren(...describe(x));
-  if (anchor >= 0 && x !== anchor) { [from, to] = x < anchor ? [x, anchor] : [anchor, x]; changed(); }
+  if (anchor >= 0 && x !== anchor) { range.set(anchor, x); }
 });
 map.addEventListener("pointerup", () => (anchor = -1));
 map.addEventListener("pointercancel", () => (anchor = -1));
@@ -56,100 +51,85 @@ map.addEventListener("pointerleave", idle);
 function idle(): void { cursor.setAttribute("x", "-5"); readout.replaceChildren("A stronger color means more changes. Drag across the map to choose a range."); }
 
 const totals = el("div", { className: "totals" });
+const heading = el("h2");
 const whole = el("div");
 const results = el("div", { className: "impacts" });
-const heading = el("h2");
 const more = el("button", { type: "button" });
 more.onclick = () => { limit = Infinity; render(); };
 
-/** The property across the chosen versions: the same bars as on the resource pages. */
-function lane(m: Move): SVGSVGElement {
-  const span = to - from + 1;
-  const node = svg("svg", { viewBox: `0 0 ${span} 10`, preserveAspectRatio: "none", "aria-hidden": "true" }, svg("rect", { class: "track", y: 4.6, width: span, height: 0.8 }));
-  for (const b of m.bars) {
-    const half = b.effect === "conditional";
-    const title = svg("title");
-    title.textContent = `${EFFECT[b.effect]}, ${versions[b.start]} to ${versions[b.end - 1]}`;
-    node.append(svg("rect", { class: b.effect, x: b.start - from, y: half ? 5 : 0, width: b.end - b.start, height: half ? 5 : 10 }, title));
-  }
-  return node;
+const groupOf = (m: Move): Group => (m.kind === "new" ? "new" : m.kind === "gone" ? "edit" : m.kind === "replace" || m.from === "update" ? "careful" : "easier");
+interface Found { resource: ResourceData; advice: Advice[]; gone: boolean }
+const WEIGHT: Record<Group, number> = { edit: 100, careful: 30, easier: 1, new: 0 };
+const weight = (f: Found) => f.advice.reduce((n, a) => n + WEIGHT[a.group] * (a.source === "docs" ? 0.1 : 1), 0);
+
+function find(): Found[] {
+  const mine = resourcesIn(code);
+  return data.resources.filter(([name]) => !mine.size || mine.has(name))
+    .map((resource) => ({ resource, advice: adviseResource(data, resource, range.from, range.to), gone: exists(resource[1], resource[2], range.from) && !exists(resource[1], resource[2], range.to) }))
+    .filter((f) => f.advice.length).sort((a, b) => weight(b) - weight(a) || a.resource[0].localeCompare(b.resource[0]));
 }
-function moveView(m: Move): HTMLElement {
-  const step = el("span", { className: "step" });
-  if (m.from) step.append(key(m.from), EFFECT[m.from], el("span", { className: "arrow" }, "→"));
-  if (m.kind === "gone") step.append(key("gone"), "Removed"); else step.append(key(m.to!), EFFECT[m.to!]);
-  if (!m.confirmed) step.append(" ", el("small", { title: "The provider changelog does not mention it: it may only be a correction of the docs." }, "docs only"));
-  return el("li", { className: m.kind }, el("code", {}, m.property), lane(m), step);
-}
-const link = (name: string) => el("a", { href: `/azurerm/${name}/` }, `azurerm_${name}`);
-const impactView = (i: Impact) => el("article", {}, el("h3", {}, link(i.resource)), el("ul", {}, ...i.moves.map(moveView)));
-/** Whole resources that come or go: only the names matter. */
-function wholeView(kind: "gone" | "new", impacts: Impact[]): HTMLElement[] {
-  const names = impacts.filter((i) => i.kind === kind).map((i) => el("li", {}, link(i.resource)));
-  if (!names.length) return [];
-  return [el("details", { className: `whole ${kind}`, open: names.length <= 40 }, el("summary", {}, key(kind), `${names.length} ${names.length === 1 ? "resource" : "resources"} ${kind === "gone" ? "removed" : "added"}`), el("ul", {}, ...names))];
+
+function removedView(found: Found[]): HTMLElement[] {
+  if (!found.length) return [];
+  const row = ({ resource, advice: [a] }: Found) => el("li", {}, link(resource[0]), ...(a!.use.length
+    ? [el("span", { className: "arrow" }, "→"), ...a!.use.flatMap((u, i) => [...(i ? [" or "] : []), byName.has(u.replace("azurerm_", "")) ? link(u.replace("azurerm_", "")) : el("code", {}, u)])]
+    : [el("span", { className: "arrow" }, " "), el("small", {}, "no replacement given")]));
+  return [el("details", { className: "whole", open: found.length <= 8 }, el("summary", {}, key("gone"), `${found.length} ${found.length === 1 ? "resource" : "resources"} removed`), el("ul", {}, ...found.map(row)))];
 }
 
 function render(): void {
-  fromSelect.value = String(from);
-  toSelect.value = String(to);
-  selection.setAttribute("x", String(from + 1));
-  selection.setAttribute("width", String(Math.max(0, to - from)));
-  const all = compare(data, from, to).filter((i) => !mine.size || mine.has(i.resource));
-  const n = tally(all);
-  totals.replaceChildren(...(["replace", "conditional", "gone", "update", "new"] as const).map((kind) => {
-    const b = el("button", { type: "button", className: kind }, el("b", {}, String(n[kind])), el("span", {}, key(kind), KIND[kind]));
-    b.setAttribute("aria-pressed", String(shown.has(kind)));
-    b.onclick = () => { if (!shown.delete(kind)) shown.add(kind); limit = PAGE; render(); totals.querySelector<HTMLElement>(`.${kind}`)!.focus(); };
+  selection.setAttribute("x", String(range.from + 1));
+  selection.setAttribute("width", String(Math.max(0, range.to - range.from)));
+  const all = find();
+  totals.replaceChildren(...GROUPS.map((g) => {
+    const n = all.reduce((sum, f) => sum + countOf(f.advice, g), 0);
+    const b = el("button", { type: "button", className: g }, el("b", { className: "flaps" }, ...[...String(n)].map((d) => el("i", {}, d))), el("span", {}, GROUP[g].title));
+    b.setAttribute("aria-label", `${n} ${GROUP[g].title}`);
+    b.setAttribute("aria-pressed", String(shown.has(g)));
+    b.onclick = () => { if (!shown.delete(g)) shown.add(g); limit = PAGE; render(); totals.querySelector<HTMLElement>(`.${g}`)!.focus(); };
     return b;
   }));
-  const visible = all.map((i) => ({ ...i, moves: i.moves.filter((m) => shown.has(m.kind)) })).filter((i) => (i.kind ? shown.has(i.kind) : i.moves.length));
-  const moved = visible.filter((i) => !i.kind);
+  const mine = resourcesIn(code);
+  found.textContent = mine.size ? `Showing only your ${mine.size} resource ${mine.size === 1 ? "type" : "types"}.` : code.trim() ? "No azurerm resources found in this text." : "";
+  more.hidden = true;
+  whole.replaceChildren();
+  if (view === "code") {
+    const hasCode = /resource\s+"azurerm_/.test(code);
+    heading.textContent = hasCode ? "Your code, with the lines that change" : "Paste your code to see the lines that change";
+    if (!hasCode) box.open = true;
+    const cache = new Map(all.map((f) => [f.resource[0], f.advice.filter((a) => shown.has(a.group))]));
+    results.replaceChildren(...(hasCode ? [codeView(annotate(code, (name) => cache.get(name) ?? []), versions)] : []));
+    return;
+  }
+  const visible = all.map((f) => ({ ...f, advice: f.advice.filter((a) => shown.has(a.group)) })).filter((f) => f.advice.length);
+  const gone = visible.filter((f) => f.gone);
+  const moved = visible.filter((f) => !f.gone);
   heading.textContent = `${visible.length} ${visible.length === 1 ? "resource" : "resources"} to review`;
-  whole.replaceChildren(...wholeView("gone", visible), ...wholeView("new", visible));
-  results.replaceChildren(...moved.slice(0, limit).map(impactView));
-  if (!visible.length) results.append(el("p", {}, from === to ? "Choose two different versions." : "Nothing to review with these filters."));
+  whole.replaceChildren(...removedView(gone));
+  const cards = moved.slice(0, limit).map((f) => {
+    const moves = view === "bars" ? (compare({ versions, resources: [f.resource] }, range.from, range.to)[0]?.moves ?? []).filter((m) => shown.has(groupOf(m))) : [];
+    const body = view === "advice" ? adviceGroups(f.advice, versions) : moves.length ? [barsView(moves, range.from, range.to, versions)] : [el("p", {}, "Only new defaults or rules. See “What to do”.")];
+    return el("article", { className: view }, el("h3", {}, link(f.resource[0])), el("div", {}, ...body));
+  });
+  results.replaceChildren(...cards);
+  if (!visible.length) results.append(el("p", {}, range.from === range.to ? "Choose two different versions." : "Nothing to review with these filters."));
   more.hidden = moved.length <= limit;
   more.textContent = `Show all ${moved.length}`;
 }
-function changed(): void {
-  limit = PAGE;
-  history.replaceState(null, "", `#from=${versions[from]}&to=${versions[to]}`);
-  render();
-}
-const choose = () => { [from, to] = [Number(fromSelect.value), Number(toSelect.value)].sort((a, b) => a - b) as [number, number]; changed(); };
-fromSelect.onchange = choose;
-toSelect.onchange = choose;
 
-const paste = el("textarea", { id: "mine", rows: 4, spellcheck: false, placeholder: 'resource "azurerm_storage_account" "logs" { … }' });
+const paste = el("textarea", { id: "mine", rows: 6, spellcheck: false, value: code, placeholder: 'resource "azurerm_storage_account" "logs" { … }' });
 const found = el("p", { className: "status" });
 found.setAttribute("role", "status");
-paste.oninput = () => {
-  mine = resourcesIn(paste.value);
-  found.textContent = mine.size ? `Showing only your ${mine.size} resource types.` : paste.value.trim() ? "No azurerm resources found in this text." : "";
-  limit = PAGE;
-  render();
-};
-const search = el("input", { type: "search", id: "search", placeholder: "storage_account", autocomplete: "off", spellcheck: false });
-search.setAttribute("list", "names");
-const go = el("form", { className: "find" }, el("label", { htmlFor: "search" }, "Go to a resource"), search,
-  el("datalist", { id: "names" }, ...data.resources.map(([name]) => el("option", { value: `azurerm_${name}` }))), el("button", { type: "submit" }, "Open"));
-const missing = el("p", { className: "warning", hidden: true });
-missing.setAttribute("role", "alert");
-go.onsubmit = (e) => {
-  e.preventDefault();
-  const name = search.value.trim().replace(/^azurerm_/, "");
-  if (data.resources.some(([n]) => n === name)) location.href = `/azurerm/${name}/`;
-  else { missing.textContent = `There is no resource called azurerm_${name}.`; missing.hidden = false; }
-};
+paste.oninput = () => { code = paste.value; saveCode(code); limit = PAGE; render(); };
+const box = el("details", {}, el("summary", {}, "Show only what I use"), el("label", { htmlFor: "mine" }, "Paste your Terraform code, or the output of terraform state list. It never leaves your browser."), paste, found);
+box.open = code.trim() !== "";
 
 idle();
 document.getElementById("tool")!.replaceChildren(
-  el("div", { className: "range" }, el("label", { htmlFor: "from" }, "I am on"), fromSelect, el("label", { htmlFor: "to" }, "I am going to"), toSelect),
+  range.element,
   el("div", { className: "map" }, el("div", { className: "rows" }, ...MAP_ROWS.map((r) => el("span", {}, key(r), ROW[r]))), map as unknown as HTMLElement,
     el("div", { className: "ends" }, el("span", {}, versions[0]!), el("span", {}, versions[last]!))),
-  readout, totals,
-  el("details", {}, el("summary", {}, "Show only the resources I use"), el("label", { htmlFor: "mine" }, "Paste your Terraform code or the output of terraform state list"), paste, found),
-  heading, whole, results, more, go, missing,
+  readout, totals, viewPicker(views, view, (v) => { view = v; limit = PAGE; render(); }), box,
+  heading, whole, results, more,
 );
 render();

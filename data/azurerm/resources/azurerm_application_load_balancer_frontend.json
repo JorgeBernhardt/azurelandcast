@@ -1,5 +1,6 @@
 {
  "name": "azurerm_application_load_balancer_frontend",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.ServiceNetworking/trafficControllers/alb1/frontends/frontend1",
  "properties": {
   "application_load_balancer_id": {
    "effect": "replace"

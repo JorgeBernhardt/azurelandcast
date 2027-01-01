@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_sync_group",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.StorageSync/storageSyncServices/sync1/syncGroups/group1",
  "properties": {
   "name": {
    "effect": "replace"

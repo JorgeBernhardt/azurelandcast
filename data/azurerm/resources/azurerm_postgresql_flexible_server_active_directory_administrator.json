@@ -1,5 +1,6 @@
 {
  "name": "azurerm_postgresql_flexible_server_active_directory_administrator",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.DBforPostgreSQL/flexibleServers/myserver/administrators/objectId",
  "properties": {
   "object_id": {
    "effect": "replace"

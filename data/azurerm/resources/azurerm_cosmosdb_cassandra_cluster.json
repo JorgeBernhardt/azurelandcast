@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cosmosdb_cassandra_cluster",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.DocumentDB/cassandraClusters/cluster1",
  "properties": {
   "authentication_method": {
    "effect": "update"
@@ -46,5 +47,12 @@
   "version": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.58.0",
+   "text": "`version` now supports `4.1` and `5.0`",
+   "issue": 31424
+  }
+ ]
 }

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_managed_devops_pool",
  "since": "4.68.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DevOpsInfrastructure/pools/pool1",
  "properties": {
   "administrator_account.groups": {
    "effect": "replace"
@@ -185,5 +186,12 @@
   "work_folder": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.1.0",
+   "text": "add support for the `CreatorOnly` value to `azure_devops_organization.permission.kind` property",
+   "issue": 32753
+  }
+ ]
 }

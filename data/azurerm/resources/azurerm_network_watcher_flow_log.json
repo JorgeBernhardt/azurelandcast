@@ -1,5 +1,6 @@
 {
  "name": "azurerm_network_watcher_flow_log",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/networkWatchers/watcher1/flowLogs/log1",
  "properties": {
   "enabled": {
    "effect": "update"
@@ -68,5 +69,45 @@
   "version": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.7.0",
+   "text": "fix issue where `tags` were not being updated",
+   "issue": 27389,
+   "fix": true
+  },
+  {
+   "version": "4.11.0",
+   "text": "add support for the `target_resource_id` property",
+   "issue": 26015
+  },
+  {
+   "version": "4.13.0",
+   "text": "`target_resource_id` supports subnets and network interfaces",
+   "issue": 28177
+  },
+  {
+   "version": "4.18.0",
+   "text": "prevent panic when removing the `traffic_analytics` block",
+   "issue": 28416,
+   "fix": true
+  },
+  {
+   "version": "4.48.0",
+   "text": "changing the `target_resource_id` property no longer forces the resource to be replaced",
+   "issue": 30776
+  },
+  {
+   "version": "4.48.0",
+   "text": "the `target_resource_id` property is now included in the update request payload resolving an issue where changing it failed to recreate or update the resource",
+   "issue": 30776,
+   "fix": true
+  },
+  {
+   "version": "5.9.0",
+   "text": "support the value `5` for the `version` property",
+   "issue": 33589
+  }
+ ]
 }

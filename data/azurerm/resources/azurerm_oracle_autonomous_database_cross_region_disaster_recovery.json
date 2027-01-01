@@ -1,6 +1,7 @@
 {
  "name": "azurerm_oracle_autonomous_database_cross_region_disaster_recovery",
  "since": "5.8.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Oracle.Database/autonomousDatabases/autonomousDatabases1",
  "properties": {
   "display_name": {
    "effect": "replace"

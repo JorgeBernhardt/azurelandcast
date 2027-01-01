@@ -1,6 +1,7 @@
 {
  "name": "azurerm_dev_center_attached_network",
  "since": "4.6.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DevCenter/devCenters/dc1/attachedNetworks/et1",
  "properties": {
   "dev_center_id": {
    "effect": "replace"

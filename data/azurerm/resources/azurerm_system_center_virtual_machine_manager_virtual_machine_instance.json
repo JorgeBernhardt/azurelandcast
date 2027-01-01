@@ -1,6 +1,7 @@
 {
  "name": "azurerm_system_center_virtual_machine_manager_virtual_machine_instance",
  "since": "4.22.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.HybridCompute/machines/machine1/providers/Microsoft.ScVmm/virtualMachineInstances/default",
  "properties": {
   "custom_location_id": {
    "effect": "replace"

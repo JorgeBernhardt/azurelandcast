@@ -1,5 +1,6 @@
 {
  "name": "azurerm_api_management_user",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.ApiManagement/service/instance1/users/abc123",
  "properties": {
   "api_management_name": {
    "effect": "replace"

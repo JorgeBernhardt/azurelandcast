@@ -1,5 +1,6 @@
 {
  "name": "azurerm_key_vault_managed_hardware_security_module_key",
+ "importId": "https://exampleHSM.managedhsm.azure.net/keys/exampleKey",
  "properties": {
   "curve": {
    "effect": "replace"
@@ -28,5 +29,22 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.13.0",
+   "text": "the `key_type` property now supports `oct-HSM`",
+   "issue": 28171
+  },
+  {
+   "version": "4.29.0",
+   "text": "add support for the `import` value in the `key_opts` property",
+   "issue": 29524
+  },
+  {
+   "version": "5.4.0",
+   "text": "allow the `key_size` property to be set when `key_type` is `oct-HSM`",
+   "issue": 32690
+  }
+ ]
 }

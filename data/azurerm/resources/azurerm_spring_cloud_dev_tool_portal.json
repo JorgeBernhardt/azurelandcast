@@ -1,5 +1,6 @@
 {
  "name": "azurerm_spring_cloud_dev_tool_portal",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resourceGroup1/providers/Microsoft.AppPlatform/Spring/service1/DevToolPortals/default",
  "properties": {
   "application_accelerator_enabled": {
    "effect": "update"

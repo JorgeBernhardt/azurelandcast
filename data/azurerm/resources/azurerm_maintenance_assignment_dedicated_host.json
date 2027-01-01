@@ -1,5 +1,6 @@
 {
  "name": "azurerm_maintenance_assignment_dedicated_host",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.Compute/hostGroups/group1/hosts/host1/providers/Microsoft.Maintenance/configurationAssignments/assign1",
  "properties": {
   "dedicated_host_id": {
    "effect": "replace"

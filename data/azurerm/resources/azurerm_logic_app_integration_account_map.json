@@ -1,5 +1,6 @@
 {
  "name": "azurerm_logic_app_integration_account_map",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Logic/integrationAccounts/account1/maps/map1",
  "properties": {
   "content": {
    "effect": "update"

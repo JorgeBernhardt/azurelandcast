@@ -1,6 +1,7 @@
 {
  "name": "azurerm_data_protection_backup_instance_data_lake_storage",
  "since": "4.68.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DataProtection/backupVaults/vault1/backupInstances/backupInstance1",
  "properties": {
   "backup_policy_data_lake_storage_id": {
    "effect": "update"
@@ -20,5 +21,17 @@
   "storage_container_names": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.75.0",
+   "text": "add FriendlyName on Create to align with other backup instance resources",
+   "issue": 32351
+  },
+  {
+   "version": "4.79.0",
+   "text": "increase the limit of items for `storage_container_names` from 100 to 1000",
+   "issue": 32643
+  }
+ ]
 }

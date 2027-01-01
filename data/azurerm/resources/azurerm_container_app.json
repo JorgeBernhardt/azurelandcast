@@ -1,5 +1,6 @@
 {
  "name": "azurerm_container_app",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.App/containerApps/myContainerApp",
  "properties": {
   "authentication.secret_name": {
    "effect": "update"
@@ -449,5 +450,90 @@
   "workload_profile_name": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.3.0",
+   "text": "relax validation on the ingress traffic property",
+   "issue": 27396,
+   "fix": true
+  },
+  {
+   "version": "4.6.0",
+   "text": "support for the `max_inactive_revisions` property",
+   "issue": 27598
+  },
+  {
+   "version": "4.7.0",
+   "text": "add support for the `template.container.readiness_probe.initial_delay` and `template.container.startup_probe.initial_delay` properties",
+   "issue": 27551
+  },
+  {
+   "version": "4.11.0",
+   "text": "`secret.name` now accepts up to 253 characters and `.`",
+   "issue": 27935
+  },
+  {
+   "version": "4.16.0",
+   "text": "support for the `termination_grace_period_seconds` property",
+   "issue": 28307
+  },
+  {
+   "version": "4.17.0",
+   "text": "update the validation regex for the resource's name",
+   "issue": 28528,
+   "fix": true
+  },
+  {
+   "version": "4.18.0",
+   "text": "add support for the `volume_mounts.sub_path` property",
+   "issue": 27533
+  },
+  {
+   "version": "4.19.0",
+   "text": "add support for the `client_certificate_mode` property",
+   "issue": 28523
+  },
+  {
+   "version": "4.22.0",
+   "text": "add support for the `template.volume.mount_options` property",
+   "issue": 28619
+  },
+  {
+   "version": "4.35.0",
+   "text": "add support for the `cors` property",
+   "issue": 29785
+  },
+  {
+   "version": "4.54.0",
+   "text": "add support for the `template.cooldown_period_in_seconds` and `template.polling_interval_in_seconds` properties",
+   "issue": 29426
+  },
+  {
+   "version": "4.66.0",
+   "text": "fix `failure_count_threshold` validation values for container app probes",
+   "issue": 31989,
+   "fix": true
+  },
+  {
+   "version": "4.69.0",
+   "text": "add support for `identity_id` property in `custom_scale_rule` block",
+   "issue": 29777
+  },
+  {
+   "version": "5.12.0",
+   "text": "add `azure-durabletask-scheduler` as a valid value for the `template.custom_scale_rule.custom_rule_type` property",
+   "issue": 33722
+  },
+  {
+   "version": "5.13.0",
+   "text": "add support for the `session_affinity_enabled` property",
+   "issue": 29414
+  },
+  {
+   "version": "5.13.0",
+   "text": "add `temporal` as a valid value for the `template.custom_scale_rule.custom_rule_type` property",
+   "issue": 33748
+  }
+ ]
 }

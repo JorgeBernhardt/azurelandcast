@@ -1,5 +1,6 @@
 {
  "name": "azurerm_network_security_rule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/networkSecurityGroups/mySecurityGroup/securityRules/rule1",
  "properties": {
   "access": {
    "effect": "update"
@@ -55,5 +56,18 @@
   "source_port_ranges": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "improve validation for source and destination properties",
+   "issue": 29675
+  },
+  {
+   "version": "4.71.0",
+   "text": "add case-insensitive handling for application security group IDs",
+   "issue": 30913,
+   "fix": true
+  }
+ ]
 }

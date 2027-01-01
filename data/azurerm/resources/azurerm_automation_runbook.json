@@ -1,5 +1,6 @@
 {
  "name": "azurerm_automation_runbook",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Automation/automationAccounts/account1/runbooks/Get-AzureVMTutorial",
  "properties": {
   "automation_account_name": {
    "effect": "replace"
@@ -98,5 +99,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.59.0",
+   "text": "add support for the `runtime_environment_name` property",
+   "issue": 30992
+  }
+ ]
 }

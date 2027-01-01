@@ -1,6 +1,7 @@
 {
  "name": "azurerm_data_protection_backup_policy_cosmosdb_account",
  "since": "5.11.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.DataProtection/backupVaults/backupVault1/backupPolicies/backupPolicy1",
  "properties": {
   "backup_frequency": {
    "effect": "replace"

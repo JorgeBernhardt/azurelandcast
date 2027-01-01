@@ -1,5 +1,6 @@
 {
  "name": "azurerm_bastion_host",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/bastionHosts/instance1",
  "properties": {
   "copy_paste_enabled": {
    "effect": "update"
@@ -60,5 +61,27 @@
    "effect": "replace",
    "since": "4.10.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.5.0",
+   "text": "support for the `Premium` SKU and `session_recording_enabled` property",
+   "issue": 27278
+  },
+  {
+   "version": "4.10.0",
+   "text": "support for the `zones` property",
+   "issue": 27909
+  },
+  {
+   "version": "4.66.0",
+   "text": "Upgrade API to `2025-01-01`",
+   "issue": 32030
+  },
+  {
+   "version": "4.68.0",
+   "text": "add support for a \"Private-only\" deployment and export `private_only_enabled`",
+   "issue": 32042
+  }
+ ]
 }

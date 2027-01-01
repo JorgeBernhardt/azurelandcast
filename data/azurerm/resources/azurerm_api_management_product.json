@@ -1,5 +1,6 @@
 {
  "name": "azurerm_api_management_product",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.ApiManagement/service/instance1/products/myproduct",
  "properties": {
   "api_management_name": {
    "effect": "replace"
@@ -31,5 +32,13 @@
   "terms": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.31.0",
+   "text": "allow setting the `subscriptions_limit` property to `0`",
+   "issue": 28133,
+   "fix": true
+  }
+ ]
 }

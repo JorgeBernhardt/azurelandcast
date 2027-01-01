@@ -1,5 +1,6 @@
 {
  "name": "azurerm_notification_hub",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.NotificationHubs/namespaces/namespace1/notificationHubs/hub1",
  "properties": {
   "apns_credential": {
    "effect": "conditional"
@@ -60,5 +61,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "add support for the `browser_credential` property",
+   "issue": 27058
+  }
+ ]
 }

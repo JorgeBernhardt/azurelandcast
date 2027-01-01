@@ -149,5 +149,13 @@
    "effect": "update"
   }
  },
- "removed": "5.0.0"
+ "removed": "5.0.0",
+ "log": [
+  {
+   "version": "4.7.0",
+   "text": "correct validation to not allow `5` and allow `-1`",
+   "issue": 25574,
+   "fix": true
+  }
+ ]
 }

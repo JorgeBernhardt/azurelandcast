@@ -1,5 +1,6 @@
 {
  "name": "azurerm_data_protection_backup_vault",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DataProtection/backupVaults/vault1",
  "properties": {
   "alerts_for_all_job_failures_enabled": {
    "effect": "update",
@@ -55,5 +56,44 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.2.0",
+   "text": "support for the `property cross_region_restore_enabled` property",
+   "issue": 27197
+  },
+  {
+   "version": "4.8.0",
+   "text": "prevent panic when checking value of `cross_region_restore_enabled`",
+   "issue": 27762,
+   "fix": true
+  },
+  {
+   "version": "4.16.0",
+   "text": "support for `immutability` property",
+   "issue": 27859
+  },
+  {
+   "version": "4.49.0",
+   "text": "add support for the `identity.identity_ids` property",
+   "issue": 29061
+  },
+  {
+   "version": "4.49.0",
+   "text": "add support for `UserAssigned` and `SystemAssigned, UserAssigned` values to the `identity.type` property",
+   "issue": 29061
+  },
+  {
+   "version": "4.55.0",
+   "text": "poll delete request for completion",
+   "issue": 31202,
+   "fix": true
+  },
+  {
+   "version": "5.14.0",
+   "text": "add support for the `alerts_for_all_job_failures_enabled` property",
+   "issue": 31943
+  }
+ ]
 }

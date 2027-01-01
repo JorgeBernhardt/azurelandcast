@@ -1,5 +1,6 @@
 {
  "name": "azurerm_dedicated_host_group",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example-rg/providers/Microsoft.Compute/hostGroups/group1",
  "properties": {
   "automatic_placement_enabled": {
    "effect": "replace"

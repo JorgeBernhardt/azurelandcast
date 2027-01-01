@@ -1,5 +1,6 @@
 {
  "name": "azurerm_iothub_endpoint_storage_container",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Devices/iotHubs/hub1/endpoints/storage_container_endpoint1",
  "properties": {
   "authentication_type": {
    "effect": "update"

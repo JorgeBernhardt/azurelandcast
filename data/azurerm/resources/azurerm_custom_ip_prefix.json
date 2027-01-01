@@ -1,5 +1,6 @@
 {
  "name": "azurerm_custom_ip_prefix",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/customIPPrefixes/customIPPrefix1",
  "properties": {
   "cidr": {
    "effect": "replace"
@@ -34,5 +35,13 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.44.0",
+   "text": "fix an incorrect type-assertion that caused an error when attempting to read the API response",
+   "issue": 30537,
+   "fix": true
+  }
+ ]
 }

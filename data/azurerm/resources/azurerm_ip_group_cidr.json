@@ -1,5 +1,6 @@
 {
  "name": "azurerm_ip_group_cidr",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/test-rg/providers/Microsoft.Network/ipGroups/test-ipgroup/cidrs/10.1.0.0_24",
  "properties": {
   "cidr": {
    "effect": "replace"
@@ -7,5 +8,13 @@
   "ip_group_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "fixed the position of the CIDR check to correctly refresh the resource when it's no longer present",
+   "issue": 27103,
+   "fix": true
+  }
+ ]
 }

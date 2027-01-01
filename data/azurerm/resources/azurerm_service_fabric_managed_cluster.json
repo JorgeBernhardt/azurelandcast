@@ -1,5 +1,6 @@
 {
  "name": "azurerm_service_fabric_managed_cluster",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.ServiceFabric/managedClusters/clusterName1",
  "properties": {
   "active_directory.client_application_id": {
    "effect": "update"
@@ -167,5 +168,13 @@
   "vm_secrets.vault_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.31.0",
+   "text": "support for the `subnet_id` property",
+   "issue": 29216,
+   "fix": true
+  }
+ ]
 }

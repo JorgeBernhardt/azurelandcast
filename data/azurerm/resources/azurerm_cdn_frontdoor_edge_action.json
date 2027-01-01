@@ -1,6 +1,7 @@
 {
  "name": "azurerm_cdn_frontdoor_edge_action",
  "since": "5.15.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Cdn/edgeActions/edgeAction1",
  "properties": {
   "name": {
    "effect": "replace"

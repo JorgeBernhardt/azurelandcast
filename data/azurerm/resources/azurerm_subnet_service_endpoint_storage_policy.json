@@ -1,5 +1,6 @@
 {
  "name": "azurerm_subnet_service_endpoint_storage_policy",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/serviceEndpointPolicies/policy1",
  "properties": {
   "definition": {
    "effect": "update"
@@ -28,5 +29,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.51.0",
+   "text": "add support for the `/services/Azure/Databricks` value in the `definition.service_resources` property",
+   "issue": 30762
+  }
+ ]
 }

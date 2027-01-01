@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cosmosdb_postgresql_role",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.DBforPostgreSQL/serverGroupsv2/cluster1/roles/role1",
  "properties": {
   "cluster_id": {
    "effect": "replace"

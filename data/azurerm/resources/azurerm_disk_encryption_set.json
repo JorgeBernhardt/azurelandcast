@@ -1,5 +1,6 @@
 {
  "name": "azurerm_disk_encryption_set",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Compute/diskEncryptionSets/encryptionSet1",
  "properties": {
   "auto_key_rotation_enabled": {
    "effect": "update"
@@ -38,5 +39,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.24.0",
+   "text": "prevent crash when retrieving Key Vault details when updating",
+   "issue": 29018,
+   "fix": true
+  }
+ ]
 }

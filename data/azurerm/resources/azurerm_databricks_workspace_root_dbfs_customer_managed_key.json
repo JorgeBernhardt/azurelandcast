@@ -1,5 +1,6 @@
 {
  "name": "azurerm_databricks_workspace_root_dbfs_customer_managed_key",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Databricks/workspaces/workspace1",
  "properties": {
   "key_vault_id": {
    "effect": "update"
@@ -10,5 +11,34 @@
   "workspace_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.56.0",
+   "text": "the `key_vault_key_id` property now supports keys from Managed HSM Vaults",
+   "issue": 31336
+  },
+  {
+   "version": "4.56.0",
+   "text": "the `key_vault_key_id` property now supports versionless keys",
+   "issue": 31336
+  },
+  {
+   "version": "4.56.0",
+   "text": "fix a panic that occurred when the customer managed key was removed from the workspace outside of Terraform",
+   "issue": 31336,
+   "fix": true
+  },
+  {
+   "version": "4.56.0",
+   "text": "fix the timeout for the delete operation",
+   "issue": 31336,
+   "fix": true
+  },
+  {
+   "version": "5.2.0",
+   "text": "remove a redundant key vault existence check",
+   "issue": 33136
+  }
+ ]
 }

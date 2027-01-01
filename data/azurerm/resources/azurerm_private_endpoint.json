@@ -1,5 +1,6 @@
 {
  "name": "azurerm_private_endpoint",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/privateEndpoints/endpoint1",
  "properties": {
   "custom_network_interface_name": {
    "effect": "replace"
@@ -72,5 +73,56 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.16.0",
+   "text": "fix a bug where reading Private DNS could error and exit the Read of the resource early without raising an error",
+   "issue": 28505,
+   "fix": true
+  },
+  {
+   "version": "4.27.0",
+   "text": "`private_dns_zone_group.private_dns_zone_ids` can now be updated correctly",
+   "issue": 29329,
+   "fix": true
+  },
+  {
+   "version": "4.41.0",
+   "text": "retry on `RetryableError` and `StorageAccountOperationInProgress` errors during LRO",
+   "issue": 28112,
+   "fix": true
+  },
+  {
+   "version": "4.55.0",
+   "text": "ensure Resource Identity data is set on create to avoid `Missing Resource Identity After Create` errors",
+   "issue": 31246,
+   "fix": true
+  },
+  {
+   "version": "4.68.0",
+   "text": "the `request_message` and `is_manual_connection` properties are now validated at plan time",
+   "issue": 31705
+  },
+  {
+   "version": "5.3.0",
+   "text": "extend validation for the `private_service_connection.subresource_names` property to allow names containing spaces",
+   "issue": 32887
+  },
+  {
+   "version": "5.5.0",
+   "text": "lock on private service connection resource ids",
+   "issue": 33298
+  },
+  {
+   "version": "5.14.0",
+   "text": "add support for the `action_required`, `description`, and `status` properties",
+   "issue": 30809
+  },
+  {
+   "version": "5.14.0",
+   "text": "add support for the `ip_version_type` property",
+   "issue": 33107
+  }
+ ]
 }

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_synapse_spark_pool",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Synapse/workspaces/workspace1/bigDataPools/sparkPool1",
  "properties": {
   "auto_pause": {
    "effect": "update"
@@ -79,5 +80,23 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.53.0",
+   "text": "add support for `spark_version` `3.5`",
+   "issue": 30900
+  },
+  {
+   "version": "5.4.0",
+   "text": "migrate to `go-azure-sdk`",
+   "issue": 33258
+  },
+  {
+   "version": "5.4.0",
+   "text": "fix `lifecycle.ignore_changes` support",
+   "issue": 33258,
+   "fix": true
+  }
+ ]
 }

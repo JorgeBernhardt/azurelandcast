@@ -1,5 +1,6 @@
 {
  "name": "azurerm_postgresql_flexible_server_configuration",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.DBforPostgreSQL/flexibleServers/server1/configurations/configuration1",
  "properties": {
   "name": {
    "effect": "replace"
@@ -10,5 +11,25 @@
   "value": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.5.0",
+   "text": "now locks to prevent conflicts when deploying multiple",
+   "issue": 27355,
+   "fix": true
+  },
+  {
+   "version": "4.31.0",
+   "text": "now checks the server state before restarting it",
+   "issue": 29221,
+   "fix": true
+  },
+  {
+   "version": "5.13.0",
+   "text": "fix the deletion logic for scaling-related configuration items when targeting a replica",
+   "issue": 33794,
+   "fix": true
+  }
+ ]
 }

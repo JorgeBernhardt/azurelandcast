@@ -1,5 +1,6 @@
 {
  "name": "azurerm_dev_center",
+ "importId": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevCenter/devCenters/{devCenterName}",
  "properties": {
   "identity": {
    "effect": "update"
@@ -20,5 +21,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "add support for the `project_catalog_item_sync_enabled` property",
+   "issue": 29274
+  }
+ ]
 }

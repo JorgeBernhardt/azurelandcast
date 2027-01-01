@@ -1,6 +1,7 @@
 {
  "name": "azurerm_mssql_job_step",
  "since": "4.19.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Sql/servers/myserver1/jobAgents/myjobagent1/jobs/myjob1/steps/myjobstep1",
  "properties": {
   "initial_retry_interval_seconds": {
    "effect": "update"
@@ -58,5 +59,12 @@
   "timeout_seconds": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.37.0",
+   "text": "the `job_credential_id` and `output_target.job_credential_id` properties are now optional",
+   "issue": 30031
+  }
+ ]
 }

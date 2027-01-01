@@ -1,6 +1,7 @@
 {
  "name": "azurerm_managed_redis",
  "since": "4.50.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Cache/redisEnterprise/cluster1",
  "properties": {
   "customer_managed_key": {
    "effect": "update"
@@ -117,5 +118,27 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.53.0",
+   "text": "add support for `public_network_access`",
+   "issue": 31051
+  },
+  {
+   "version": "4.54.0",
+   "text": "add support for `persistence_append_only_file_backup_frequency` and `persistence_redis_database_backup_frequency` properties",
+   "issue": 30964
+  },
+  {
+   "version": "4.61.0",
+   "text": "`sku_name` can now be updated",
+   "issue": 31203
+  },
+  {
+   "version": "4.61.0",
+   "text": "`default_database` must be specified when creating a new resource",
+   "issue": 31724
+  }
+ ]
 }

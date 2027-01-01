@@ -1,5 +1,6 @@
 {
  "name": "azurerm_log_analytics_cluster_customer_managed_key",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.OperationalInsights/clusters/cluster1",
  "properties": {
   "key_vault_key_id": {
    "effect": "update"
@@ -7,5 +8,30 @@
   "log_analytics_cluster_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.21.0",
+   "text": "fix error due to read-only property included in request payload during create/update/delete operations",
+   "issue": 28862,
+   "fix": true
+  },
+  {
+   "version": "4.21.0",
+   "text": "remove resource from state when deleted outside of Terraform",
+   "issue": 28862,
+   "fix": true
+  },
+  {
+   "version": "4.21.0",
+   "text": "fix resource delete function",
+   "issue": 28862,
+   "fix": true
+  },
+  {
+   "version": "4.57.0",
+   "text": "the `key_vault_key_id` property now supports keys from a Managed HSM vault",
+   "issue": 31375
+  }
+ ]
 }

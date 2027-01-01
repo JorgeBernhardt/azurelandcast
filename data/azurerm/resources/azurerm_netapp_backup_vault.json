@@ -1,6 +1,7 @@
 {
  "name": "azurerm_netapp_backup_vault",
  "since": "4.10.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.NetApp/netAppAccounts/account1/backupVaults/backupVault1",
  "properties": {
   "account_name": {
    "effect": "replace"

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_palo_alto_virtual_network_appliance",
  "since": "4.29.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/networkVirtualAppliances/myPANetworkVirtualAppliance",
  "properties": {
   "name": {
    "effect": "replace"

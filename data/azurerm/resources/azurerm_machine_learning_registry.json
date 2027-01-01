@@ -1,6 +1,7 @@
 {
  "name": "azurerm_machine_learning_registry",
  "since": "5.16.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.MachineLearningServices/registries/exampleregistry",
  "properties": {
   "identity": {
    "effect": "update"

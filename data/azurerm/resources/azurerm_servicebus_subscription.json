@@ -1,5 +1,6 @@
 {
  "name": "azurerm_servicebus_subscription",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.ServiceBus/namespaces/sbns1/topics/sntopic1/subscriptions/sbsub1",
  "properties": {
   "auto_delete_on_idle": {
    "effect": "update"
@@ -55,5 +56,12 @@
   "topic_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.81.0",
+   "text": "added new provider feature flag that will remove the \"$Default\" rule immediately on new subscription creation",
+   "issue": 32452
+  }
+ ]
 }

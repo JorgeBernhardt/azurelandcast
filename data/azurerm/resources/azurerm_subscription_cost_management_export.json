@@ -1,5 +1,6 @@
 {
  "name": "azurerm_subscription_cost_management_export",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/providers/Microsoft.CostManagement/exports/export1",
  "properties": {
   "active": {
    "effect": "update"
@@ -41,5 +42,12 @@
   "subscription_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.15.0",
+   "text": "add support for the `file_format` property",
+   "issue": 27122
+  }
+ ]
 }

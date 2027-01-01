@@ -1,5 +1,6 @@
 {
  "name": "azurerm_servicebus_topic",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.ServiceBus/namespaces/sbns1/topics/sntopic1",
  "properties": {
   "auto_delete_on_idle": {
    "effect": "update"
@@ -40,5 +41,13 @@
   "support_ordering": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.19.0",
+   "text": "prevent perma diff when provisioning a partitioned topic within a non-partitioned namespace",
+   "issue": 26680,
+   "fix": true
+  }
+ ]
 }

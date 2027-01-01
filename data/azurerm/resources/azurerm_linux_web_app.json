@@ -1,5 +1,6 @@
 {
  "name": "azurerm_linux_web_app",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.Web/sites/site1",
  "properties": {
   "action.action_type": {
    "effect": "update"
@@ -819,5 +820,122 @@
   "zip_deploy_file": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.10.0",
+   "text": "support for .NET 9",
+   "issue": 27879
+  },
+  {
+   "version": "4.14.0",
+   "text": "add support for preview value `21` for `java_version`",
+   "issue": 26304
+  },
+  {
+   "version": "4.16.0",
+   "text": "add support for node `22` and java `17` support for `JBOSSEAP`",
+   "issue": 28472
+  },
+  {
+   "version": "4.19.0",
+   "text": "will no longer plan when `site_config.0.cors` is the default value",
+   "issue": 28703,
+   "fix": true
+  },
+  {
+   "version": "4.21.0",
+   "text": "add support for Node Version `22`",
+   "issue": 28840
+  },
+  {
+   "version": "4.24.0",
+   "text": "add support for the `virtual_network_backup_restore_enabled` property",
+   "issue": 29012
+  },
+  {
+   "version": "4.25.0",
+   "text": "add support for Python version `3.13`",
+   "issue": 29131
+  },
+  {
+   "version": "4.27.0",
+   "text": "correctly read `backup.schedule.start_time` into state",
+   "issue": 29254,
+   "fix": true
+  },
+  {
+   "version": "4.36.0",
+   "text": "support for the `vnet_image_pull_enabled` property",
+   "issue": 29452
+  },
+  {
+   "version": "4.39.0",
+   "text": "add support for the `8.4` value in the `php_version` property",
+   "issue": 30281
+  },
+  {
+   "version": "4.42.0",
+   "text": "normalize docker url",
+   "issue": 30368,
+   "fix": true
+  },
+  {
+   "version": "4.49.0",
+   "text": "the `auth_settings` block contents are now set into state when `auth_settings.enabled` is set to `false`",
+   "issue": 30781,
+   "fix": true
+  },
+  {
+   "version": "4.54.0",
+   "text": "add support for `dotnet_version` `10.0`",
+   "issue": 31007
+  },
+  {
+   "version": "4.58.0",
+   "text": "add support for `24-lts` to `site_config.application_stack.node_version`",
+   "issue": 31098
+  },
+  {
+   "version": "4.62.0",
+   "text": "add support for `3.14` in the `python_version` property",
+   "issue": 31826
+  },
+  {
+   "version": "4.62.0",
+   "text": "add support for `25` in the `java_version` property",
+   "issue": 31096
+  },
+  {
+   "version": "4.63.0",
+   "text": "fix API error when removing auth_settings_v2 configuration from a previously deployed appservice",
+   "issue": 31821,
+   "fix": true
+  },
+  {
+   "version": "4.74.0",
+   "text": "add support for `minimum_tls_cipher_suite` property",
+   "issue": 26584
+  },
+  {
+   "version": "5.4.0",
+   "text": "add support for the `8.5` value in the `site_config.application_stack.php_version` property",
+   "issue": 33308
+  },
+  {
+   "version": "5.6.0",
+   "text": "add support for the `end_to_end_tls_encryption_enabled` property",
+   "issue": 31135
+  },
+  {
+   "version": "5.13.0",
+   "text": "add support for `26` to `node_version`",
+   "issue": 33775
+  },
+  {
+   "version": "5.15.0",
+   "text": "support `11.0` for the `site_config.application_stack.dotnet_version` property",
+   "issue": 33870
+  }
+ ]
 }

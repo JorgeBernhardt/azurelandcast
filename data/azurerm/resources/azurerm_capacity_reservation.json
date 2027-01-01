@@ -1,5 +1,6 @@
 {
  "name": "azurerm_capacity_reservation",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Compute/capacityReservationGroups/capacityReservationGroup1/capacityReservations/capacityReservation1",
  "properties": {
   "capacity_reservation_group_id": {
    "effect": "replace"

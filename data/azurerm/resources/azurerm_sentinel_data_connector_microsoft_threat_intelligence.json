@@ -1,5 +1,6 @@
 {
  "name": "azurerm_sentinel_data_connector_microsoft_threat_intelligence",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.OperationalInsights/workspaces/workspace1/providers/Microsoft.SecurityInsights/dataConnectors/dc1",
  "properties": {
   "log_analytics_workspace_id": {
    "effect": "replace"
@@ -13,5 +14,13 @@
   "tenant_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.1",
+   "text": "prevent error by removing deprecated property `bing_safety_phishing_url_lookback_date`",
+   "issue": 27171,
+   "fix": true
+  }
+ ]
 }

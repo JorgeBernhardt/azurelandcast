@@ -1,6 +1,7 @@
 {
  "name": "azurerm_network_manager_routing_rule_collection",
  "since": "4.41.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.Network/networkManagers/manager1/routingConfigurations/conf1/ruleCollections/collection1",
  "properties": {
   "bgp_route_propagation_enabled": {
    "effect": "update"

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_function_app_flex_consumption",
  "since": "4.21.0",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.Web/sites/site1",
  "properties": {
   "active_directory.allowed_audiences": {
    "effect": "update"
@@ -716,5 +717,51 @@
   "zip_deploy_file": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.30.0",
+   "text": "add support for the `always_ready` block",
+   "issue": 29023
+  },
+  {
+   "version": "4.31.0",
+   "text": "add support for the `https_only` property",
+   "issue": 29024
+  },
+  {
+   "version": "4.35.0",
+   "text": "add support for the `vnet_route_all_enabled` property",
+   "issue": 29839
+  },
+  {
+   "version": "4.39.0",
+   "text": "the `maximum_instance_count` property now updates as expected",
+   "issue": 30342,
+   "fix": true
+  },
+  {
+   "version": "4.49.0",
+   "text": "the `auth_settings` block contents are now set into state when `auth_settings.enabled` is set to `false`",
+   "issue": 30781,
+   "fix": true
+  },
+  {
+   "version": "4.58.0",
+   "text": "the `maximum_instance_count` property now allows values from `1` - `1000`",
+   "issue": 31392
+  },
+  {
+   "version": "4.63.0",
+   "text": "fix API error when removing auth_settings_v2 configuration from a previously deployed appservice",
+   "issue": 31821,
+   "fix": true
+  },
+  {
+   "version": "4.68.0",
+   "text": "add locking on `virtual_network_subnet_id` to prevent conflicts if the same subnet is used for multiple deployments",
+   "issue": 32091,
+   "fix": true
+  }
+ ]
 }

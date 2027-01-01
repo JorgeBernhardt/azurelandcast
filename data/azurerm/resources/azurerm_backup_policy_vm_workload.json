@@ -1,5 +1,6 @@
 {
  "name": "azurerm_backup_policy_vm_workload",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.RecoveryServices/vaults/vault1/backupPolicies/policy1",
  "properties": {
   "backup.frequency": {
    "effect": "update"

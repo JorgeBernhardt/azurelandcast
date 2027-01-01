@@ -1,5 +1,6 @@
 {
  "name": "azurerm_key_vault_certificate",
+ "importId": "https://example-keyvault.vault.azure.net/certificates/example/fdf067c93bbb4b22bff4d8b7a9a56217",
  "properties": {
   "action.action_type": {
    "effect": "update"
@@ -97,5 +98,13 @@
   "x509_certificate_properties.validity_in_months": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.22.0",
+   "text": "set partial when updating key vault certificate",
+   "issue": 28848,
+   "fix": true
+  }
+ ]
 }

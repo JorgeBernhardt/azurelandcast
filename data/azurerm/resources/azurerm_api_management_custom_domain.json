@@ -1,5 +1,6 @@
 {
  "name": "azurerm_api_management_custom_domain",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.ApiManagement/service/instance1/customDomains/default",
  "properties": {
   "api_management_id": {
    "effect": "replace"
@@ -137,5 +138,13 @@
   "scm.ssl_keyvault_identity_client_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.58.0",
+   "text": "fix an issue that prevented updates to `[management|portal|developer_portal|scm|gateway].key_vault_certificate_id`",
+   "issue": 31534,
+   "fix": true
+  }
+ ]
 }

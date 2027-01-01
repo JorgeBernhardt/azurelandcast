@@ -1,6 +1,7 @@
 {
  "name": "azurerm_video_indexer_account",
  "since": "4.7.0",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/example-resource-group/providers/Microsoft.VideoIndexer/accounts/example-account-name",
  "properties": {
   "identity": {
    "effect": "update"
@@ -36,5 +37,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "add support for the `public_network_access` property",
+   "issue": 29725
+  }
+ ]
 }

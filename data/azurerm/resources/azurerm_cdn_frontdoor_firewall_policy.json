@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cdn_frontdoor_firewall_policy",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Network/frontDoorWebApplicationFirewallPolicies/firewallPolicy1",
  "properties": {
   "captcha_cookie_expiration_in_minutes": {
    "effect": "update",
@@ -160,5 +161,49 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.18.0",
+   "text": "add support for `js_challenge_cookie_expiration_in_minutes` policy",
+   "issue": 28284
+  },
+  {
+   "version": "4.18.0",
+   "text": "add support for `JSChallenge` `action` type in the `managed_rule` `override` block",
+   "issue": 28308
+  },
+  {
+   "version": "4.19.0",
+   "text": "add support for `JSChallenge` for `custom` rules",
+   "issue": 28717
+  },
+  {
+   "version": "4.19.0",
+   "text": "fixed issue where the `js_challenge_cookie_expiration_in_minutes` policies `default` value caused `Standard_AzureFrontDoor` skus to receive a `BadRequest` error",
+   "issue": 28726,
+   "fix": true
+  },
+  {
+   "version": "4.22.0",
+   "text": "add support for the `log_scrubbing` properties",
+   "issue": 28834
+  },
+  {
+   "version": "4.46.0",
+   "text": "support for the `captcha_cookie_expiration_in_minutes` property and the `CAPTCHA` value in the `custom_rule.action` property",
+   "issue": 29742
+  },
+  {
+   "version": "4.46.0",
+   "text": "fix the read function so it now correctly marks the resource as gone",
+   "issue": 30704,
+   "fix": true
+  },
+  {
+   "version": "4.73.0",
+   "text": "add support for the `429`, `990`, `991`, `992`, `993`, `994`, `995`, `996`, `997`, `998`, and `999` values in the `custom_block_response_status_code` property",
+   "issue": 32312
+  }
+ ]
 }

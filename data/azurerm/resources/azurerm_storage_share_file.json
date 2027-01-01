@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_share_file",
+ "importId": "https://account1.file.core.windows.net/share1/file1",
  "properties": {
   "content_disposition": {
    "effect": "update"
@@ -37,5 +38,12 @@
    "effect": "replace",
    "since": "4.54.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.54.0",
+   "text": "Deprecate `storage_share_id` in favour of `storage_share_url`",
+   "issue": 28457
+  }
+ ]
 }

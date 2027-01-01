@@ -1,5 +1,6 @@
 {
  "name": "azurerm_key_vault_managed_storage_account",
+ "importId": "https://example-keyvault.vault.azure.net/storage/exampleStorageAcc01",
  "properties": {
   "key_vault_id": {
    "effect": "replace"

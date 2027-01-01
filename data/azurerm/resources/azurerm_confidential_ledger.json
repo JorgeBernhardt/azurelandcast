@@ -1,5 +1,6 @@
 {
  "name": "azurerm_confidential_ledger",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/example-group/providers/Microsoft.ConfidentialLedger/ledgers/example-ledger",
  "properties": {
   "azuread_based_service_principal": {
    "effect": "update"

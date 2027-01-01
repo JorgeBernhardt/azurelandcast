@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_mover_agent",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.StorageMover/storageMovers/storageMover1/agents/agent1",
  "properties": {
   "arc_virtual_machine_id": {
    "effect": "replace"

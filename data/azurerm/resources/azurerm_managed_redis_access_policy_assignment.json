@@ -1,6 +1,7 @@
 {
  "name": "azurerm_managed_redis_access_policy_assignment",
  "since": "4.60.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Cache/redisEnterprise/redis1/databases/default/accessPolicyAssignments/00000000-0000-0000-0000-000000000000",
  "properties": {
   "managed_redis_id": {
    "effect": "replace"

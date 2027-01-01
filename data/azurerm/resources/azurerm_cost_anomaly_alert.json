@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cost_anomaly_alert",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.CostManagement/scheduledActions/dailyanomalybyresourcegroup",
  "properties": {
   "display_name": {
    "effect": "update"
@@ -23,5 +24,12 @@
   "subscription_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.16.0",
+   "text": "add support for the `notification_email` property",
+   "issue": 27680
+  }
+ ]
 }

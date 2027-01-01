@@ -1,5 +1,6 @@
 {
  "name": "azurerm_automation_connection_type",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/group1/providers/Microsoft.Automation/automationAccounts/account1/connectionTypes/type1",
  "properties": {
   "automation_account_name": {
    "effect": "replace"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mssql_server_extended_auditing_policy",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Sql/servers/sqlServer1/extendedAuditingSettings/default",
  "properties": {
   "audit_actions_and_groups": {
    "effect": "update"

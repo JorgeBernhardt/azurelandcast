@@ -1,5 +1,6 @@
 {
  "name": "azurerm_api_management_api_operation_tag",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.ApiManagement/service/service1/apis/api1/operations/operation1/tags/tag1",
  "properties": {
   "api_operation_id": {
    "effect": "replace"

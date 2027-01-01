@@ -1,6 +1,7 @@
 {
  "name": "azurerm_dashboard_grafana_managed_private_endpoint",
  "since": "4.9.0",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.Dashboard/grafana/workspace1/managedPrivateEndpoints/endpoint1",
  "properties": {
   "grafana_id": {
    "effect": "replace"
@@ -30,5 +31,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.31.0",
+   "text": "add support for the `privatelink_service_url` property",
+   "issue": 29466
+  }
+ ]
 }

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_network_connection_monitor",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/networkWatchers/watcher1/connectionMonitors/connectionMonitor1",
  "properties": {
   "endpoint": {
    "effect": "update"

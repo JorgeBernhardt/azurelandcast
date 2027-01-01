@@ -1,5 +1,6 @@
 {
  "name": "azurerm_virtual_machine_extension",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Compute/virtualMachines/myVM/extensions/extensionName",
  "properties": {
   "auto_upgrade_minor_version": {
    "effect": "update"

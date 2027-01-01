@@ -1,6 +1,7 @@
 {
  "name": "azurerm_advisor_suppression",
  "since": "4.29.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Advisor/recommendations/00000000-0000-0000-0000-000000000000/suppressions/name",
  "properties": {
   "name": {
    "effect": "replace"

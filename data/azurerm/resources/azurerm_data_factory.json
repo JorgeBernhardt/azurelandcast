@@ -1,5 +1,6 @@
 {
  "name": "azurerm_data_factory",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.DataFactory/factories/example",
  "properties": {
   "customer_managed_key_id": {
    "effect": "update"
@@ -98,5 +99,29 @@
   "vsts_configuration.tenant_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.55.0",
+   "text": "update validation for `customer_managed_key_id` to allow managed HSM keys as input",
+   "issue": 31146
+  },
+  {
+   "version": "4.57.0",
+   "text": "fix ID parsing errors when `customer_managed_key_identity_id` is an empty string",
+   "issue": 28621,
+   "fix": true
+  },
+  {
+   "version": "4.62.1",
+   "text": "fix removal of `customer_managed_key_identity_id` to no longer send an empty string to Azure, instead sending an empty object",
+   "issue": 31858,
+   "fix": true
+  },
+  {
+   "version": "5.16.0",
+   "text": "add support for the `github_configuration.last_commit_id` property",
+   "issue": 33950
+  }
+ ]
 }

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_vmware_cluster",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.AVS/privateClouds/privateCloud1/clusters/cluster1",
  "properties": {
   "cluster_node_count": {
    "effect": "update"

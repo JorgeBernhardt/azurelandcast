@@ -1,5 +1,6 @@
 {
  "name": "azurerm_web_pubsub_hub",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.SignalRService/webPubSub/webPubSub1/hubs/webPubSubhub1",
  "properties": {
   "anonymous_connections_enabled": {
    "effect": "update"
@@ -43,5 +44,13 @@
   "web_pubsub_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.23.0",
+   "text": "validation for the `auth.managed_identity_id` now supports token audience as a valid input",
+   "issue": 28495,
+   "fix": true
+  }
+ ]
 }

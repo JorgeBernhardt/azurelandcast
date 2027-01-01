@@ -1,5 +1,6 @@
 {
  "name": "azurerm_spring_cloud_gateway",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resourceGroup1/providers/Microsoft.AppPlatform/spring/service1/gateways/gateway1",
  "properties": {
   "api_metadata": {
    "effect": "update"
@@ -137,5 +138,12 @@
   "sso.scope": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.3.0",
+   "text": "changing the `environment_variables` and `sensitive_environment_variables` properties no longer creates a new resource",
+   "issue": 27404
+  }
+ ]
 }

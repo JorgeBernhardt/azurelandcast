@@ -1,5 +1,6 @@
 {
  "name": "azurerm_digital_twins_time_series_database_connection",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DigitalTwins/digitalTwinsInstances/dt1/timeSeriesDatabaseConnections/connection1",
  "properties": {
   "digital_twins_id": {
    "effect": "replace"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_powerbi_embedded",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.PowerBIDedicated/capacities/capacity1",
  "properties": {
   "administrators": {
    "effect": "update"
@@ -22,5 +23,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.25.0",
+   "text": "add support for `A7` and `A8` values for `sku_name`",
+   "issue": 29153
+  }
+ ]
 }

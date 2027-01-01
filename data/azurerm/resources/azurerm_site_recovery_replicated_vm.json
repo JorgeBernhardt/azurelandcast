@@ -1,5 +1,6 @@
 {
  "name": "azurerm_site_recovery_replicated_vm",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resource-group-name/providers/Microsoft.RecoveryServices/vaults/recovery-vault-name/replicationFabrics/fabric-name/replicationProtectionContainers/protection-container-name/replicationProtectedItems/vm-replication-name",
  "properties": {
   "disk_encryption_key.secret_url": {
    "effect": "replace"
@@ -50,10 +51,7 @@
    "effect": "replace"
   },
   "managed_disk": {
-   "effect": "replace",
-   "changelog": [
-    "5.3.0"
-   ]
+   "effect": "replace"
   },
   "managed_disk.disk_id": {
    "effect": "replace"
@@ -213,5 +211,38 @@
   "unmanaged_disk.target_storage_account_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.4.0",
+   "text": "support for the `target_virtual_machine_size` property",
+   "issue": 27480
+  },
+  {
+   "version": "4.15.0",
+   "text": "support for the `network_interface.recovery_load_balancer_backend_address_pool_ids` property",
+   "issue": 28398
+  },
+  {
+   "version": "4.39.0",
+   "text": "the `target_disk_type` property now supports the `StandardSSD_ZRS`, `Premium_ZRS` and `PremiumV2_LRS` values and the `target_replica_disk_type` now supports the `StandardSSD_ZRS` and `Premium_ZRS` properties",
+   "issue": 30291
+  },
+  {
+   "version": "4.63.0",
+   "text": "add support for `PremiumV2_LRS` in the `target_replica_disk_type` property",
+   "issue": 31890
+  },
+  {
+   "version": "5.3.0",
+   "text": "add update support to the `managed_disk` block without requiring resource recreation",
+   "issue": 33140
+  },
+  {
+   "version": "5.6.0",
+   "text": "select `managed_disk` properties compared case insensitive",
+   "issue": 33424,
+   "fix": true
+  }
+ ]
 }

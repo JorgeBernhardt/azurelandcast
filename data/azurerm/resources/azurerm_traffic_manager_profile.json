@@ -1,5 +1,6 @@
 {
  "name": "azurerm_traffic_manager_profile",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/trafficManagerProfiles/mytrafficmanagerprofile1",
  "properties": {
   "custom_header.name": {
    "effect": "update"
@@ -64,5 +65,13 @@
   "traffic_view_enabled": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.55.0",
+   "text": "fix an issue that prevented changing `traffic_view_enabled` from `true` to `false`",
+   "issue": 31066,
+   "fix": true
+  }
+ ]
 }

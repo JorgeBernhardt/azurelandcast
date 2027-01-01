@@ -1,5 +1,6 @@
 {
  "name": "azurerm_monitor_private_link_scoped_service",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Insights/privateLinkScopes/pls1/scopedResources/sr1",
  "properties": {
   "linked_resource_id": {
    "effect": "replace"

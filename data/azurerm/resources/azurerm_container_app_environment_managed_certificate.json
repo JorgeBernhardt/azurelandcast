@@ -1,6 +1,7 @@
 {
  "name": "azurerm_container_app_environment_managed_certificate",
  "since": "4.69.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.App/managedEnvironments/myenv/managedCertificates/mycertificate",
  "properties": {
   "container_app_environment_id": {
    "effect": "replace"

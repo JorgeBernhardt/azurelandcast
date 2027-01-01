@@ -1,5 +1,6 @@
 {
  "name": "azurerm_network_manager_deployment",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Network/networkManagers/networkManager1/commit|eastus|Connectivity",
  "properties": {
   "configuration_ids": {
    "effect": "update"
@@ -16,5 +17,18 @@
   "triggers": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.29.0",
+   "text": "add support for the `Routing` value in the `scope_access` property",
+   "issue": 29536
+  },
+  {
+   "version": "4.77.0",
+   "text": "add a custom poller to work around an API issue on creation",
+   "issue": 32530,
+   "fix": true
+  }
+ ]
 }

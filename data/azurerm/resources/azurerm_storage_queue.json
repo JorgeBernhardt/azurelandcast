@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_queue",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.Storage/storageAccounts/myaccount/queueServices/default/queues/queue1",
  "properties": {
   "metadata": {
    "effect": "update"
@@ -37,5 +38,34 @@
    ],
    "removed": "5.0.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.46.0",
+   "text": "add support for the `storage_account_id` property",
+   "issue": 28752
+  },
+  {
+   "version": "4.49.0",
+   "text": "support migrating from `storage_account_name` to `storage_account_id`",
+   "issue": 30836
+  },
+  {
+   "version": "4.77.0",
+   "text": "the `storage_account_name` property has been deprecated in favour of the `storage_account_id` property",
+   "issue": 32235
+  },
+  {
+   "version": "5.0.1",
+   "text": "add a state migration for the `id` field, fixing the upgrade path from 4.x to 5.x",
+   "issue": 32914,
+   "fix": true
+  },
+  {
+   "version": "5.1.0",
+   "text": "extend state migration to handle a malformed `resource_manager_id`",
+   "issue": 32979,
+   "fix": true
+  }
+ ]
 }

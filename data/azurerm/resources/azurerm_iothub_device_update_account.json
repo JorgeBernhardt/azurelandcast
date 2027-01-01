@@ -1,5 +1,6 @@
 {
  "name": "azurerm_iothub_device_update_account",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.DeviceUpdate/accounts/account1",
  "properties": {
   "identity": {
    "effect": "update"

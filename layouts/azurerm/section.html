@@ -1,6 +1,7 @@
 {{ define "main" }}
 <h1>{{ .Title }}</h1>
 <p class="lead">{{ .Description }}</p>
-<p>Upgrading the provider? <a href="/tools/azurerm-changes/">Compare two versions</a>.</p>
+{{ partial "chooser.html" . }}
+<p>Upgrading the provider? <a href="/tools/azurerm-changes/">Compare two versions</a> for all of them.</p>
 <ul class="names">{{ range .RegularPages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
 {{ end }}

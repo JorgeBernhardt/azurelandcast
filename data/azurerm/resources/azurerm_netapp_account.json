@@ -1,5 +1,6 @@
 {
  "name": "azurerm_netapp_account",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.NetApp/netAppAccounts/account1",
  "properties": {
   "active_directory": {
    "effect": "update"
@@ -103,5 +104,24 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.76.0",
+   "text": "the update function now uses the `PUT` operation to fix a removal issue with the `active_directory` property",
+   "issue": 32494,
+   "fix": true
+  },
+  {
+   "version": "4.76.0",
+   "text": "fix drift detection for the `active_directory` and `identity` properties",
+   "issue": 32494,
+   "fix": true
+  },
+  {
+   "version": "5.13.0",
+   "text": "add support for the `active_directory.administrator_users`, `active_directory.backup_users`, `active_directory.domain_controller_connection_encryption_enabled`, `active_directory.ldap_client_preferred_servers`, `active_directory.ldap_search_scope`, and `active_directory.security_users` properties",
+   "issue": 33735
+  }
+ ]
 }

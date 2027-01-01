@@ -1,5 +1,6 @@
 {
  "name": "azurerm_api_management_notification_recipient_email",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.ApiManagement/service/service1/notifications/notificationName1/recipientEmails/email1",
  "properties": {
   "api_management_id": {
    "effect": "replace"

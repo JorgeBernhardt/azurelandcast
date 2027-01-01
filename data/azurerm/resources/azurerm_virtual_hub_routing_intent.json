@@ -1,5 +1,6 @@
 {
  "name": "azurerm_virtual_hub_routing_intent",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Network/virtualHubs/virtualHub1/routingIntent/routingIntent1",
  "properties": {
   "name": {
    "effect": "replace"

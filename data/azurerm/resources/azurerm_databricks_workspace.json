@@ -1,5 +1,6 @@
 {
  "name": "azurerm_databricks_workspace",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Databricks/workspaces/workspace1",
  "properties": {
   "access_connector_id": {
    "effect": "update"
@@ -114,5 +115,50 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.12.0",
+   "text": "add support for the `enhanced_security_compliance` block",
+   "issue": 26606
+  },
+  {
+   "version": "4.16.0",
+   "text": "fix `ignore_changes` support",
+   "issue": 28527
+  },
+  {
+   "version": "4.26.0",
+   "text": "resources using managed resource groups that contain UC can now be deleted with the `force_delete` Provider Feature flag",
+   "issue": 29095
+  },
+  {
+   "version": "4.58.0",
+   "text": "removed a legacy workaround that prevented apply operations from succeeding when `managed_disk_cmk_rotation_to_latest_version_enabled` and `tags` were updated simultaneously",
+   "issue": 31509,
+   "fix": true
+  },
+  {
+   "version": "4.68.0",
+   "text": "fix the update behaviour for the `access_connector_id` property",
+   "issue": 32025,
+   "fix": true
+  },
+  {
+   "version": "4.73.0",
+   "text": "add support for the values `FEDRAMP_MODERATE`, `IRAP_PROTECTED`, `FEDRAMP_HIGH`, `FEDRAMP_IL5`, `ITAR_EAR`, `CYBER_ESSENTIAL_PLUS`, `CANADA_PROTECTED_B`, `ISMAP`, `HITRUST`, `K_FSI`, `GERMANY_C5`, and `GERMANY_TISAX` in the `compliance_security_profile_standards` property",
+   "issue": 32163
+  },
+  {
+   "version": "5.2.0",
+   "text": "remove a redundant key vault existence check",
+   "issue": 33136
+  },
+  {
+   "version": "5.2.0",
+   "text": "fix a persistent diff on removal of `managed_disk_cmk_key_vault_key_id` or `managed_services_cmk_key_vault_key_id`",
+   "issue": 33136,
+   "fix": true
+  }
+ ]
 }

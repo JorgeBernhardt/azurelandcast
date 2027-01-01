@@ -1,5 +1,6 @@
 {
  "name": "azurerm_eventhub_namespace",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.EventHub/namespaces/namespace1",
  "properties": {
   "auto_inflate_enabled": {
    "effect": "update"
@@ -76,5 +77,25 @@
   "virtual_network_rule.subnet_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.27.0",
+   "text": "remove max items from network/ip rules as they can be increased above upon request",
+   "issue": 29333,
+   "fix": true
+  },
+  {
+   "version": "4.48.0",
+   "text": "`maximum_throughput_units` can be set to `0` when `auto_inflate_enabled` is disabled",
+   "issue": 30777,
+   "fix": true
+  },
+  {
+   "version": "5.3.0",
+   "text": "prevent `network_rulesets.x.default_action` being set to `Deny` if `ip_rule` or `virtual_network_rule` is not specified",
+   "issue": 33216,
+   "fix": true
+  }
+ ]
 }

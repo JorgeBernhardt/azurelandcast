@@ -1,6 +1,7 @@
 {
  "name": "azurerm_dev_center_catalog",
  "since": "4.29.0",
+ "importId": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevCenter/devCenters/{devCenterName}/catalogs/{catalogName}",
  "properties": {
   "catalog_adogit": {
    "effect": "update"

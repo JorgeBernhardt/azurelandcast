@@ -1,6 +1,7 @@
 {
  "name": "azurerm_palo_alto_next_generation_firewall_virtual_hub_panorama",
  "since": "4.29.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/PaloAltoNetworks.Cloudngfw/firewalls/myVhubPanoramaFW",
  "properties": {
   "backend_config.port": {
    "effect": "update"
@@ -77,5 +78,18 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.18.0",
+   "text": "add support for the `marketplace_offer_id` and `plan_id` properties",
+   "issue": 28537
+  },
+  {
+   "version": "4.44.0",
+   "text": "fix import by parsing `network_virtual_appliance_id` insensitively",
+   "issue": 30597,
+   "fix": true
+  }
+ ]
 }

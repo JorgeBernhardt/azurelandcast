@@ -1,5 +1,6 @@
 {
  "name": "azurerm_postgresql_flexible_server_firewall_rule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DBforPostgreSQL/flexibleServers/flexibleServer1/firewallRules/firewallRule1",
  "properties": {
   "end_ip_address": {
    "effect": "update"
@@ -13,5 +14,12 @@
   "start_ip_address": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.43.0",
+   "text": "improve validation for the `start_ip_address` and `end_ip_address` properties to ensure the values are valid IPv4 addresses",
+   "issue": 30514
+  }
+ ]
 }

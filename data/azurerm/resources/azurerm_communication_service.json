@@ -1,5 +1,6 @@
 {
  "name": "azurerm_communication_service",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Communication/communicationServices/communicationService1",
  "properties": {
   "data_location": {
    "effect": "replace"
@@ -13,5 +14,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.10.0",
+   "text": "support for `usgov` region",
+   "issue": 27919
+  }
+ ]
 }

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_arc_kubernetes_provisioned_cluster",
  "since": "4.15.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.Kubernetes/connectedClusters/cluster1",
  "properties": {
   "arc_agent_auto_upgrade_enabled": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_redhat_openshift_cluster",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.RedHatOpenShift/openShiftClusters/openShiftCluster1",
  "properties": {
   "api_server_profile": {
    "effect": "replace"
@@ -151,5 +152,22 @@
   "worker_profile.vm_size": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.75.0",
+   "text": "update API version to `2025-07-25`",
+   "issue": 32029
+  },
+  {
+   "version": "5.2.0",
+   "text": "add support for the `network_profile.load_balancer_profile` block",
+   "issue": 32473
+  },
+  {
+   "version": "5.2.0",
+   "text": "add support for the `platform_workload_identity_profile` block",
+   "issue": 32473
+  }
+ ]
 }

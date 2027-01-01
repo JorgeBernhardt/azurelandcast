@@ -1,5 +1,6 @@
 {
  "name": "azurerm_monitor_alert_prometheus_rule_group",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.AlertsManagement/prometheusRuleGroups/ruleGroup1",
  "properties": {
   "action.action_group_id": {
    "effect": "update"
@@ -73,5 +74,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "prevent an error caused by the request containing an empty string for the `rule.for` property when not set",
+   "issue": 30180,
+   "fix": true
+  }
+ ]
 }

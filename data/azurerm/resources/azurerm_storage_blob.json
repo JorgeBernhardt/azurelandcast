@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_blob",
+ "importId": "https://example.blob.core.windows.net/container/blob.vhd",
  "properties": {
   "access_tier": {
    "effect": "update"
@@ -54,10 +55,7 @@
    ]
   },
   "source_content": {
-   "effect": "replace",
-   "changelog": [
-    "4.4.0"
-   ]
+   "effect": "replace"
   },
   "source_uri": {
    "effect": "replace"
@@ -77,5 +75,23 @@
   "type": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.3.0",
+   "text": "changing the `source` property no longer creates a new resource",
+   "issue": 27394
+  },
+  {
+   "version": "4.4.0",
+   "text": "`source_content` is now ForceNew",
+   "issue": 27508,
+   "fix": true
+  },
+  {
+   "version": "4.77.0",
+   "text": "the `storage_account_name` and `storage_container_name` properties have been deprecated in favour of the `storage_container_id` property",
+   "issue": 32235
+  }
+ ]
 }

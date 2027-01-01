@@ -1,5 +1,6 @@
 {
  "name": "azurerm_backup_policy_vm",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.RecoveryServices/vaults/example-recovery-vault/backupPolicies/policy1",
  "properties": {
   "archived_restore_point.duration": {
    "effect": "update"
@@ -119,5 +120,18 @@
   "timezone": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.67.0",
+   "text": "fix the Update function to properly set all timestamps when any of `backup.time`, `retention_daily`, `retention_weekly`, `retention_montly`, or `retention_yearly` change",
+   "issue": 31969,
+   "fix": true
+  },
+  {
+   "version": "4.70.0",
+   "text": "add support for the `consistency_type` property",
+   "issue": 32203
+  }
+ ]
 }

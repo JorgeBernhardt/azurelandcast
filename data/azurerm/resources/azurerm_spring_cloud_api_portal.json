@@ -1,5 +1,6 @@
 {
  "name": "azurerm_spring_cloud_api_portal",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.AppPlatform/spring/service1/apiPortals/apiPortal1",
  "properties": {
   "api_try_out_enabled": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_dev_center_project",
+ "importId": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevCenter/projects/{projectName}",
  "properties": {
   "description": {
    "effect": "replace"
@@ -34,5 +35,18 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.27.0",
+   "text": "add support for the `identity` property",
+   "issue": 29278
+  },
+  {
+   "version": "5.1.0",
+   "text": "parse `dev_center_id` case-insensitively and normalize the resulting value to prevent diffs",
+   "issue": 32798,
+   "fix": true
+  }
+ ]
 }

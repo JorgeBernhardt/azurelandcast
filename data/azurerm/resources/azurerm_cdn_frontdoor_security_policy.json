@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cdn_frontdoor_security_policy",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Cdn/profiles/profile1/securityPolicies/policy1",
  "properties": {
   "association.domain": {
    "effect": "update",
@@ -72,5 +73,12 @@
     }
    ]
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.46.0",
+   "text": "add update ability",
+   "issue": 30299
+  }
+ ]
 }

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_bot_web_app",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.BotService/botServices/example",
  "properties": {
   "developer_app_insights_api_key": {
    "effect": "update"
@@ -52,5 +53,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.70.0",
+   "text": "add support for the `microsoft_app_type`, `microsoft_app_tenant_id`, and `microsoft_app_user_assigned_identity_id` properties",
+   "issue": 30459
+  }
+ ]
 }

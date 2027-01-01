@@ -1,6 +1,7 @@
 {
  "name": "azurerm_eventgrid_partner_registration",
  "since": "4.38.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.EventGrid/partnerRegistrations/example",
  "properties": {
   "name": {
    "effect": "replace"

@@ -88,5 +88,13 @@
    "effect": "update"
   }
  },
- "removed": "4.57.0"
+ "removed": "4.57.0",
+ "log": [
+  {
+   "version": "4.36.0",
+   "text": "the `site_ids` property is now marked as `ForceNew`",
+   "issue": 30056,
+   "fix": true
+  }
+ ]
 }

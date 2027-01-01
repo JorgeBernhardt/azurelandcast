@@ -1,5 +1,6 @@
 {
  "name": "azurerm_workloads_sap_three_tier_virtual_instance",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Workloads/sapVirtualInstances/vis1",
  "properties": {
   "app_location": {
    "effect": "replace"
@@ -224,5 +225,12 @@
   "virtual_machine_configuration.virtual_machine_size": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.22.0",
+   "text": "add support for the `managed_resources_network_access_type` property",
+   "issue": 28881
+  }
+ ]
 }

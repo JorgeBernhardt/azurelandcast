@@ -1,5 +1,6 @@
 {
  "name": "azurerm_iothub",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Devices/iotHubs/hub1",
  "properties": {
   "cloud_to_device": {
    "effect": "update"
@@ -209,5 +210,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.42.0",
+   "text": "add support for `endpoint.subscription_id` property",
+   "issue": 27524
+  }
+ ]
 }

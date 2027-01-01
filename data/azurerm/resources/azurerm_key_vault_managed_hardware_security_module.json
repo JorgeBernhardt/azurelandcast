@@ -1,5 +1,6 @@
 {
  "name": "azurerm_key_vault_managed_hardware_security_module",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.KeyVault/managedHSMs/hsm1",
  "properties": {
   "admin_object_ids": {
    "effect": "replace"

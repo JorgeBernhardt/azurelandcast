@@ -1,5 +1,6 @@
 {
  "name": "azurerm_databricks_access_connector",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Databricks/accessConnectors/connector1",
  "properties": {
   "identity": {
    "effect": "update"
@@ -22,5 +23,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.15.0",
+   "text": "`SystemAssigned,UserAssigned` identity is now supported",
+   "issue": 28442
+  }
+ ]
 }

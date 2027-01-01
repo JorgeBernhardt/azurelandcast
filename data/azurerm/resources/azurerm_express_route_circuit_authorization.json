@@ -1,5 +1,6 @@
 {
  "name": "azurerm_express_route_circuit_authorization",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/expressRouteCircuits/myExpressRoute/authorizations/auth1",
  "properties": {
   "express_route_circuit_name": {
    "effect": "replace"

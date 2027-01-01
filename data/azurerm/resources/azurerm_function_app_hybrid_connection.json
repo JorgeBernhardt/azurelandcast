@@ -1,5 +1,6 @@
 {
  "name": "azurerm_function_app_hybrid_connection",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.Web/sites/site1/hybridConnectionNamespaces/hybridConnectionNamespace1/relays/relay1",
  "properties": {
   "function_app_id": {
    "effect": "replace"
@@ -16,5 +17,13 @@
   "send_key_name": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.55.0",
+   "text": "remove validation preventing resource import when using an elastic service plan SKU",
+   "issue": 31134,
+   "fix": true
+  }
+ ]
 }

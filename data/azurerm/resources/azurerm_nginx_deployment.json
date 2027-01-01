@@ -1,5 +1,6 @@
 {
  "name": "azurerm_nginx_deployment",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/group1/providers/Nginx.NginxPlus/nginxDeployments/dep1",
  "properties": {
   "auto_scale_profile": {
    "effect": "update"
@@ -170,5 +171,33 @@
    "effect": "update",
    "since": "4.28.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.6.0",
+   "text": "allow updates for `sku`",
+   "issue": 27604
+  },
+  {
+   "version": "4.14.0",
+   "text": "the `managed_resource_group` property is no longer supported and has been deprecated",
+   "issue": 27776
+  },
+  {
+   "version": "4.15.0",
+   "text": "add support for the `dataplane_api_endpoint` property",
+   "issue": 28379
+  },
+  {
+   "version": "4.26.0",
+   "text": "`frontend_public`, `frontend_private`, and `network_interface` are no longer `ForceNew`",
+   "issue": 28577
+  },
+  {
+   "version": "4.28.0",
+   "text": "add support for the `web_application_firewall` property",
+   "issue": 27454,
+   "fix": true
+  }
+ ]
 }

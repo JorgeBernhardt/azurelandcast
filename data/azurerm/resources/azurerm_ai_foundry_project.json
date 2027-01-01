@@ -1,6 +1,7 @@
 {
  "name": "azurerm_ai_foundry_project",
  "since": "4.19.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.MachineLearningServices/workspaces/project1",
  "properties": {
   "ai_services_hub_id": {
    "effect": "replace"
@@ -36,5 +37,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.28.0",
+   "text": "add support for the `primary_user_assigned_identity` property",
+   "issue": 29197
+  }
+ ]
 }

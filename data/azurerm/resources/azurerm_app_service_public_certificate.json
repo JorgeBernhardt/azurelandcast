@@ -1,5 +1,6 @@
 {
  "name": "azurerm_app_service_public_certificate",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Web/sites/site1/publicCertificates/publicCertificate1",
  "properties": {
   "app_service_name": {
    "effect": "replace"

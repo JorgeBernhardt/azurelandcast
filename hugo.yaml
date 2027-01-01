@@ -7,4 +7,4 @@ module:
   hugoVersion:
     min: 0.146.0
 params:
-  description: Technical tools for Azure and Terraform that run in your browser.
+  description: Free tools for people who manage Azure with Terraform.

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_subscription",
+ "importId": "/providers/Microsoft.Subscription/aliases/subscription1",
  "properties": {
   "alias": {
    "effect": "replace"

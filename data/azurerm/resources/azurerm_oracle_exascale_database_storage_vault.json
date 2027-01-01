@@ -1,6 +1,7 @@
 {
  "name": "azurerm_oracle_exascale_database_storage_vault",
  "since": "4.49.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup/providers/Oracle.Database/exascaleDbStorageVaults/exascaleDbStorageVaults1",
  "properties": {
   "additional_flash_cache_percentage": {
    "effect": "replace"

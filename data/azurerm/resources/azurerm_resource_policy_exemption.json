@@ -1,5 +1,6 @@
 {
  "name": "azurerm_resource_policy_exemption",
+ "importId": "/subscriptions/00000000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.Authorization/policyExemptions/exemption1",
  "properties": {
   "description": {
    "effect": "update"

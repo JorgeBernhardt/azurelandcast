@@ -1,5 +1,6 @@
 {
  "name": "azurerm_pim_eligible_role_assignment",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000|/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Authorization/roleDefinitions/00000000-0000-0000-0000-000000000000|00000000-0000-0000-0000-000000000000",
  "properties": {
   "condition": {
    "effect": "replace",
@@ -48,5 +49,13 @@
   "ticket.system": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.48.0",
+   "text": "improve filter used during List requests to prevent timeouts",
+   "issue": 30705,
+   "fix": true
+  }
+ ]
 }

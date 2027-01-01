@@ -1,5 +1,6 @@
 {
  "name": "azurerm_lb_outbound_rule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/loadBalancers/lb1/outboundRules/rule1",
  "properties": {
   "allocated_outbound_ports": {
    "effect": "update"
@@ -33,5 +34,13 @@
    "effect": "update",
    "since": "4.42.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.55.0",
+   "text": "fix an issue that prevented changing `tcp_reset_enabled` from `true` to `false`",
+   "issue": 31244,
+   "fix": true
+  }
+ ]
 }

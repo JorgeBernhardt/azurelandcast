@@ -1,5 +1,6 @@
 {
  "name": "azurerm_virtual_network_gateway_nat_rule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.Network/virtualNetworkGateways/gw1/natRules/rule1",
  "properties": {
   "external_mapping": {
    "effect": "update"

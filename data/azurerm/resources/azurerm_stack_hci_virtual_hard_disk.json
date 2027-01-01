@@ -1,6 +1,7 @@
 {
  "name": "azurerm_stack_hci_virtual_hard_disk",
  "since": "4.5.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.AzureStackHCI/virtualHardDisks/disk1",
  "properties": {
   "block_size_in_bytes": {
    "effect": "replace"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_backup_policy_file_share",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.RecoveryServices/vaults/example-recovery-vault/backupPolicies/policy1",
  "properties": {
   "backup": {
    "effect": "update"
@@ -96,5 +97,17 @@
   "timezone": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.58.0",
+   "text": "add support for `backup_tier` and `snapshot_retention_in_days`",
+   "issue": 29243
+  },
+  {
+   "version": "5.10.0",
+   "text": "add support for values `1` and `2` for hourly interval",
+   "issue": 33620
+  }
+ ]
 }

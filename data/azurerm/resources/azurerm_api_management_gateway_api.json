@@ -1,5 +1,6 @@
 {
  "name": "azurerm_api_management_gateway_api",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.ApiManagement/service/service1/gateways/gateway1/apis/api1",
  "properties": {
   "api_id": {
    "effect": "replace"

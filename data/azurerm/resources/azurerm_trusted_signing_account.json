@@ -1,6 +1,7 @@
 {
  "name": "azurerm_trusted_signing_account",
  "since": "4.8.0",
+ "importId": "/subscriptions/0000000-0000-0000-0000-000000000000/resourceGroups/example-rg/providers/Microsoft.CodeSigning/codeSigningAccounts/example-account",
  "properties": {
   "location": {
    "effect": "replace"

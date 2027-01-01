@@ -1,5 +1,6 @@
 {
  "name": "azurerm_security_center_workspace",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Security/workspaceSettings/default",
  "properties": {
   "scope": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_web_pubsub_custom_certificate",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.SignalRService/webPubSub/WebPubsub1/customCertificates/cert1",
  "properties": {
   "custom_certificate_id": {
    "effect": "replace"
@@ -10,5 +11,13 @@
   "web_pubsub_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.28.0",
+   "text": "no longer crashes when `custom_certificate_id` is in a different subscription",
+   "issue": 29410,
+   "fix": true
+  }
+ ]
 }

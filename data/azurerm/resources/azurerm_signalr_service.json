@@ -1,5 +1,6 @@
 {
  "name": "azurerm_signalr_service",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/terraform-signalr/providers/Microsoft.SignalRService/signalR/tfex-signalr",
  "properties": {
   "aad_auth_enabled": {
    "effect": "update"
@@ -97,5 +98,19 @@
   "upstream_endpoint.user_assigned_identity_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.25.0",
+   "text": "set `location` in payload when updating to prevent an API error",
+   "issue": 29184,
+   "fix": true
+  },
+  {
+   "version": "4.61.0",
+   "text": "fix setting default values into state, preventing diffs on import for `connectivity_logs_enabled`, `http_request_logs_enabled`, and `messaging_logs_enabled`",
+   "issue": 31566,
+   "fix": true
+  }
+ ]
 }

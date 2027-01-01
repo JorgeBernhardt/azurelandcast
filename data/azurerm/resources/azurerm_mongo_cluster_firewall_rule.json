@@ -1,6 +1,7 @@
 {
  "name": "azurerm_mongo_cluster_firewall_rule",
  "since": "4.53.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DocumentDB/mongoClusters/cluster1/firewallRules/rule1",
  "properties": {
   "end_ip_address": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_application_insights",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Insights/components/instance1",
  "properties": {
   "application_type": {
    "effect": "replace"
@@ -61,5 +62,25 @@
   "workspace_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.3.0",
+   "text": "fix crash when read for `DataVolumeCap` is `nil`",
+   "issue": 27352,
+   "fix": true
+  },
+  {
+   "version": "4.28.0",
+   "text": "the `workspace_id` is now `Computed`",
+   "issue": 29396,
+   "fix": true
+  },
+  {
+   "version": "4.49.0",
+   "text": "fix an issue that caused `tags` to be removed when other properties were updated",
+   "issue": 30758,
+   "fix": true
+  }
+ ]
 }

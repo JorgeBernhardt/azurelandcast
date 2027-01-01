@@ -1,6 +1,7 @@
 {
  "name": "azurerm_eventgrid_partner_namespace",
  "since": "4.39.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.EventGrid/partnerNamespaces/example",
  "properties": {
   "inbound_ip_rule": {
    "effect": "update"

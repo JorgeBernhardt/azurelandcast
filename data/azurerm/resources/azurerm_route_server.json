@@ -1,5 +1,6 @@
 {
  "name": "azurerm_route_server",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/virtualHubs/routeServer1",
  "properties": {
   "branch_to_branch_traffic_enabled": {
    "effect": "update"
@@ -29,5 +30,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.18.0",
+   "text": "add support for the `hub_routing_preference` property",
+   "issue": 28363
+  }
+ ]
 }

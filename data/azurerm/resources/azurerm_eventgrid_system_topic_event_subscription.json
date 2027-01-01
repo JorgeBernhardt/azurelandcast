@@ -1,5 +1,6 @@
 {
  "name": "azurerm_eventgrid_system_topic_event_subscription",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.EventGrid/systemTopics/topic1/eventSubscriptions/subscription1",
  "properties": {
   "advanced_filter": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_servicebus_namespace_disaster_recovery_config",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.ServiceBus/namespaces/namespace1/disasterRecoveryConfigs/config1",
  "properties": {
   "alias_authorization_rule_id": {
    "effect": "update"

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_signalr_shared_private_link_resource",
  "since": "4.29.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.SignalRService/signalR/signalr1/sharedPrivateLinkResources/resource1",
  "properties": {
   "name": {
    "effect": "replace"

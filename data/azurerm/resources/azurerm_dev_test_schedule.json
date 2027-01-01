@@ -1,5 +1,6 @@
 {
  "name": "azurerm_dev_test_schedule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.DevTestLab/labs/myDevTestLab/schedules/labvmautostart",
  "properties": {
   "daily_recurrence": {
    "effect": "update"

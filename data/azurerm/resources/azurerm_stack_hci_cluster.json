@@ -1,5 +1,6 @@
 {
  "name": "azurerm_stack_hci_cluster",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.AzureStackHCI/clusters/cluster1",
  "properties": {
   "automanage_configuration_id": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_container_app_environment",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.App/managedEnvironments/myEnvironment",
  "properties": {
   "dapr_application_insights_connection_string": {
    "effect": "replace"
@@ -77,5 +78,79 @@
   "zone_redundancy_enabled": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.8.0",
+   "text": "changing the `log_analytics_workspace_id` property no longer creates a new resource",
+   "issue": 27794
+  },
+  {
+   "version": "4.17.0",
+   "text": "add support for Azure Monitor as a log destination",
+   "issue": 26047
+  },
+  {
+   "version": "4.27.0",
+   "text": "add support for cross subscription `log_analytics_workspace_id`",
+   "issue": 28740
+  },
+  {
+   "version": "4.27.0",
+   "text": "updates are now made using the `PATCH` method, preventing errors due to missing properties in the request",
+   "issue": 29317,
+   "fix": true
+  },
+  {
+   "version": "4.37.0",
+   "text": "add support for the `identity` block",
+   "issue": 29409
+  },
+  {
+   "version": "4.37.0",
+   "text": "fix import for `workload_profile`",
+   "issue": 30139,
+   "fix": true
+  },
+  {
+   "version": "4.38.0",
+   "text": "no longer panics when `log_analytics_workspace_id` is from another subscription",
+   "issue": 29829,
+   "fix": true
+  },
+  {
+   "version": "4.39.0",
+   "text": "fix an issue where `identity` was not set to the update request payload",
+   "issue": 30311,
+   "fix": true
+  },
+  {
+   "version": "4.50.0",
+   "text": "add support for the `public_network_access` property",
+   "issue": 30817
+  },
+  {
+   "version": "4.55.0",
+   "text": "extend validation for `workload_profile_type` for additional supported SKUs",
+   "issue": 30738
+  },
+  {
+   "version": "4.70.0",
+   "text": "fix potential nil pointer dereferences to prevent panics",
+   "issue": 32198,
+   "fix": true
+  },
+  {
+   "version": "4.74.0",
+   "text": "allow names that start with a digit",
+   "issue": 32267,
+   "fix": true
+  },
+  {
+   "version": "5.14.0",
+   "text": "fix GPU consumption workload profiles sending unsupported `minimum_count`/`maximum_count`",
+   "issue": 32242,
+   "fix": true
+  }
+ ]
 }

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_machine_learning_compute_instance",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.MachineLearningServices/workspaces/workspace1/computes/compute1",
  "properties": {
   "assign_to_user": {
    "effect": "replace"
@@ -52,5 +53,13 @@
   "virtual_machine_size": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.67.0",
+   "text": "fix setting `node_public_ip_enabled` into state",
+   "issue": 31725,
+   "fix": true
+  }
+ ]
 }

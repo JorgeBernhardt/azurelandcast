@@ -1,6 +1,7 @@
 {
  "name": "azurerm_data_protection_backup_vault_customer_managed_key",
  "since": "4.20.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DataProtection/backupVaults/vault1",
  "properties": {
   "data_protection_backup_vault_id": {
    "effect": "replace"
@@ -8,5 +9,12 @@
   "key_vault_key_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.57.0",
+   "text": "the `key_vault_key_id` property now supports keys from a Managed HSM vault",
+   "issue": 31365
+  }
+ ]
 }

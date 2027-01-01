@@ -1,5 +1,6 @@
 {
  "name": "azurerm_container_group",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.ContainerInstance/containerGroups/myContainerGroup1",
  "properties": {
   "container": {
    "effect": "replace"
@@ -285,5 +286,19 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.13.0",
+   "text": "retrieve log analytics workspace key from config when updating resource",
+   "issue": 28025,
+   "fix": true
+  },
+  {
+   "version": "4.24.0",
+   "text": "`dns_name_label_reuse_policy` is now marked as ForceNew",
+   "issue": 29040,
+   "fix": true
+  }
+ ]
 }

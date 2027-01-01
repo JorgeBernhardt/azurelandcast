@@ -1,5 +1,6 @@
 {
  "name": "azurerm_express_route_port",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/expressRoutePorts/port1",
  "properties": {
   "bandwidth_in_gbps": {
    "effect": "replace"
@@ -55,5 +56,18 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.60.0",
+   "text": "add support for `GcmAesXpn128` and `GcmAesXpn256` ciphers to `link*.macsec_cipher`",
+   "issue": 30240
+  },
+  {
+   "version": "4.60.0",
+   "text": "fix an issue that caused `identity` to be removed when updating unrelated properties",
+   "issue": 30240,
+   "fix": true
+  }
+ ]
 }

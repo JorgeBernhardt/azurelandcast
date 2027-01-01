@@ -1,5 +1,6 @@
 {
  "name": "azurerm_kusto_cluster_customer_managed_key",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Kusto/clusters/cluster1",
  "properties": {
   "cluster_id": {
    "effect": "replace"
@@ -20,5 +21,18 @@
   "user_identity": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.34.0",
+   "text": "add support for `managed_hsm_key_id`",
+   "issue": 29416
+  },
+  {
+   "version": "4.38.0",
+   "text": "resource is now removed from state if it no longer exists",
+   "issue": 30232,
+   "fix": true
+  }
+ ]
 }

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_automation_python3_package",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Automation/automationAccounts/account1/python3Packages/pkg",
  "properties": {
   "automation_account_name": {
    "effect": "replace"
@@ -25,5 +26,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.8.0",
+   "text": "correctly mark resource as gone if it's absent when reading it",
+   "issue": 27797,
+   "fix": true
+  }
+ ]
 }

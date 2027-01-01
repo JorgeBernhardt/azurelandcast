@@ -1,5 +1,6 @@
 {
  "name": "azurerm_managed_application",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Solutions/applications/app1",
  "properties": {
   "application_definition_id": {
    "effect": "update"
@@ -55,5 +56,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.3.0",
+   "text": "add support for the `identity` block",
+   "issue": 30725
+  }
+ ]
 }

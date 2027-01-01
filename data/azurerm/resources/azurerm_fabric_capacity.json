@@ -1,6 +1,7 @@
 {
  "name": "azurerm_fabric_capacity",
  "since": "4.14.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Fabric/capacities/capacity1",
  "properties": {
   "administration_members": {
    "effect": "update"
@@ -26,5 +27,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.15.0",
+   "text": "support `F0`, `F4096` and `F8192` for the `sku.name` property",
+   "issue": 33930
+  }
+ ]
 }

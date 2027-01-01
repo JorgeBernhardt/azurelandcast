@@ -1,4 +1,5 @@
 ---
-title: Tools for everyday Azure work
+title: Cast it in Terraform. Land it on Azure.
+description: Free tools for people who manage Azure with Terraform. See what an azurerm upgrade changes and import what already exists.
 ---
-Paste, check, copy. No sign-up, and your data never leaves the browser.
+Choose an azurerm resource and then where to take it: import it, write it or upgrade it. No sign-up, and your code stays in your browser.

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_network_manager_management_group_connection",
+ "importId": "/providers/Microsoft.Management/managementGroups/00000000-0000-0000-0000-000000000000/providers/Microsoft.Network/networkManagerConnections/networkManagerConnection1",
  "properties": {
   "description": {
    "effect": "update"

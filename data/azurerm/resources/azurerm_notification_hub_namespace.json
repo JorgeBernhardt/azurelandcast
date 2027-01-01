@@ -1,5 +1,6 @@
 {
  "name": "azurerm_notification_hub_namespace",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.NotificationHubs/namespaces/namespace1",
  "properties": {
   "enabled": {
    "effect": "replace",
@@ -46,5 +47,12 @@
    "effect": "replace",
    "since": "4.48.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.48.0",
+   "text": "add support for `replication_region` and `zone_redundancy_enabled`",
+   "issue": 30531
+  }
+ ]
 }

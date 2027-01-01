@@ -2,14 +2,28 @@
 {{ $data := partialCached "azurerm-data.html" "all" }}
 {{ $r := index $data.bySlug (path.Base .RelPermalink) }}
 {{ $label := dict "replace" "Replaces the resource" "conditional" "Sometimes replaces it" "update" "Changes in place" }}
-<p class="back"><a href="/tools/azurerm-changes/">Azurerm Change Explorer</a></p>
+<p class="back"><a href="/">Choose another resource</a></p>
 <h1 class="resource">{{ .Title }}</h1>
 <p class="lead">
   {{- with $r.removed }}Removed in azurerm {{ . }}. {{ end }}
   {{- with $r.since }}Added in azurerm {{ . }}. {{ end -}}
   <a href="{{ $r.docs }}">Provider docs</a></p>
 
+<nav class="board gates" aria-label="Where to?">
+  {{ range slice (dict "id" "import" "name" "Import" "text" "Bring one that already exists into your code") (dict "id" "write" "name" "Write" "text" "Know which properties replace it if you change them") (dict "id" "upgrade" "name" "Upgrade" "text" "See what changes between two azurerm versions") }}
+  <a href="#{{ .id }}">{{ partial "flaps.html" .name }}<span>{{ .text }}</span></a>
+  {{ end }}
+</nav>
+
+<section id="import" class="gate">
+<h2>Import it</h2>
+{{ with $r.importId }}<div id="importer" data-example="{{ . }}"><p>The docs import it with this ID:</p><pre><code>{{ . }}</code></pre></div>
+{{ else }}<p>{{ with $r.removed }}This resource was removed in azurerm {{ . }}, so new code should not import it.{{ else }}The provider docs don’t say how to import this resource.{{ end }}</p>{{ end }}
+</section>
+
+<section id="write" class="gate">
 <h2>What happens if I change…</h2>
+<p>Every property in azurerm {{ with $r.removed }}before {{ . }}{{ else }}{{ $data.latest }}{{ end }}.</p>
 <svg class="share" viewBox="0 0 {{ $r.total }} 10" preserveAspectRatio="none" aria-hidden="true">
   {{ range $r.groups }}{{ if .count }}<rect class="{{ .effect }}" x="{{ .x }}" y="{{ if eq .effect "conditional" }}5{{ else }}0{{ end }}" width="{{ .count }}" height="{{ if eq .effect "conditional" }}5{{ else }}10{{ end }}"/>{{ end }}{{ end }}
 </svg>
@@ -22,24 +36,17 @@
 {{ with $r.corrected }}
 <p class="warning">The docs say these change in place, but the 5.16.0 schema replaces the resource: {{ range $i, $c := . }}{{ if $i }}, {{ end }}<code>{{ $c }}</code>{{ end }}.</p>
 {{ end }}
+</section>
 
-<h2>History by version</h2>
-{{ if $r.lanes }}
-<p>Each bar follows a property from azurerm 4.0.0 to {{ $data.latest }}. Properties that never changed are not shown.</p>
-<div class="lanes">
-  <div class="lane axis"><span></span><svg viewBox="0 0 {{ $data.span }} 10" preserveAspectRatio="none" aria-hidden="true">{{ range $data.ticks }}<rect x="{{ .x }}" width="0.15" height="10"/>{{ end }}</svg>
-    <div class="ticks"><span>4.0.0</span><span>{{ $data.latest }}</span></div></div>
-  {{ range $r.lanes }}
-  <div class="lane"><code>{{ .name }}</code>
-    <svg viewBox="0 0 {{ $data.span }} 10" preserveAspectRatio="none" role="img" aria-label="{{ range .bars }}{{ index $label .effect }} from {{ .from }} to {{ .to }}. {{ end }}">
-      <rect class="track" y="4.6" width="{{ $data.span }}" height="0.8"/>
-      {{ range .bars }}<rect class="{{ .effect }}" x="{{ .x }}" y="{{ if eq .effect "conditional" }}5{{ else }}0{{ end }}" width="{{ .w }}" height="{{ if eq .effect "conditional" }}5{{ else }}10{{ end }}"><title>{{ index $label .effect }}, {{ .from }} to {{ .to }}</title></rect>{{ end }}
-    </svg>
-    <p>{{ range .changes }}<span><b>{{ .version }}</b> <i class="key {{ .to }}"></i>{{ index $label .to }}{{ if not .confirmed }} <small>docs only</small>{{ end }}</span>{{ end }}
-      {{- with .removed }}<span><b>{{ . }}</b> <i class="key gone"></i>Removed</span>{{ end }}{{ with .added }}<span><b>{{ . }}</b> Added</span>{{ end }}</p>
-  </div>
-  {{ end }}
-</div>
-{{ else }}<p>No changes between azurerm 4.0.0 and {{ $data.latest }}.</p>{{ end }}
-<p>This data comes from the provider docs. Always check <code>terraform plan</code> before you apply.</p>
+<section id="upgrade" class="gate">
+<h2>Upgrade it</h2>
+<div id="tool" class="explorer"><noscript>The comparison between versions runs in your browser and needs JavaScript.</noscript></div>
+<p>To compare every resource at once, use the <a href="/tools/azurerm-changes/">Azurerm Change Explorer</a>.</p>
+</section>
+
+<p>This data comes from the provider docs, its changelog and its upgrade guides. Always check <code>terraform plan</code> before you apply.</p>
+<script type="application/json" id="data">{{ $r.data | safeJS }}</script>
+{{ with resources.Get "tools/azurerm-changes/page.ts" | js.Build (dict "minify" true "format" "esm" "target" "es2020" "targetPath" "js/azurerm-page.js") | fingerprint }}
+<script type="module" src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+{{ end }}
 {{ end }}

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_app_configuration",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.AppConfiguration/configurationStores/appConf1",
  "properties": {
   "data_plane_proxy_authentication_mode": {
    "effect": "update",
@@ -63,9 +64,6 @@
      "to": "conditional",
      "confirmed": false
     }
-   ],
-   "changelog": [
-    "4.29.0"
    ]
   },
   "soft_delete_retention_days": {
@@ -74,5 +72,33 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.6.0",
+   "text": "support for premium sku",
+   "issue": 27674
+  },
+  {
+   "version": "4.19.0",
+   "text": "add support for the `data_plane_proxy_authentication_mode` and `data_plane_proxy_private_link_delegation_enabled` properties",
+   "issue": 28712
+  },
+  {
+   "version": "4.24.0",
+   "text": "the `encryption` block can now be removed",
+   "issue": 28173,
+   "fix": true
+  },
+  {
+   "version": "4.29.0",
+   "text": "add support for `developer` tier to the `sku` property",
+   "issue": 29492
+  },
+  {
+   "version": "4.29.0",
+   "text": "the `sku` property can now be downgraded from `premium` to `standard` without recreating the resource",
+   "issue": 29492
+  }
+ ]
 }

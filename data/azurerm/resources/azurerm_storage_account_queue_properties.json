@@ -1,6 +1,7 @@
 {
  "name": "azurerm_storage_account_queue_properties",
  "since": "4.9.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.Storage/storageAccounts/myaccount",
  "properties": {
   "cors_rule": {
    "effect": "update"
@@ -65,5 +66,18 @@
   "storage_account_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.22.0",
+   "text": "now gets the parent account directly rather than searching the list of all accounts when the Resource Manager ID is available",
+   "issue": 28617
+  },
+  {
+   "version": "4.25.0",
+   "text": "prevent a panic when the storage account is removed out of band",
+   "issue": 28371,
+   "fix": true
+  }
+ ]
 }

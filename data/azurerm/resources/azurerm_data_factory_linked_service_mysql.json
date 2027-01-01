@@ -1,5 +1,6 @@
 {
  "name": "azurerm_data_factory_linked_service_mysql",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.DataFactory/factories/example/linkedservices/example",
  "properties": {
   "additional_properties": {
    "effect": "update"
@@ -29,5 +30,12 @@
   "parameters": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.75.0",
+   "text": "add support for the `driver_version` property",
+   "issue": 32076
+  }
+ ]
 }

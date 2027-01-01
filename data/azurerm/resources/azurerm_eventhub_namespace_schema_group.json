@@ -1,5 +1,6 @@
 {
  "name": "azurerm_eventhub_namespace_schema_group",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.EventHub/namespaces/namespace1/schemaGroups/group1",
  "properties": {
   "name": {
    "effect": "replace"
@@ -13,5 +14,12 @@
   "schema_type": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.30.0",
+   "text": "add support for the `Json` value in the `schema_type` property",
+   "issue": 29641
+  }
+ ]
 }

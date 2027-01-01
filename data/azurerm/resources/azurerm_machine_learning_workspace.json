@@ -1,5 +1,6 @@
 {
  "name": "azurerm_machine_learning_workspace",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.MachineLearningServices/workspaces/workspace1",
  "properties": {
   "application_insights_id": {
    "effect": "replace"
@@ -112,5 +113,22 @@
   "v1_legacy_mode_enabled": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.40.0",
+   "text": "support `provision_on_creation_enabled` property",
+   "issue": 30312
+  },
+  {
+   "version": "4.46.0",
+   "text": "add support for the `service_side_encryption_enabled` property",
+   "issue": 30478
+  },
+  {
+   "version": "4.77.0",
+   "text": "add support for the `storage_account_access_type` property",
+   "issue": 32514
+  }
+ ]
 }

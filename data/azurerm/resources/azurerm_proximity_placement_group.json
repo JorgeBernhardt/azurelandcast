@@ -1,5 +1,6 @@
 {
  "name": "azurerm_proximity_placement_group",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example-rg/providers/Microsoft.Compute/proximityPlacementGroups/example-ppg",
  "properties": {
   "allowed_vm_sizes": {
    "effect": "conditional"

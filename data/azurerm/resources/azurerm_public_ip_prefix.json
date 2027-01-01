@@ -1,5 +1,6 @@
 {
  "name": "azurerm_public_ip_prefix",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/publicIPPrefixes/myPublicIpPrefix1",
  "properties": {
   "custom_ip_prefix_id": {
    "effect": "replace",
@@ -45,5 +46,32 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.9.0",
+   "text": "support for the `sku_tier` property",
+   "issue": 27882
+  },
+  {
+   "version": "4.36.0",
+   "text": "add support for the `custom_ip_prefix_id` property",
+   "issue": 29851
+  },
+  {
+   "version": "4.67.0",
+   "text": "add support for the `StandardV2` SKU",
+   "issue": 31197
+  },
+  {
+   "version": "5.8.0",
+   "text": "support updating `sku` in-place.",
+   "issue": 33480
+  },
+  {
+   "version": "5.16.0",
+   "text": "add support for the `edge_zone` property",
+   "issue": 33272
+  }
+ ]
 }

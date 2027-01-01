@@ -1,6 +1,7 @@
 {
  "name": "azurerm_api_management_global_schema",
  "since": "4.29.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.ApiManagement/service/instance1/schemas/schema1",
  "properties": {
   "api_management_name": {
    "effect": "replace"

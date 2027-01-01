@@ -1,5 +1,6 @@
 {
  "name": "azurerm_virtual_hub",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/virtualHubs/hub1",
  "properties": {
   "address_prefix": {
    "effect": "replace"
@@ -42,5 +43,12 @@
   "virtual_wan_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.36.0",
+   "text": "add support for the `branch_to_branch_traffic_enabled` property",
+   "issue": 29453
+  }
+ ]
 }

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_maintenance_assignment_virtual_machine_scale_set",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.Compute/virtualMachineScaleSets/vmss1/providers/Microsoft.Maintenance/configurationAssignments/assign1",
  "properties": {
   "location": {
    "effect": "replace"

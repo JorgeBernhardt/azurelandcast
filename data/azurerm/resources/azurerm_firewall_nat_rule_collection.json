@@ -1,5 +1,6 @@
 {
  "name": "azurerm_firewall_nat_rule_collection",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/azureFirewalls/myfirewall/natRuleCollections/mycollection",
  "properties": {
   "action": {
    "effect": "update"

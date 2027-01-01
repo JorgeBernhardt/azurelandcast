@@ -1,5 +1,6 @@
 {
  "name": "azurerm_synapse_managed_private_endpoint",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Synapse/workspaces/workspace1/managedVirtualNetworks/default/managedPrivateEndpoints/endpoint1",
  "properties": {
   "fully_qualified_domain_names": {
    "effect": "replace",
@@ -17,5 +18,17 @@
   "target_resource_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.70.0",
+   "text": "migrate to `go-azure-sdk`",
+   "issue": 32153
+  },
+  {
+   "version": "4.70.0",
+   "text": "add support for the `fully_qualified_domain_names` property",
+   "issue": 32153
+  }
+ ]
 }

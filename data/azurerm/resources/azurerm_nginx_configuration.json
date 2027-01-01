@@ -1,5 +1,6 @@
 {
  "name": "azurerm_nginx_configuration",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/group1/providers/Nginx.NginxPlus/nginxDeployments/dep1/configurations/default",
  "properties": {
   "config_file": {
    "effect": "update"
@@ -28,5 +29,12 @@
   "root_file": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.18.0",
+   "text": "add support for the `protected_file.content_hash` property",
+   "issue": 28532
+  }
+ ]
 }

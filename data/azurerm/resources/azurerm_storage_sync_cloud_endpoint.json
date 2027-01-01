@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_sync_cloud_endpoint",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.StorageSync/storageSyncServices/sync1/syncGroups/syncgroup1/cloudEndpoints/cloudEndpoint1",
  "properties": {
   "file_share_name": {
    "effect": "replace"

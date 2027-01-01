@@ -19,9 +19,11 @@ header.site{background:var(--sky-top)}
 header.site{border-bottom:4px solid var(--ground)}
 header.site .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:.9rem}
 header.site:has(+.hero){border:0}
-.hero{background:url(/landscape.svg) 60% 100%/cover no-repeat,var(--stars) 60% 100%/cover no-repeat,linear-gradient(var(--sky-top),var(--sky-low))}
+.hero{overflow-x:clip;background:url(/landscape.svg) 60% 100%/cover no-repeat,var(--stars) 60% 100%/cover no-repeat,linear-gradient(var(--sky-top),var(--sky-low))}
 .hero .wrap{display:flex;justify-content:space-between;align-items:center;gap:2rem;padding-block:2.5rem clamp(13rem,21vw,24rem)}
-.hero img{flex:none;width:clamp(9rem,22vw,15rem);height:auto}
+.flight{flex:none;width:clamp(13rem,34vw,25rem);aspect-ratio:4/3;background:url(/trail.svg) 0 100%/100% no-repeat}
+.flight img{display:block;width:56%;height:auto;margin-left:44%;rotate:38deg}
+.hero h1 span{display:block}
 .hero h1{font-size:clamp(2.25rem,5.5vw,4rem)}
 .site nav{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:0 1rem}
 /* One icon, two states: a moon in dark mode that turns into a sun in light mode. */
@@ -52,10 +54,71 @@ main>h2:first-child{margin-top:0}
 .lead,.intro p{font-size:1.1875rem;color:var(--soft);max-width:62ch}
 .prose{max-width:68ch}
 code,pre,textarea,.path b,dd{font-variant-ligatures:none;font-family:"Overpass Mono",monospace;font-size:.9375rem}
-.catalog{list-style:none;margin:1rem 0 0;padding:0}
-.catalog li{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:.25rem 2rem;padding-block:1.1rem;border-top:1px solid var(--line)}
-.catalog a,.catalog span{font-weight:700;font-size:1.1875rem}
-.catalog p{margin:0;color:var(--soft)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* Airport boards: dark in both themes, like the real ones. */
+.board,.flaps{color-scheme:dark}
+.board{margin-top:3rem;padding:1.25rem clamp(1rem,3vw,2rem) .5rem;border-radius:6px;background:var(--night);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+.board>header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.25rem 1.5rem;padding-bottom:1rem}
+.board h2{margin:0;font-size:1.875rem;font-weight:900}
+.board p{margin:0;color:var(--soft)}
+.board ul{list-style:none;margin:0;padding:0}
+.board a,.board li div>span{font-weight:700;font-size:1.1875rem}
+.board b{color:var(--soft);font-weight:700}
+.flaps{display:inline-flex;gap:2px;perspective:20rem;vertical-align:middle;font:700 1.25rem/1 "Overpass Mono",monospace}
+.flaps i{display:block;min-width:1.25em;padding:.28em .2em .22em;border-radius:3px;text-align:center;font-style:normal;color:#fff;background:linear-gradient(#35214a 0 calc(50% - 1px),#050507 0 calc(50% + 1px),#2a1a3c 0)}
+.board .flaps i,.cancelled .flaps i{animation:flap .45s ease-out backwards}
+.board .flaps i:nth-child(2n){animation-delay:.08s}.board .flaps i:nth-child(3n){animation-delay:.16s}.board .flaps i:nth-child(5n){animation-delay:.24s}
+@keyframes flap{0%{transform:rotateX(-90deg)}45%{transform:rotateX(25deg)}}
+@media(prefers-reduced-motion:reduce){.flaps i{animation:none!important}}
+#clock:empty{display:none}
+.stage{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:.75rem 2rem;padding-block:1.25rem;border-top:1px solid var(--line)}
+.stage header p{margin-top:.5rem;font-size:.9375rem}
+.stage li{display:grid;grid-template-columns:minmax(0,1fr) 9rem;gap:.25rem 1.5rem}
+.stage li+li{margin-top:1rem}
+.stage .ready b{color:#fff}
+/* The paper plane waits at the tools you can use. */
+.stage .ready b::before{content:"";display:inline-block;width:1.25rem;height:1.25rem;margin-right:.5rem;vertical-align:-.25rem;background:url(/logo.svg) 50%/contain no-repeat;rotate:90deg}
+.arrivals li{display:grid;grid-template-columns:minmax(0,15rem) 11rem minmax(0,1fr) auto;align-items:center;gap:.25rem 2rem;padding-block:.75rem;border-top:1px solid var(--line)}
+.arrivals a{justify-self:start;text-decoration:none}
+.arrivals a:hover .flaps i{color:var(--link)}
+.cancelled{margin:0 0 1.25rem}
+.chooser{position:relative;display:grid;grid-template-columns:minmax(0,26rem) auto;justify-content:start;gap:.5rem;margin-top:1.75rem}
+.chooser label,.chooser .status{grid-column:1/-1;margin:0}
+.chooser label{font-size:1.1875rem}
+.chooser .status{min-height:0}
+.matches{position:absolute;z-index:3;top:100%;left:0;width:min(100%,32rem);list-style:none;margin:.25rem 0 0;padding:.25rem;border:1px solid var(--soft);border-radius:3px;background:var(--paper)}
+.matches[hidden]{display:none}
+.matches a{display:block;padding:.45rem .6rem;border-radius:3px;color:var(--ink);text-decoration:none;overflow-wrap:anywhere;line-height:1.35}
+.matches a:is(:hover,:focus){background:var(--land)}
+.matches small{display:block}
+.examples{margin:.75rem 0 0;color:var(--soft)}
+.intro .examples{font-size:1rem}
+/* The gates of one resource. */
+.gates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:2rem;padding:0;overflow:hidden}
+.board.gates a{display:flex;flex-direction:column;align-items:flex-start;gap:.6rem;padding:1rem 1.25rem;border-bottom:4px solid transparent;color:var(--soft);font-weight:400;font-size:.9375rem;line-height:1.4;text-decoration:none}
+.gates a+a{border-left:1px solid var(--line)}
+.gates a:hover{background:#1b1224}
+.board.gates [aria-current]{color:#fff;border-bottom-color:var(--link)}
+.gates a:not([aria-current]) .flaps i{color:var(--soft)}
+.gates a:focus-visible{outline-offset:-4px}
+.gate{margin-top:2.5rem}.gate>h2{margin-top:0}.gate>#tool{margin-top:1rem}
+.gate label[for=azure-id]{display:block;margin:1rem 0 .4rem}
+.find-id{margin-top:2rem}.find-id+.code{margin-top:.5rem}
+/* The boarding pass: two holes and a perforation separate the stub. */
+.ticket{margin-bottom:2rem;position:relative;display:grid;grid-template-columns:minmax(0,1fr) 11rem;max-width:44rem;border-radius:10px;overflow:hidden;background:var(--land)}
+.ticket header{position:relative;z-index:1;grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1.5rem;padding:.5rem 1.5rem;background:var(--blue);color:#fff}
+.ticket header span{overflow-wrap:anywhere}
+.leg{display:flex;align-items:center;gap:1.25rem;padding:1.25rem 1.5rem}
+.leg label{display:block;font-weight:400;font-size:.9375rem;color:var(--soft)}
+.leg select{font-size:1.5rem;font-weight:900;padding:.35rem .5rem}
+.way{flex:1;min-width:2rem;height:1.75rem;margin-top:1.4rem;position:relative}
+.way::before{content:"";position:absolute;inset:50% 0 auto;border-top:3px dotted var(--violet)}
+.way::after{content:"";position:absolute;inset:0;margin:auto;width:2.5rem;height:1.75rem;background:url(/plane-right.svg) 50%/1.75rem no-repeat var(--land)}
+.stub{position:relative;display:flex;flex-direction:column;justify-content:center;margin:0;padding:1rem 1.5rem;border-left:3px dotted var(--soft)}
+.stub b{font-size:2.5rem;line-height:1;font-weight:900}
+.stub::before,.stub::after{content:"";position:absolute;left:calc(-.75rem - 1.5px);width:1.5rem;height:1.5rem;border-radius:50%;background:var(--paper)}
+.stub::before{top:-.75rem}.stub::after{bottom:-.75rem}
+.coverage{margin-top:2rem;color:var(--soft);max-width:68ch}
 label{font-weight:600}
 textarea,input:not([type=checkbox]),select{width:100%;padding:.65rem .75rem;border:1px solid var(--soft);border-radius:3px;background:var(--paper);color:inherit;font-size:1rem}
 input,select,button{font-family:inherit}
@@ -74,9 +137,9 @@ summary{cursor:pointer;font-weight:600;color:var(--link)}
 .status{color:var(--soft);min-height:1.6em}
 article{margin-bottom:2rem}
 /* The ID as a map of plots: each segment is a plot next to the previous one. */
-.path{list-style:none;display:flex;flex-wrap:wrap;gap:2px;margin:0;padding:2px;background:var(--ground)}
+.path{list-style:none;display:flex;flex-wrap:wrap;gap:2px;margin:0;padding:2px;border-radius:10px;overflow:hidden;background:var(--ground)}
 .path li{flex:1 1 auto;min-width:0;padding:.6rem .8rem;background:var(--land)}
-.path li:last-child{background:var(--blue);color:#fff}
+.path li:last-child{background:var(--blue);color:#fff;border-left:3px dotted var(--paper)}
 .path span{display:block;font-size:.875rem}
 .path b{overflow-wrap:anywhere;font-weight:600}
 dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.25rem 1.25rem;margin:.9rem 0}
@@ -87,8 +150,15 @@ dt{font-weight:600}dd{margin:0;overflow-wrap:anywhere}
 .code{margin-top:1.25rem;border:1px solid var(--line)}
 .code header{display:flex;justify-content:space-between;align-items:center;padding:.35rem .9rem;background:var(--land)}
 pre{margin:0;padding:.9rem;overflow-x:auto;line-height:1.55}
-@media(max-width:40rem){.catalog li{grid-template-columns:1fr}}
-@media(max-width:40rem){.hero .wrap{flex-direction:column-reverse;align-items:flex-start;gap:1.25rem;padding-block:1.5rem 13rem}}
+@media(max-width:40rem){
+  .stage,.stage li{grid-template-columns:minmax(0,1fr)}
+  .arrivals li{grid-template-columns:minmax(0,1fr) auto;gap:.4rem 1rem}.arrivals b{grid-area:1/2}.arrivals time,.arrivals li>span{grid-column:1/-1}
+  .gates{grid-template-columns:minmax(0,1fr)}.gates a+a{border-left:0;border-top:1px solid var(--line)}
+  .ticket{grid-template-columns:minmax(0,1fr)}.ticket header{padding-inline:1rem}.leg{padding:1rem;gap:.75rem}.leg select{font-size:1.25rem}
+  .stub{flex-direction:row;justify-content:flex-start;align-items:baseline;gap:.5rem;padding:.9rem 1rem;border-left:0;border-top:3px dotted var(--soft)}.stub b{font-size:1.75rem}
+  .stub::before,.stub::after{top:calc(-.75rem - 1.5px);bottom:auto;left:-.75rem}.stub::after{left:auto;right:-.75rem}
+}
+@media(max-width:40rem){.flight{width:13rem}.hero .wrap{flex-direction:column-reverse;align-items:flex-start;gap:1.25rem;padding-block:1.5rem 13rem}}
 @media(max-width:30rem){.brand{line-height:1.05;font-size:1.25rem}}
 /* Azurerm explorer. Full mark: always. Half mark: sometimes. Hollow mark: gone. */
 /* Orchid is for charts and their legends only: never for text, buttons or the brand. Checked for color blindness. */
@@ -102,8 +172,6 @@ pre{margin:0;padding:.9rem;overflow-x:auto;line-height:1.55}
 svg .replace,svg .conditional{fill:var(--replace)}
 svg .update{fill:var(--update)}
 svg .gone{fill:var(--gone)}
-.range{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .75rem;font-size:1.25rem}
-.range select{font-size:1.25rem;font-weight:700}
 .map{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:.25rem .75rem;margin-top:1.5rem}
 .map .rows{display:grid;grid-template-rows:repeat(4,1fr);align-items:center;font-size:.9375rem}
 .map svg{width:100%;height:9rem;cursor:crosshair;touch-action:pan-y;user-select:none}
@@ -115,51 +183,108 @@ svg .gone{fill:var(--gone)}
 .map .ends{grid-column:2;display:flex;justify-content:space-between;color:var(--soft);font-size:.875rem}
 .readout{min-height:1.6em;margin:.25rem 0 1.5rem;color:var(--soft)}
 .readout b{color:var(--ink)}
-.totals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-block:1px solid var(--line);margin-bottom:1rem}
+.totals{color-scheme:dark;background:var(--night);border-radius:6px;overflow:hidden;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);margin-bottom:2rem}
 .totals button{display:flex;flex-direction:column;justify-content:flex-start;gap:.25rem;padding:.9rem .75rem;border-radius:0;background:none;color:var(--ink);text-align:left;font-weight:400;border-bottom:4px solid transparent}
 .totals button+button{border-left:1px solid var(--line)}
-.totals b{font-size:2.5rem;line-height:1;font-weight:900}
-.totals span{font-size:.9375rem;line-height:1.3}
-.totals [aria-pressed=false]{color:var(--soft)}
-.totals [aria-pressed=false] b{opacity:.55}
+.totals b{align-self:flex-start;font-size:1.875rem}
+.totals [aria-pressed=false]{color:var(--soft)}.totals [aria-pressed=false] i{color:var(--soft)}
 .totals [aria-pressed=true]{border-bottom-color:var(--link)}
+.views{display:flex;flex-wrap:wrap;gap:.25rem;margin-block:1.5rem 1rem}
+.views button{background:none;color:var(--ink);font-weight:400;padding:.6rem 1rem}
+.views button:hover{background:var(--land)}
+.views [aria-pressed=true],.views [aria-pressed=true]:hover{background:var(--blue);color:#fff;font-weight:700}
+.explorer h2{margin:1.5rem 0 1.25rem}
+small{color:var(--soft);font-size:.875rem}
+.arrow{margin-inline:.5rem;color:var(--soft)}
+.step{font-size:.9375rem;color:var(--soft)}
 .impacts{margin-top:1rem}
-.impacts article{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:.25rem 2rem;margin:0;padding-block:1rem;border-top:1px solid var(--line)}
-.impacts h3{overflow-wrap:anywhere}
-.impacts ul,.groups ul,.names{list-style:none;margin:0;padding:0}
-.impacts li{display:grid;grid-template-columns:minmax(0,1fr);gap:.25rem;padding-bottom:.9rem}
-.impacts li:last-child{padding-bottom:0}
-.impacts li code{overflow-wrap:anywhere}
-.impacts svg{width:100%;height:1.1rem}
-svg .track{fill:var(--line)}
+.impacts article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.5rem 2rem;margin:0;padding-block:1.25rem;border-top:1px solid var(--line)}
+.impacts h3,.group code,.bars code,.stops code{overflow-wrap:anywhere}
+.impacts ul,.groups ul,.names,.group ul,.bars,.stops,.stops ul{list-style:none;margin:0;padding:0}
+/* What to do */
+.group{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:.5rem 2rem;padding-block:1.25rem;border-top:1px solid var(--line)}
+.group header b{display:block;font-size:2.75rem;line-height:1;font-weight:900}
+.group header h3{font-size:1.1875rem;margin-top:.25rem}
+.group header p{margin:.15rem 0 0;color:var(--soft);font-size:.9375rem;line-height:1.4}
+.group li+li{margin-top:1.25rem}
+.group li p,.stops p{margin:.15rem 0}
+.what{font-weight:600}
+.was{text-decoration:line-through;color:var(--soft)}
+.blocks{color:var(--soft);font-weight:400}
+.fresh{margin:0;color:var(--soft);line-height:1.8}
+.impacts .group{grid-template-columns:minmax(0,1fr);padding-block:0 1rem;border:0}
+.impacts .group:last-child{padding-bottom:0}
+.impacts .group header{display:flex;align-items:baseline;gap:.5rem}
+.impacts .group header b{font-size:1.1875rem}.impacts .group header p{display:none}
 .whole{border-bottom:0;margin-top:1rem}
 .whole summary,.groups summary{color:var(--ink);font-weight:700;font-size:1.1875rem}
-.whole ul{display:flex;flex-wrap:wrap;gap:.35rem 1.25rem;list-style:none;margin:.75rem 0 .5rem;padding:0;font-size:.9375rem}
-.whole li{overflow-wrap:anywhere}
-.step{font-size:.875rem;color:var(--soft)}
-.arrow{margin-inline:.5rem;color:var(--soft)}
-small{color:var(--soft);font-size:.8125rem}
-.impacts small{text-decoration:underline dotted;text-underline-offset:.2em;cursor:help}
-.find{display:grid;grid-template-columns:minmax(0,24rem) auto;justify-content:start;gap:.5rem;margin-top:3rem}
-.find label{grid-column:1/-1}
-.back{margin:0 0 .5rem}
-h1.resource{font-size:clamp(1.5rem,4.2vw,2.75rem);overflow-wrap:anywhere}
-.share{display:block;width:100%;height:2.5rem;margin-block:1rem 1.5rem}
+.whole ul{list-style:none;margin:.75rem 0 .5rem;padding:0}
+.whole li{padding-block:.2rem;overflow-wrap:anywhere}
+/* Bars */
+.bars li+li{margin-top:.9rem}
+.bars p{margin:.1rem 0 0}
+svg.bar{display:block;width:100%;height:1.1rem;margin-top:.25rem}
+svg .track{fill:var(--line)}
+/* By version */
+.stops li{display:grid;grid-template-columns:4.5rem minmax(0,1fr);gap:3.5rem;position:relative;padding-bottom:1.75rem}
+.stops li li{display:block;padding-bottom:.9rem}
+.stops li li:last-child{padding-bottom:0}
+.stops>li>b{text-align:right;font-size:1.125rem}
+.stops>li::before{content:"";position:absolute;left:5.9rem;top:.35rem;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--paper);border:3px solid var(--soft);z-index:1}
+.stops>li::after{content:"";position:absolute;left:6.4rem;top:.6rem;bottom:-.6rem;width:3px;margin-left:-.05rem;background:var(--line)}
+.stops>li:last-child::after{display:none}
+.stops>.edit::before{background:var(--ink);border-color:var(--ink)}
+.stops>.careful::before{background:linear-gradient(var(--paper) 50%,var(--replace) 50%);border-color:var(--replace)}
+.stops>.easier::before{background:var(--update);border-color:var(--update)}
+.stops>.edge::before{border-color:var(--ink)}
+.stops>.minor>b{color:var(--soft);font-weight:400}
+.stops details,.output details{border:0;padding:0}
+.stops details ul{margin:.25rem 0 0;color:var(--soft)}
+.stops summary{font-weight:400}
+/* Route: one line, with a mark only where something changes. Full: change your code. Half: be careful. Hollow: nothing to do. */
+.route-scroll{overflow-x:auto;padding-bottom:.5rem}
+.route{display:flex;list-style:none;margin:0;padding:0}
+.stop{position:relative;flex:1 0 12rem;min-width:0;padding:1.75rem 1.5rem 0 0}
+.stop.wide{flex:2 0 17rem}.stop.short{flex:0 0 8.5rem}
+.stop::before{content:"";position:absolute;inset:.4375rem 0 auto;height:2px;background:var(--line)}
+.stop:last-child::before{display:none}
+.stop::after{content:"";box-sizing:border-box;position:absolute;left:0;top:0;width:1rem;height:1rem;border:2px solid var(--soft);border-radius:50%;background:var(--paper)}
+.stop.edit::after{border-color:var(--link);background:var(--link)}
+.stop.careful::after{border-color:var(--link);background:linear-gradient(var(--paper) 50%,var(--link) 50%)}
+.stop h3{font-size:1.25rem;font-weight:700}
+.stop p{margin:.1rem 0 0;color:var(--soft);font-size:.9375rem;line-height:1.4}
+.stop ul{list-style:none;margin:.75rem 0 0;padding:0}
+.stop details{border:0}.stop details ul{margin-top:.5rem}
+.stop .arrives{margin-top:.75rem;padding-top:.6rem;border-top:1px solid var(--line)}
+.stop li{padding-block:.6rem;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.stop .fresh-list{margin-top:.1rem}.stop .fresh-list li{border:0;padding-block:.15rem}
+.stop li>small,.stop li>code{display:block}
+/* In my code */
+.marked{border:1px solid var(--line);padding-block:.75rem;margin-top:1rem}
+.line{display:grid;grid-template-columns:1.25rem minmax(0,1.1fr) minmax(0,1fr);gap:0 .75rem;padding:.1rem .9rem;border-left:4px solid transparent}
+.line code{white-space:pre-wrap;overflow-wrap:anywhere}
+.line .sign{font-weight:700;text-align:center}
+.line:not(:has(.notes)) code{grid-column:2/-1}
+.line:has(.notes){background:var(--land);padding-block:.5rem}
+.line.old code{text-decoration:line-through;color:var(--soft)}
+.line.edit{border-color:var(--link)}.line.careful{border-color:var(--ink)}.line.easier{border-color:var(--line)}
+.notes p{margin:0;font-size:.9375rem;line-height:1.45}
+.notes p+p{margin-top:.6rem}
+.notes code{font-size:.875rem}
 .groups details{border:0;padding-block:.5rem}
 .groups summary span{color:var(--soft);font-weight:400}
 .groups ul{display:flex;flex-wrap:wrap;gap:.35rem 1.25rem;margin-top:.5rem}
 .groups li{overflow-wrap:anywhere}
-.lane{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:.15rem 1.5rem;align-items:center;padding-block:.5rem;border-top:1px solid var(--line)}
-.lane code{overflow-wrap:anywhere}
-.lane svg{width:100%;height:1.1rem}
-.lane p{grid-column:2;margin:0;font-size:.875rem;color:var(--soft)}
-.lane p span{display:inline-block;margin-right:1rem}
-.lane p b{color:var(--ink)}
-.axis{border:0;padding-bottom:0}.axis svg{height:.5rem;fill:var(--soft)}
-.ticks{grid-column:2;display:flex;justify-content:space-between;font-size:.875rem;color:var(--soft)}
+.back{margin:0 0 .5rem}
+h1.resource{font-size:clamp(1.5rem,4.2vw,2.75rem);overflow-wrap:anywhere}
+.share{display:block;width:100%;height:2.5rem;margin-block:1rem 1.5rem}
 .names{columns:18rem;column-gap:2rem;margin-top:2rem}
 .names li{overflow-wrap:anywhere;padding-block:.15rem}
 @media(max-width:40rem){
   .map{grid-template-columns:minmax(0,1fr)}.map .rows{display:flex;flex-wrap:wrap;gap:0 1rem}.map .ends{grid-column:1}
-  .totals{grid-template-columns:repeat(2,minmax(0,1fr))}.totals button+button{border-left:0}.totals b{font-size:2rem}
-  .impacts article,.lane{grid-template-columns:minmax(0,1fr)}.lane p,.ticks{grid-column:1}.axis>span{display:none}}
+  .totals{grid-template-columns:repeat(2,minmax(0,1fr))}.totals button+button{border-left:0}.totals b{font-size:1.5rem}
+  .impacts article,.group{grid-template-columns:minmax(0,1fr)}
+  .stops li{grid-template-columns:minmax(0,1fr);gap:0;padding-left:2rem}.stops li li{padding-left:0}.stops>li>b{text-align:left}
+  .stops>li::before{left:0}.stops>li::after{left:.5rem}
+  .route{display:block}.stop{padding:0 0 1.75rem 2rem}.stop::before{inset:.5rem auto -.5rem .4375rem;width:2px;height:auto}.stop::after{top:.3rem}
+  .line{grid-template-columns:1rem minmax(0,1fr)}.line .notes{grid-column:2}}

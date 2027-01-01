@@ -1,6 +1,7 @@
 {
  "name": "azurerm_horizondb_firewall_rule",
  "since": "5.15.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.HorizonDb/clusters/cluster1/pools/pool1/firewallRules/firewallRule1",
  "properties": {
   "end_ip_address": {
    "effect": "update"

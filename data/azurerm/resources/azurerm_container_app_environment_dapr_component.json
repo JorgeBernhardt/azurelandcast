@@ -1,5 +1,6 @@
 {
  "name": "azurerm_container_app_environment_dapr_component",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.App/managedEnvironments/myenv/daprComponents/mydaprcomponent",
  "properties": {
   "component_type": {
    "effect": "replace"

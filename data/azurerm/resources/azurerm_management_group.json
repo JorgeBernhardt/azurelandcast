@@ -1,5 +1,6 @@
 {
  "name": "azurerm_management_group",
+ "importId": "/providers/Microsoft.Management/managementGroups/group1",
  "properties": {
   "display_name": {
    "effect": "update"
@@ -13,5 +14,13 @@
   "subscription_ids": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.14.0",
+   "text": "fix regression where subscription ID can't be parsed correctly anymore",
+   "issue": 28228,
+   "fix": true
+  }
+ ]
 }

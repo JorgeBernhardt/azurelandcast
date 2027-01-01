@@ -1,5 +1,6 @@
 {
  "name": "azurerm_consumption_budget_resource_group",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Consumption/budgets/resourceGroup1",
  "properties": {
   "amount": {
    "effect": "update"
@@ -81,5 +82,17 @@
   "time_period.start_date": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.7.0",
+   "text": "the property `notification.threshold_type` can now be updated",
+   "issue": 27511
+  },
+  {
+   "version": "4.49.0",
+   "text": "remove the maximum count validation for the `notification` block",
+   "issue": 29200
+  }
+ ]
 }

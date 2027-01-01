@@ -1,5 +1,6 @@
 {
  "name": "azurerm_search_service",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Search/searchServices/service1",
  "properties": {
   "allowed_ips": {
    "effect": "update"
@@ -65,5 +66,55 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.12.0",
+   "text": "add support for the `customer_managed_key_encryption_compliance_status` property",
+   "issue": 27478
+  },
+  {
+   "version": "4.13.0",
+   "text": "the `partition_count` property can now be up to `3` when using basic sku",
+   "issue": 28105,
+   "fix": true
+  },
+  {
+   "version": "4.14.0",
+   "text": "add support for the `network_rule_bypass_option` property",
+   "issue": 28139
+  },
+  {
+   "version": "4.31.0",
+   "text": "prevent a bug that cleared the `network_rule_bypass_option` property when only updating the `allowed_ips` property",
+   "issue": 29246,
+   "fix": true
+  },
+  {
+   "version": "4.49.0",
+   "text": "support upgrading the `sku` based on tier",
+   "issue": 30842
+  },
+  {
+   "version": "4.50.0",
+   "text": "implement plan time error when `local_authentication_enabled = false` and `authentication_failure_mode` is set",
+   "issue": 30882
+  },
+  {
+   "version": "4.66.0",
+   "text": "add support for `endpoint` attribute",
+   "issue": 32010
+  },
+  {
+   "version": "4.67.0",
+   "text": "mark `query_keys.key` value as sensitive (#32053)",
+   "issue": 32053,
+   "fix": true
+  },
+  {
+   "version": "5.3.0",
+   "text": "allow in-place downgrades of the `sku` property between Basic and Standard tiers",
+   "issue": 33069
+  }
+ ]
 }

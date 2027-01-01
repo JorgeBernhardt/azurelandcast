@@ -1,5 +1,6 @@
 {
  "name": "azurerm_kusto_cluster",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Kusto/clusters/cluster1",
  "properties": {
   "allowed_fqdns": {
    "effect": "update"
@@ -118,5 +119,37 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.11.0",
+   "text": "`allowed_fqdn` and `allowed_ip_ranges` can now be set to empty lists",
+   "issue": 27529,
+   "fix": true
+  },
+  {
+   "version": "4.38.0",
+   "text": "resource is now removed from state if it no longer exists",
+   "issue": 30232,
+   "fix": true
+  },
+  {
+   "version": "4.42.0",
+   "text": "add a state migration for `language_extensions` to migrate from a list of strings to a list of objects (block)",
+   "issue": 30438,
+   "fix": true
+  },
+  {
+   "version": "4.42.0",
+   "text": "fix an issue where removal of the `language_extensions` property was not applied to the API request",
+   "issue": 30449,
+   "fix": true
+  },
+  {
+   "version": "5.13.0",
+   "text": "fix perpetual diff from list order on `trusted_external_tenants`",
+   "issue": 32794,
+   "fix": true
+  }
+ ]
 }

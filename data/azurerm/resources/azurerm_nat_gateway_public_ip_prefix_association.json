@@ -1,5 +1,6 @@
 {
  "name": "azurerm_nat_gateway_public_ip_prefix_association",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Network/natGateways/natGateway1|/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Network/publicIPPrefixes/publicIPPrefix1",
  "properties": {
   "nat_gateway_id": {
    "effect": "replace"
@@ -7,5 +8,12 @@
   "public_ip_prefix_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.70.0",
+   "text": "add support for IPv6 public IP prefixes",
+   "issue": 32195
+  }
+ ]
 }

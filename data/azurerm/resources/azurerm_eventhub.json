@@ -1,5 +1,6 @@
 {
  "name": "azurerm_eventhub",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.EventHub/namespaces/namespace1/eventhubs/eventhub1",
  "properties": {
   "capture_description": {
    "effect": "update"
@@ -104,5 +105,46 @@
   "status": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.12.0",
+   "text": "deprecate `namespace_name` and `resource_group_name` in favour of `namespace_id`",
+   "issue": 28055
+  },
+  {
+   "version": "4.37.0",
+   "text": "add support for the `retention_description` block",
+   "issue": 29427
+  },
+  {
+   "version": "4.38.0",
+   "text": "fix perpetual diff with `message_retention`",
+   "issue": 30169,
+   "fix": true
+  },
+  {
+   "version": "4.57.0",
+   "text": "`partition_count` can now be updated for dedicated clusters",
+   "issue": 30993,
+   "fix": true
+  },
+  {
+   "version": "4.71.0",
+   "text": "add support for `storage_authentication_type` and `storage_authentication_id` properties in the `capture_description.destination` block",
+   "issue": 31265
+  },
+  {
+   "version": "5.1.0",
+   "text": "now prevents the `status` property from being set to `SendDisabled` on create",
+   "issue": 33071,
+   "fix": true
+  },
+  {
+   "version": "5.10.0",
+   "text": "fix a panic when values in the `capture_description` block are unknown at plan time",
+   "issue": 33609,
+   "fix": true
+  }
+ ]
 }

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_api_management_api_operation",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.ApiManagement/service/instance1/apis/api1/operations/operation1",
  "properties": {
   "api_management_name": {
    "effect": "replace"
@@ -196,5 +197,13 @@
   "url_template": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.34.0",
+   "text": "fix validation for the `url_template` property to allow parameters prefixed with `*`",
+   "issue": 29895,
+   "fix": true
+  }
+ ]
 }

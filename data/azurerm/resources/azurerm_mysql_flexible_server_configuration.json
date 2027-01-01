@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mysql_flexible_server_configuration",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DBforMySQL/flexibleServers/flexibleServer1/configurations/interactive_timeout",
  "properties": {
   "name": {
    "effect": "replace"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_redis_cache_access_policy_assignment",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Cache/redis/cache1/accessPolicyAssignments/assignment1",
  "properties": {
   "access_policy_name": {
    "effect": "replace"

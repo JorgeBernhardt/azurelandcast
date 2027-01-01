@@ -1,5 +1,6 @@
 {
  "name": "azurerm_virtual_desktop_host_pool",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myGroup1/providers/Microsoft.DesktopVirtualization/hostPools/myhostpool",
  "properties": {
   "custom_rdp_properties": {
    "effect": "update"
@@ -70,5 +71,12 @@
   "vm_template": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.9.0",
+   "text": "add support for `MultiplePersistent` to the `load_balancer_type` property",
+   "issue": 32744
+  }
+ ]
 }

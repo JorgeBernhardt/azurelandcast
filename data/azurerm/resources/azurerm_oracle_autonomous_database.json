@@ -1,6 +1,7 @@
 {
  "name": "azurerm_oracle_autonomous_database",
  "since": "4.8.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup/providers/Oracle.Database/autonomousDatabases/autonomousDatabases1",
  "properties": {
   "admin_password": {
    "effect": "update",
@@ -225,5 +226,33 @@
     }
    ]
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.18.0",
+   "text": "fix incorrect type for the `supported_regions_to_clone_to` property",
+   "issue": 28536,
+   "fix": true
+  },
+  {
+   "version": "4.35.0",
+   "text": "add support for `long_term_backup_schedule`",
+   "issue": 29207
+  },
+  {
+   "version": "4.36.0",
+   "text": "Add support for `allowed_ips`",
+   "issue": 29412
+  },
+  {
+   "version": "4.55.0",
+   "text": "the `admin_password` property is no longer `ForceNew`",
+   "issue": 30966
+  },
+  {
+   "version": "5.14.0",
+   "text": "add support for the `maintenance_patch_level` property",
+   "issue": 33196
+  }
+ ]
 }

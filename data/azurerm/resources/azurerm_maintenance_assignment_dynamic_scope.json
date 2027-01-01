@@ -1,5 +1,6 @@
 {
  "name": "azurerm_maintenance_assignment_dynamic_scope",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Maintenance/configurationAssignments/assignmentName",
  "properties": {
   "filter": {
    "effect": "update"

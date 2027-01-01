@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cosmosdb_account",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DocumentDB/databaseAccounts/account1",
  "properties": {
   "access_key_metadata_writes_enabled": {
    "effect": "update"
@@ -217,5 +218,67 @@
   "virtual_network_rule.ignore_missing_vnet_service_endpoint": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.1.0",
+   "text": "the `ip_range_filter` property now supports IPV4 addresses",
+   "issue": 27208,
+   "fix": true
+  },
+  {
+   "version": "4.1.0",
+   "text": "added state migration for `ip_range_filter` underlying type change from `string` to `set`",
+   "issue": 27276,
+   "fix": true
+  },
+  {
+   "version": "4.2.0",
+   "text": "fix crash during state migration",
+   "issue": 27302,
+   "fix": true
+  },
+  {
+   "version": "4.3.0",
+   "text": "support for the capability `EnableNoSQLVectorSearch` azurerm_container_app_custom_domain - fix parsing the certificate ID error #25972",
+   "issue": 27357
+  },
+  {
+   "version": "4.8.0",
+   "text": "support for CMK through `managed_hsm_key_id` property",
+   "issue": 26521
+  },
+  {
+   "version": "4.8.0",
+   "text": "support further versions for `mongo_server_version`",
+   "issue": 27763
+  },
+  {
+   "version": "4.12.0",
+   "text": "add support for value `EnableNoSQLFullTextSearch` in the `capabilities.name` property",
+   "issue": 28114
+  },
+  {
+   "version": "4.25.0",
+   "text": "add support for the `DeleteAllItemsByPartitionKey` value in the `capabilities` property",
+   "issue": 29126
+  },
+  {
+   "version": "4.67.0",
+   "text": "fix an API error caused by `backup.interval_in_minutes` and `backup.retention_in_hours` being set to `0` in the API payload when not defined in config",
+   "issue": 32037,
+   "fix": true
+  },
+  {
+   "version": "4.68.0",
+   "text": "add support for the `EnableFabricNetworkAclBypass` capability",
+   "issue": 31836
+  },
+  {
+   "version": "4.78.0",
+   "text": "fix an issue that prevented diffs on `geo_location.zone_redundant` from showing",
+   "issue": 32620,
+   "fix": true
+  }
+ ]
 }

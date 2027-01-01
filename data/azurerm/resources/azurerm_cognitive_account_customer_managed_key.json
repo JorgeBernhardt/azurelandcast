@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cognitive_account_customer_managed_key",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.CognitiveServices/accounts/account1",
  "properties": {
   "cognitive_account_id": {
    "effect": "replace"

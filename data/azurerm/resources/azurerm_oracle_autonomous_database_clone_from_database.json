@@ -1,6 +1,7 @@
 {
  "name": "azurerm_oracle_autonomous_database_clone_from_database",
  "since": "4.48.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Oracle.Database/autonomousDatabases/example",
  "properties": {
   "admin_password": {
    "effect": "replace"

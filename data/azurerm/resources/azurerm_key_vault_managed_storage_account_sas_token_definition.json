@@ -1,5 +1,6 @@
 {
  "name": "azurerm_key_vault_managed_storage_account_sas_token_definition",
+ "importId": "https://example-keyvault.vault.azure.net/storage/exampleStorageAcc01/sas/exampleSasDefinition01",
  "properties": {
   "managed_storage_account_id": {
    "effect": "update"

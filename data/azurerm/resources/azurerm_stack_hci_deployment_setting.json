@@ -1,6 +1,7 @@
 {
  "name": "azurerm_stack_hci_deployment_setting",
  "since": "4.3.0",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/group1/providers/Microsoft.AzureStackHCI/clusters/clus1/deploymentSettings/default",
  "properties": {
   "adapter_property_override.jumbo_packet": {
    "effect": "replace"

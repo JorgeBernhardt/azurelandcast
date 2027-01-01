@@ -1,6 +1,7 @@
 {
  "name": "azurerm_dynatrace_tag_rules",
  "since": "4.15.0",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Dynatrace.Observability/monitors/monitor1/tagRules/tagRules1",
  "properties": {
   "filtering_tag.action": {
    "effect": "update",
@@ -114,5 +115,29 @@
   "name": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.27.0",
+   "text": "the `log_rule` and `metric_rule` blocks and their properties are no longer `ForceNew`",
+   "issue": 29298
+  },
+  {
+   "version": "4.31.0",
+   "text": "add support for the `sending_metrics_enabled` property",
+   "issue": 29499
+  },
+  {
+   "version": "4.53.0",
+   "text": "the `log_rule.filtering_tag` property is no longer required",
+   "issue": 31065,
+   "fix": true
+  },
+  {
+   "version": "4.53.0",
+   "text": "the `metric_rule.filtering_tag` property is no longer required",
+   "issue": 31065,
+   "fix": true
+  }
+ ]
 }

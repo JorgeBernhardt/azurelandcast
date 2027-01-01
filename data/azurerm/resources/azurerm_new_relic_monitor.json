@@ -1,5 +1,6 @@
 {
  "name": "azurerm_new_relic_monitor",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/NewRelic.Observability/monitors/monitor1",
  "properties": {
   "account_creation_source": {
    "effect": "replace"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_web_application_firewall_policy",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example-rg/providers/Microsoft.Network/applicationGatewayWebApplicationFirewallPolicies/example-wafpolicy",
  "properties": {
   "custom_rules": {
    "effect": "update"
@@ -221,5 +222,53 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "add support for the `request_body_enforcement` property",
+   "issue": 27094
+  },
+  {
+   "version": "4.8.0",
+   "text": "add support for `policy_settings.0.file_upload_enforcement`",
+   "issue": 27774
+  },
+  {
+   "version": "4.11.0",
+   "text": "`1.1` is now accepted as a valid `version` for `Microsoft_BotManagerRuleSet` rule types",
+   "issue": 28039
+  },
+  {
+   "version": "4.29.0",
+   "text": "add support for the `JSChallenge` in the `action` property",
+   "issue": 29614
+  },
+  {
+   "version": "4.38.0",
+   "text": "`js_challenge_cookie_expiration_in_minutes` is now set to default value if not returned from API",
+   "issue": 30245,
+   "fix": true
+  },
+  {
+   "version": "4.60.0",
+   "text": "add support for `2.2` to `managed_rules.managed_rule_set.version` and `managed_rules.exclusion.excluded_rule_set.version`",
+   "issue": 31674
+  },
+  {
+   "version": "4.60.0",
+   "text": "add support for `MS-ThreatIntel-XSS` to `managed_rules.managed_rule_set.rule_group_override.rule_group_name` and `managed_rules.exclusion.excluded_rule_set.rule_group.rule_group_name`",
+   "issue": 31674
+  },
+  {
+   "version": "5.14.0",
+   "text": "validate that exactly one primary managed rule set is configured",
+   "issue": 33696
+  },
+  {
+   "version": "5.15.0",
+   "text": "add support for the `managed_rules.exception` property",
+   "issue": 33581
+  }
+ ]
 }

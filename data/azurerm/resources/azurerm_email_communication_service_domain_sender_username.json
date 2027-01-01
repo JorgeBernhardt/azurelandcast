@@ -1,6 +1,7 @@
 {
  "name": "azurerm_email_communication_service_domain_sender_username",
  "since": "4.35.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Communication/emailServices/service1/domains/domain1/senderUsernames/username1",
  "properties": {
   "display_name": {
    "effect": "update"

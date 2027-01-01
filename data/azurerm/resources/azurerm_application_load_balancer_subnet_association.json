@@ -1,5 +1,6 @@
 {
  "name": "azurerm_application_load_balancer_subnet_association",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.ServiceNetworking/trafficControllers/alb1/associations/association1",
  "properties": {
   "application_load_balancer_id": {
    "effect": "replace"

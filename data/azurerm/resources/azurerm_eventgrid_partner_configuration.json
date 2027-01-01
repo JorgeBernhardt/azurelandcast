@@ -1,6 +1,7 @@
 {
  "name": "azurerm_eventgrid_partner_configuration",
  "since": "4.27.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1",
  "properties": {
   "default_maximum_expiration_time_in_days": {
    "effect": "update"
@@ -23,5 +24,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.14.0",
+   "text": "the `partner_name` and `partner_registration_id` properties are now optional, requiring at least one in each `partner_authorization` block",
+   "issue": 33770
+  }
+ ]
 }

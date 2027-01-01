@@ -1,6 +1,7 @@
 {
  "name": "azurerm_stack_hci_storage_path",
  "since": "4.3.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.AzureStackHCI/storageContainers/storage1",
  "properties": {
   "custom_location_id": {
    "effect": "replace"

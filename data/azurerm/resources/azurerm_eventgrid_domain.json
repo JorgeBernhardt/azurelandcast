@@ -1,5 +1,6 @@
 {
  "name": "azurerm_eventgrid_domain",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.EventGrid/domains/domain1",
  "properties": {
   "auto_create_topic_with_first_subscription": {
    "effect": "update"
@@ -87,5 +88,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.10.0",
+   "text": "support for `minimum_tls_version` and `data_residency`",
+   "issue": 30708
+  }
+ ]
 }

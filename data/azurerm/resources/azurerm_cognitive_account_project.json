@@ -1,6 +1,7 @@
 {
  "name": "azurerm_cognitive_account_project",
  "since": "4.55.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.CognitiveServices/accounts/account1/projects/project1",
  "properties": {
   "cognitive_account_id": {
    "effect": "replace"
@@ -29,5 +30,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.2.0",
+   "text": "added create/update/delete lock on parent AccountID to make sure operations on parent account are processed in serial (required by Cognitive service)",
+   "issue": 33151,
+   "fix": true
+  }
+ ]
 }

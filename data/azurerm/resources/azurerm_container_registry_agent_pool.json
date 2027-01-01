@@ -1,5 +1,6 @@
 {
  "name": "azurerm_container_registry_agent_pool",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.ContainerRegistry/registries/registry1/agentPools/agentpool1",
  "properties": {
   "container_registry_name": {
    "effect": "replace"

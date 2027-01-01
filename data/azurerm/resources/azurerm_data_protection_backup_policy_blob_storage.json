@@ -1,5 +1,6 @@
 {
  "name": "azurerm_data_protection_backup_policy_blob_storage",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DataProtection/backupVaults/vault1/backupPolicies/backupPolicy1",
  "properties": {
   "backup_repeating_time_intervals": {
    "effect": "replace"
@@ -62,5 +63,13 @@
   "vault_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.10.0",
+   "text": "fix an error when creating a backup policy with both operational and vaulted retention configured",
+   "issue": 33485,
+   "fix": true
+  }
+ ]
 }

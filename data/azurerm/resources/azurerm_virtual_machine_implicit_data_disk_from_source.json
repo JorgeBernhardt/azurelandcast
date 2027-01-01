@@ -1,5 +1,6 @@
 {
  "name": "azurerm_virtual_machine_implicit_data_disk_from_source",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Compute/virtualMachines/machine1/dataDisks/disk1",
  "properties": {
   "caching": {
    "effect": "update"
@@ -33,5 +34,12 @@
   "write_accelerator_enabled": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.29.0",
+   "text": "the `disk_size_gb` property can now be increased without recreating the resource",
+   "issue": 29239
+  }
+ ]
 }

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_data_protection_resource_guard",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DataProtection/resourceGuards/resourceGuard1",
  "properties": {
   "location": {
    "effect": "replace"

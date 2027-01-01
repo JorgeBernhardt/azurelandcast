@@ -1,5 +1,6 @@
 {
  "name": "azurerm_data_factory_dataset_binary",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.DataFactory/factories/example/datasets/example",
  "properties": {
   "additional_properties": {
    "effect": "update"
@@ -88,5 +89,13 @@
   "sftp_server_location.path": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.31.0",
+   "text": "fix incorrect casing of the `compression.type` property when sent to the API which caused compression to not be set",
+   "issue": 29273,
+   "fix": true
+  }
+ ]
 }

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_dev_center_gallery",
+ "importId": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevCenter/devCenters/{devCenterName}/galleries/{galleryName}",
  "properties": {
   "dev_center_id": {
    "effect": "replace"

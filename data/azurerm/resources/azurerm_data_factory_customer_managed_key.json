@@ -1,6 +1,7 @@
 {
  "name": "azurerm_data_factory_customer_managed_key",
  "since": "4.40.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.DataFactory/factories/example",
  "properties": {
   "customer_managed_key_id": {
    "effect": "update"
@@ -11,5 +12,19 @@
   "user_assigned_identity_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.62.1",
+   "text": "fix a persistent ID parsing error on `user_assigned_identity_id` when Azure returned an empty string",
+   "issue": 31858,
+   "fix": true
+  },
+  {
+   "version": "4.62.1",
+   "text": "fix removal of `user_assigned_identity_id` to no longer send an empty string to Azure, instead sending an empty object",
+   "issue": 31858,
+   "fix": true
+  }
+ ]
 }

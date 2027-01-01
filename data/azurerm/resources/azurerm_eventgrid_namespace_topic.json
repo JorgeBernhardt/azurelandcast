@@ -1,6 +1,7 @@
 {
  "name": "azurerm_eventgrid_namespace_topic",
  "since": "4.67.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.EventGrid/namespaces/eventgrid1/topics/topic1",
  "properties": {
   "event_retention_in_days": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_private_endpoint_application_security_group_association",
+ "importId": "\"/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/privateEndpoints/endpoints1|/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/applicationSecurityGroups/securityGroup1\",",
  "properties": {
   "application_security_group_id": {
    "effect": "replace"
@@ -7,5 +8,12 @@
   "private_endpoint_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.29.0",
+   "text": "resource is now removed from state if it no longer exist",
+   "issue": 29601
+  }
+ ]
 }

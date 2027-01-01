@@ -1,5 +1,6 @@
 {
  "name": "azurerm_data_factory_linked_service_azure_sql_database",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.DataFactory/factories/example/linkedservices/example",
  "properties": {
   "additional_properties": {
    "effect": "update"
@@ -59,5 +60,18 @@
   "use_managed_identity": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.8.0",
+   "text": "add support for the `credential_name` property",
+   "issue": 27629
+  },
+  {
+   "version": "4.12.0",
+   "text": "send `tenant_id` only if it has been specified",
+   "issue": 28120,
+   "fix": true
+  }
+ ]
 }

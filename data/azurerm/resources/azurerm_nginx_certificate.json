@@ -1,5 +1,6 @@
 {
  "name": "azurerm_nginx_certificate",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Nginx.NginxPlus/nginxDeployments/deploy1/certificates/cer1",
  "properties": {
   "certificate_virtual_path": {
    "effect": "update"

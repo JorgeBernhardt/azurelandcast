@@ -1,5 +1,6 @@
 {
  "name": "azurerm_synapse_workspace_aad_admin",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Synapse/workspaces/workspace1/administrators/activeDirectory",
  "properties": {
   "login": {
    "effect": "update"
@@ -13,5 +14,13 @@
   "tenant_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.8.0",
+   "text": "will no correctly delete when using `azurerm_synapse_workspace_aad_admin` with `azurerm_synapse_workspace`",
+   "issue": 27606,
+   "fix": true
+  }
+ ]
 }

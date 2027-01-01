@@ -1,5 +1,6 @@
 {
  "name": "azurerm_spring_cloud_app_redis_association",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.AppPlatform/spring/myservice/apps/myapp/bindings/bind1",
  "properties": {
   "name": {
    "effect": "replace"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_monitor_aad_diagnostic_setting",
+ "importId": "/providers/Microsoft.AADIAM/diagnosticSettings/setting1",
  "properties": {
   "enabled_log": {
    "effect": "update"
@@ -34,5 +35,13 @@
   "storage_account_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.60.0",
+   "text": "add polling as a workaround to an eventual consistency issue",
+   "issue": 31123,
+   "fix": true
+  }
+ ]
 }

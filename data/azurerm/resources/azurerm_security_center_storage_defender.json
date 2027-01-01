@@ -1,5 +1,6 @@
 {
  "name": "azurerm_security_center_storage_defender",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Storage/storageAccounts/storageacc",
  "properties": {
   "malware_scanning_on_upload_cap_gb_per_month": {
    "effect": "update"
@@ -19,5 +20,12 @@
   "storage_account_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.61.0",
+   "text": "update to API version `2025-06-01`",
+   "issue": 31759
+  }
+ ]
 }

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_synapse_integration_runtime_self_hosted",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.Synapse/workspaces/workspace1/integrationRuntimes/IntegrationRuntime1",
  "properties": {
   "description": {
    "effect": "update"

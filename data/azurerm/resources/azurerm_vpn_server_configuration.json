@@ -1,5 +1,6 @@
 {
  "name": "azurerm_vpn_server_configuration",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/vpnServerConfigurations/config1",
  "properties": {
   "azure_active_directory_authentication": {
    "effect": "update"
@@ -106,5 +107,13 @@
   "vpn_protocols": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.9.0",
+   "text": "fix a persistent diff on the `radius` property",
+   "issue": 33212,
+   "fix": true
+  }
+ ]
 }

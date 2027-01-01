@@ -1,5 +1,6 @@
 {
  "name": "azurerm_maps_account",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Maps/accounts/my-maps-account",
  "properties": {
   "cors": {
    "effect": "update"
