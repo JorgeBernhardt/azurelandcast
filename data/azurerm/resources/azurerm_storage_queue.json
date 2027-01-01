@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_queue",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.Storage/storageAccounts/myaccount/queueServices/default/queues/queue1",
  "properties": {
   "metadata": {
    "effect": "update"

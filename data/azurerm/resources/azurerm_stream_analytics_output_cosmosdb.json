@@ -1,5 +1,6 @@
 {
  "name": "azurerm_stream_analytics_output_cosmosdb",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.StreamAnalytics/streamingJobs/job1/outputs/output1",
  "properties": {
   "authentication_mode": {
    "effect": "update",

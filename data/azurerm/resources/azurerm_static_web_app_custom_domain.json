@@ -1,5 +1,6 @@
 {
  "name": "azurerm_static_web_app_custom_domain",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/group1/providers/Microsoft.Web/staticSites/my-static-site1/customDomains/name.contoso.com",
  "properties": {
   "domain_name": {
    "effect": "replace"

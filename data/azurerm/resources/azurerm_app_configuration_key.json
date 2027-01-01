@@ -1,5 +1,6 @@
 {
  "name": "azurerm_app_configuration_key",
+ "importId": "https://appconfname1.azconfig.io/kv/keyName?label=labelName",
  "properties": {
   "configuration_store_id": {
    "effect": "replace"

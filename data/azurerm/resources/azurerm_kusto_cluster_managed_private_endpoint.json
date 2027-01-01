@@ -1,5 +1,6 @@
 {
  "name": "azurerm_kusto_cluster_managed_private_endpoint",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Kusto/clusters/cluster1/managedPrivateEndpoints/managedPrivateEndpoint1",
  "properties": {
   "cluster_name": {
    "effect": "replace"

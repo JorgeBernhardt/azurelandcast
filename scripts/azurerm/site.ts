@@ -1,10 +1,11 @@
 /** Prepares data/azurerm for the website: the comparison data and one entry per resource page. */
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { parseResourceId } from "../../assets/tools/resource-id-explorer/logic.ts";
 import type { ChangeData, Property, ResourceData, Step } from "../../assets/tools/azurerm-changes/logic.ts";
-import type { Resource } from "./history.ts";
+import type { Resource, Summary } from "./history.ts";
 
 const read = (path: string) => JSON.parse(readFileSync(path, "utf8"));
-const versions: string[] = read("data/azurerm/index.json").versions;
+const { versions, dates } = read("data/azurerm/index.json") as { versions: string[]; dates: Record<string, string> };
 const { replace: corrected } = read("scripts/azurerm/corrections.json") as { replace: string[] };
 const resources = readdirSync("data/azurerm/resources").sort().map((f) => read(`data/azurerm/resources/${f}`) as Resource);
 const at = (v?: string) => (v ? versions.indexOf(v) : -1);
@@ -28,14 +29,23 @@ const pages = resources.map((r) => {
   const total = Object.values(groups).reduce((n, g) => n + g.length, 0);
   let x = 0;
   return {
-    name: r.name, slug: r.name.slice(8), since: r.since, removed: r.removed, total,
+    name: r.name, slug: r.name.slice(8), since: r.since, removed: r.removed, importId: r.importId, total,
     docs: `https://registry.terraform.io/providers/hashicorp/azurerm/${r.removed ? versions[at(r.removed) - 1] : versions.at(-1)}/docs/resources/${r.name.slice(8)}`,
     data: JSON.stringify({ versions, resources: [entry(all)] } satisfies ChangeData),
     groups: (["replace", "conditional", "update"] as const).map((effect) => { const w = groups[effect]!.length; const g = { effect, names: groups[effect], count: w, x }; x += w; return g; }),
     corrected: corrected.filter((c) => c.startsWith(`${r.name}.`)).map((c) => c.slice(r.name.length + 1)).filter((c) => r.properties[c]?.effect === "update"),
   };
 });
+/** One line per resource for the search: name, Azure type and the version that removed it. */
+// IDs like "scope|name" have no Azure type of their own.
+const typeOf = (id = "") => { if (id.includes("|")) return ""; try { return parseResourceId(id).type; } catch { return ""; } };
+const search = JSON.stringify(resources.map((r) => [r.name.slice(8), typeOf(r.importId), r.removed ?? ""].join(" ")));
+/** The last releases, for the arrivals board of the home page. */
+const arrivals = versions.slice(-5).toReversed().map((version) => {
+  const s = read(`data/azurerm/versions/${version}.json`) as Summary;
+  return { version, previous: versions[at(version) - 1], date: dates[version], resources: s.newResources.length, changes: s.added.length + s.removed.length + s.changed.length };
+});
 mkdirSync("assets/azurerm", { recursive: true });
 writeFileSync("assets/azurerm/changes.json", JSON.stringify(data));
-writeFileSync("assets/azurerm/pages.json", JSON.stringify({ latest: versions.at(-1), pages }));
+writeFileSync("assets/azurerm/pages.json", JSON.stringify({ latest: versions.at(-1), arrivals, search, pages }));
 console.log(`Site data: ${pages.length} resource pages.`);

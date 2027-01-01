@@ -1,5 +1,6 @@
 {
  "name": "azurerm_kusto_script",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.Kusto/clusters/cluster1/databases/database1/scripts/script1",
  "properties": {
   "continue_on_errors_enabled": {
    "effect": "update"

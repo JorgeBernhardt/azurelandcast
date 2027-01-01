@@ -1,12 +1,26 @@
 {{ define "hero" }}
 <div class="hero">
   <div class="wrap">
-    <div class="intro"><h1>{{ .Title }}</h1>{{ .Content }}</div>
-    <img src="/logo.svg" alt="" width="240" height="240">
+    <div class="intro"><h1>{{ range split .Title ". " }}<span>{{ strings.TrimSuffix "." . }}.</span> {{ end }}</h1>{{ .Content }}
+      {{ partial "chooser.html" . }}
+    </div>
+    <div class="flight"><img src="/logo.svg" alt="" width="240" height="240"></div>
   </div>
 </div>
 {{ end }}
 {{ define "main" }}
-<h2>Tools</h2>
 {{ partial "catalog.html" . }}
+{{ $data := partialCached "azurerm-data.html" "all" }}
+<section class="board arrivals">
+  <header><h2>Arrivals</h2><p>The latest azurerm releases</p></header>
+  <ul>
+    {{ range $data.arrivals }}<li>
+      <a href="/tools/azurerm-changes/#from={{ .previous }}&amp;to={{ .version }}">{{ partial "flaps.html" .version }}</a>
+      {{ with .date }}<time datetime="{{ . }}">{{ time.Format "January 2, 2006" . }}</time>{{ else }}<span></span>{{ end }}
+      <span>{{ with .resources }}{{ . }} new {{ cond (eq (int .) 1) "resource" "resources" }}, {{ end }}{{ .changes }} property {{ cond (eq (int .changes) 1) "change" "changes" }}</span>
+      <b>Landed</b>
+    </li>{{ end }}
+  </ul>
+</section>
+<p class="coverage">Covers every azurerm version from 4.0.0 to {{ $data.latest }}: {{ len $data.bySlug | lang.FormatNumber 0 }} resources, read from the provider docs, its changelog and its upgrade guides.</p>
 {{ end }}

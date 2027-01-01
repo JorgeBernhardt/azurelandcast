@@ -1,6 +1,7 @@
 {
  "name": "azurerm_managed_redis_geo_replication",
  "since": "4.50.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Cache/redisEnterprise/cluster1",
  "properties": {
   "linked_managed_redis_ids": {
    "effect": "update"

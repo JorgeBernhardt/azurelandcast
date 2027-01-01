@@ -6,7 +6,7 @@ export interface Change { version: string; from: Effect; to: Effect; confirmed: 
 export interface Property { effect: Effect; since?: string; removed?: string; changes?: Change[] }
 /** One changelog line about the resource. */
 export interface Line { version: string; text: string; issue?: number; fix?: true }
-export interface Resource { name: string; since?: string; removed?: string; properties: Record<string, Property>; log?: Line[] }
+export interface Resource { name: string; since?: string; removed?: string; importId?: string; properties: Record<string, Property>; log?: Line[] }
 export interface Entry { resource: string; property: string; from?: Effect; to?: Effect; confirmed?: boolean }
 export interface Summary { version: string; newResources: string[]; removedResources: string[]; added: Entry[]; removed: Entry[]; changed: Entry[] }
 
@@ -34,6 +34,16 @@ export function readChangelog(markdown: string): { versions: Set<string>; lines:
       lines.set(name!, [...(lines.get(name!) ?? []), { version, text, ...(issue ? { issue: Number(issue) } : {}), ...(fix ? { fix: true as const } : {}) }]);
   }
   return { versions, lines };
+}
+
+/** The release date of each version: "## 5.16.0 (December 3, 2026)" is 2026-12-03. */
+export function readDates(markdown: string): Record<string, string> {
+  const dates: Record<string, string> = {};
+  for (const [, version, date] of markdown.matchAll(/^## (\d+\.\d+\.\d+) \(([A-Z][a-z]+ \d{1,2},? \d{4})\)/gm)) {
+    const time = Date.parse(`${date} UTC`);
+    if (!Number.isNaN(time)) dates[version!] = new Date(time).toISOString().slice(0, 10);
+  }
+  return dates;
 }
 
 /** HashiCorp completes the changelog after each release, so every run reads the newest one again. */
@@ -80,12 +90,13 @@ export function applyVersion(state: Map<string, Resource>, docs: ParsedDoc[], ve
   for (const doc of docs) {
     let r = state.get(doc.name);
     if (!r || r.removed) {
-      r = { name: doc.name, ...(baseline ? {} : { since: version }), properties: {} };
+      r = { name: doc.name, ...(baseline ? {} : { since: version }), ...(doc.importId ? { importId: doc.importId } : {}), properties: {} };
       for (const [k, effect] of Object.entries(doc.properties)) r.properties[k] = { effect };
       state.set(doc.name, r);
       if (!baseline) out.newResources.push(doc.name);
       continue;
     }
+    if (doc.importId) r.importId = doc.importId; // the newest docs win
     for (const [k, effect] of Object.entries(doc.properties)) {
       const p = r.properties[k];
       if (!p || p.removed) {

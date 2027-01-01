@@ -1,5 +1,6 @@
 {
  "name": "azurerm_container_app_custom_domain",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.App/containerApps/myContainerApp/customDomainName/mycustomdomain.example.com",
  "properties": {
   "certificate_binding_type": {
    "effect": "replace"

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_virtual_machine_scale_set_standby_pool",
  "since": "4.19.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.StandbyPool/standbyVirtualMachinePools/standbyVirtualMachinePool1",
  "properties": {
   "attached_virtual_machine_scale_set_id": {
    "effect": "update"

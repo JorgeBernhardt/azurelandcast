@@ -1,9 +1,9 @@
 ---
 title: Azure Resource ID Explorer
-description: Break down Azure resource IDs and generate Terraform import blocks, Azure CLI and PowerShell commands.
+description: Turn Azure resource IDs or portal URLs into Terraform import blocks, with your tfvars ready.
 tool: resource-id-explorer
-category: Resource Management
-related_tools: []
+stage: import
+related_tools: [azurerm-changes]
 ---
 ## What you can paste
 

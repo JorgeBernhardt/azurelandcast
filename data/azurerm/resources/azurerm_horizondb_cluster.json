@@ -1,6 +1,7 @@
 {
  "name": "azurerm_horizondb_cluster",
  "since": "5.15.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.HorizonDb/clusters/cluster1",
  "properties": {
   "administrator_login": {
    "effect": "replace"

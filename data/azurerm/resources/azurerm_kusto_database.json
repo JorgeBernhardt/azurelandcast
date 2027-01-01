@@ -1,5 +1,6 @@
 {
  "name": "azurerm_kusto_database",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Kusto/clusters/cluster1/databases/database1",
  "properties": {
   "cluster_name": {
    "effect": "replace"

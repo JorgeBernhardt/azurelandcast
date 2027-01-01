@@ -1,6 +1,7 @@
 {
  "name": "azurerm_dynatrace_tag_rules",
  "since": "4.15.0",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Dynatrace.Observability/monitors/monitor1/tagRules/tagRules1",
  "properties": {
   "filtering_tag.action": {
    "effect": "update",

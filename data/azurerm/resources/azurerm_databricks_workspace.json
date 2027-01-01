@@ -1,5 +1,6 @@
 {
  "name": "azurerm_databricks_workspace",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Databricks/workspaces/workspace1",
  "properties": {
   "access_connector_id": {
    "effect": "update"

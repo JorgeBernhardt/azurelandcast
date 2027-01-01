@@ -1,5 +1,6 @@
 {
  "name": "azurerm_management_group",
+ "importId": "/providers/Microsoft.Management/managementGroups/group1",
  "properties": {
   "display_name": {
    "effect": "update"

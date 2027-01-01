@@ -1,5 +1,6 @@
 {
  "name": "azurerm_billing_account_cost_management_export",
+ "importId": "/providers/Microsoft.Billing/billingAccounts/12345678/providers/Microsoft.CostManagement/exports/export1",
  "properties": {
   "active": {
    "effect": "update"

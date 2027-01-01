@@ -1,5 +1,6 @@
 {
  "name": "azurerm_spring_cloud_configuration_service",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resourceGroup1/providers/Microsoft.AppPlatform/spring/service1/configurationServices/configurationService1",
  "properties": {
   "generation": {
    "effect": "update"

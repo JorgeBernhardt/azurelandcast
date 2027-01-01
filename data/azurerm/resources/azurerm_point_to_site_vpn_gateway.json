@@ -1,5 +1,6 @@
 {
  "name": "azurerm_point_to_site_vpn_gateway",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/p2sVpnGateways/gateway1",
  "properties": {
   "connection_configuration": {
    "effect": "update"

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_network_security_perimeter_association",
  "since": "4.58.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example-rg/providers/Microsoft.Network/networkSecurityPerimeters/example-nsp/resourceAssociations/example-assoc",
  "properties": {
   "access_mode": {
    "effect": "update"

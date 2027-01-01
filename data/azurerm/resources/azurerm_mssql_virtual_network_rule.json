@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mssql_virtual_network_rule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.Sql/servers/myserver/virtualNetworkRules/vnetrulename",
  "properties": {
   "ignore_missing_vnet_service_endpoint": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cosmosdb_mongo_user_definition",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DocumentDB/databaseAccounts/account1/mongodbUserDefinitions/dbname1.username1",
  "properties": {
   "cosmos_mongo_database_id": {
    "effect": "replace"

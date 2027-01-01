@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mssql_server_dns_alias",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/group1/providers/Microsoft.Sql/servers/server1/dnsAliases/default",
  "properties": {
   "mssql_server_id": {
    "effect": "replace"

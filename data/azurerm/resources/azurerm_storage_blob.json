@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_blob",
+ "importId": "https://example.blob.core.windows.net/container/blob.vhd",
  "properties": {
   "access_tier": {
    "effect": "update"

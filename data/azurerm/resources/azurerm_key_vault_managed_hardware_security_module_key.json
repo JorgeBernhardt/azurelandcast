@@ -1,5 +1,6 @@
 {
  "name": "azurerm_key_vault_managed_hardware_security_module_key",
+ "importId": "https://exampleHSM.managedhsm.azure.net/keys/exampleKey",
  "properties": {
   "curve": {
    "effect": "replace"

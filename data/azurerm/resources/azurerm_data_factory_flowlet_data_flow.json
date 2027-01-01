@@ -1,5 +1,6 @@
 {
  "name": "azurerm_data_factory_flowlet_data_flow",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.DataFactory/factories/example/dataflows/example",
  "properties": {
   "annotations": {
    "effect": "update"

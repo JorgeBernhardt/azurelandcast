@@ -1,5 +1,6 @@
 {
  "name": "azurerm_source_control_token",
+ "importId": "/providers/Microsoft.Web/sourceControls/GitHub",
  "properties": {
   "token": {
    "effect": "update"

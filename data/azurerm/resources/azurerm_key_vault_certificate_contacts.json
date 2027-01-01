@@ -1,5 +1,6 @@
 {
  "name": "azurerm_key_vault_certificate_contacts",
+ "importId": "https://example-keyvault.vault.azure.net/certificates/contacts",
  "properties": {
   "contact": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_postgresql_flexible_server_database",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.DBforPostgreSQL/flexibleServers/flexibleServer1/databases/database1",
  "properties": {
   "charset": {
    "effect": "replace"

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_dev_center_project_pool",
  "since": "4.7.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DevCenter/projects/project1/pools/pool1",
  "properties": {
   "dev_box_definition_name": {
    "effect": "update"

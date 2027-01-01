@@ -1,5 +1,6 @@
 {
  "name": "azurerm_communication_service_email_domain_association",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Communication/communicationServices/communicationService1|/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Communication/emailServices/emailCommunicationService1/domains/domain1",
  "properties": {
   "communication_service_id": {
    "effect": "replace"

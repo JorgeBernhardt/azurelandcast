@@ -1,5 +1,6 @@
 {
  "name": "azurerm_virtual_hub_connection",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/virtualHubs/hub1/hubVirtualNetworkConnections/connection1",
  "properties": {
   "internet_security_enabled": {
    "effect": "update"

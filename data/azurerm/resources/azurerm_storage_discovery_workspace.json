@@ -1,6 +1,7 @@
 {
  "name": "azurerm_storage_discovery_workspace",
  "since": "5.6.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/workspace1",
  "properties": {
   "description": {
    "effect": "update"

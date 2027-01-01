@@ -1,5 +1,6 @@
 {
  "name": "azurerm_attestation_provider",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Attestation/attestationProviders/provider1",
  "properties": {
   "location": {
    "effect": "replace"

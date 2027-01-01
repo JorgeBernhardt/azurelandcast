@@ -1,5 +1,6 @@
 {
  "name": "azurerm_active_directory_domain_service_trust",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.AAD/domainServices/DomainService1/trusts/trust1",
  "properties": {
   "domain_service_id": {
    "effect": "replace"

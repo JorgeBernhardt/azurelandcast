@@ -1,6 +1,7 @@
 {
  "name": "azurerm_oracle_cloud_vm_cluster",
  "since": "4.6.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup/providers/Oracle.Database/cloudVmClusters/cloudVmClusters1",
  "properties": {
   "backup_subnet_cidr": {
    "effect": "replace",

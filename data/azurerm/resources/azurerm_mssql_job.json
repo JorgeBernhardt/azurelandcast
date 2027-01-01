@@ -1,6 +1,7 @@
 {
  "name": "azurerm_mssql_job",
  "since": "4.16.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Sql/servers/myserver1/jobAgents/myjobagent1/jobs/myjob1",
  "properties": {
   "description": {
    "effect": "update"

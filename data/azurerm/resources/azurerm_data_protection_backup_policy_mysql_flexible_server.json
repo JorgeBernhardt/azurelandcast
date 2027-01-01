@@ -1,6 +1,7 @@
 {
  "name": "azurerm_data_protection_backup_policy_mysql_flexible_server",
  "since": "4.3.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DataProtection/backupVaults/vault1/backupPolicies/backupPolicy1",
  "properties": {
   "backup_repeating_time_intervals": {
    "effect": "replace"

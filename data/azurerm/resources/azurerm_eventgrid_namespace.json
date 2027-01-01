@@ -1,6 +1,7 @@
 {
  "name": "azurerm_eventgrid_namespace",
  "since": "4.11.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.EventGrid/namespaces/namespace1",
  "properties": {
   "capacity": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_consumption_budget_subscription",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Consumption/budgets/subscription1",
  "properties": {
   "amount": {
    "effect": "update"

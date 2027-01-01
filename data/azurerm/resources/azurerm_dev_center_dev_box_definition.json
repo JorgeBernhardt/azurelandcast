@@ -1,5 +1,6 @@
 {
  "name": "azurerm_dev_center_dev_box_definition",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DevCenter/devCenters/dc1/devBoxDefinitions/et1",
  "properties": {
   "dev_center_id": {
    "effect": "replace"

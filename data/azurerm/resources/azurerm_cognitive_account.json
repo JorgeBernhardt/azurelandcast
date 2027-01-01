@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cognitive_account",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.CognitiveServices/accounts/account1",
  "properties": {
   "custom_question_answering_search_service_id": {
    "effect": "update"

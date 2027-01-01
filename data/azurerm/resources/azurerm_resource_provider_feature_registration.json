@@ -1,6 +1,7 @@
 {
  "name": "azurerm_resource_provider_feature_registration",
  "since": "4.67.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Features/providers/{ResourceProviderName}/features/{FeatureName}",
  "properties": {
   "name": {
    "effect": "replace"

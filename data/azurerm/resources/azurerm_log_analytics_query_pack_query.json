@@ -1,5 +1,6 @@
 {
  "name": "azurerm_log_analytics_query_pack_query",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/group1/providers/Microsoft.OperationalInsights/queryPacks/queryPack1/queries/15b49e87-8555-4d92-8a7b-2014b469a9df",
  "properties": {
   "additional_settings_json": {
    "effect": "update"

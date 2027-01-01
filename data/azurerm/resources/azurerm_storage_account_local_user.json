@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_account_local_user",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.Storage/storageAccounts/storageAccount1/localUsers/user1",
  "properties": {
   "home_directory": {
    "effect": "update"

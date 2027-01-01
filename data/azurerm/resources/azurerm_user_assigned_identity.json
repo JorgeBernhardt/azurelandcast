@@ -1,5 +1,6 @@
 {
  "name": "azurerm_user_assigned_identity",
+ "importId": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ManagedIdentity/userAssignedIdentities/{userAssignedIdentityName}",
  "properties": {
   "isolation_scope": {
    "effect": "update",

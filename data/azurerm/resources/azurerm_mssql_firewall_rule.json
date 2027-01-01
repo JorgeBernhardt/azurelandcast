@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mssql_firewall_rule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.Sql/servers/myserver/firewallRules/rule1",
  "properties": {
   "end_ip_address": {
    "effect": "update"

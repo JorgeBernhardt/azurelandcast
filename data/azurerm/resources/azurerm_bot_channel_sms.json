@@ -1,5 +1,6 @@
 {
  "name": "azurerm_bot_channel_sms",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.BotService/botServices/botService1/channels/SmsChannel",
  "properties": {
   "bot_name": {
    "effect": "replace"

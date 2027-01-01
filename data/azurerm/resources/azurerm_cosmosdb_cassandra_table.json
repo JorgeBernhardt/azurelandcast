@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cosmosdb_cassandra_table",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.DocumentDB/databaseAccounts/account1/cassandraKeyspaces/ks1/tables/table1",
  "properties": {
   "analytical_storage_ttl": {
    "effect": "replace"

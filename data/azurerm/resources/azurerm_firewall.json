@@ -1,5 +1,6 @@
 {
  "name": "azurerm_firewall",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/azureFirewalls/testfirewall",
  "properties": {
   "dns_proxy_enabled": {
    "effect": "update"

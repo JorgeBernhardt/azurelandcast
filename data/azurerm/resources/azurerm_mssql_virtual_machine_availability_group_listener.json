@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mssql_virtual_machine_availability_group_listener",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.SqlVirtualMachine/sqlVirtualMachineGroups/vmgroup1/availabilityGroupListeners/listener1",
  "properties": {
   "availability_group_name": {
    "effect": "replace"

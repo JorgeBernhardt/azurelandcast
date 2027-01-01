@@ -1,5 +1,6 @@
 {
  "name": "azurerm_palo_alto_local_rulestack_rule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/PaloAltoNetworks.Cloudngfw/localRulestacks/myLocalRulestack/localRules/myRule1",
  "properties": {
   "action": {
    "effect": "update"

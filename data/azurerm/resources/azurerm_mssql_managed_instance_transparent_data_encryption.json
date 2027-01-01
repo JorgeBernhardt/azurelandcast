@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mssql_managed_instance_transparent_data_encryption",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/group1/providers/Microsoft.Sql/managedInstances/instance1/encryptionProtector/current",
  "properties": {
   "auto_rotation_enabled": {
    "effect": "update"

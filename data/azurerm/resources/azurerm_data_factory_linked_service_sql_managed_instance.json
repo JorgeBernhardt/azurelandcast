@@ -1,6 +1,7 @@
 {
  "name": "azurerm_data_factory_linked_service_sql_managed_instance",
  "since": "4.60.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example-resources/providers/Microsoft.DataFactory/factories/example/linkedServices/example",
  "properties": {
   "annotations": {
    "effect": "update"

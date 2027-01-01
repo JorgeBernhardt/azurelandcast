@@ -1,5 +1,6 @@
 {
  "name": "azurerm_kubernetes_cluster_trusted_access_role_binding",
+ "importId": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.ContainerService/managedClusters/{managedClusterName}/trustedAccessRoleBindings/{trustedAccessRoleBindingName}",
  "properties": {
   "kubernetes_cluster_id": {
    "effect": "replace"

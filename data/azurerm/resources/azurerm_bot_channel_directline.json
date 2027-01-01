@@ -1,5 +1,6 @@
 {
  "name": "azurerm_bot_channel_directline",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.BotService/botServices/example/channels/DirectlineChannel",
  "properties": {
   "bot_name": {
    "effect": "replace"

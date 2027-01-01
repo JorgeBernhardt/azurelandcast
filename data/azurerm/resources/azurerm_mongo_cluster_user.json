@@ -1,6 +1,7 @@
 {
  "name": "azurerm_mongo_cluster_user",
  "since": "4.55.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DocumentDB/mongoClusters/cluster1/users/user1",
  "properties": {
   "identity_provider_type": {
    "effect": "replace"

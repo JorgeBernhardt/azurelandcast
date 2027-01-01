@@ -1,5 +1,6 @@
 {
  "name": "azurerm_application_insights_web_test",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Insights/webTests/my_test",
  "properties": {
   "application_insights_id": {
    "effect": "replace"

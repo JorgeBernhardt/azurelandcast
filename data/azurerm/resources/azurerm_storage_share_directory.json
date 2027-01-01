@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_share_directory",
+ "importId": "https://tomdevsa20.file.core.windows.net/share1/directory1",
  "properties": {
   "metadata": {
    "effect": "update"

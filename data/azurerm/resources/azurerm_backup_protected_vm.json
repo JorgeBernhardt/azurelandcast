@@ -1,5 +1,6 @@
 {
  "name": "azurerm_backup_protected_vm",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.RecoveryServices/vaults/example-recovery-vault/backupFabrics/Azure/protectionContainers/iaasvmcontainer;iaasvmcontainerv2;group1;vm1/protectedItems/vm;iaasvmcontainerv2;group1;vm1",
  "properties": {
   "backup_policy_id": {
    "effect": "update"

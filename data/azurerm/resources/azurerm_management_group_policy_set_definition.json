@@ -1,6 +1,7 @@
 {
  "name": "azurerm_management_group_policy_set_definition",
  "since": "4.35.0",
+ "importId": "/providers/Microsoft.Management/managementGroups/0000000-0000-0000-0000-000000000000/providers/Microsoft.Authorization/policySetDefinitions/policySetDefinitionName",
  "properties": {
   "description": {
    "effect": "update"

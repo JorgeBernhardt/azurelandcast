@@ -1,6 +1,7 @@
 {
  "name": "azurerm_web_pubsub_socketio",
  "since": "4.24.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.SignalRService/webPubSub/pubsub1",
  "properties": {
   "aad_auth_enabled": {
    "effect": "update"

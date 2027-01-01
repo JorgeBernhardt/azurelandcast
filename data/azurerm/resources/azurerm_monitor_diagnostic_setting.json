@@ -1,5 +1,6 @@
 {
  "name": "azurerm_monitor_diagnostic_setting",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.KeyVault/vaults/vault1|logMonitoring1",
  "properties": {
   "enabled_log": {
    "effect": "update"

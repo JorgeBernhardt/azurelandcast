@@ -1,5 +1,6 @@
 {
  "name": "azurerm_signalr_service",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/terraform-signalr/providers/Microsoft.SignalRService/signalR/tfex-signalr",
  "properties": {
   "aad_auth_enabled": {
    "effect": "update"

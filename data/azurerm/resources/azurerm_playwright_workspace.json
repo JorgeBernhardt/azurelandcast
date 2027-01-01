@@ -1,6 +1,7 @@
 {
  "name": "azurerm_playwright_workspace",
  "since": "5.3.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.LoadTestService/playwrightWorkspaces/workspace1",
  "properties": {
   "location": {
    "effect": "replace"

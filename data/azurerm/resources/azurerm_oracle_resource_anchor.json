@@ -1,6 +1,7 @@
 {
  "name": "azurerm_oracle_resource_anchor",
  "since": "4.51.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Oracle.Database/resourceAnchors/example",
  "properties": {
   "name": {
    "effect": "replace"

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_marketplace_role_assignment",
  "since": "4.29.0",
+ "importId": "/providers/Microsoft.Marketplace/providers/Microsoft.Authorization/roleAssignments/00000000-0000-0000-0000-000000000000",
  "properties": {
   "condition": {
    "effect": "replace"

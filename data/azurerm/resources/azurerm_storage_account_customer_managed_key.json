@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_account_customer_managed_key",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.Storage/storageAccounts/myaccount",
  "properties": {
   "federated_identity_client_id": {
    "effect": "update"

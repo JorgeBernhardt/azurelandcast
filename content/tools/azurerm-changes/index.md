@@ -1,8 +1,9 @@
 ---
 title: Azurerm Change Explorer
-description: See what changes when you upgrade the azurerm Terraform provider, and which properties replace your resources.
+description: See what changes when you upgrade the azurerm provider, what to edit in your code, and which properties replace your resources.
 tool: azurerm-changes
-category: Terraform
+stage: upgrade
+chooser: true
 data: azurerm/changes.json
 related_tools: [resource-id-explorer]
 ---

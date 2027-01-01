@@ -1,5 +1,6 @@
 {
  "name": "azurerm_load_test",
+ "importId": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.LoadTestService/loadTests/{loadTestName}",
  "properties": {
   "description": {
    "effect": "update",

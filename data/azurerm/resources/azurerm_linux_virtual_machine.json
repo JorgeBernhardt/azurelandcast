@@ -1,5 +1,6 @@
 {
  "name": "azurerm_linux_virtual_machine",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Compute/virtualMachines/machine1",
  "properties": {
   "additional_capabilities": {
    "effect": "update"

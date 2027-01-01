@@ -1,5 +1,6 @@
 {
  "name": "azurerm_netapp_account",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.NetApp/netAppAccounts/account1",
  "properties": {
   "active_directory": {
    "effect": "update"

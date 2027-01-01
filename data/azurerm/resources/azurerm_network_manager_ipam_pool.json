@@ -1,6 +1,7 @@
 {
  "name": "azurerm_network_manager_ipam_pool",
  "since": "4.23.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.Network/networkManagers/manager1/ipamPools/pool1",
  "properties": {
   "address_prefixes": {
    "effect": "replace"

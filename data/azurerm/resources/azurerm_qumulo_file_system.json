@@ -1,6 +1,7 @@
 {
  "name": "azurerm_qumulo_file_system",
  "since": "4.32.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Qumulo.Storage/fileSystems/example",
  "properties": {
   "admin_password": {
    "effect": "replace"

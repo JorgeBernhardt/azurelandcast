@@ -1,5 +1,6 @@
 {
  "name": "azurerm_vmware_express_route_authorization",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.AVS/privateClouds/privateCloud1/authorizations/authorization1",
  "properties": {
   "name": {
    "effect": "replace"

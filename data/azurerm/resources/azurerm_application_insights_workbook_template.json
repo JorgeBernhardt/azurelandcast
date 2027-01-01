@@ -1,5 +1,6 @@
 {
  "name": "azurerm_application_insights_workbook_template",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Insights/workbookTemplates/resource1",
  "properties": {
   "author": {
    "effect": "update"

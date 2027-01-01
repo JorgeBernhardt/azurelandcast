@@ -1,5 +1,6 @@
 {
  "name": "azurerm_management_group_template_deployment",
+ "importId": "/providers/Microsoft.Management/managementGroups/my-management-group-id/providers/Microsoft.Resources/deployments/deploy1",
  "properties": {
   "debug_level": {
    "effect": "update"

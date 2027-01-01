@@ -1,6 +1,7 @@
 {
  "name": "azurerm_stack_hci_extension",
  "since": "4.8.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.AzureStackHCI/clusters/cluster1/arcSettings/default/extensions/extension1",
  "properties": {
   "arc_setting_id": {
    "effect": "replace"

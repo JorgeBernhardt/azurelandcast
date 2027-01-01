@@ -1,5 +1,6 @@
 {
  "name": "azurerm_dashboard_grafana",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Dashboard/grafana/workspace1",
  "properties": {
   "api_key_enabled": {
    "effect": "update"

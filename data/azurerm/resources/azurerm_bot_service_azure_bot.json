@@ -1,5 +1,6 @@
 {
  "name": "azurerm_bot_service_azure_bot",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.BotService/botServices/botService1",
  "properties": {
   "cmk_key_vault_key_url": {
    "effect": "update"

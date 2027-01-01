@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { applyChangelog, applyVersion, compareVersions, parseGuide, problems, type Resource } from "./history.ts";
-import { effectOf, parseDoc, type Effect, type ParsedDoc } from "./parse.ts";
+import { applyChangelog, applyVersion, compareVersions, parseGuide, problems, type Resource, readDates } from "./history.ts";
+import { effectOf, parseDoc, importIdOf, type Effect, type ParsedDoc } from "./parse.ts";
 
 describe("effectOf", () => {
   it.each<[string, string[], Effect]>([
@@ -82,4 +82,14 @@ describe("history", () => {
     expect(problems(state, [many(100)], 2, false)).toHaveLength(1);
     expect(problems(state, [many(50), many(50)], 2, false)).toHaveLength(1);
   });
+});
+
+it("reads the release dates and skips what is not released", () => {
+  expect(readDates("## 5.17.0 (Unreleased)\n\n## 5.16.0 (December 3, 2026)\n\n## 4.80.0 (July 02, 2026)\n")).toEqual({ "5.16.0": "2026-12-03", "4.80.0": "2026-07-02" });
+});
+
+it("reads the import ID of the docs, with or without quotes", () => {
+  expect(importIdOf("```shell\nterraform import azurerm_a.example /subscriptions/0/x\n```", "azurerm_a")).toBe("/subscriptions/0/x");
+  expect(importIdOf('terraform import  azurerm_a.example "https://a.net/b"', "azurerm_a")).toBe("https://a.net/b");
+  expect(importIdOf("terraform import azurerm_b.example /x", "azurerm_a")).toBeUndefined();
 });

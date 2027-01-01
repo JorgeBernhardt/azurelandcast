@@ -6,7 +6,7 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { applyChangelog, applyVersion, compareVersions, parseGuide, parseVersion, problems, renderSummary, type Resource, type Summary } from "./history.ts";
+import { applyChangelog, applyVersion, compareVersions, parseGuide, parseVersion, problems, readDates, renderSummary, type Resource, type Summary } from "./history.ts";
 import { parseDoc, type ParsedDoc } from "./parse.ts";
 
 const REPO = process.env.AZURERM_REPO ?? "https://github.com/hashicorp/terraform-provider-azurerm.git";
@@ -27,7 +27,7 @@ mkdirSync(CACHE, { recursive: true });
 if (!existsSync(join(CACHE, "HEAD"))) git(["init", "-q", "--bare", "--object-format=sha1"]);
 git(["config", "remote.origin.url", REPO]);
 git(["config", "remote.origin.promisor", "true"]);
-const index: { versions: string[] } = existsSync(`${DATA}/index.json`) ? JSON.parse(readFileSync(`${DATA}/index.json`, "utf8")) : { versions: [] };
+const index: { versions: string[]; dates?: Record<string, string> } = existsSync(`${DATA}/index.json`) ? JSON.parse(readFileSync(`${DATA}/index.json`, "utf8")) : { versions: [] };
 const last = index.versions.at(-1);
 const published = text(["ls-remote", "--tags", "--refs", "origin", "v*"]).split("\n")
   .map((l) => l.split("refs/tags/v")[1] ?? "").filter((v) => /^\d+\.\d+\.\d+$/.test(v) && compareVersions(v, FIRST) >= 0).sort(compareVersions);
@@ -80,7 +80,11 @@ for (const v of pending) {
   index.versions.push(v);
 }
 
-for (const markdown of changelogs.values()) applyChangelog(state, markdown);
+for (const markdown of changelogs.values()) {
+  applyChangelog(state, markdown);
+  const dates = readDates(markdown);
+  index.dates = { ...index.dates, ...Object.fromEntries(index.versions.filter((v) => dates[v]).map((v) => [v, dates[v]!])) };
+}
 
 // 4. Write everything at the end: a failed run leaves the data untouched.
 rmSync(`${DATA}/resources`, { recursive: true, force: true });

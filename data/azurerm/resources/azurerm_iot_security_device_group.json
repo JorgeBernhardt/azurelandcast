@@ -1,5 +1,6 @@
 {
  "name": "azurerm_iot_security_device_group",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.Devices/iotHubs/hub1/providers/Microsoft.Security/deviceSecurityGroups/group1",
  "properties": {
   "allow_rule": {
    "effect": "update"

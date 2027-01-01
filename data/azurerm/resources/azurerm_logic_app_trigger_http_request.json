@@ -1,5 +1,6 @@
 {
  "name": "azurerm_logic_app_trigger_http_request",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Logic/workflows/workflow1/triggers/request1",
  "properties": {
   "logic_app_id": {
    "effect": "replace"

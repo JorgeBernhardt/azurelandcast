@@ -83,7 +83,8 @@ function render(): void {
   const all = find();
   totals.replaceChildren(...GROUPS.map((g) => {
     const n = all.reduce((sum, f) => sum + countOf(f.advice, g), 0);
-    const b = el("button", { type: "button", className: g }, el("b", {}, String(n)), el("span", {}, GROUP[g].title));
+    const b = el("button", { type: "button", className: g }, el("b", { className: "flaps" }, ...[...String(n)].map((d) => el("i", {}, d))), el("span", {}, GROUP[g].title));
+    b.setAttribute("aria-label", `${n} ${GROUP[g].title}`);
     b.setAttribute("aria-pressed", String(shown.has(g)));
     b.onclick = () => { if (!shown.delete(g)) shown.add(g); limit = PAGE; render(); totals.querySelector<HTMLElement>(`.${g}`)!.focus(); };
     return b;
@@ -123,25 +124,12 @@ paste.oninput = () => { code = paste.value; saveCode(code); limit = PAGE; render
 const box = el("details", {}, el("summary", {}, "Show only what I use"), el("label", { htmlFor: "mine" }, "Paste your Terraform code, or the output of terraform state list. It never leaves your browser."), paste, found);
 box.open = code.trim() !== "";
 
-const search = el("input", { type: "search", id: "search", placeholder: "storage_account", autocomplete: "off", spellcheck: false });
-search.setAttribute("list", "names");
-const go = el("form", { className: "find" }, el("label", { htmlFor: "search" }, "Go to a resource"), search,
-  el("datalist", { id: "names" }, ...data.resources.map(([name]) => el("option", { value: `azurerm_${name}` }))), el("button", { type: "submit" }, "Open"));
-const missing = el("p", { className: "warning", hidden: true });
-missing.setAttribute("role", "alert");
-go.onsubmit = (e) => {
-  e.preventDefault();
-  const name = search.value.trim().replace(/^azurerm_/, "");
-  if (data.resources.some(([n]) => n === name)) location.href = `/azurerm/${name}/${location.hash}`;
-  else { missing.textContent = `There is no resource called azurerm_${name}.`; missing.hidden = false; }
-};
-
 idle();
 document.getElementById("tool")!.replaceChildren(
   range.element,
   el("div", { className: "map" }, el("div", { className: "rows" }, ...MAP_ROWS.map((r) => el("span", {}, key(r), ROW[r]))), map as unknown as HTMLElement,
     el("div", { className: "ends" }, el("span", {}, versions[0]!), el("span", {}, versions[last]!))),
   readout, totals, viewPicker(views, view, (v) => { view = v; limit = PAGE; render(); }), box,
-  heading, whole, results, more, go, missing,
+  heading, whole, results, more,
 );
 render();

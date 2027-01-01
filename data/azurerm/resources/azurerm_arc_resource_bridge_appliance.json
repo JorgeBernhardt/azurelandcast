@@ -1,5 +1,6 @@
 {
  "name": "azurerm_arc_resource_bridge_appliance",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.ResourceConnector/appliances/appliancesExample",
  "properties": {
   "distro": {
    "effect": "update"

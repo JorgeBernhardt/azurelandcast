@@ -1,5 +1,6 @@
 {
  "name": "azurerm_site_recovery_vmware_replication_policy",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/vault1/providers/Microsoft.RecoveryServices/vaults/vault1/replicationPolicies/policy1",
  "properties": {
   "application_consistent_snapshot_frequency_in_minutes": {
    "effect": "update"

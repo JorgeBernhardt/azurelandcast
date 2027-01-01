@@ -1,6 +1,7 @@
 {
  "name": "azurerm_data_factory_customer_managed_key",
  "since": "4.40.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.DataFactory/factories/example",
  "properties": {
   "customer_managed_key_id": {
    "effect": "update"

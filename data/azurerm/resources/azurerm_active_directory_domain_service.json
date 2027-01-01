@@ -1,5 +1,6 @@
 {
  "name": "azurerm_active_directory_domain_service",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.AAD/domainServices/instance1/initialReplicaSetId/00000000-0000-0000-0000-000000000000",
  "properties": {
   "domain_configuration_type": {
    "effect": "replace"

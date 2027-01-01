@@ -1,5 +1,6 @@
 {
  "name": "azurerm_management_group_policy_remediation",
+ "importId": "/providers/Microsoft.Management/managementGroups/my-mgmt-group-id/providers/Microsoft.PolicyInsights/remediations/remediation1",
  "properties": {
   "failure_percentage": {
    "effect": "update"

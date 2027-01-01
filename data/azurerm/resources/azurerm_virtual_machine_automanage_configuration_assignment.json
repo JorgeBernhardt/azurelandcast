@@ -1,5 +1,6 @@
 {
  "name": "azurerm_virtual_machine_automanage_configuration_assignment",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Compute/virtualMachines/vm1/providers/Microsoft.AutoManage/configurationProfileAssignments/default",
  "properties": {
   "configuration_id": {
    "effect": "replace"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_management_group_policy_exemption",
+ "importId": "/providers/Microsoft.Management/managementGroups/group1/providers/Microsoft.Authorization/policyExemptions/exemption1",
  "properties": {
   "description": {
    "effect": "update"

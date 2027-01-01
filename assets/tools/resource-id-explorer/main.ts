@@ -1,23 +1,12 @@
+import { codeBlock } from "../../lib/code";
 import { el } from "../../lib/dom";
 import {
   buildResourceId, cliCommand, parseResourceId, powershellCommand, splitInput, terraformFiles,
-  type CodeFile, type ImportItem, type ParsedId,
+  type ImportItem, type ParsedId,
 } from "./logic";
 
 const S = "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-hub-prod/providers";
 const EXAMPLE = `${S}/Microsoft.Network/virtualNetworks/vnet-hub/subnets/snet-app\n${S}/Microsoft.KeyVault/vaults/kv-hub-prod`;
-
-function codeBlock(file: CodeFile): HTMLElement {
-  const button = el("button", { type: "button", className: "quiet" }, "Copy");
-  button.setAttribute("aria-label", `Copy ${file.name}`);
-  button.onclick = async () => {
-    try { await navigator.clipboard.writeText(file.code); button.textContent = "Copied"; }
-    catch { button.textContent = "Copy failed"; }
-    setTimeout(() => (button.textContent = "Copy"), 1600);
-  };
-  const pre = el("pre", { tabIndex: 0 }, el("code", {}, file.code));
-  return el("section", { className: "code" }, el("header", {}, el("h3", {}, file.name), button), pre);
-}
 
 const root = document.getElementById("tool")!;
 const input = el("textarea", { id: "ids", rows: 4, spellcheck: false, placeholder: "/subscriptions/…/resourceGroups/…/providers/…" });
@@ -42,7 +31,7 @@ function resourceView(r: ParsedId): HTMLElement {
     view.append(el("label", { className: "choice" }, "This ID matches several Terraform resources. Choose one: ", select));
   }
   const type = chosen.get(r.id) ?? r.terraformTypes[0];
-  if (type) view.append(el("p", {}, el("a", { href: `/azurerm/${type.slice(8)}/` }, `See what replaces ${type}`)));
+  if (type) view.append(el("p", {}, el("a", { href: `/azurerm/${type.slice(8)}/#id=${encodeURIComponent(r.id)}` }, `Open ${type}`)));
   return view;
 }
 

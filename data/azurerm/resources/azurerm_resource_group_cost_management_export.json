@@ -1,5 +1,6 @@
 {
  "name": "azurerm_resource_group_cost_management_export",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.CostManagement/exports/export1",
  "properties": {
   "active": {
    "effect": "update"

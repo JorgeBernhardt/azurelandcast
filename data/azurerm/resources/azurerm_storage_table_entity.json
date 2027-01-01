@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_table_entity",
+ "importId": "https://example.table.core.windows.net/table1(PartitionKey='samplepartition',RowKey='samplerow')",
  "properties": {
   "entity": {
    "effect": "update"

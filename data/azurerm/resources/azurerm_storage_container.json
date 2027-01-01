@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_container",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.Storage/storageAccounts/myaccount/blobServices/default/containers/mycontainer",
  "properties": {
   "container_access_type": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_dev_center_project",
+ "importId": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DevCenter/projects/{projectName}",
  "properties": {
   "description": {
    "effect": "replace"

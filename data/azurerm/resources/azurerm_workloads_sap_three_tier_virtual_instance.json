@@ -1,5 +1,6 @@
 {
  "name": "azurerm_workloads_sap_three_tier_virtual_instance",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Workloads/sapVirtualInstances/vis1",
  "properties": {
   "app_location": {
    "effect": "replace"

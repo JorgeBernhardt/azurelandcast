@@ -1,5 +1,6 @@
 {
  "name": "azurerm_container_registry_scope_map",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.ContainerRegistry/registries/myregistry1/scopeMaps/scopemap1",
  "properties": {
   "actions": {
    "effect": "update"

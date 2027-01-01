@@ -1,5 +1,6 @@
 {
  "name": "azurerm_app_service_slot_virtual_network_swift_connection",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Web/sites/instance1/slots/staging/config/virtualNetwork",
  "properties": {
   "app_service_id": {
    "effect": "replace"

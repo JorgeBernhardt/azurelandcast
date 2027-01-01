@@ -1,5 +1,6 @@
 {
  "name": "azurerm_tenant_template_deployment",
+ "importId": "/providers/Microsoft.Resources/deployments/deploy1",
  "properties": {
   "debug_level": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cosmosdb_postgresql_coordinator_configuration",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DBforPostgreSQL/serverGroupsv2/cluster1/coordinatorConfigurations/array_nulls",
  "properties": {
   "cluster_id": {
    "effect": "replace"

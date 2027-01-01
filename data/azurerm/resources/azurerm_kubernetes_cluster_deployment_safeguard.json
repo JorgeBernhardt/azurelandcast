@@ -1,6 +1,7 @@
 {
  "name": "azurerm_kubernetes_cluster_deployment_safeguard",
  "since": "4.67.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.ContainerService/managedClusters/cluster1",
  "properties": {
   "excluded_namespaces": {
    "effect": "update"

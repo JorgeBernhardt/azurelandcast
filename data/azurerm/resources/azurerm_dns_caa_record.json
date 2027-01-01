@@ -1,5 +1,6 @@
 {
  "name": "azurerm_dns_caa_record",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/dnsZones/zone1/CAA/myrecord1",
  "properties": {
   "name": {
    "effect": "replace"

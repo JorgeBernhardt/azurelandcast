@@ -1,5 +1,6 @@
 {
  "name": "azurerm_signalr_service_custom_certificate",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.SignalRService/signalR/signalr1/customCertificates/cert1",
  "properties": {
   "custom_certificate_id": {
    "effect": "replace"

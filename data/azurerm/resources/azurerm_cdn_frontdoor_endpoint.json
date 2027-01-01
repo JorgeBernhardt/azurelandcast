@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cdn_frontdoor_endpoint",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Cdn/profiles/profile1/afdEndpoints/endpoint1",
  "properties": {
   "cdn_frontdoor_profile_id": {
    "effect": "replace"

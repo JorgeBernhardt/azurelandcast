@@ -1,5 +1,6 @@
 {
  "name": "azurerm_spring_cloud_custom_domain",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.AppPlatform/spring/spring1/apps/app1/domains/domain.com",
  "properties": {
   "certificate_name": {
    "effect": "update"

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_netapp_volume_group_oracle",
  "since": "4.19.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mytest-rg/providers/Microsoft.NetApp/netAppAccounts/netapp-account-test/volumeGroups/netapp-volumegroup-test",
  "properties": {
   "account_name": {
    "effect": "replace"

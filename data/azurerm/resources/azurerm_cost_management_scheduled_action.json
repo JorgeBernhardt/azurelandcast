@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cost_management_scheduled_action",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.CostManagement/scheduledActions/scheduledaction1",
  "properties": {
   "day_of_month": {
    "effect": "update"

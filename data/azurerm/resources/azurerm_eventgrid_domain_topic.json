@@ -1,5 +1,6 @@
 {
  "name": "azurerm_eventgrid_domain_topic",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.EventGrid/domains/domain1/topics/topic1",
  "properties": {
   "domain_name": {
    "effect": "replace"

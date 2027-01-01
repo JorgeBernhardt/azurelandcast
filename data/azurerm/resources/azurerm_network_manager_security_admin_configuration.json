@@ -1,5 +1,6 @@
 {
  "name": "azurerm_network_manager_security_admin_configuration",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Network/networkManagers/networkManager1/securityAdminConfigurations/configuration1",
  "properties": {
   "apply_on_network_intent_policy_based_services": {
    "effect": "update"

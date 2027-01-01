@@ -1,5 +1,6 @@
 {
  "name": "azurerm_logic_app_integration_account",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Logic/integrationAccounts/account1",
  "properties": {
   "integration_service_environment_id": {
    "effect": "replace"

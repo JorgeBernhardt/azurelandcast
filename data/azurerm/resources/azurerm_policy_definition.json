@@ -1,5 +1,6 @@
 {
  "name": "azurerm_policy_definition",
+ "importId": "/subscriptions/<SUBSCRIPTION_ID>/providers/Microsoft.Authorization/policyDefinitions/<POLICY_NAME>",
  "properties": {
   "description": {
    "effect": "update"

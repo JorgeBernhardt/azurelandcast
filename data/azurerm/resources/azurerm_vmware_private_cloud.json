@@ -1,5 +1,6 @@
 {
  "name": "azurerm_vmware_private_cloud",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.AVS/privateClouds/privateCloud1",
  "properties": {
   "internet_connection_enabled": {
    "effect": "update"

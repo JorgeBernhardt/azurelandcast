@@ -1,5 +1,6 @@
 {
  "name": "azurerm_shared_image",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Compute/galleries/gallery1/images/image1",
  "properties": {
   "accelerated_network_support_enabled": {
    "effect": "replace"

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_api_management_standalone_gateway",
  "since": "4.39.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.ApiManagement/gateways/gateway1",
  "properties": {
   "backend_subnet_id": {
    "effect": "replace"

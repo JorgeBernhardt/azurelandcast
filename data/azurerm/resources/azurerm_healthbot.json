@@ -1,6 +1,7 @@
 {
  "name": "azurerm_healthbot",
  "since": "4.29.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.HealthBot/healthBots/bot1",
  "properties": {
   "location": {
    "effect": "replace"

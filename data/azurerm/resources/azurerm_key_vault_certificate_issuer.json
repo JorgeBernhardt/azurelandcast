@@ -1,5 +1,6 @@
 {
  "name": "azurerm_key_vault_certificate_issuer",
+ "importId": "https://key-vault-name.vault.azure.net/certificates/issuers/example",
  "properties": {
   "account_id": {
    "effect": "update"

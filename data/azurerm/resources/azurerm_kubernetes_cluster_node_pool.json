@@ -1,5 +1,6 @@
 {
  "name": "azurerm_kubernetes_cluster_node_pool",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.ContainerService/managedClusters/cluster1/agentPools/pool1",
  "properties": {
   "allowed_host_ports.port_end": {
    "effect": "update"

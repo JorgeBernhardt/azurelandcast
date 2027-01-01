@@ -1,5 +1,6 @@
 {
  "name": "azurerm_service_plan",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.Web/serverFarms/farm1",
  "properties": {
   "app_service_environment_id": {
    "effect": "update"

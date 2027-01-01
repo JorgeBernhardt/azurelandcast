@@ -1,6 +1,7 @@
 {
  "name": "azurerm_log_analytics_workspace_table_custom_log",
  "since": "4.55.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.OperationalInsights/workspaces/workspace1/tables/table1",
  "properties": {
   "column": {
    "effect": "update"

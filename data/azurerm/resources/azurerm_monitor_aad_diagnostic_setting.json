@@ -1,5 +1,6 @@
 {
  "name": "azurerm_monitor_aad_diagnostic_setting",
+ "importId": "/providers/Microsoft.AADIAM/diagnosticSettings/setting1",
  "properties": {
   "enabled_log": {
    "effect": "update"

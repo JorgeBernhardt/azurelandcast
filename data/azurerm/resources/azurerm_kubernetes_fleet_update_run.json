@@ -1,5 +1,6 @@
 {
  "name": "azurerm_kubernetes_fleet_update_run",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resourceGroup1/providers/Microsoft.ContainerService/fleets/fleet1/updateRuns/updateRun1",
  "properties": {
   "fleet_update_strategy_id": {
    "effect": "update"

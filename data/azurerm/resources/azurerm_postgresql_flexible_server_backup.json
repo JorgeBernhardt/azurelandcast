@@ -1,6 +1,7 @@
 {
  "name": "azurerm_postgresql_flexible_server_backup",
  "since": "4.39.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DBforPostgreSQL/flexibleServers/fs1/backups/backup1",
  "properties": {
   "name": {
    "effect": "replace"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_container_app",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.App/containerApps/myContainerApp",
  "properties": {
   "authentication.secret_name": {
    "effect": "update"

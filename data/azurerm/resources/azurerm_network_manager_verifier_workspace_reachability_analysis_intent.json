@@ -1,6 +1,7 @@
 {
  "name": "azurerm_network_manager_verifier_workspace_reachability_analysis_intent",
  "since": "4.36.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.Network/networkManagers/manager1/verifierWorkspaces/workspace1/reachabilityAnalysisIntents/intent1",
  "properties": {
   "description": {
    "effect": "replace"

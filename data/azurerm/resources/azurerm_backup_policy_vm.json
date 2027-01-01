@@ -1,5 +1,6 @@
 {
  "name": "azurerm_backup_policy_vm",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.RecoveryServices/vaults/example-recovery-vault/backupPolicies/policy1",
  "properties": {
   "archived_restore_point.duration": {
    "effect": "update"

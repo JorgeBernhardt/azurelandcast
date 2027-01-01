@@ -1,5 +1,6 @@
 {
  "name": "azurerm_static_web_app",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Web/staticSites/my-static-site1",
  "properties": {
   "app_settings": {
    "effect": "update"

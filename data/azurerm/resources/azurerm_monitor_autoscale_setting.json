@@ -1,5 +1,6 @@
 {
  "name": "azurerm_monitor_autoscale_setting",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Insights/autoScaleSettings/setting1",
  "properties": {
   "capacity.default": {
    "effect": "update"

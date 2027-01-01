@@ -1,5 +1,6 @@
 {
  "name": "azurerm_machine_learning_datastore_fileshare",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.MachineLearningServices/workspaces/mlw1/dataStores/datastore1",
  "properties": {
   "account_key": {
    "effect": "update"

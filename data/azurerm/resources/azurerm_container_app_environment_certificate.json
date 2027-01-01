@@ -1,5 +1,6 @@
 {
  "name": "azurerm_container_app_environment_certificate",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.App/managedEnvironments/myenv/certificates/mycertificate",
  "properties": {
   "certificate_blob_base64": {
    "effect": "replace"

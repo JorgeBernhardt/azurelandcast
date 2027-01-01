@@ -1,5 +1,6 @@
 {
  "name": "azurerm_vpn_gateway_connection",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/vpnGateways/gateway1/vpnConnections/conn1",
  "properties": {
   "custom_bgp_address.ip_address": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_aadb2c_directory",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/example-resource-group/providers/Microsoft.AzureActiveDirectory/b2cDirectories/directory-name",
  "properties": {
   "country_code": {
    "effect": "replace"

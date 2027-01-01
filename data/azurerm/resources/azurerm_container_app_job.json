@@ -1,5 +1,6 @@
 {
  "name": "azurerm_container_app_job",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example-resources/providers/Microsoft.App/jobs/example-container-app-job",
  "properties": {
   "authentication.secret_name": {
    "effect": "update"

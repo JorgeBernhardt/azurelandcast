@@ -1,5 +1,6 @@
 {
  "name": "azurerm_frontdoor_rules_engine",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.Network/frontdoors/frontdoor1/rulesEngines/rule1",
  "properties": {
   "action.request_header": {
    "effect": "update"

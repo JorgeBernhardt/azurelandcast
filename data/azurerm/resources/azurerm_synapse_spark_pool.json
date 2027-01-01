@@ -1,5 +1,6 @@
 {
  "name": "azurerm_synapse_spark_pool",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Synapse/workspaces/workspace1/bigDataPools/sparkPool1",
  "properties": {
   "auto_pause": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_spring_cloud_certificate",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourcegroup1/providers/Microsoft.AppPlatform/spring/spring1/certificates/cert1",
  "properties": {
   "certificate_content": {
    "effect": "replace"

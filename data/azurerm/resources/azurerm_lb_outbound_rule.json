@@ -1,5 +1,6 @@
 {
  "name": "azurerm_lb_outbound_rule",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/loadBalancers/lb1/outboundRules/rule1",
  "properties": {
   "allocated_outbound_ports": {
    "effect": "update"

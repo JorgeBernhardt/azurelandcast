@@ -1,6 +1,7 @@
 {
  "name": "azurerm_mysql_flexible_server_active_directory_administrator",
  "since": "4.15.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.DBforMySQL/flexibleServers/server1/administrators/ActiveDirectory",
  "properties": {
   "identity_id": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_databricks_virtual_network_peering",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Databricks/workspaces/workspace1/virtualNetworkPeerings/peering1",
  "properties": {
   "address_space_prefixes": {
    "effect": "update"

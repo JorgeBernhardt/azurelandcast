@@ -1,5 +1,6 @@
 {
  "name": "azurerm_subnet_service_endpoint_storage_policy",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/serviceEndpointPolicies/policy1",
  "properties": {
   "definition": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_virtual_desktop_host_pool_registration_info",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.DesktopVirtualization/hostPools/pool1/registrationInfo/default",
  "properties": {
   "expiration_date": {
    "effect": "update"

@@ -1,11 +1,17 @@
-<ul class="catalog">
-  {{ range where site.RegularPages "Section" "tools" }}
-  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a><p>{{ .Description }}</p></li>
+{{ $tools := where site.RegularPages "Section" "tools" }}
+<section class="board departures">
+  <header><h2>Departures</h2><p>For many resources at once. Your time <time id="clock"></time></p></header>
+  {{ range (site.GetPage "/tools").Params.stages }}
+  {{ $ready := where $tools "Params.stage" .id }}
+  <section class="stage">
+    <header><h3>{{ partial "flaps.html" .title }}</h3><p>{{ .description }}</p></header>
+    <ul>
+      {{ range $ready }}<li class="ready"><div><a href="{{ .RelPermalink }}">{{ .Title }}</a><p>{{ .Description }}</p></div><b>Now boarding</b></li>{{ end }}
+      {{ range .next }}<li><div><span>{{ .title }}</span><p>{{ .description }}</p></div><b>Planned</b></li>{{ end }}
+    </ul>
+  </section>
   {{ end }}
-</ul>
-{{ with (site.GetPage "/tools").Params.roadmap }}
-<h2>Coming next</h2>
-<ul class="catalog planned">
-  {{ range . }}<li><span>{{ .title }}</span><p>{{ .description }}</p></li>{{ end }}
-</ul>
+</section>
+{{ with resources.Get "clock.ts" | js.Build (dict "minify" true "format" "esm" "target" "es2020") | fingerprint }}
+<script type="module" src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
 {{ end }}

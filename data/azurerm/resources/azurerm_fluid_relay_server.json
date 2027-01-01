@@ -1,6 +1,7 @@
 {
  "name": "azurerm_fluid_relay_server",
  "since": "4.29.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.FluidRelay/fluidRelayServers/server1",
  "properties": {
   "customer_managed_key": {
    "effect": "replace"

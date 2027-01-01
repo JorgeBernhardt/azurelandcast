@@ -1,5 +1,6 @@
 {
  "name": "azurerm_data_protection_backup_vault",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.DataProtection/backupVaults/vault1",
  "properties": {
   "alerts_for_all_job_failures_enabled": {
    "effect": "update",

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_storage_account_static_website",
  "since": "4.9.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.Storage/storageAccounts/myaccount",
  "properties": {
   "error_404_document": {
    "effect": "update"

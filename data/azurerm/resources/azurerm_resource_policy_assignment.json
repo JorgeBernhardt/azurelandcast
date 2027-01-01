@@ -1,5 +1,6 @@
 {
  "name": "azurerm_resource_policy_assignment",
+ "importId": "{resource}/providers/Microsoft.Authorization/policyAssignments/assignment1",
  "properties": {
   "description": {
    "effect": "update"

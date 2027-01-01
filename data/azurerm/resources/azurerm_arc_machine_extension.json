@@ -1,5 +1,6 @@
 {
  "name": "azurerm_arc_machine_extension",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.HybridCompute/machines/hcmachine1/extensions/ext1",
  "properties": {
   "arc_machine_id": {
    "effect": "replace"

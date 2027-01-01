@@ -1,6 +1,7 @@
 {
  "name": "azurerm_eventgrid_partner_configuration",
  "since": "4.27.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1",
  "properties": {
   "default_maximum_expiration_time_in_days": {
    "effect": "update"

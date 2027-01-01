@@ -1,5 +1,6 @@
 {
  "name": "azurerm_synapse_private_link_hub",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Synapse/privateLinkHubs/privateLinkHub1",
  "properties": {
   "location": {
    "effect": "replace"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_portal_dashboard",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.Portal/dashboards/00000000-0000-0000-0000-000000000000",
  "properties": {
   "dashboard_properties": {
    "effect": "update"

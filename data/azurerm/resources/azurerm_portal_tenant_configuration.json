@@ -1,5 +1,6 @@
 {
  "name": "azurerm_portal_tenant_configuration",
+ "importId": "/providers/Microsoft.Portal/tenantConfigurations/default",
  "properties": {
   "private_markdown_storage_enforced": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_monitor_alert_prometheus_rule_group",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.AlertsManagement/prometheusRuleGroups/ruleGroup1",
  "properties": {
   "action.action_group_id": {
    "effect": "update"

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_stack_hci_marketplace_gallery_image",
  "since": "4.8.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.AzureStackHCI/marketplaceGalleryImages/image1",
  "properties": {
   "custom_location_id": {
    "effect": "replace"

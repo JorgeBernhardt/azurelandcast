@@ -1,5 +1,6 @@
 {
  "name": "azurerm_frontdoor_custom_https_configuration",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Network/frontDoors/frontdoor1/customHttpsConfiguration/endpoint1",
  "properties": {
   "custom_https_configuration": {
    "effect": "update"

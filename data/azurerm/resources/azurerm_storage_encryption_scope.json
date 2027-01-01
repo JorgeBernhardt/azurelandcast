@@ -1,5 +1,6 @@
 {
  "name": "azurerm_storage_encryption_scope",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Storage/storageAccounts/account1/encryptionScopes/scope1",
  "properties": {
   "infrastructure_encryption_required": {
    "effect": "replace"

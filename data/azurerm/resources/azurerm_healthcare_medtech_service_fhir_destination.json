@@ -1,5 +1,6 @@
 {
  "name": "azurerm_healthcare_medtech_service_fhir_destination",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/group1/providers/Microsoft.HealthcareApis/workspaces/workspace1/iotConnectors/iotconnector1/fhirDestinations/destination1",
  "properties": {
   "destination_fhir_mapping_json": {
    "effect": "update"

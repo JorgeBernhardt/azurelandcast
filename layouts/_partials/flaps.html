@@ -1,0 +1,3 @@
+{{- /* Split-flap letters. Screen readers get the whole word. */ -}}
+<span class="sr">{{ . }}</span><span class="flaps" aria-hidden="true">{{ range split (upper .) "" }}<i>{{ . }}</i>{{ end }}</span>
+{{- /**/ -}}

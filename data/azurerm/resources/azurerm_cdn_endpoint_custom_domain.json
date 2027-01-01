@@ -1,5 +1,6 @@
 {
  "name": "azurerm_cdn_endpoint_custom_domain",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.Cdn/profiles/profile1/endpoints/endpoint1/customDomains/domain1",
  "properties": {
   "cdn_endpoint_id": {
    "effect": "replace"

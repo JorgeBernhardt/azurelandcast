@@ -1,5 +1,6 @@
 {
  "name": "azurerm_key_vault_key",
+ "importId": "https://example-keyvault.vault.azure.net/keys/example/fdf067c93bbb4b22bff4d8b7a9a56217",
  "properties": {
   "automatic.time_after_creation": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_mssql_elasticpool",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.Sql/servers/myserver/elasticPools/myelasticpoolname",
  "properties": {
   "enclave_type": {
    "effect": "conditional",

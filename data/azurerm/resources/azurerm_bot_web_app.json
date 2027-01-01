@@ -1,5 +1,6 @@
 {
  "name": "azurerm_bot_web_app",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example/providers/Microsoft.BotService/botServices/example",
  "properties": {
   "developer_app_insights_api_key": {
    "effect": "update"

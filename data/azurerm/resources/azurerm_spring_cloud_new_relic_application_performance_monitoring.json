@@ -1,5 +1,6 @@
 {
  "name": "azurerm_spring_cloud_new_relic_application_performance_monitoring",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mygroup1/providers/Microsoft.AppPlatform/spring/service1/apms/apm1",
  "properties": {
   "agent_enabled": {
    "effect": "update"

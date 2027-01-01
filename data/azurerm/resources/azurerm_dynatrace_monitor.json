@@ -1,6 +1,7 @@
 {
  "name": "azurerm_dynatrace_monitor",
  "since": "4.29.0",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Dynatrace.Observability/monitors/monitor1",
  "properties": {
   "environment_info.environment_id": {
    "effect": "update",

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_extended_location_custom_location",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/example-resources/providers/Microsoft.ExtendedLocation/customLocations/example-custom-location",
  "properties": {
   "authentication": {
    "effect": "update"

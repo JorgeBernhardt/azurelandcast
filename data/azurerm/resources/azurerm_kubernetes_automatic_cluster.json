@@ -1,6 +1,7 @@
 {
  "name": "azurerm_kubernetes_automatic_cluster",
  "since": "4.81.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.ContainerService/managedClusters/cluster1",
  "properties": {
   "api_server_access": {
    "effect": "update"

@@ -1,6 +1,7 @@
 {
  "name": "azurerm_automation_runtime_environment_package",
  "since": "4.69.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Automation/automationAccounts/automationAccount1/runtimeEnvironments/runtimeEnvironment1/packages/package1",
  "properties": {
   "automation_runtime_environment_id": {
    "effect": "replace"

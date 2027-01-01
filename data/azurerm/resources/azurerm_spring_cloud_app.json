@@ -1,5 +1,6 @@
 {
  "name": "azurerm_spring_cloud_app",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myresourcegroup/providers/Microsoft.AppPlatform/spring/myservice/apps/myapp",
  "properties": {
   "addon_json": {
    "effect": "update"

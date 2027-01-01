@@ -1,5 +1,6 @@
 {
  "name": "azurerm_batch_pool",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myGroup1/providers/Microsoft.Batch/batchAccounts/myBatchAccount1/pools/myBatchPool1",
  "properties": {
   "account_name": {
    "effect": "replace"

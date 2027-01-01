@@ -1,5 +1,6 @@
 {
  "name": "azurerm_orchestrated_virtual_machine_scale_set",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resourceGroup1/providers/Microsoft.Compute/virtualMachineScaleSets/virtualMachineScaleSet1",
  "properties": {
   "additional_capabilities": {
    "effect": "update"

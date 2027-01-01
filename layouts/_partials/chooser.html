@@ -1,0 +1,13 @@
+{{ $data := partialCached "azurerm-data.html" "all" }}
+<form id="chooser" class="chooser" hidden>
+  <label for="resource">Choose a resource</label>
+  <input id="resource" type="search" placeholder="key vault, aks, or a resource ID" autocomplete="off" spellcheck="false">
+  <button type="submit">Open</button>
+  <ul class="matches" hidden></ul>
+  <p class="status" role="status"></p>
+</form>
+<p class="examples">For example {{ range $i, $r := slice "storage_account" "key_vault" "kubernetes_cluster" }}{{ if $i }}, {{ end }}<a href="/azurerm/{{ $r }}/">{{ $r }}</a>{{ end }}. Or see <a href="/azurerm/">the whole list</a>.</p>
+<script type="application/json" id="resources">{{ $data.search | safeJS }}</script>
+{{ with resources.Get "chooser.ts" | js.Build (dict "minify" true "format" "esm" "target" "es2020") | fingerprint }}
+<script type="module" src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+{{ end }}

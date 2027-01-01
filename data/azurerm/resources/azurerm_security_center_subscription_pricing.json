@@ -1,5 +1,6 @@
 {
  "name": "azurerm_security_center_subscription_pricing",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Security/pricings/<resource_type>",
  "properties": {
   "extension": {
    "effect": "update"

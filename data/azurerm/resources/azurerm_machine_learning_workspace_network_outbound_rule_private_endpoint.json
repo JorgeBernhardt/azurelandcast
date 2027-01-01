@@ -1,6 +1,7 @@
 {
  "name": "azurerm_machine_learning_workspace_network_outbound_rule_private_endpoint",
  "since": "4.15.0",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.MachineLearningServices/workspaces/workspace1/outboundRules/rule1",
  "properties": {
   "name": {
    "effect": "replace"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_vmware_netapp_volume_attachment",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.AVS/privateClouds/privateCloud1/clusters/Cluster1/dataStores/datastore1",
  "properties": {
   "name": {
    "effect": "replace"

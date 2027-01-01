@@ -1,5 +1,6 @@
 {
  "name": "azurerm_iot_security_solution",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/resGroup1/providers/Microsoft.Security/iotSecuritySolutions/solution1",
  "properties": {
   "additional_workspace": {
    "effect": "update"

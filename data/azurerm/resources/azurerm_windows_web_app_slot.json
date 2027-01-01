@@ -1,5 +1,6 @@
 {
  "name": "azurerm_windows_web_app_slot",
+ "importId": "/subscriptions/12345678-1234-9876-4563-123456789012/resourceGroups/resGroup1/providers/Microsoft.Web/sites/site1/slots/slot1",
  "properties": {
   "action.action_type": {
    "effect": "update"

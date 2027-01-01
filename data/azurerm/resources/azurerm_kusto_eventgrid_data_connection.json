@@ -1,5 +1,6 @@
 {
  "name": "azurerm_kusto_eventgrid_data_connection",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Kusto/clusters/cluster1/databases/database1/dataConnections/dataConnection1",
  "properties": {
   "blob_storage_event_type": {
    "effect": "update"

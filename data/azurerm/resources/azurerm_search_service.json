@@ -1,5 +1,6 @@
 {
  "name": "azurerm_search_service",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Search/searchServices/service1",
  "properties": {
   "allowed_ips": {
    "effect": "update"

@@ -1,5 +1,6 @@
 {
  "name": "azurerm_security_center_contact",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Security/securityContacts/default1",
  "properties": {
   "alert_notifications": {
    "effect": "update"

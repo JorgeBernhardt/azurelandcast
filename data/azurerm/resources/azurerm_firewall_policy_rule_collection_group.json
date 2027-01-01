@@ -1,5 +1,6 @@
 {
  "name": "azurerm_firewall_policy_rule_collection_group",
+ "importId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/group1/providers/Microsoft.Network/firewallPolicies/policy1/ruleCollectionGroups/gruop1",
  "properties": {
   "application_rule.description": {
    "effect": "update"

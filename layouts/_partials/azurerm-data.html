@@ -1,4 +1,4 @@
 {{ $d := resources.Get "azurerm/pages.json" | transform.Unmarshal }}
 {{ $by := newScratch }}
 {{ range $d.pages }}{{ $by.SetInMap "r" .slug . }}{{ end }}
-{{ return (dict "latest" $d.latest "bySlug" ($by.Get "r")) }}
+{{ return (dict "latest" $d.latest "arrivals" $d.arrivals "search" $d.search "bySlug" ($by.Get "r")) }}

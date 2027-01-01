@@ -203,18 +203,26 @@ export const savedCode = () => { try { return sessionStorage.getItem("azurerm-co
 export const saveCode = (code: string) => { try { sessionStorage.setItem("azurerm-code", code); } catch { /* only for this page */ } };
 
 /** From and To menus, kept in the address so a comparison can be shared. */
-export function rangePicker(versions: string[], changed: () => void) {
+/** The two versions, as a boarding pass. */
+export function rangePicker(versions: string[], changed: () => void, passenger = "azurerm") {
   const last = versions.length - 1;
   const params = new URLSearchParams(location.hash.slice(1));
   const pick = (name: string, other: number) => { const i = versions.indexOf(params.get(name) ?? ""); return i < 0 ? other : i; };
   const menu = (id: string) => el("select", { id }, ...versions.toReversed().map((v) => el("option", { value: String(versions.indexOf(v)) }, v)));
   const [a, b] = [menu("from"), menu("to")];
+  const distance = el("b");
+  const unit = el("span");
   const major = Number(versions[last]!.split(".")[0]);
-  const range = { from: 0, to: 0, set, element: el("div", { className: "range" }, el("label", { htmlFor: "from" }, "I am on"), a, el("label", { htmlFor: "to" }, "I am going to"), b) };
+  const range = { from: 0, to: 0, set, element: el("section", { className: "ticket" },
+    el("header", {}, el("b", {}, "Boarding pass"), el("span", {}, passenger)),
+    el("div", { className: "leg" }, el("div", {}, el("label", { htmlFor: "from" }, "From"), a), el("div", { className: "way" }), el("div", {}, el("label", { htmlFor: "to" }, "To"), b)),
+    el("p", { className: "stub" }, distance, unit)) };
   function set(x: number, y: number, silent = false): void {
     [range.from, range.to] = x < y ? [x, y] : [y, x];
     a.value = String(range.from);
     b.value = String(range.to);
+    distance.textContent = String(range.to - range.from);
+    unit.textContent = range.to - range.from === 1 ? "release away" : "releases away";
     if (silent) return;
     history.replaceState(null, "", `#from=${versions[range.from]}&to=${versions[range.to]}`);
     changed();
