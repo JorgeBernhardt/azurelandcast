@@ -25,6 +25,8 @@ header.site:has(+.hero){border:0}
 .hero h1 span{display:block}
 .hero h1{font-size:clamp(2.25rem,5.5vw,4rem)}
 .site nav{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:0 1rem}
+.site nav a{display:flex;align-items:center;gap:.4rem;min-height:2.75rem}
+.plane-icon{flex:none;fill:currentColor}
 /* One icon, two states: a moon in dark mode that turns into a sun in light mode. */
 #theme{display:grid;place-items:center;width:2.75rem;height:2.75rem;padding:0;border-radius:50%;background:none;color:var(--link)}
 #theme[hidden]{display:none}
@@ -168,7 +170,7 @@ pre{margin:0;padding:.9rem;overflow-x:auto;line-height:1.55}
   .stub::before,.stub::after{top:calc(-.75rem - 1.5px);bottom:auto;left:-.75rem}.stub::after{left:auto;right:-.75rem}
 }
 @media(max-width:40rem){.plane{width:7rem}.hero .wrap{flex-direction:column-reverse;align-items:flex-start;gap:1.25rem;padding-block:1.5rem 13rem}}
-@media(max-width:30rem){.brand{line-height:1.05;font-size:1.125rem;gap:.4rem}.brand img{width:30px;height:30px}header.site .wrap{gap:.4rem}.site nav{flex-wrap:nowrap;gap:.5rem;font-size:.9375rem}#theme{width:2.25rem}}
+@media(max-width:30rem){.brand{line-height:1.05;font-size:1.125rem;gap:.4rem}.brand img{width:30px;height:30px}header.site .wrap{gap:.4rem}.site nav{flex-wrap:nowrap;gap:.5rem;font-size:.875rem}.site nav a{flex-direction:column;justify-content:center;gap:.1rem;line-height:1.3}#theme{width:2.25rem}}
 /* Azurerm explorer. Full mark: always. Half mark: sometimes. Hollow mark: gone. */
 /* Orchid is for charts and their legends only: never for text, buttons or the brand. Checked for color blindness. */
 :root{--replace:light-dark(#b03fb5,#d66bd2);--update:light-dark(#3d2ffa,#6353ff);--gone:light-dark(#6d5a7a,#a99bb5)}
