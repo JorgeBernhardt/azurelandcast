@@ -1,17 +1,27 @@
+{{- /* Each tool is a boarding pass: what you have, and what you get. */ -}}
 {{ $tools := where site.RegularPages "Section" "tools" }}
-<section class="board departures">
-  <header><h2>Departures</h2><p>For many resources at once. Your time <time id="clock"></time></p></header>
-  {{ range (site.GetPage "/tools").Params.stages }}
-  {{ $ready := where $tools "Params.stage" .id }}
-  <section class="stage">
-    <header><h3>{{ partial "flaps.html" .title }}</h3><p>{{ .description }}</p></header>
-    <ul>
-      {{ range $ready }}<li class="ready"><div><a href="{{ .RelPermalink }}">{{ .Title }}</a><p>{{ .Description }}</p></div><b>Now boarding</b></li>{{ end }}
-      {{ range .next }}<li><div><span>{{ .title }}</span><p>{{ .description }}</p></div><b>Planned</b></li>{{ end }}
-    </ul>
-  </section>
-  {{ end }}
+{{ $newest := index (partialCached "azurerm-data.html" "all").arrivals 0 }}
+{{ $planned := slice }}
+<section id="departures" class="departures">
+  <header><h2>Departures</h2><p>Tools for many resources at once</p></header>
+  <ul>
+    {{ range (site.GetPage "/tools").Params.stages }}
+    {{ range .planned }}{{ $planned = $planned | append . }}{{ end }}
+    {{ $stage := .title }}
+    {{ range where $tools "Params.stage" .id }}
+    {{ $pass := .Params.pass }}
+    {{ $from := $pass.from }}{{ $to := $pass.to }}{{ $url := .RelPermalink }}
+    {{ if $pass.newest_versions }}
+      {{ $from = $newest.previous }}{{ $to = $newest.version }}
+      {{ $url = printf "%s#from=%s&to=%s" $url $from $to }}
+    {{ end }}
+    <li class="pass">
+      <p class="strip"><b>{{ $stage }}</b> <span>Now boarding</span></p>
+      <div class="trip"><p>{{ $pass.from_label }} <b>{{ $from }}</b></p><span class="way"></span><p>{{ $pass.to_label }} <b>{{ $to }}</b></p></div>
+      <div class="about"><h3>{{ .Title }}</h3><p>{{ $pass.text }}</p><a href="{{ $url }}">{{ $pass.action }}</a></div>
+    </li>
+    {{ end }}
+    {{ end }}
+  </ul>
+  {{ with $planned }}<p class="planned"><b>Planned:</b> {{ delimit . ", " " and " }}.</p>{{ end }}
 </section>
-{{ with resources.Get "clock.ts" | js.Build (dict "minify" true "format" "esm" "target" "es2020") | fingerprint }}
-<script type="module" src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
-{{ end }}

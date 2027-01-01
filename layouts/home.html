@@ -4,14 +4,13 @@
     <div class="intro"><h1>{{ range split .Title ". " }}<span>{{ strings.TrimSuffix "." . }}.</span> {{ end }}</h1>{{ .Content }}
       {{ partial "chooser.html" . }}
     </div>
-    <div class="flight"><img src="/logo.svg" alt="" width="240" height="240"></div>
+    <img class="plane" src="/logo.svg" alt="" width="240" height="240">
   </div>
 </div>
 {{ end }}
 {{ define "main" }}
-{{ partial "catalog.html" . }}
 {{ $data := partialCached "azurerm-data.html" "all" }}
-<section class="board arrivals">
+<section id="arrivals" class="board arrivals">
   <header><h2>Arrivals</h2><p>The latest azurerm releases</p></header>
   <ul>
     {{ range $data.arrivals }}<li>
@@ -23,4 +22,5 @@
   </ul>
 </section>
 <p class="coverage">Covers every azurerm version from 4.0.0 to {{ $data.latest }}: {{ len $data.bySlug | lang.FormatNumber 0 }} resources, read from the provider docs, its changelog and its upgrade guides.</p>
+{{ partial "catalog.html" . }}
 {{ end }}
