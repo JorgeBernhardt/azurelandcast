@@ -76,5 +76,5 @@ builds run it. `scripts/azurerm/corrections.json` lists known errors in the prov
 
 In `assets/tools/azurerm-changes`, `advice.ts` decides what each change means for the reader,
 `code.ts` marks Terraform code, and `views.ts` draws the parts that every page shares: the line of releases, the list of changes
-and the marks (full, half or hollow), always with the same meaning. `main.ts` is the comparison of every
+and the marks (full, half or hollow), always with the same meaning. What the reader chooses is kept after the `#` (`assets/lib/address.ts`), so every link can be shared. `main.ts` is the comparison of every
 resource and `page.ts` the page of one.

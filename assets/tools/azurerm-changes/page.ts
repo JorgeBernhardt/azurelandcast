@@ -1,4 +1,5 @@
 /** The page of one resource. */
+import { carried, keep, readAddress } from "../../lib/address";
 import { el } from "../../lib/dom";
 import { adviseResource, headline } from "./advice";
 import { annotate, sampleCode } from "./code";
@@ -7,15 +8,15 @@ import type { ChangeData } from "./logic";
 import { changelog, changes, codeView, line, rangePicker, saveCode, savedCode, savedView, viewPicker } from "./views";
 
 // The destinations: one at a time. Without JavaScript they are all on the page.
-const start = new URLSearchParams(location.hash.slice(1));
+const start = readAddress(location.hash);
 const gates = [...document.querySelectorAll<HTMLElement>(".gate")];
 const links = [...document.querySelectorAll<HTMLAnchorElement>(".gates a")];
 function go(id: string): void {
   gates.forEach((g) => (g.hidden = g.id !== id));
   links.forEach((a) => (a.hash === `#${id}` ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current")));
 }
-const fromHash = () => gates.find((g) => location.hash === `#${g.id}`)?.id;
-links.forEach((a) => (a.onclick = (e) => { e.preventDefault(); history.replaceState(null, "", a.hash); go(a.hash.slice(1)); }));
+const fromHash = () => gates.find((g) => g.id === readAddress(location.hash).get("gate"))?.id;
+links.forEach((a) => (a.onclick = (e) => { e.preventDefault(); keep({ gate: a.hash.slice(1) }); go(a.hash.slice(1)); }));
 addEventListener("hashchange", () => { const id = fromHash(); if (id) go(id); });
 go(fromHash() ?? (start.has("id") ? "import" : "upgrade"));
 
@@ -53,6 +54,7 @@ const name = resource[0];
 let view = savedView();
 let code = savedCode();
 let chosen: number | undefined;
+const everyone = document.querySelector<HTMLAnchorElement>("#upgrade a[href='/tools/azurerm-changes/']")!;
 const title = el("h2");
 const drawing = el("div", { className: "drawing" });
 const output = el("div", { className: "output" });
@@ -61,14 +63,18 @@ paste.oninput = () => { code = paste.value; saveCode(code); draw(); };
 const box = el("details", { open: true }, el("summary", {}, "Paste my Terraform code"), el("label", { htmlFor: "code" }, "It is read in your browser and never sent"), paste);
 const range = rangePicker(versions, () => { chosen = undefined; draw(); }, `azurerm_${name}`);
 const picker = viewPicker(view, (v) => { view = v; draw(); });
+const given = versions.indexOf(start.get("release") ?? "");
+if (given > range.from && given <= range.to) chosen = given;
 const advice = () => adviseResource(data, resource, range.from, range.to);
 function choose(v: number): void {
   chosen = chosen === v ? undefined : v;
+  keep({ release: chosen === undefined ? undefined : versions[chosen] });
   if (view === "code") (picker.firstElementChild as HTMLButtonElement).click(); else draw();
   drawing.querySelector<SVGElement>(`[data-version="${v}"]`)?.focus();
 }
 function drawLine(): void { drawing.replaceChildren(line(advice(), versions, { from: range.from, to: range.to, width: Math.max(280, drawing.clientWidth), chosen, choose })); }
 function draw(): void {
+  everyone.hash = carried(location.hash);
   const all = advice();
   title.textContent = headline(all);
   drawLine();

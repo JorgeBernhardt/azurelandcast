@@ -1,4 +1,5 @@
 /** What the pages of the explorer draw. Each part returns elements; none keeps state. */
+import { carried, keep, readAddress } from "../../lib/address";
 import { el, svg } from "../../lib/dom";
 import { countOf, GROUPS, stopsOf, worst, type Advice, type Group } from "./advice";
 import type { CodeLine } from "./code";
@@ -20,7 +21,7 @@ export const mark = (g: Group) => el("i", { className: `mark ${g}` });
 const key = (effect: Effect) => el("i", { className: `key ${effect}` });
 /** Long names break after an underscore or a dot, never inside a word. */
 export const breaks = (text: string) => text.split(/(?<=[_.])/).flatMap((part, i) => [...(i ? [el("wbr")] : []), part]);
-export const link = (name: string) => el("a", { href: `/azurerm/${name}/${location.hash}` }, ...breaks(`azurerm_${name}`));
+export const link = (name: string) => el("a", { href: `/azurerm/${name}/${carried(location.hash)}` }, ...breaks(`azurerm_${name}`));
 /** `code` in backticks becomes <code>; the rest stays as text. */
 const prose = (text: string) => text.split(/`([^`]+)`/).map((part, i, all) => (i % 2 ? el("code", {}, ...breaks(part)) : i < all.length - 1 && /[a-z]$/i.test(part) ? `${part} ` : part));
 const parentOf = (path: string) => path.slice(0, path.lastIndexOf(".") + 1);
@@ -148,16 +149,19 @@ export function viewPicker(current: View, choose: (v: View) => void): HTMLElemen
   for (const v of Object.keys(VIEWS) as View[]) {
     const b = el("button", { type: "button" }, VIEWS[v]);
     b.setAttribute("aria-pressed", String(v === current));
-    b.onclick = () => { for (const other of group.children) other.setAttribute("aria-pressed", String(other === b)); try { localStorage.setItem("azurerm-view", v); } catch { /* only for this page */ } choose(v); };
+    b.onclick = () => { for (const other of group.children) other.setAttribute("aria-pressed", String(other === b)); try { localStorage.setItem("azurerm-view", v); } catch { /* only for this page */ } keep({ view: v }); choose(v); };
     group.append(b);
   }
   return group;
 }
 /** Saved choices and shared links may still name a view that is now part of Changes. */
 export function savedView(): View {
-  let v: string | null = new URLSearchParams(location.hash.slice(1)).get("view");
+  let v: string | null = readAddress(location.hash).get("view");
   try { v ??= localStorage.getItem("azurerm-view"); } catch { /* use the default */ }
-  return v === "code" ? "code" : "changes";
+  if (v !== "code") return "changes";
+  // A remembered view also goes in the address, or a shared link would open the other one.
+  keep({ view: v });
+  return v;
 }
 /** Code is shared between pages of this tab only, and never leaves the browser. */
 export const savedCode = () => { try { return sessionStorage.getItem("azurerm-code") ?? ""; } catch { return ""; } };
@@ -166,7 +170,7 @@ export const saveCode = (code: string) => { try { sessionStorage.setItem("azurer
 /** The two versions, as a boarding pass. They are kept in the address so a comparison can be shared. */
 export function rangePicker(versions: string[], changed: () => void, passenger = "azurerm") {
   const last = versions.length - 1;
-  const params = new URLSearchParams(location.hash.slice(1));
+  const params = readAddress(location.hash);
   const pick = (name: string, other: number) => { const i = versions.indexOf(params.get(name) ?? ""); return i < 0 ? other : i; };
   const menu = (id: string) => el("select", { id }, ...versions.toReversed().map((v) => el("option", { value: String(versions.indexOf(v)) }, v)));
   const [a, b] = [menu("from"), menu("to")];
@@ -184,9 +188,11 @@ export function rangePicker(versions: string[], changed: () => void, passenger =
     distance.textContent = String(range.to - range.from);
     unit.textContent = range.to - range.from === 1 ? "release away" : "releases away";
     if (silent) return;
-    history.replaceState(null, "", `#from=${versions[range.from]}&to=${versions[range.to]}`);
+    keep({ from: versions[range.from], to: versions[range.to], release: undefined });
     changed();
   }
+  // Another comparison pasted over this one: only the part after # changes, so the browser does not load it.
+  addEventListener("hashchange", () => { if (["from", "to", "view", "id"].some((name) => readAddress(location.hash).has(name))) location.reload(); });
   a.onchange = b.onchange = () => set(Number(a.value), Number(b.value));
   set(pick("from", versions.findLastIndex((v) => Number(v.split(".")[0]) < major)), pick("to", last), true);
   return range;
