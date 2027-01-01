@@ -111,6 +111,13 @@ export function adviseResource(data: ChangeData, resource: ResourceData, from: n
 /** How many properties need attention: several notes about one property count once. */
 export const countOf = (advice: Advice[], group: Group) => new Set(advice.filter((a) => a.group === group).map((a) => a.path)).size;
 
+/** The versions where something changes, in order. What needs work goes first in each one. */
+export function stopsOf(advice: Advice[]): { version: number; advice: Advice[] }[] {
+  const order: Group[] = ["edit", "careful", "easier", "new"];
+  return [...new Set(advice.map((a) => a.version))].sort((a, b) => a - b)
+    .map((version) => ({ version, advice: advice.filter((a) => a.version === version).sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group)) }));
+}
+
 export function headline(advice: Advice[]): string {
   const n = (g: Group) => countOf(advice, g);
   const things = (k: number) => `${k} ${k === 1 ? "thing" : "things"}`;

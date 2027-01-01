@@ -1,10 +1,10 @@
 /** The ways to look at the same changes. Each returns elements; none keeps state. */
 import { el, svg } from "../../lib/dom";
-import { adviseResource, countOf, headline, type Advice, type Group } from "./advice";
+import { adviseResource, countOf, headline, stopsOf, type Advice, type Group } from "./advice";
 import { annotate, sampleCode, type CodeLine } from "./code";
-import { compare, effectAt, exists, type ChangeData, type Effect, type Move, type ResourceData } from "./logic";
+import { compare, type ChangeData, type Effect, type Move, type ResourceData } from "./logic";
 
-export const VIEWS = { advice: "What to do", code: "In my code", versions: "By version", bars: "Bars", map: "Map" } as const;
+export const VIEWS = { advice: "What to do", code: "In my code", versions: "By version", bars: "Bars", route: "Route" } as const;
 export type View = keyof typeof VIEWS;
 export const EFFECT: Record<Effect, string> = { replace: "Replaces", conditional: "Sometimes replaces", update: "In place" };
 export const GROUP: Record<Group, { title: string; hint: string }> = {
@@ -23,12 +23,14 @@ const prose = (text: string) => text.split(/`([^`]+)`/).map((part, i, all) => (i
 const parentOf = (path: string) => path.slice(0, path.lastIndexOf(".") + 1);
 const sentence = (text: string) => { const t = text.charAt(0).toUpperCase() + text.slice(1); return /[.!?]$/.test(t) ? t : `${t}.`; };
 
-function source(a: Advice, versions: string[]): HTMLElement {
+/** Where it comes from. `dated` is off where the version is already in the heading. */
+function source(a: Advice, versions: string[], dated = true): HTMLElement {
   const v = versions[a.version]!;
+  const when = dated ? `${v}, ` : "";
   const major = v.split(".")[0];
-  if (a.source === "guide") return el("small", {}, `${v}, `, el("a", { href: `https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/guides/${major}.0-upgrade-guide` }, "upgrade guide"));
-  if (a.source === "changelog") return el("small", {}, `${v}, `, a.issue ? el("a", { href: `${REPO}/issues/${a.issue}` }, `changelog #${a.issue}`) : "changelog");
-  return el("small", {}, `${v}, docs only`);
+  if (a.source === "guide") return el("small", {}, when, el("a", { href: `https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/guides/${major}.0-upgrade-guide` }, "upgrade guide"));
+  if (a.source === "changelog") return el("small", {}, when, a.issue ? el("a", { href: `${REPO}/issues/${a.issue}` }, `changelog #${a.issue}`) : "changelog");
+  return el("small", {}, `${when}docs only`);
 }
 /** A property with its blocks in a quieter tone, and its replacement without repeating them. */
 function titleView(a: Advice): HTMLElement {
@@ -44,9 +46,9 @@ function textOf(a: Advice): string {
   if (a.source === "guide" && a.use.length && oneSentence && /\b(?:removed|renamed|superseded)\b/i.test(a.text)) return a.renamed ? "Renamed" : a.path ? "Removed: use the new one" : "Removed";
   return a.text;
 }
-function notesOf(a: Advice, versions: string[]): HTMLElement[] {
+function notesOf(a: Advice, versions: string[], dated = true): HTMLElement[] {
   const step = a.to && a.group !== "new" ? [el("p", { className: "step" }, ...(a.from ? [key(a.from), EFFECT[a.from], el("span", { className: "arrow" }, "→")] : []), key(a.to), EFFECT[a.to])] : [];
-  return [...step, el("p", {}, ...prose(sentence(textOf(a))), " ", source(a, versions))];
+  return [...step, el("p", {}, ...prose(sentence(textOf(a))), " ", source(a, versions, dated))];
 }
 const adviceView = (a: Advice, versions: string[]) => el("li", {}, titleView(a), ...notesOf(a, versions));
 
@@ -118,35 +120,44 @@ function versionsView(data: ChangeData, resource: ResourceData, advice: Advice[]
 const fixes = (lines: ResourceData[4]) =>
   el("details", {}, el("summary", {}, `${lines.length} ${lines.length === 1 ? "fix" : "fixes"}`), el("ul", {}, ...lines.map(([, text]) => el("li", {}, ...prose(sentence(text))))));
 
-/** One square per property in the destination version, by block. */
-function mapView(data: ChangeData, resource: ResourceData, advice: Advice[], from: number, to: number): HTMLElement {
-  const changed = new Set(compare({ versions: data.versions, resources: [resource] }, from, to)[0]?.moves.map((m) => m.property));
-  const blocks = new Map<string, { name: string; effect: Effect; changed: boolean }[]>();
-  for (const [name, since, removed, steps] of resource[3]) {
-    if (!exists(since, removed, to)) continue;
-    const at = name.lastIndexOf(".");
-    const block = at < 0 ? "" : name.slice(0, at);
-    const noted = advice.some((a) => a.group !== "new" && (a.path === name || (a.path.includes(".") && name.endsWith(a.path.split(".").slice(-2).join(".")))));
-    blocks.set(block, [...(blocks.get(block) ?? []), { name, effect: effectAt(steps, to), changed: changed.has(name) || noted }]);
-  }
-  const order: Record<Effect, number> = { replace: 0, conditional: 1, update: 2 };
-  const count = (b: { changed: boolean }[]) => b.filter((p) => p.changed).length;
-  const sorted = [...blocks].sort(([, a], [, b]) => count(b) - count(a) || b.length - a.length);
-  const plot = ([name, properties]: (typeof sorted)[number]) => {
-    const squares = el("ul", {}, ...properties.sort((a, b) => Number(b.changed) - Number(a.changed) || order[a.effect] - order[b.effect]).map((p) => {
-      const text = `${p.name}: ${EFFECT[p.effect].toLowerCase()}${p.changed ? ", changed" : ""}`;
-      const square = el("li", { className: p.changed ? "changed" : "", title: text }, key(p.effect));
-      square.setAttribute("aria-label", text);
-      return square;
-    }));
-    const names = properties.filter((p) => p.changed).map((p) => p.name.split(".").at(-1)!);
-    return el("section", {}, el("h3", {}, el("code", {}, name || "Top level"), el("span", {}, String(properties.length))), squares, ...(names.length ? [el("p", {}, names.join(", "))] : []));
+const LONG = 8;
+/** A long name breaks after an underscore, not in the middle of a word. */
+const name = (text: string, className = "") => el("code", { className }, ...text.split(/(?<=[_.])/).flatMap((part, i) => [...(i ? [el("wbr")] : []), part]));
+/** One change on the route: the property, and in few words what happens to it. */
+function routeItem(a: Advice, versions: string[]): HTMLElement {
+  const parent = parentOf(a.path);
+  const item = el("li", {}, ...(parent ? [el("small", {}, parent.slice(0, -1))] : []), a.path ? name(a.path.slice(parent.length), a.use.length ? "was" : "") : el("b", {}, "The whole resource"));
+  if (a.use.length) {
+    const what = a.source === "docs" ? "It looks like it is now" : a.renamed ? "Renamed to" : a.use[0]!.startsWith("azurerm_") ? "Now in" : "Replaced by";
+    item.append(el("p", {}, what), ...a.use.map((u) => name(parent && u.startsWith(parent) ? u.slice(parent.length) : u)), el("p", {}, source(a, versions, false)));
+  } else item.append(...notesOf(a, versions, false));
+  return item;
+}
+/** The releases as a flight: it only stops where something changes. */
+function routeView(versions: string[], advice: Advice[], from: number, to: number): HTMLElement {
+  const list = el("ol", { className: "route" });
+  const stop = (v: number, here: Advice[], note: string) => {
+    const edits = new Set(here.filter((a) => a.group === "edit").map((a) => a.path)).size;
+    const careful = new Set(here.filter((a) => a.group === "careful").map((a) => a.path)).size;
+    const work = [edits ? `${edits} to change` : "", careful ? `${careful} to be careful with` : ""].filter(Boolean).join(", ");
+    const text = [here.length ? work || "Nothing to change" : "", note].filter(Boolean).join(". ");
+    const items = here.filter((a) => a.group !== "new").map((a) => routeItem(a, versions));
+    const fresh = here.filter((a) => a.group === "new");
+    const rest = items.slice(LONG);
+    const dot = el("i", { className: `dot ${here.length ? (edits ? "edit" : careful ? "careful" : "calm") : "end"}` }, here.length ? String(new Set(here.map((a) => a.path)).size) : "");
+    dot.setAttribute("aria-hidden", "true");
+    list.append(el("li", { className: `stop${here.length > 2 ? " wide" : here.length ? "" : " short"}` }, el("div", { className: "leg-line" }, dot), el("h3", {}, versions[v]!), el("p", {}, text),
+      ...(items.length ? [el("ul", {}, ...items.slice(0, LONG))] : []),
+      ...(rest.length ? [el("details", {}, el("summary", {}, `${rest.length} more`), el("ul", {}, ...rest))] : []),
+      ...(fresh.length ? [el("p", { className: "arrives" }, "New"), el("ul", { className: "fresh-list" }, ...fresh.map((a) => el("li", {}, name(a.path))))] : [])));
   };
-  const quiet = sorted.filter(([, p]) => !count(p));
-  return el("div", { className: "plots" },
-    el("p", { className: "legend" }, el("span", {}, key("replace"), "Replaces"), el("span", {}, key("conditional"), "Sometimes"), el("span", {}, key("update"), "In place"), el("span", { className: "ring" }, el("i", {}), "Changed or new")),
-    el("div", {}, ...sorted.filter(([, p]) => count(p)).map(plot)),
-    ...(quiet.length ? [el("details", {}, el("summary", {}, `${quiet.length} ${quiet.length === 1 ? "block" : "blocks"} without changes`), el("div", {}, ...quiet.map(plot)))] : []));
+  stop(from, [], "You are here");
+  for (const s of stopsOf(advice)) stop(s.version, s.advice, s.version === to ? "You arrive" : "");
+  if (to > from && !advice.some((a) => a.version === to)) stop(to, [], "You arrive");
+  const scroller = el("div", { className: "route-scroll", tabIndex: 0 }, list);
+  scroller.setAttribute("role", "region");
+  scroller.setAttribute("aria-label", "Route between the two versions");
+  return scroller;
 }
 
 const MARK: Record<Group, string> = { edit: "edit", careful: "careful", easier: "easier", new: "minor" };
@@ -167,7 +178,7 @@ export function resourceView(view: View, resource: ResourceData, { data, from, t
   const advice = adviseResource(data, resource, from, to);
   const title = el("h2", {}, headline(advice));
   if (view === "versions") return [title, versionsView(data, resource, advice, from, to)];
-  if (view === "map") return [title, mapView(data, resource, advice, from, to)];
+  if (view === "route") return [title, routeView(data.versions, advice, from, to)];
   if (view === "bars") {
     const moves = compare({ versions: data.versions, resources: [resource] }, from, to)[0]?.moves ?? [];
     return [title, moves.length ? barsView(moves, from, to, data.versions) : el("p", {}, "No property changes between these versions.")];
@@ -196,6 +207,7 @@ export function viewPicker(views: View[], current: View, choose: (v: View) => vo
 export function savedView(views: View[]): View {
   let v: string | null = new URLSearchParams(location.hash.slice(1)).get("view");
   try { v ??= localStorage.getItem("azurerm-view"); } catch { /* use the default */ }
+  if (v === "map") v = "route"; // The old name, in saved choices and shared links.
   return views.includes(v as View) ? (v as View) : "advice";
 }
 /** Code is shared between pages of this tab only, and never leaves the browser. */

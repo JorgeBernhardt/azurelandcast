@@ -200,7 +200,7 @@ small{color:var(--soft);font-size:.875rem}
 .impacts{margin-top:1rem}
 .impacts article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.5rem 2rem;margin:0;padding-block:1.25rem;border-top:1px solid var(--line)}
 .impacts h3,.group code,.bars code,.stops code{overflow-wrap:anywhere}
-.impacts ul,.groups ul,.names,.group ul,.bars,.stops,.stops ul,.plots ul{list-style:none;margin:0;padding:0}
+.impacts ul,.groups ul,.names,.group ul,.bars,.stops,.stops ul{list-style:none;margin:0;padding:0}
 /* What to do */
 .group{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:.5rem 2rem;padding-block:1.25rem;border-top:1px solid var(--line)}
 .group header b{display:block;font-size:2.75rem;line-height:1;font-weight:900}
@@ -241,19 +241,27 @@ svg .track{fill:var(--line)}
 .stops details,.output details{border:0;padding:0}
 .stops details ul{margin:.25rem 0 0;color:var(--soft)}
 .stops summary{font-weight:400}
-/* Map */
-.plots>div,.plots details>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:.9rem;margin-top:1rem}
-.plots section{padding:1rem 1.1rem;background:var(--land)}
-.plots h3{display:flex;justify-content:space-between;gap:1rem}
-.plots h3 span{color:var(--soft);font-weight:400}
-.plots ul{display:flex;flex-wrap:wrap;gap:.2rem;margin-top:.75rem}
-.plots li{display:grid;place-items:center;width:1.6rem;height:1.6rem;border:2px solid transparent;border-radius:4px}
-.plots li.changed,.ring i{border-color:var(--ink)}
-.plots li .key{width:1rem;height:1rem;margin:0}
-.plots p{margin:.75rem 0 0;color:var(--soft);font-size:.9375rem;overflow-wrap:anywhere}
-.plots .legend{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin-top:0}
-.ring i{display:inline-block;width:1.1rem;height:1.1rem;margin-right:.4rem;vertical-align:-.2rem;border:2px solid var(--ink);border-radius:4px}
-.plots details{margin-top:1.25rem}
+/* Route: a flight that only stops where something changes. */
+.route-scroll{overflow-x:auto;padding-bottom:.5rem}
+.route{display:flex;list-style:none;margin:0;padding:0}
+.stop{flex:1 0 12rem;min-width:0;padding-right:1.25rem}
+.stop.wide{flex:2 0 17rem}.stop.short{flex:0 0 7.5rem}
+.leg-line{position:relative;height:3.5rem;margin-right:-1.25rem}
+.leg-line::before{content:"";position:absolute;inset:50% 0 auto;border-top:3px dotted var(--violet)}
+.stop:last-child .leg-line::before{display:none}
+.stop:first-child:not(:last-child) .leg-line::after{content:"";position:absolute;inset:0 .75rem 0 auto;width:2.25rem;background:url(/plane-right.svg) 50%/1.75rem no-repeat var(--paper)}
+.dot{position:absolute;z-index:1;left:0;top:.375rem;display:grid;place-items:center;width:2.75rem;height:2.75rem;border:3px solid var(--soft);border-radius:50%;background:var(--paper);font-style:normal;font-weight:900;font-size:1.25rem}
+.dot.edit{background:var(--blue);border-color:var(--blue);color:#fff}
+.dot.careful{border-color:var(--link)}
+.dot.end{width:1.4rem;height:1.4rem;top:1.05rem;border-color:var(--ink)}
+.stop h3{font-size:1.375rem;font-weight:900}
+.stop p{margin:.1rem 0 0;color:var(--soft);font-size:.9375rem;line-height:1.4}
+.stop ul{list-style:none;margin:.75rem 0 0;padding:0}
+.stop details{border:0}.stop details ul{margin-top:.5rem}
+.stop .arrives{margin-top:.75rem;padding-top:.6rem;border-top:1px solid var(--line)}
+.stop li{padding-block:.6rem;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.stop .fresh-list{margin-top:.1rem}.stop .fresh-list li{border:0;padding-block:.15rem}
+.stop li>small,.stop li>code{display:block}
 /* In my code */
 .marked{border:1px solid var(--line);padding-block:.75rem;margin-top:1rem}
 .line{display:grid;grid-template-columns:1.25rem minmax(0,1.1fr) minmax(0,1fr);gap:0 .75rem;padding:.1rem .9rem;border-left:4px solid transparent}
@@ -281,4 +289,7 @@ h1.resource{font-size:clamp(1.5rem,4.2vw,2.75rem);overflow-wrap:anywhere}
   .impacts article,.group{grid-template-columns:minmax(0,1fr)}
   .stops li{grid-template-columns:minmax(0,1fr);gap:0;padding-left:2rem}.stops li li{padding-left:0}.stops>li>b{text-align:left}
   .stops>li::before{left:0}.stops>li::after{left:.5rem}
+  .route{display:block}.stop{position:relative;padding:0 0 1.5rem 3.5rem}.leg-line{position:static;height:0;margin:0}
+  .leg-line::before{inset:.5rem auto -.5rem 1.3rem;border-top:0;border-left:3px dotted var(--violet)}.leg-line::after{display:none}
+  .dot{top:-.4rem}.dot.end{top:.1rem;left:.7rem}
   .line{grid-template-columns:1rem minmax(0,1fr)}.line .notes{grid-column:2}}
