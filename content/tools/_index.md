@@ -2,6 +2,8 @@
 title: Tools
 description: One tool for each moment of managing Azure with Terraform.
 stages:
+  - id: state
+    title: Your state
   - id: import
     title: Import
   - id: write

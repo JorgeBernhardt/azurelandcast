@@ -51,5 +51,8 @@ const arrivals = versions.slice(-5).toReversed().map((version) => {
 });
 mkdirSync("assets/azurerm", { recursive: true });
 writeFileSync("assets/azurerm/changes.json", JSON.stringify(data));
+/** For the state reader: the same comparison, and what replaces each resource today. */
+const rules = pages.map((p) => [p.slug, p.importId ? 1 : 0, ...p.groups.slice(0, 2).map((g) => g.names!.map((n) => n.name))]);
+writeFileSync("assets/azurerm/state.json", JSON.stringify({ ...data, rules }));
 writeFileSync("assets/azurerm/pages.json", JSON.stringify({ latest: versions.at(-1), arrivals, search, pages }));
 console.log(`Site data: ${pages.length} resource pages.`);
