@@ -133,7 +133,7 @@ function routeItem(a: Advice, versions: string[]): HTMLElement {
   } else item.append(...notesOf(a, versions, false));
   return item;
 }
-/** The releases as a flight: it only stops where something changes. */
+/** The way from one version to the other, with a stop only where something changes. */
 function routeView(versions: string[], advice: Advice[], from: number, to: number): HTMLElement {
   const list = el("ol", { className: "route" });
   const stop = (v: number, here: Advice[], note: string) => {
@@ -144,16 +144,15 @@ function routeView(versions: string[], advice: Advice[], from: number, to: numbe
     const items = here.filter((a) => a.group !== "new").map((a) => routeItem(a, versions));
     const fresh = here.filter((a) => a.group === "new");
     const rest = items.slice(LONG);
-    const dot = el("i", { className: `dot ${here.length ? (edits ? "edit" : careful ? "careful" : "calm") : "end"}` }, here.length ? String(new Set(here.map((a) => a.path)).size) : "");
-    dot.setAttribute("aria-hidden", "true");
-    list.append(el("li", { className: `stop${here.length > 2 ? " wide" : here.length ? "" : " short"}` }, el("div", { className: "leg-line" }, dot), el("h3", {}, versions[v]!), el("p", {}, text),
+    const mark = edits ? "edit" : careful ? "careful" : "calm";
+    list.append(el("li", { className: `stop ${mark}${here.length > 2 ? " wide" : here.length ? "" : " short"}` }, el("h3", {}, versions[v]!), el("p", {}, text),
       ...(items.length ? [el("ul", {}, ...items.slice(0, LONG))] : []),
       ...(rest.length ? [el("details", {}, el("summary", {}, `${rest.length} more`), el("ul", {}, ...rest))] : []),
       ...(fresh.length ? [el("p", { className: "arrives" }, "New"), el("ul", { className: "fresh-list" }, ...fresh.map((a) => el("li", {}, name(a.path))))] : [])));
   };
-  stop(from, [], "You are here");
-  for (const s of stopsOf(advice)) stop(s.version, s.advice, s.version === to ? "You arrive" : "");
-  if (to > from && !advice.some((a) => a.version === to)) stop(to, [], "You arrive");
+  stop(from, [], "Your version");
+  for (const s of stopsOf(advice)) stop(s.version, s.advice, s.version === to ? "Target version" : "");
+  if (to > from && !advice.some((a) => a.version === to)) stop(to, [], "Target version");
   const scroller = el("div", { className: "route-scroll", tabIndex: 0 }, list);
   scroller.setAttribute("role", "region");
   scroller.setAttribute("aria-label", "Route between the two versions");
