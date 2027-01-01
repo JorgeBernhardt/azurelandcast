@@ -1,0 +1,15 @@
+{
+ "name": "azurerm_mssql_job",
+ "since": "4.16.0",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "job_agent_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

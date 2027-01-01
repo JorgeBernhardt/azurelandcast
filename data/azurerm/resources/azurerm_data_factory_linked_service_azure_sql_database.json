@@ -1,0 +1,63 @@
+{
+ "name": "azurerm_data_factory_linked_service_azure_sql_database",
+ "properties": {
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "connection_string": {
+   "effect": "update"
+  },
+  "credential_name": {
+   "effect": "update",
+   "since": "4.8.0"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "integration_runtime_name": {
+   "effect": "update"
+  },
+  "key_vault_connection_string": {
+   "effect": "update"
+  },
+  "key_vault_connection_string.linked_service_name": {
+   "effect": "update"
+  },
+  "key_vault_connection_string.secret_name": {
+   "effect": "update"
+  },
+  "key_vault_password": {
+   "effect": "update"
+  },
+  "key_vault_password.linked_service_name": {
+   "effect": "update"
+  },
+  "key_vault_password.secret_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "service_principal_id": {
+   "effect": "update"
+  },
+  "service_principal_key": {
+   "effect": "update"
+  },
+  "tenant_id": {
+   "effect": "update"
+  },
+  "use_managed_identity": {
+   "effect": "update"
+  }
+ }
+}

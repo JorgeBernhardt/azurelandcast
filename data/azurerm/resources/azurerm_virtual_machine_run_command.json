@@ -1,0 +1,86 @@
+{
+ "name": "azurerm_virtual_machine_run_command",
+ "properties": {
+  "error_blob_managed_identity": {
+   "effect": "update"
+  },
+  "error_blob_managed_identity.client_id": {
+   "effect": "update"
+  },
+  "error_blob_managed_identity.object_id": {
+   "effect": "update"
+  },
+  "error_blob_uri": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "output_blob_managed_identity": {
+   "effect": "update"
+  },
+  "output_blob_managed_identity.client_id": {
+   "effect": "update"
+  },
+  "output_blob_managed_identity.object_id": {
+   "effect": "update"
+  },
+  "output_blob_uri": {
+   "effect": "update"
+  },
+  "parameter": {
+   "effect": "update"
+  },
+  "parameter.name": {
+   "effect": "update"
+  },
+  "parameter.value": {
+   "effect": "update"
+  },
+  "protected_parameter": {
+   "effect": "update"
+  },
+  "protected_parameter.name": {
+   "effect": "update"
+  },
+  "protected_parameter.value": {
+   "effect": "update"
+  },
+  "run_as_password": {
+   "effect": "update"
+  },
+  "run_as_user": {
+   "effect": "update"
+  },
+  "script_uri_managed_identity.client_id": {
+   "effect": "update"
+  },
+  "script_uri_managed_identity.object_id": {
+   "effect": "update"
+  },
+  "source": {
+   "effect": "update"
+  },
+  "source.command_id": {
+   "effect": "update"
+  },
+  "source.script": {
+   "effect": "update"
+  },
+  "source.script_uri": {
+   "effect": "update"
+  },
+  "source.script_uri_managed_identity": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_machine_id": {
+   "effect": "replace"
+  }
+ }
+}

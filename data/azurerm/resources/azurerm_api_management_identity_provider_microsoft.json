@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_api_management_identity_provider_microsoft",
+ "properties": {
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "client_id": {
+   "effect": "update"
+  },
+  "client_secret": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

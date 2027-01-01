@@ -1,0 +1,67 @@
+{
+ "version": "4.68.0",
+ "newResources": [
+  "azurerm_data_protection_backup_instance_data_lake_storage",
+  "azurerm_managed_devops_pool"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_app_configuration_feature",
+   "property": "custom_filter",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_app_configuration_feature",
+   "property": "custom_filter.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_app_configuration_feature",
+   "property": "custom_filter.parameters",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_app_configuration_feature",
+   "property": "parameters.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_app_configuration_feature",
+   "property": "parameters.value",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "general_purpose_v2_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "data_protection_advanced_ransomware",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "data_protection_advanced_ransomware.protection_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "oidc_issuer_enabled",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_virtual_hub_bgp_connection",
+   "property": "virtual_network_connection_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  }
+ ]
+}

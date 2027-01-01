@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_maintenance_assignment_virtual_machine",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "maintenance_configuration_id": {
+   "effect": "replace"
+  },
+  "virtual_machine_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "name": "azurerm_data_factory_trigger_blob_event",
+ "properties": {
+  "activated": {
+   "effect": "update"
+  },
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "blob_path_begins_with": {
+   "effect": "update"
+  },
+  "blob_path_ends_with": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "events": {
+   "effect": "update"
+  },
+  "ignore_empty_blobs": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "pipeline": {
+   "effect": "update"
+  },
+  "pipeline.name": {
+   "effect": "update"
+  },
+  "pipeline.parameters": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "version": "4.77.0",
+ "newResources": [],
+ "removedResources": [
+  "azurerm_voice_services_communications_gateway",
+  "azurerm_voice_services_communications_gateway_test_line"
+ ],
+ "added": [
+  {
+   "resource": "azurerm_machine_learning_workspace",
+   "property": "storage_account_access_type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_storage_blob",
+   "property": "storage_container_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_storage_object_replication",
+   "property": "metrics_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_storage_table",
+   "property": "storage_account_id",
+   "to": "replace"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

@@ -1,0 +1,42 @@
+{
+ "name": "azurerm_log_analytics_workspace_table_custom_log",
+ "since": "4.55.0",
+ "properties": {
+  "column": {
+   "effect": "update"
+  },
+  "column.description": {
+   "effect": "update"
+  },
+  "column.display_name": {
+   "effect": "update"
+  },
+  "column.name": {
+   "effect": "update"
+  },
+  "column.type": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "plan": {
+   "effect": "update"
+  },
+  "retention_in_days": {
+   "effect": "update"
+  },
+  "total_retention_in_days": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

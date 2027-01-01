@@ -1,0 +1,128 @@
+{
+ "name": "azurerm_automanage_configuration",
+ "properties": {
+  "antimalware": {
+   "effect": "update"
+  },
+  "antimalware.exclusions": {
+   "effect": "update"
+  },
+  "antimalware.real_time_protection_enabled": {
+   "effect": "update"
+  },
+  "antimalware.scheduled_scan_day": {
+   "effect": "update"
+  },
+  "antimalware.scheduled_scan_enabled": {
+   "effect": "update"
+  },
+  "antimalware.scheduled_scan_time_in_minutes": {
+   "effect": "update"
+  },
+  "antimalware.scheduled_scan_type": {
+   "effect": "update"
+  },
+  "automation_account_enabled": {
+   "effect": "update"
+  },
+  "azure_security_baseline": {
+   "effect": "update"
+  },
+  "azure_security_baseline.assignment_type": {
+   "effect": "update"
+  },
+  "backup": {
+   "effect": "update"
+  },
+  "backup.instant_rp_retention_range_in_days": {
+   "effect": "update"
+  },
+  "backup.policy_name": {
+   "effect": "update"
+  },
+  "backup.retention_policy": {
+   "effect": "update"
+  },
+  "backup.schedule_policy": {
+   "effect": "update"
+  },
+  "backup.time_zone": {
+   "effect": "update"
+  },
+  "boot_diagnostics_enabled": {
+   "effect": "update"
+  },
+  "daily_schedule.retention_duration": {
+   "effect": "update"
+  },
+  "daily_schedule.retention_times": {
+   "effect": "update"
+  },
+  "defender_for_cloud_enabled": {
+   "effect": "update"
+  },
+  "exclusions.extensions": {
+   "effect": "update"
+  },
+  "exclusions.paths": {
+   "effect": "update"
+  },
+  "exclusions.processes": {
+   "effect": "update"
+  },
+  "guest_configuration_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "log_analytics_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "retention_duration.count": {
+   "effect": "update"
+  },
+  "retention_duration.duration_type": {
+   "effect": "update"
+  },
+  "retention_policy.daily_schedule": {
+   "effect": "update"
+  },
+  "retention_policy.retention_policy_type": {
+   "effect": "update"
+  },
+  "retention_policy.weekly_schedule": {
+   "effect": "update"
+  },
+  "schedule_policy.schedule_policy_type": {
+   "effect": "update"
+  },
+  "schedule_policy.schedule_run_days": {
+   "effect": "update"
+  },
+  "schedule_policy.schedule_run_frequency": {
+   "effect": "update"
+  },
+  "schedule_policy.schedule_run_times": {
+   "effect": "update"
+  },
+  "status_change_alert_enabled": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "weekly_schedule.retention_duration": {
+   "effect": "update"
+  },
+  "weekly_schedule.retention_times": {
+   "effect": "update"
+  }
+ }
+}

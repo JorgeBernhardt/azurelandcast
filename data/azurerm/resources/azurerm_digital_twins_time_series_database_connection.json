@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_digital_twins_time_series_database_connection",
+ "properties": {
+  "digital_twins_id": {
+   "effect": "replace"
+  },
+  "eventhub_consumer_group_name": {
+   "effect": "replace"
+  },
+  "eventhub_name": {
+   "effect": "replace"
+  },
+  "eventhub_namespace_endpoint_uri": {
+   "effect": "replace"
+  },
+  "eventhub_namespace_id": {
+   "effect": "replace"
+  },
+  "kusto_cluster_id": {
+   "effect": "replace"
+  },
+  "kusto_cluster_uri": {
+   "effect": "replace"
+  },
+  "kusto_database_name": {
+   "effect": "replace"
+  },
+  "kusto_table_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

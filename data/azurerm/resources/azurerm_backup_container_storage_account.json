@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_backup_container_storage_account",
+ "properties": {
+  "recovery_vault_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  }
+ }
+}

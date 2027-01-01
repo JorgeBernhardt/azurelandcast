@@ -1,0 +1,78 @@
+{
+ "name": "azurerm_app_configuration",
+ "properties": {
+  "data_plane_proxy_authentication_mode": {
+   "effect": "update",
+   "since": "4.19.0"
+  },
+  "data_plane_proxy_private_link_delegation_enabled": {
+   "effect": "update",
+   "since": "4.19.0"
+  },
+  "encryption": {
+   "effect": "update"
+  },
+  "encryption.identity_client_id": {
+   "effect": "update"
+  },
+  "encryption.key_vault_key_identifier": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "local_auth_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access": {
+   "effect": "update"
+  },
+  "purge_protection_enabled": {
+   "effect": "update"
+  },
+  "replica": {
+   "effect": "update"
+  },
+  "replica.location": {
+   "effect": "update"
+  },
+  "replica.name": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.6.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ],
+   "changelog": [
+    "4.29.0"
+   ]
+  },
+  "soft_delete_retention_days": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

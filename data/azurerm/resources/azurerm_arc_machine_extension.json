@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_arc_machine_extension",
+ "properties": {
+  "arc_machine_id": {
+   "effect": "replace"
+  },
+  "automatic_upgrade_enabled": {
+   "effect": "update"
+  },
+  "force_update_tag": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "protected_settings": {
+   "effect": "update"
+  },
+  "publisher": {
+   "effect": "replace"
+  },
+  "settings": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "replace"
+  },
+  "type_handler_version": {
+   "effect": "update"
+  }
+ }
+}

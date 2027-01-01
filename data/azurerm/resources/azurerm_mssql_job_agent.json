@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_mssql_job_agent",
+ "properties": {
+  "database_id": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update",
+   "since": "4.25.0"
+  },
+  "identity.identity_ids": {
+   "effect": "update",
+   "since": "4.25.0"
+  },
+  "identity.type": {
+   "effect": "update",
+   "since": "4.25.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update",
+   "since": "4.25.0"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

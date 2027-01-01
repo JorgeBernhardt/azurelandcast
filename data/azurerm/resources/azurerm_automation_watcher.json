@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_automation_watcher",
+ "properties": {
+  "automation_account_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "etag": {
+   "effect": "update"
+  },
+  "execution_frequency_in_seconds": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "script_name": {
+   "effect": "replace"
+  },
+  "script_parameters": {
+   "effect": "replace"
+  },
+  "script_run_on": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

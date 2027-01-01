@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_kusto_database",
+ "properties": {
+  "cluster_name": {
+   "effect": "replace"
+  },
+  "hot_cache_period": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "soft_delete_period": {
+   "effect": "update"
+  }
+ }
+}

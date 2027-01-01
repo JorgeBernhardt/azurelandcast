@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_dns_aaaa_record",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "records": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "target_resource_id": {
+   "effect": "update"
+  },
+  "ttl": {
+   "effect": "update"
+  },
+  "zone_name": {
+   "effect": "replace"
+  }
+ }
+}

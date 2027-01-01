@@ -1,0 +1,48 @@
+{
+ "name": "azurerm_kusto_iothub_data_connection",
+ "properties": {
+  "cluster_name": {
+   "effect": "replace"
+  },
+  "consumer_group": {
+   "effect": "replace"
+  },
+  "data_format": {
+   "effect": "replace"
+  },
+  "database_name": {
+   "effect": "replace"
+  },
+  "database_routing_type": {
+   "effect": "replace"
+  },
+  "event_system_properties": {
+   "effect": "replace"
+  },
+  "iothub_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "mapping_rule_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "retrieval_start_date": {
+   "effect": "update",
+   "since": "4.58.0"
+  },
+  "shared_access_policy_name": {
+   "effect": "replace"
+  },
+  "table_name": {
+   "effect": "replace"
+  }
+ }
+}

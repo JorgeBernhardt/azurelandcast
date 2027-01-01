@@ -1,0 +1,96 @@
+{
+ "version": "5.13.0",
+ "newResources": [
+  "azurerm_data_protection_backup_instance_cosmosdb_account"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_container_app",
+   "property": "ingress.session_affinity_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "key_management_service.key_vault_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "automatic_zone_rebalancing_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_account",
+   "property": "active_directory.administrator_users",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_account",
+   "property": "active_directory.backup_users",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_account",
+   "property": "active_directory.domain_controller_connection_encryption_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_account",
+   "property": "active_directory.ldap_client_preferred_servers",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_account",
+   "property": "active_directory.ldap_search_scope",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_account",
+   "property": "active_directory.security_users",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_account",
+   "property": "ldap_search_scope.group_dn",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_account",
+   "property": "ldap_search_scope.group_membership_filter",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_account",
+   "property": "ldap_search_scope.user_dn",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "automatic_zone_rebalancing_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "resilient_virtual_machine_creation_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "resilient_virtual_machine_deletion_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "smb_oauth_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "automatic_zone_rebalancing_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

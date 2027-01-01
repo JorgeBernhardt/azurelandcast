@@ -1,0 +1,64 @@
+{
+ "version": "4.18.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_cdn_frontdoor_firewall_policy",
+   "property": "js_challenge_cookie_expiration_in_minutes",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_app",
+   "property": "volume_mounts.sub_path",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_palo_alto_next_generation_firewall_vhub_local_rulestack",
+   "property": "marketplace_offer_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_palo_alto_next_generation_firewall_vhub_local_rulestack",
+   "property": "plan_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_palo_alto_next_generation_firewall_vhub_panorama",
+   "property": "marketplace_offer_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_palo_alto_next_generation_firewall_vhub_panorama",
+   "property": "plan_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_palo_alto_next_generation_firewall_virtual_network_local_rulestack",
+   "property": "marketplace_offer_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_palo_alto_next_generation_firewall_virtual_network_local_rulestack",
+   "property": "plan_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_palo_alto_next_generation_firewall_virtual_network_panorama",
+   "property": "marketplace_offer_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_palo_alto_next_generation_firewall_virtual_network_panorama",
+   "property": "plan_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_route_server",
+   "property": "hub_routing_preference",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

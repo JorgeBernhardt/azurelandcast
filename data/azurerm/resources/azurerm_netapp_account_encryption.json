@@ -1,0 +1,25 @@
+{
+ "name": "azurerm_netapp_account_encryption",
+ "properties": {
+  "cross_tenant_key_vault_resource_id": {
+   "effect": "update",
+   "since": "4.41.0"
+  },
+  "encryption_key": {
+   "effect": "update"
+  },
+  "federated_client_id": {
+   "effect": "update",
+   "since": "4.41.0"
+  },
+  "netapp_account_id": {
+   "effect": "update"
+  },
+  "system_assigned_identity_principal_id": {
+   "effect": "update"
+  },
+  "user_assigned_identity_id": {
+   "effect": "update"
+  }
+ }
+}

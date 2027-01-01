@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_express_route_gateway",
+ "properties": {
+  "allow_non_virtual_wan_traffic": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "scale_units": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_hub_id": {
+   "effect": "replace"
+  }
+ }
+}

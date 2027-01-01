@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_function_app_active_slot",
+ "properties": {
+  "overwrite_network_config": {
+   "effect": "replace"
+  },
+  "slot_id": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "name": "azurerm_managed_lustre_file_system",
+ "properties": {
+  "encryption_key": {
+   "effect": "conditional"
+  },
+  "encryption_key.key_url": {
+   "effect": "update"
+  },
+  "encryption_key.source_vault_id": {
+   "effect": "update"
+  },
+  "hsm_setting": {
+   "effect": "replace"
+  },
+  "hsm_setting.container_id": {
+   "effect": "replace"
+  },
+  "hsm_setting.import_prefix": {
+   "effect": "replace"
+  },
+  "hsm_setting.logging_container_id": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "replace"
+  },
+  "identity.identity_ids": {
+   "effect": "replace"
+  },
+  "identity.type": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "maintenance_window": {
+   "effect": "update"
+  },
+  "maintenance_window.day_of_week": {
+   "effect": "update"
+  },
+  "maintenance_window.time_of_day_in_utc": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "root_squash": {
+   "effect": "update",
+   "since": "4.38.0"
+  },
+  "root_squash.mode": {
+   "effect": "update",
+   "since": "4.38.0"
+  },
+  "root_squash.no_squash_nids": {
+   "effect": "update",
+   "since": "4.38.0"
+  },
+  "root_squash.squash_gid": {
+   "effect": "update",
+   "since": "4.38.0"
+  },
+  "root_squash.squash_uid": {
+   "effect": "update",
+   "since": "4.38.0"
+  },
+  "sku_name": {
+   "effect": "replace"
+  },
+  "storage_capacity_in_tb": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

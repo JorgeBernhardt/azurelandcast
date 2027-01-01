@@ -1,0 +1,42 @@
+{
+ "name": "azurerm_disk_encryption_set",
+ "properties": {
+  "auto_key_rotation_enabled": {
+   "effect": "update"
+  },
+  "encryption_type": {
+   "effect": "replace"
+  },
+  "federated_client_id": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "key_vault_key_id": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_hsm_key_id": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_custom_provider",
+ "properties": {
+  "action": {
+   "effect": "update"
+  },
+  "action.endpoint": {
+   "effect": "update"
+  },
+  "action.name": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "resource_type": {
+   "effect": "update"
+  },
+  "resource_type.endpoint": {
+   "effect": "update"
+  },
+  "resource_type.name": {
+   "effect": "update"
+  },
+  "resource_type.routing_type": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "replace"
+  },
+  "validation": {
+   "effect": "update"
+  },
+  "validation.specification": {
+   "effect": "update"
+  }
+ }
+}

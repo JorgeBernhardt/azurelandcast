@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_bot_channel_email",
+ "properties": {
+  "bot_name": {
+   "effect": "replace"
+  },
+  "email_address": {
+   "effect": "update"
+  },
+  "email_password": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "magic_code": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

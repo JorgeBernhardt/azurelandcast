@@ -1,0 +1,24 @@
+{
+ "name": "azurerm_cognitive_account_connection_api_key",
+ "since": "4.81.0",
+ "properties": {
+  "api_key": {
+   "effect": "update"
+  },
+  "category": {
+   "effect": "replace"
+  },
+  "cognitive_account_id": {
+   "effect": "replace"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "target": {
+   "effect": "update"
+  }
+ }
+}

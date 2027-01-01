@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_logic_app_integration_account",
+ "properties": {
+  "integration_service_environment_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

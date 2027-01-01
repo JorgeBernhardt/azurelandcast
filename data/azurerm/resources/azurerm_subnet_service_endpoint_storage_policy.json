@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_subnet_service_endpoint_storage_policy",
+ "properties": {
+  "definition": {
+   "effect": "update"
+  },
+  "definition.description": {
+   "effect": "update"
+  },
+  "definition.name": {
+   "effect": "update"
+  },
+  "definition.service": {
+   "effect": "update"
+  },
+  "definition.service_resources": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

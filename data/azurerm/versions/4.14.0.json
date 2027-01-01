@@ -1,0 +1,23 @@
+{
+ "version": "4.14.0",
+ "newResources": [
+  "azurerm_cognitive_account_rai_blocklist",
+  "azurerm_fabric_capacity"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_search_service",
+   "property": "network_rule_bypass_option",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "managed_resource_group",
+   "from": "replace"
+  }
+ ],
+ "changed": []
+}

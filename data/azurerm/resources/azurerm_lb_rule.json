@@ -1,0 +1,54 @@
+{
+ "name": "azurerm_lb_rule",
+ "properties": {
+  "backend_address_pool_ids": {
+   "effect": "update"
+  },
+  "backend_port": {
+   "effect": "update"
+  },
+  "disable_outbound_snat": {
+   "effect": "update"
+  },
+  "enable_floating_ip": {
+   "effect": "update",
+   "removed": "4.42.0"
+  },
+  "enable_tcp_reset": {
+   "effect": "update",
+   "removed": "4.42.0"
+  },
+  "floating_ip_enabled": {
+   "effect": "update",
+   "since": "4.42.0"
+  },
+  "frontend_ip_configuration_name": {
+   "effect": "update"
+  },
+  "frontend_port": {
+   "effect": "update"
+  },
+  "idle_timeout_in_minutes": {
+   "effect": "update"
+  },
+  "load_distribution": {
+   "effect": "update"
+  },
+  "loadbalancer_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "probe_id": {
+   "effect": "update"
+  },
+  "protocol": {
+   "effect": "update"
+  },
+  "tcp_reset_enabled": {
+   "effect": "update",
+   "since": "4.42.0"
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_analysis_services_server",
+ "properties": {
+  "admin_users": {
+   "effect": "update"
+  },
+  "backup_blob_container_uri": {
+   "effect": "update"
+  },
+  "ipv4_firewall_rule": {
+   "effect": "update"
+  },
+  "ipv4_firewall_rule.name": {
+   "effect": "update"
+  },
+  "ipv4_firewall_rule.range_end": {
+   "effect": "update"
+  },
+  "ipv4_firewall_rule.range_start": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "power_bi_service_enabled": {
+   "effect": "update"
+  },
+  "querypool_connection_mode": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

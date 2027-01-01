@@ -1,0 +1,24 @@
+{
+ "name": "azurerm_data_protection_backup_instance_postgresql",
+ "properties": {
+  "backup_policy_id": {
+   "effect": "update"
+  },
+  "database_credential_key_vault_secret_id": {
+   "effect": "update"
+  },
+  "database_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "vault_id": {
+   "effect": "replace"
+  }
+ },
+ "removed": "5.0.0"
+}

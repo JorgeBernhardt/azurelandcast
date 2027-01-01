@@ -1,0 +1,101 @@
+{
+ "name": "azurerm_signalr_service",
+ "properties": {
+  "aad_auth_enabled": {
+   "effect": "update"
+  },
+  "connectivity_logs_enabled": {
+   "effect": "update"
+  },
+  "cors": {
+   "effect": "update"
+  },
+  "cors.allowed_origins": {
+   "effect": "update"
+  },
+  "http_request_logs_enabled": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "live_trace": {
+   "effect": "update"
+  },
+  "live_trace.connectivity_logs_enabled": {
+   "effect": "update"
+  },
+  "live_trace.enabled": {
+   "effect": "update"
+  },
+  "live_trace.http_request_logs_enabled": {
+   "effect": "update"
+  },
+  "live_trace.messaging_logs_enabled": {
+   "effect": "update"
+  },
+  "local_auth_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "messaging_logs_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "serverless_connection_timeout_in_seconds": {
+   "effect": "update"
+  },
+  "service_mode": {
+   "effect": "update"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "sku.capacity": {
+   "effect": "update"
+  },
+  "sku.name": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "tls_client_cert_enabled": {
+   "effect": "update"
+  },
+  "upstream_endpoint": {
+   "effect": "update"
+  },
+  "upstream_endpoint.category_pattern": {
+   "effect": "update"
+  },
+  "upstream_endpoint.event_pattern": {
+   "effect": "update"
+  },
+  "upstream_endpoint.hub_pattern": {
+   "effect": "update"
+  },
+  "upstream_endpoint.url_template": {
+   "effect": "update"
+  },
+  "upstream_endpoint.user_assigned_identity_id": {
+   "effect": "update"
+  }
+ }
+}

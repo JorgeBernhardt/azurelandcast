@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_chaos_studio_capability",
+ "properties": {
+  "capability_type": {
+   "effect": "replace"
+  },
+  "chaos_studio_target_id": {
+   "effect": "replace"
+  }
+ }
+}

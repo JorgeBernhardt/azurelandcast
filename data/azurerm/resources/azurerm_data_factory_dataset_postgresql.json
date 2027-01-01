@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_data_factory_dataset_postgresql",
+ "properties": {
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "folder": {
+   "effect": "update"
+  },
+  "linked_service_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "schema_column": {
+   "effect": "update"
+  },
+  "schema_column.description": {
+   "effect": "update"
+  },
+  "schema_column.name": {
+   "effect": "update"
+  },
+  "schema_column.type": {
+   "effect": "update"
+  },
+  "table_name": {
+   "effect": "update"
+  }
+ }
+}

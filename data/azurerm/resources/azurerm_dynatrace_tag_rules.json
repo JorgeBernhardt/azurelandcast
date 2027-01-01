@@ -1,0 +1,118 @@
+{
+ "name": "azurerm_dynatrace_tag_rules",
+ "since": "4.15.0",
+ "properties": {
+  "filtering_tag.action": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.27.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "filtering_tag.name": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.27.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "filtering_tag.value": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.27.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "log_rule": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.27.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "log_rule.filtering_tag": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.27.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "log_rule.send_activity_logs_enabled": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.27.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "log_rule.send_azure_active_directory_logs_enabled": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.27.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "log_rule.send_subscription_logs_enabled": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.27.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "metric_rule": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.27.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "metric_rule.filtering_tag": {
+   "effect": "update"
+  },
+  "metric_rule.sending_metrics_enabled": {
+   "effect": "update",
+   "since": "4.31.0"
+  },
+  "monitor_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

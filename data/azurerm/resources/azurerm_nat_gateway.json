@@ -1,0 +1,34 @@
+{
+ "name": "azurerm_nat_gateway",
+ "properties": {
+  "idle_timeout_in_minutes": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.67.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

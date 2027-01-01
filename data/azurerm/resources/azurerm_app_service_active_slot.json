@@ -1,0 +1,15 @@
+{
+ "name": "azurerm_app_service_active_slot",
+ "properties": {
+  "app_service_name": {
+   "effect": "replace"
+  },
+  "app_service_slot_name": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ },
+ "removed": "5.0.0"
+}

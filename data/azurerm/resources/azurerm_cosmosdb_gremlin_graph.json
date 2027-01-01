@@ -1,0 +1,89 @@
+{
+ "name": "azurerm_cosmosdb_gremlin_graph",
+ "properties": {
+  "account_name": {
+   "effect": "replace"
+  },
+  "analytical_storage_ttl": {
+   "effect": "conditional"
+  },
+  "autoscale_settings": {
+   "effect": "update"
+  },
+  "autoscale_settings.max_throughput": {
+   "effect": "update"
+  },
+  "composite_index.index": {
+   "effect": "update"
+  },
+  "conflict_resolution_policy": {
+   "effect": "replace"
+  },
+  "conflict_resolution_policy.conflict_resolution_path": {
+   "effect": "update"
+  },
+  "conflict_resolution_policy.conflict_resolution_procedure": {
+   "effect": "update"
+  },
+  "conflict_resolution_policy.mode": {
+   "effect": "update"
+  },
+  "database_name": {
+   "effect": "replace"
+  },
+  "default_ttl": {
+   "effect": "update"
+  },
+  "index.order": {
+   "effect": "update"
+  },
+  "index.path": {
+   "effect": "update"
+  },
+  "index_policy": {
+   "effect": "update"
+  },
+  "index_policy.automatic": {
+   "effect": "update"
+  },
+  "index_policy.composite_index": {
+   "effect": "update"
+  },
+  "index_policy.excluded_paths": {
+   "effect": "update"
+  },
+  "index_policy.included_paths": {
+   "effect": "update"
+  },
+  "index_policy.indexing_mode": {
+   "effect": "update"
+  },
+  "index_policy.spatial_index": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "partition_key_path": {
+   "effect": "replace"
+  },
+  "partition_key_version": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "spatial_index.path": {
+   "effect": "update"
+  },
+  "throughput": {
+   "effect": "update"
+  },
+  "unique_key": {
+   "effect": "replace"
+  },
+  "unique_key.paths": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_storage_data_lake_gen2_filesystem",
+ "properties": {
+  "ace": {
+   "effect": "update"
+  },
+  "ace.id": {
+   "effect": "update"
+  },
+  "ace.permissions": {
+   "effect": "update"
+  },
+  "ace.scope": {
+   "effect": "update"
+  },
+  "ace.type": {
+   "effect": "update"
+  },
+  "default_encryption_scope": {
+   "effect": "replace"
+  },
+  "group": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "owner": {
+   "effect": "update"
+  },
+  "properties": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  }
+ }
+}

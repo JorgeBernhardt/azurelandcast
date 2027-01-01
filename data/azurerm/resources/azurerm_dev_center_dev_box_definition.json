@@ -1,0 +1,27 @@
+{
+ "name": "azurerm_dev_center_dev_box_definition",
+ "properties": {
+  "dev_center_id": {
+   "effect": "replace"
+  },
+  "hibernate_support_enabled": {
+   "effect": "update",
+   "since": "4.36.0"
+  },
+  "image_reference_id": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

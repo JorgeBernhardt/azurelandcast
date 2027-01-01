@@ -1,0 +1,165 @@
+{
+ "name": "azurerm_cognitive_account",
+ "properties": {
+  "custom_question_answering_search_service_id": {
+   "effect": "update"
+  },
+  "custom_question_answering_search_service_key": {
+   "effect": "update"
+  },
+  "custom_subdomain_name": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.47.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "customer_managed_key": {
+   "effect": "update"
+  },
+  "customer_managed_key.identity_client_id": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.47.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "customer_managed_key.key_vault_key_id": {
+   "effect": "update"
+  },
+  "dynamic_throttling_enabled": {
+   "effect": "update"
+  },
+  "fqdns": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "kind": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.56.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "local_auth_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "metrics_advisor_aad_client_id": {
+   "effect": "replace"
+  },
+  "metrics_advisor_aad_tenant_id": {
+   "effect": "replace"
+  },
+  "metrics_advisor_super_user_name": {
+   "effect": "replace"
+  },
+  "metrics_advisor_website_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_acls": {
+   "effect": "update"
+  },
+  "network_acls.bypass": {
+   "effect": "update",
+   "since": "4.17.0"
+  },
+  "network_acls.default_action": {
+   "effect": "update"
+  },
+  "network_acls.ip_rules": {
+   "effect": "update"
+  },
+  "network_acls.virtual_network_rules": {
+   "effect": "update"
+  },
+  "network_injection": {
+   "effect": "update",
+   "since": "4.47.0"
+  },
+  "network_injection.scenario": {
+   "effect": "update",
+   "since": "4.47.0"
+  },
+  "network_injection.subnet_id": {
+   "effect": "update",
+   "since": "4.47.0"
+  },
+  "outbound_network_access_restricted": {
+   "effect": "update"
+  },
+  "project_management_enabled": {
+   "effect": "conditional",
+   "since": "4.47.0",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    },
+    {
+     "version": "4.56.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "qna_runtime_endpoint": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "storage": {
+   "effect": "update"
+  },
+  "storage.identity_client_id": {
+   "effect": "update"
+  },
+  "storage.storage_account_id": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_network_rules.ignore_missing_vnet_service_endpoint": {
+   "effect": "update"
+  },
+  "virtual_network_rules.subnet_id": {
+   "effect": "update"
+  }
+ }
+}

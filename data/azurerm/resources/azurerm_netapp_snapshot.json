@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_netapp_snapshot",
+ "properties": {
+  "account_name": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "pool_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "volume_name": {
+   "effect": "replace"
+  }
+ }
+}

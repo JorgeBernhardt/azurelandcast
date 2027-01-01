@@ -1,0 +1,55 @@
+{
+ "name": "azurerm_load_test",
+ "properties": {
+  "description": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.8.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "encryption": {
+   "effect": "replace"
+  },
+  "encryption.identity": {
+   "effect": "replace"
+  },
+  "encryption.key_url": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_id": {
+   "effect": "replace"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.principal_id": {
+   "effect": "update"
+  },
+  "identity.tenant_id": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

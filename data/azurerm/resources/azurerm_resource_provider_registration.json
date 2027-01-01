@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_resource_provider_registration",
+ "properties": {
+  "feature": {
+   "effect": "update"
+  },
+  "feature.name": {
+   "effect": "update"
+  },
+  "feature.registered": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

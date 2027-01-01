@@ -1,0 +1,38 @@
+{
+ "version": "4.57.0",
+ "newResources": [
+  "azurerm_automation_runtime_environment"
+ ],
+ "removedResources": [
+  "azurerm_mobile_network",
+  "azurerm_mobile_network_attached_data_network",
+  "azurerm_mobile_network_data_network",
+  "azurerm_mobile_network_packet_core_control_plane",
+  "azurerm_mobile_network_packet_core_data_plane",
+  "azurerm_mobile_network_service",
+  "azurerm_mobile_network_sim",
+  "azurerm_mobile_network_sim_group",
+  "azurerm_mobile_network_sim_policy",
+  "azurerm_mobile_network_site",
+  "azurerm_mobile_network_slice"
+ ],
+ "added": [
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "gmsa.default_node_pools",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "gmsa.mode",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "node_provisioning_profile",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

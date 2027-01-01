@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_sentinel_data_connector_aws_s3",
+ "properties": {
+  "aws_role_arn": {
+   "effect": "update"
+  },
+  "destination_table": {
+   "effect": "update"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "sqs_urls": {
+   "effect": "update"
+  }
+ }
+}

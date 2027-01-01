@@ -1,0 +1,119 @@
+{
+ "name": "azurerm_synapse_workspace",
+ "properties": {
+  "azure_devops_repo": {
+   "effect": "update"
+  },
+  "azure_devops_repo.account_name": {
+   "effect": "update"
+  },
+  "azure_devops_repo.branch_name": {
+   "effect": "update"
+  },
+  "azure_devops_repo.last_commit_id": {
+   "effect": "update"
+  },
+  "azure_devops_repo.project_name": {
+   "effect": "update"
+  },
+  "azure_devops_repo.repository_name": {
+   "effect": "update"
+  },
+  "azure_devops_repo.root_folder": {
+   "effect": "update"
+  },
+  "azure_devops_repo.tenant_id": {
+   "effect": "update"
+  },
+  "azuread_authentication_only": {
+   "effect": "update"
+  },
+  "compute_subnet_id": {
+   "effect": "replace"
+  },
+  "customer_managed_key": {
+   "effect": "update"
+  },
+  "customer_managed_key.key_name": {
+   "effect": "update"
+  },
+  "customer_managed_key.key_versionless_id": {
+   "effect": "update"
+  },
+  "customer_managed_key.user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "data_exfiltration_protection_enabled": {
+   "effect": "replace"
+  },
+  "github_repo": {
+   "effect": "update"
+  },
+  "github_repo.account_name": {
+   "effect": "update"
+  },
+  "github_repo.branch_name": {
+   "effect": "update"
+  },
+  "github_repo.git_url": {
+   "effect": "update"
+  },
+  "github_repo.last_commit_id": {
+   "effect": "update"
+  },
+  "github_repo.repository_name": {
+   "effect": "update"
+  },
+  "github_repo.root_folder": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "linking_allowed_for_aad_tenant_ids": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_resource_group_name": {
+   "effect": "replace"
+  },
+  "managed_virtual_network_enabled": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "purview_id": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sql_administrator_login": {
+   "effect": "replace"
+  },
+  "sql_administrator_login_password": {
+   "effect": "update"
+  },
+  "sql_identity_control_enabled": {
+   "effect": "update"
+  },
+  "storage_data_lake_gen2_filesystem_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

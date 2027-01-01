@@ -1,0 +1,41 @@
+{
+ "name": "azurerm_spring_cloud_api_portal",
+ "properties": {
+  "api_try_out_enabled": {
+   "effect": "update"
+  },
+  "gateway_ids": {
+   "effect": "update"
+  },
+  "https_only_enabled": {
+   "effect": "update"
+  },
+  "instance_count": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "spring_cloud_service_id": {
+   "effect": "replace"
+  },
+  "sso": {
+   "effect": "update"
+  },
+  "sso.client_id": {
+   "effect": "update"
+  },
+  "sso.client_secret": {
+   "effect": "update"
+  },
+  "sso.issuer_uri": {
+   "effect": "update"
+  },
+  "sso.scope": {
+   "effect": "update"
+  }
+ }
+}

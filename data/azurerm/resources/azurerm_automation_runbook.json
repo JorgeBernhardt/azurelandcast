@@ -1,0 +1,102 @@
+{
+ "name": "azurerm_automation_runbook",
+ "properties": {
+  "automation_account_name": {
+   "effect": "replace"
+  },
+  "content": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "draft": {
+   "effect": "update"
+  },
+  "draft.content_link": {
+   "effect": "update"
+  },
+  "draft.edit_mode_enabled": {
+   "effect": "update"
+  },
+  "draft.output_types": {
+   "effect": "update"
+  },
+  "draft.parameters": {
+   "effect": "update"
+  },
+  "hash.algorithm": {
+   "effect": "update"
+  },
+  "hash.value": {
+   "effect": "update"
+  },
+  "job_schedule": {
+   "effect": "update"
+  },
+  "job_schedule.parameters": {
+   "effect": "update"
+  },
+  "job_schedule.run_on": {
+   "effect": "update"
+  },
+  "job_schedule.schedule_name": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "log_activity_trace_level": {
+   "effect": "update"
+  },
+  "log_progress": {
+   "effect": "update"
+  },
+  "log_verbose": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters.default_value": {
+   "effect": "update"
+  },
+  "parameters.key": {
+   "effect": "update"
+  },
+  "parameters.mandatory": {
+   "effect": "update"
+  },
+  "parameters.position": {
+   "effect": "update"
+  },
+  "parameters.type": {
+   "effect": "update"
+  },
+  "publish_content_link": {
+   "effect": "update"
+  },
+  "publish_content_link.hash": {
+   "effect": "update"
+  },
+  "publish_content_link.uri": {
+   "effect": "update"
+  },
+  "publish_content_link.version": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "runbook_type": {
+   "effect": "replace"
+  },
+  "runtime_environment_name": {
+   "effect": "update",
+   "since": "4.59.0"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

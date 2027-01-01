@@ -1,0 +1,45 @@
+{
+ "name": "azurerm_iothub_endpoint_cosmosdb_account",
+ "properties": {
+  "authentication_type": {
+   "effect": "update"
+  },
+  "container_name": {
+   "effect": "replace"
+  },
+  "database_name": {
+   "effect": "replace"
+  },
+  "endpoint_uri": {
+   "effect": "replace"
+  },
+  "identity_id": {
+   "effect": "update"
+  },
+  "iothub_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "partition_key_name": {
+   "effect": "update"
+  },
+  "partition_key_template": {
+   "effect": "update"
+  },
+  "primary_key": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "secondary_key": {
+   "effect": "update"
+  },
+  "subscription_id": {
+   "effect": "update",
+   "since": "4.42.0"
+  }
+ }
+}

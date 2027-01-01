@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_vpn_server_configuration_policy_group",
+ "properties": {
+  "is_default": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "policy": {
+   "effect": "update"
+  },
+  "policy.name": {
+   "effect": "update"
+  },
+  "policy.type": {
+   "effect": "update"
+  },
+  "policy.value": {
+   "effect": "update"
+  },
+  "priority": {
+   "effect": "update"
+  },
+  "vpn_server_configuration_id": {
+   "effect": "replace"
+  }
+ }
+}

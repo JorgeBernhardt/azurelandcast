@@ -1,0 +1,39 @@
+{
+ "name": "azurerm_sentinel_alert_rule_fusion",
+ "properties": {
+  "alert_rule_template_guid": {
+   "effect": "replace"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace",
+   "removed": "4.9.0"
+  },
+  "source": {
+   "effect": "update"
+  },
+  "source.enabled": {
+   "effect": "update"
+  },
+  "source.name": {
+   "effect": "update"
+  },
+  "source.sub_type": {
+   "effect": "update"
+  },
+  "sub_type.enabled": {
+   "effect": "update"
+  },
+  "sub_type.name": {
+   "effect": "update"
+  },
+  "sub_type.severities_allowed": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "name": "azurerm_cdn_frontdoor_profile",
+ "properties": {
+  "identity": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "identity.identity_ids": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "identity.type": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "log_scrubbing_rule": {
+   "effect": "update",
+   "since": "4.41.0"
+  },
+  "log_scrubbing_rule.match_variable": {
+   "effect": "update",
+   "since": "4.41.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "response_timeout_seconds": {
+   "effect": "update"
+  },
+  "sku_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "name": "azurerm_stream_analytics_job",
+ "properties": {
+  "compatibility_level": {
+   "effect": "update"
+  },
+  "content_storage_policy": {
+   "effect": "update"
+  },
+  "data_locale": {
+   "effect": "update"
+  },
+  "events_late_arrival_max_delay_in_seconds": {
+   "effect": "update"
+  },
+  "events_out_of_order_max_delay_in_seconds": {
+   "effect": "update"
+  },
+  "events_out_of_order_policy": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "job_storage_account": {
+   "effect": "update"
+  },
+  "job_storage_account.account_key": {
+   "effect": "update"
+  },
+  "job_storage_account.account_name": {
+   "effect": "update"
+  },
+  "job_storage_account.authentication_mode": {
+   "effect": "update"
+  },
+  "job_storage_account.tags": {
+   "effect": "update"
+  },
+  "job_storage_account.transformation_query": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "output_error_policy": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "stream_analytics_cluster_id": {
+   "effect": "update"
+  },
+  "streaming_units": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "replace"
+  }
+ }
+}

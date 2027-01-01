@@ -1,0 +1,548 @@
+{
+ "name": "azurerm_orchestrated_virtual_machine_scale_set",
+ "properties": {
+  "additional_capabilities": {
+   "effect": "update"
+  },
+  "additional_capabilities.ultra_ssd_enabled": {
+   "effect": "replace"
+  },
+  "additional_unattend_content.content": {
+   "effect": "replace"
+  },
+  "additional_unattend_content.setting": {
+   "effect": "replace"
+  },
+  "additional_unattend_content.store": {
+   "effect": "update",
+   "removed": "4.75.0"
+  },
+  "additional_unattend_content.url": {
+   "effect": "update",
+   "removed": "4.75.0"
+  },
+  "admin_ssh_key.public_key": {
+   "effect": "update"
+  },
+  "admin_ssh_key.username": {
+   "effect": "update"
+  },
+  "automatic_instance_repair": {
+   "effect": "update"
+  },
+  "automatic_instance_repair.action": {
+   "effect": "update"
+  },
+  "automatic_instance_repair.enabled": {
+   "effect": "update"
+  },
+  "automatic_instance_repair.grace_period": {
+   "effect": "update"
+  },
+  "automatic_zone_rebalancing_enabled": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "boot_diagnostics": {
+   "effect": "update"
+  },
+  "boot_diagnostics.storage_account_uri": {
+   "effect": "update"
+  },
+  "boot_diagnostics.store": {
+   "effect": "update",
+   "since": "4.75.0"
+  },
+  "boot_diagnostics.url": {
+   "effect": "update",
+   "since": "4.75.0"
+  },
+  "capacity_reservation_group_id": {
+   "effect": "replace"
+  },
+  "certificate.store": {
+   "effect": "update",
+   "removed": "4.75.0"
+  },
+  "certificate.url": {
+   "effect": "update",
+   "removed": "4.75.0"
+  },
+  "data_disk": {
+   "effect": "update"
+  },
+  "data_disk.caching": {
+   "effect": "update"
+  },
+  "data_disk.create_option": {
+   "effect": "update"
+  },
+  "data_disk.disk_encryption_set_id": {
+   "effect": "replace"
+  },
+  "data_disk.disk_size_gb": {
+   "effect": "update"
+  },
+  "data_disk.lun": {
+   "effect": "update"
+  },
+  "data_disk.storage_account_type": {
+   "effect": "update"
+  },
+  "data_disk.ultra_ssd_disk_iops_read_write": {
+   "effect": "update"
+  },
+  "data_disk.ultra_ssd_disk_mbps_read_write": {
+   "effect": "update"
+  },
+  "data_disk.write_accelerator_enabled": {
+   "effect": "update"
+  },
+  "diff_disk_settings.option": {
+   "effect": "replace"
+  },
+  "diff_disk_settings.placement": {
+   "effect": "replace"
+  },
+  "encryption_at_host_enabled": {
+   "effect": "update"
+  },
+  "eviction_policy": {
+   "effect": "replace"
+  },
+  "extension": {
+   "effect": "update"
+  },
+  "extension.auto_upgrade_minor_version_enabled": {
+   "effect": "update"
+  },
+  "extension.extensions_to_provision_after_vm_creation": {
+   "effect": "update"
+  },
+  "extension.failure_suppression_enabled": {
+   "effect": "update"
+  },
+  "extension.force_extension_execution_on_change": {
+   "effect": "update"
+  },
+  "extension.name": {
+   "effect": "update"
+  },
+  "extension.protected_settings": {
+   "effect": "update"
+  },
+  "extension.protected_settings_from_key_vault": {
+   "effect": "update"
+  },
+  "extension.publisher": {
+   "effect": "update"
+  },
+  "extension.settings": {
+   "effect": "update"
+  },
+  "extension.type": {
+   "effect": "update"
+  },
+  "extension.type_handler_version": {
+   "effect": "update"
+  },
+  "extension_operations_enabled": {
+   "effect": "replace"
+  },
+  "extensions_time_budget": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "instances": {
+   "effect": "update"
+  },
+  "ip_configuration.application_gateway_backend_address_pool_ids": {
+   "effect": "update"
+  },
+  "ip_configuration.application_security_group_ids": {
+   "effect": "update"
+  },
+  "ip_configuration.load_balancer_backend_address_pool_ids": {
+   "effect": "update"
+  },
+  "ip_configuration.name": {
+   "effect": "update"
+  },
+  "ip_configuration.primary": {
+   "effect": "update"
+  },
+  "ip_configuration.public_ip_address": {
+   "effect": "update"
+  },
+  "ip_configuration.subnet_id": {
+   "effect": "update"
+  },
+  "ip_configuration.version": {
+   "effect": "update"
+  },
+  "ip_tag.tag": {
+   "effect": "replace"
+  },
+  "ip_tag.type": {
+   "effect": "replace"
+  },
+  "license_type": {
+   "effect": "update"
+  },
+  "linux_configuration.admin_password": {
+   "effect": "replace"
+  },
+  "linux_configuration.admin_ssh_key": {
+   "effect": "update"
+  },
+  "linux_configuration.admin_username": {
+   "effect": "replace"
+  },
+  "linux_configuration.computer_name_prefix": {
+   "effect": "replace"
+  },
+  "linux_configuration.disable_password_authentication": {
+   "effect": "update"
+  },
+  "linux_configuration.patch_assessment_mode": {
+   "effect": "update"
+  },
+  "linux_configuration.patch_mode": {
+   "effect": "update"
+  },
+  "linux_configuration.provision_vm_agent": {
+   "effect": "replace"
+  },
+  "linux_configuration.secret": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "max_bid_price": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_api_version": {
+   "effect": "update",
+   "since": "4.37.0"
+  },
+  "network_interface": {
+   "effect": "update"
+  },
+  "network_interface.auxiliary_mode": {
+   "effect": "update",
+   "since": "4.37.0"
+  },
+  "network_interface.auxiliary_sku": {
+   "effect": "update",
+   "since": "4.37.0"
+  },
+  "network_interface.dns_servers": {
+   "effect": "update"
+  },
+  "network_interface.enable_accelerated_networking": {
+   "effect": "update"
+  },
+  "network_interface.enable_ip_forwarding": {
+   "effect": "update"
+  },
+  "network_interface.ip_configuration": {
+   "effect": "update"
+  },
+  "network_interface.name": {
+   "effect": "replace"
+  },
+  "network_interface.network_security_group_id": {
+   "effect": "update"
+  },
+  "network_interface.primary": {
+   "effect": "update"
+  },
+  "network_interface.tags": {
+   "effect": "update",
+   "since": "4.81.0"
+  },
+  "os_disk": {
+   "effect": "update"
+  },
+  "os_disk.caching": {
+   "effect": "update"
+  },
+  "os_disk.diff_disk_settings": {
+   "effect": "replace"
+  },
+  "os_disk.disk_encryption_set_id": {
+   "effect": "replace"
+  },
+  "os_disk.disk_size_gb": {
+   "effect": "update"
+  },
+  "os_disk.storage_account_type": {
+   "effect": "replace"
+  },
+  "os_disk.write_accelerator_enabled": {
+   "effect": "update"
+  },
+  "os_profile": {
+   "effect": "update"
+  },
+  "os_profile.custom_data": {
+   "effect": "update"
+  },
+  "os_profile.linux_configuration": {
+   "effect": "update"
+  },
+  "os_profile.windows_configuration": {
+   "effect": "update"
+  },
+  "plan": {
+   "effect": "replace"
+  },
+  "plan.name": {
+   "effect": "replace"
+  },
+  "plan.product": {
+   "effect": "replace"
+  },
+  "plan.publisher": {
+   "effect": "replace"
+  },
+  "platform_fault_domain_count": {
+   "effect": "replace"
+  },
+  "priority": {
+   "effect": "replace"
+  },
+  "priority_mix": {
+   "effect": "update"
+  },
+  "priority_mix.base_regular_count": {
+   "effect": "update"
+  },
+  "priority_mix.regular_percentage_above_base": {
+   "effect": "update"
+  },
+  "protected_settings_from_key_vault.secret_url": {
+   "effect": "update"
+  },
+  "protected_settings_from_key_vault.source_vault_id": {
+   "effect": "update"
+  },
+  "proximity_placement_group_id": {
+   "effect": "replace"
+  },
+  "public_ip_address.domain_name_label": {
+   "effect": "update"
+  },
+  "public_ip_address.idle_timeout_in_minutes": {
+   "effect": "update"
+  },
+  "public_ip_address.ip_tag": {
+   "effect": "replace"
+  },
+  "public_ip_address.name": {
+   "effect": "update"
+  },
+  "public_ip_address.public_ip_prefix_id": {
+   "effect": "replace"
+  },
+  "public_ip_address.sku_name": {
+   "effect": "replace"
+  },
+  "public_ip_address.version": {
+   "effect": "replace"
+  },
+  "resilient_virtual_machine_creation_enabled": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "resilient_virtual_machine_deletion_enabled": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "rolling_upgrade_policy": {
+   "effect": "replace",
+   "since": "4.26.0"
+  },
+  "rolling_upgrade_policy.cross_zone_upgrades_enabled": {
+   "effect": "update",
+   "since": "4.26.0"
+  },
+  "rolling_upgrade_policy.max_batch_instance_percent": {
+   "effect": "update",
+   "since": "4.26.0"
+  },
+  "rolling_upgrade_policy.max_unhealthy_instance_percent": {
+   "effect": "update",
+   "since": "4.26.0"
+  },
+  "rolling_upgrade_policy.max_unhealthy_upgraded_instance_percent": {
+   "effect": "update",
+   "since": "4.26.0"
+  },
+  "rolling_upgrade_policy.maximum_surge_instances_enabled": {
+   "effect": "update",
+   "since": "4.26.0"
+  },
+  "rolling_upgrade_policy.pause_time_between_batches": {
+   "effect": "update",
+   "since": "4.26.0"
+  },
+  "rolling_upgrade_policy.prioritize_unhealthy_instances_enabled": {
+   "effect": "update",
+   "since": "4.26.0"
+  },
+  "secret.certificate": {
+   "effect": "update"
+  },
+  "secret.key_vault_id": {
+   "effect": "update"
+  },
+  "single_placement_group": {
+   "effect": "update"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "sku_profile": {
+   "effect": "conditional",
+   "since": "4.8.0",
+   "changes": [
+    {
+     "version": "4.75.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "sku_profile.allocation_strategy": {
+   "effect": "update",
+   "since": "4.8.0"
+  },
+  "sku_profile.virtual_machine_size": {
+   "effect": "update",
+   "since": "4.75.0"
+  },
+  "sku_profile.vm_sizes": {
+   "effect": "update",
+   "since": "4.8.0",
+   "removed": "4.75.0"
+  },
+  "source_image_id": {
+   "effect": "update"
+  },
+  "source_image_reference": {
+   "effect": "update"
+  },
+  "source_image_reference.offer": {
+   "effect": "replace"
+  },
+  "source_image_reference.publisher": {
+   "effect": "replace"
+  },
+  "source_image_reference.sku": {
+   "effect": "update"
+  },
+  "source_image_reference.version": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "termination_notification": {
+   "effect": "update"
+  },
+  "termination_notification.enabled": {
+   "effect": "update"
+  },
+  "termination_notification.timeout": {
+   "effect": "update"
+  },
+  "upgrade_mode": {
+   "effect": "replace",
+   "since": "4.26.0"
+  },
+  "user_data_base64": {
+   "effect": "update"
+  },
+  "virtual_machine_size.name": {
+   "effect": "update",
+   "since": "4.75.0"
+  },
+  "virtual_machine_size.rank": {
+   "effect": "update",
+   "since": "4.75.0"
+  },
+  "windows_configuration.additional_unattend_content": {
+   "effect": "replace"
+  },
+  "windows_configuration.admin_password": {
+   "effect": "replace"
+  },
+  "windows_configuration.admin_username": {
+   "effect": "replace"
+  },
+  "windows_configuration.computer_name_prefix": {
+   "effect": "replace"
+  },
+  "windows_configuration.enable_automatic_updates": {
+   "effect": "update"
+  },
+  "windows_configuration.hotpatching_enabled": {
+   "effect": "update"
+  },
+  "windows_configuration.patch_assessment_mode": {
+   "effect": "update"
+  },
+  "windows_configuration.patch_mode": {
+   "effect": "update"
+  },
+  "windows_configuration.provision_vm_agent": {
+   "effect": "replace"
+  },
+  "windows_configuration.secret": {
+   "effect": "update"
+  },
+  "windows_configuration.timezone": {
+   "effect": "update"
+  },
+  "windows_configuration.winrm_listener": {
+   "effect": "replace"
+  },
+  "winrm_listener.certificate_url": {
+   "effect": "replace"
+  },
+  "winrm_listener.protocol": {
+   "effect": "replace"
+  },
+  "zone_balance": {
+   "effect": "replace"
+  },
+  "zones": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.3.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": true
+    }
+   ]
+  }
+ }
+}

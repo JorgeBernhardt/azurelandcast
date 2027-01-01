@@ -1,0 +1,103 @@
+{
+ "version": "4.75.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "backend_http_settings.certificate_chain_validation_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "backend_http_settings.sni_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "backend_http_settings.sni_validation_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_linked_service_mysql",
+   "property": "driver_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "boot_diagnostics.store",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "boot_diagnostics.url",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "sku_profile.virtual_machine_size",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "virtual_machine_size.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "virtual_machine_size.rank",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_recovery_services_vault",
+   "property": "monitoring.alerts_for_all_failover_issues_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_recovery_services_vault",
+   "property": "monitoring.alerts_for_all_replication_issues_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_recovery_services_vault",
+   "property": "monitoring.email_notifications_for_site_recovery_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "additional_unattend_content.store",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "additional_unattend_content.url",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "certificate.store",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "certificate.url",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "sku_profile.vm_sizes",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "sku_profile",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": false
+  }
+ ]
+}

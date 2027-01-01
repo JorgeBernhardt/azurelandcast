@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_chaos_studio_target",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "target_resource_id": {
+   "effect": "replace"
+  },
+  "target_type": {
+   "effect": "replace"
+  }
+ }
+}

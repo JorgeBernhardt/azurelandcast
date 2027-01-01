@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_synapse_workspace_key",
+ "properties": {
+  "active": {
+   "effect": "update"
+  },
+  "customer_managed_key_name": {
+   "effect": "update"
+  },
+  "customer_managed_key_versionless_id": {
+   "effect": "update"
+  },
+  "synapse_workspace_id": {
+   "effect": "update"
+  }
+ }
+}

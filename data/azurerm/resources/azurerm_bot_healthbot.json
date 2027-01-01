@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_bot_healthbot",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.29.0"
+}

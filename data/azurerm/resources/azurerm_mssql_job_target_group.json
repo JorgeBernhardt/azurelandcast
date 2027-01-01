@@ -1,0 +1,30 @@
+{
+ "name": "azurerm_mssql_job_target_group",
+ "since": "4.17.0",
+ "properties": {
+  "job_agent_id": {
+   "effect": "replace"
+  },
+  "job_target": {
+   "effect": "update"
+  },
+  "job_target.database_name": {
+   "effect": "update"
+  },
+  "job_target.elastic_pool_name": {
+   "effect": "update"
+  },
+  "job_target.job_credential_id": {
+   "effect": "update"
+  },
+  "job_target.membership_type": {
+   "effect": "update"
+  },
+  "job_target.server_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

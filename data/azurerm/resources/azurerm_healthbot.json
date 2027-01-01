@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_healthbot",
+ "since": "4.29.0",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.56.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

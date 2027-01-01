@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_cdn_frontdoor_custom_domain_association",
+ "properties": {
+  "cdn_frontdoor_custom_domain_id": {
+   "effect": "replace"
+  },
+  "cdn_frontdoor_route_ids": {
+   "effect": "update"
+  }
+ }
+}

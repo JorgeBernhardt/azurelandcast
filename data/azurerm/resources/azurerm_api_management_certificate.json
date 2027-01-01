@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_api_management_certificate",
+ "properties": {
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "data": {
+   "effect": "update"
+  },
+  "key_vault_identity_client_id": {
+   "effect": "update"
+  },
+  "key_vault_secret_id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "password": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

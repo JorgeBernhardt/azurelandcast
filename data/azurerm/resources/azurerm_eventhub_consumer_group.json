@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_eventhub_consumer_group",
+ "properties": {
+  "eventhub_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "namespace_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "user_metadata": {
+   "effect": "update"
+  }
+ }
+}

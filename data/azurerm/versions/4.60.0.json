@@ -1,0 +1,44 @@
+{
+ "version": "4.60.0",
+ "newResources": [
+  "azurerm_api_management_workspace_named_value",
+  "azurerm_data_factory_linked_service_sql_managed_instance",
+  "azurerm_managed_redis_access_policy_assignment"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_postgresql_flexible_server",
+   "property": "cluster",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_postgresql_flexible_server",
+   "property": "cluster.default_database_name",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_postgresql_flexible_server",
+   "property": "cluster.size",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_federated_identity_credential",
+   "property": "resource_group_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance_transparent_data_encryption",
+   "property": "managed_hsm_key_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_mssql_server_transparent_data_encryption",
+   "property": "managed_hsm_key_id",
+   "from": "update"
+  }
+ ],
+ "changed": []
+}

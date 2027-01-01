@@ -1,0 +1,14 @@
+{
+ "version": "4.64.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [],
+ "removed": [
+  {
+   "resource": "azurerm_recovery_services_vault",
+   "property": "soft_delete_enabled",
+   "from": "update"
+  }
+ ],
+ "changed": []
+}

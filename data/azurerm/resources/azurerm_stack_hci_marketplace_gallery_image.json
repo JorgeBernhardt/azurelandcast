@@ -1,0 +1,45 @@
+{
+ "name": "azurerm_stack_hci_marketplace_gallery_image",
+ "since": "4.8.0",
+ "properties": {
+  "custom_location_id": {
+   "effect": "replace"
+  },
+  "hyperv_generation": {
+   "effect": "replace"
+  },
+  "identifier": {
+   "effect": "replace"
+  },
+  "identifier.offer": {
+   "effect": "replace"
+  },
+  "identifier.publisher": {
+   "effect": "replace"
+  },
+  "identifier.sku": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "os_type": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "storage_path_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "version": {
+   "effect": "replace"
+  }
+ }
+}

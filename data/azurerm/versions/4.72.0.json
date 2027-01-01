@@ -1,0 +1,45 @@
+{
+ "version": "4.72.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_cdn_frontdoor_custom_domain",
+   "property": "cipher_suite.custom_ciphers",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_custom_domain",
+   "property": "cipher_suite.type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_custom_domain",
+   "property": "custom_ciphers.tls12",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_custom_domain",
+   "property": "custom_ciphers.tls13",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_custom_domain",
+   "property": "tls.cipher_suite",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_custom_domain",
+   "property": "tls.minimum_version",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_cdn_frontdoor_custom_domain",
+   "property": "tls.minimum_tls_version",
+   "from": "update"
+  }
+ ],
+ "changed": []
+}

@@ -1,0 +1,268 @@
+{
+ "version": "4.15.0",
+ "newResources": [
+  "azurerm_arc_kubernetes_provisioned_cluster",
+  "azurerm_dynatrace_tag_rules",
+  "azurerm_machine_learning_workspace_network_outbound_rule_private_endpoint",
+  "azurerm_machine_learning_workspace_network_outbound_rule_service_tag",
+  "azurerm_mysql_flexible_server_active_directory_administrator"
+ ],
+ "removedResources": [
+  "azurerm_mysql_flexible_server_aad_administrator"
+ ],
+ "added": [
+  {
+   "resource": "azurerm_batch_pool",
+   "property": "security_profile",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_batch_pool",
+   "property": "security_profile.host_encryption_enabled",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_batch_pool",
+   "property": "security_profile.secure_boot_enabled",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_batch_pool",
+   "property": "security_profile.security_type",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_batch_pool",
+   "property": "security_profile.vtpm_enabled",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_profile",
+   "property": "identity",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_profile",
+   "property": "identity.identity_ids",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_profile",
+   "property": "identity.type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_healthcare_dicom",
+   "property": "cors",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_healthcare_dicom",
+   "property": "cors.allow_credentials",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_healthcare_dicom",
+   "property": "cors.allowed_headers",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_healthcare_dicom",
+   "property": "cors.allowed_methods",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_healthcare_dicom",
+   "property": "cors.allowed_origins",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_healthcare_dicom",
+   "property": "cors.max_age_in_seconds",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_healthcare_dicom",
+   "property": "data_partitions_enabled",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_healthcare_dicom",
+   "property": "encryption_key_url",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_healthcare_dicom",
+   "property": "storage",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_healthcare_dicom",
+   "property": "storage.file_system_name",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_healthcare_dicom",
+   "property": "storage.storage_account_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_kubernetes_flux_configuration",
+   "property": "kustomizations.post_build",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_flux_configuration",
+   "property": "kustomizations.wait",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_flux_configuration",
+   "property": "post_build.substitute",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_flux_configuration",
+   "property": "post_build.substitute_from",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_flux_configuration",
+   "property": "substitute_from.kind",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_flux_configuration",
+   "property": "substitute_from.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_flux_configuration",
+   "property": "substitute_from.optional",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_function_app",
+   "property": "vnet_image_pull_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "azure_active_directory_administrator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "azure_active_directory_administrator.azuread_authentication_only_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "azure_active_directory_administrator.login_username",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "azure_active_directory_administrator.object_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "azure_active_directory_administrator.principal_type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "azure_active_directory_administrator.tenant_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_server_transparent_data_encryption",
+   "property": "managed_hsm_key_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_resource_group_cost_management_export",
+   "property": "file_format",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "network_interface.recovery_load_balancer_backend_address_pool_ids",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_static_web_app",
+   "property": "repository_branch",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_static_web_app",
+   "property": "repository_token",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_static_web_app",
+   "property": "repository_url",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_subscription_cost_management_export",
+   "property": "file_format",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_virtual_network",
+   "property": "private_endpoint_vnet_policies",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_function_app",
+   "property": "vnet_image_pull_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_express_route_connection",
+   "property": "private_link_fast_path_enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance_transparent_data_encryption",
+   "property": "managed_hsm_key_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "logging_storage_account",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "logging_storage_account.container_name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "logging_storage_account.name",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "subnet_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_security_center_contact",
+   "property": "name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  }
+ ]
+}

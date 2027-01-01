@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_cdn_frontdoor_rule_set",
+ "properties": {
+  "cdn_frontdoor_profile_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

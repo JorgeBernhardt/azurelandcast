@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_synapse_integration_runtime_azure",
+ "properties": {
+  "compute_type": {
+   "effect": "update"
+  },
+  "core_count": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "synapse_workspace_id": {
+   "effect": "replace"
+  },
+  "time_to_live_min": {
+   "effect": "update"
+  }
+ }
+}

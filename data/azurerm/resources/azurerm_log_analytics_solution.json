@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_log_analytics_solution",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "plan": {
+   "effect": "update"
+  },
+  "product": {
+   "effect": "replace"
+  },
+  "promotion_code": {
+   "effect": "replace"
+  },
+  "publisher": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "solution_name": {
+   "effect": "conditional"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "workspace_name": {
+   "effect": "replace"
+  },
+  "workspace_resource_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_container_app_environment_certificate",
+ "properties": {
+  "certificate_blob_base64": {
+   "effect": "replace"
+  },
+  "certificate_key_vault": {
+   "effect": "replace",
+   "since": "4.55.0"
+  },
+  "certificate_key_vault.identity": {
+   "effect": "replace",
+   "since": "4.55.0"
+  },
+  "certificate_key_vault.key_vault_secret_id": {
+   "effect": "replace",
+   "since": "4.55.0"
+  },
+  "certificate_password": {
+   "effect": "replace"
+  },
+  "container_app_environment_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

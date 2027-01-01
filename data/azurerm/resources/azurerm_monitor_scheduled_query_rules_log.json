@@ -1,0 +1,47 @@
+{
+ "name": "azurerm_monitor_scheduled_query_rules_log",
+ "properties": {
+  "authorized_resource_ids": {
+   "effect": "update"
+  },
+  "criteria": {
+   "effect": "update"
+  },
+  "criteria.dimension": {
+   "effect": "update"
+  },
+  "criteria.metric_name": {
+   "effect": "update"
+  },
+  "data_source_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "dimension.name": {
+   "effect": "update"
+  },
+  "dimension.operator": {
+   "effect": "update"
+  },
+  "dimension.values": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

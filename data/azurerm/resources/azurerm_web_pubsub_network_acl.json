@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_web_pubsub_network_acl",
+ "properties": {
+  "default_action": {
+   "effect": "update"
+  },
+  "private_endpoint": {
+   "effect": "update"
+  },
+  "private_endpoint.allowed_request_types": {
+   "effect": "update"
+  },
+  "private_endpoint.denied_request_types": {
+   "effect": "update"
+  },
+  "private_endpoint.id": {
+   "effect": "update"
+  },
+  "public_network": {
+   "effect": "update"
+  },
+  "public_network.allowed_request_types": {
+   "effect": "update"
+  },
+  "public_network.denied_request_types": {
+   "effect": "update"
+  },
+  "web_pubsub_id": {
+   "effect": "replace"
+  }
+ }
+}

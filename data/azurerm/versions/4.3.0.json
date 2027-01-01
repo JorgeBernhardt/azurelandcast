@@ -1,0 +1,82 @@
+{
+ "version": "4.3.0",
+ "newResources": [
+  "azurerm_advisor_suppresion",
+  "azurerm_data_protection_backup_policy_mysql_flexible_server",
+  "azurerm_key_vault_managed_hardware_security_module_key_rotation_policy",
+  "azurerm_stack_hci_deployment_setting",
+  "azurerm_stack_hci_storage_path"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_shared_image",
+   "property": "disk_controller_type_nvme_enabled",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_static_web_app",
+   "property": "public_network_access_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "zones",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_orchestrated_virtual_machine_scale_set",
+   "property": "zones",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_spring_cloud_gateway",
+   "property": "environment_variables",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_spring_cloud_gateway",
+   "property": "sensitive_environment_variables",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_storage_blob",
+   "property": "source",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_storage_object_replication",
+   "property": "rules.destination_container_name",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_object_replication",
+   "property": "rules.source_container_name",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "zones",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": true
+  }
+ ]
+}

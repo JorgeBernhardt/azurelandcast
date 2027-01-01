@@ -1,0 +1,113 @@
+{
+ "name": "azurerm_sentinel_threat_intelligence_indicator",
+ "properties": {
+  "confidence": {
+   "effect": "update"
+  },
+  "created_by": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "5.0.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "display_name": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "5.0.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "extension": {
+   "effect": "update"
+  },
+  "external_reference": {
+   "effect": "update"
+  },
+  "external_reference.description": {
+   "effect": "update"
+  },
+  "external_reference.hashes": {
+   "effect": "update"
+  },
+  "external_reference.source_name": {
+   "effect": "update"
+  },
+  "external_reference.url": {
+   "effect": "update"
+  },
+  "granular_marking": {
+   "effect": "update"
+  },
+  "granular_marking.language": {
+   "effect": "update"
+  },
+  "granular_marking.marking_ref": {
+   "effect": "update"
+  },
+  "granular_marking.selectors": {
+   "effect": "update"
+  },
+  "kill_chain_phase": {
+   "effect": "update"
+  },
+  "kill_chain_phase.name": {
+   "effect": "update"
+  },
+  "language": {
+   "effect": "update"
+  },
+  "object_marking_refs": {
+   "effect": "update"
+  },
+  "pattern": {
+   "effect": "update"
+  },
+  "pattern_type": {
+   "effect": "update"
+  },
+  "pattern_version": {
+   "effect": "update"
+  },
+  "revoked": {
+   "effect": "update"
+  },
+  "source": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "threat_types": {
+   "effect": "update"
+  },
+  "validate_from_utc": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "5.0.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "validate_until_utc": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

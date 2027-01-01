@@ -1,0 +1,34 @@
+{
+ "name": "azurerm_storage_table",
+ "properties": {
+  "access_policy.expiry": {
+   "effect": "update"
+  },
+  "access_policy.permissions": {
+   "effect": "update"
+  },
+  "access_policy.start": {
+   "effect": "update"
+  },
+  "acl": {
+   "effect": "update"
+  },
+  "acl.access_policy": {
+   "effect": "update"
+  },
+  "acl.id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "storage_account_id": {
+   "effect": "replace",
+   "since": "4.77.0"
+  },
+  "storage_account_name": {
+   "effect": "replace",
+   "removed": "5.0.0"
+  }
+ }
+}

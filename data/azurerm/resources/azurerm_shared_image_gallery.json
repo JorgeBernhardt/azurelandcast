@@ -1,0 +1,41 @@
+{
+ "name": "azurerm_shared_image_gallery",
+ "properties": {
+  "community_gallery.eula": {
+   "effect": "replace"
+  },
+  "community_gallery.prefix": {
+   "effect": "replace"
+  },
+  "community_gallery.publisher_email": {
+   "effect": "replace"
+  },
+  "community_gallery.publisher_uri": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sharing": {
+   "effect": "replace"
+  },
+  "sharing.community_gallery": {
+   "effect": "replace"
+  },
+  "sharing.permission": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

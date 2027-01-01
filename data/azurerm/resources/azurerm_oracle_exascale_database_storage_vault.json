@@ -1,0 +1,39 @@
+{
+ "name": "azurerm_oracle_exascale_database_storage_vault",
+ "since": "4.49.0",
+ "properties": {
+  "additional_flash_cache_percentage": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "replace"
+  },
+  "display_name": {
+   "effect": "replace"
+  },
+  "high_capacity_database_storage": {
+   "effect": "replace"
+  },
+  "high_capacity_database_storage.total_size_in_gb": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "time_zone": {
+   "effect": "replace"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

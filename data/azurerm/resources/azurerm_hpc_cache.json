@@ -1,0 +1,147 @@
+{
+ "name": "azurerm_hpc_cache",
+ "properties": {
+  "access_rule.access": {
+   "effect": "update"
+  },
+  "access_rule.anonymous_gid": {
+   "effect": "update"
+  },
+  "access_rule.anonymous_uid": {
+   "effect": "update"
+  },
+  "access_rule.filter": {
+   "effect": "update"
+  },
+  "access_rule.root_squash_enabled": {
+   "effect": "update"
+  },
+  "access_rule.scope": {
+   "effect": "update"
+  },
+  "access_rule.submount_access_enabled": {
+   "effect": "update"
+  },
+  "access_rule.suid_enabled": {
+   "effect": "update"
+  },
+  "automatically_rotate_key_to_latest_enabled": {
+   "effect": "update"
+  },
+  "bind.dn": {
+   "effect": "update"
+  },
+  "bind.password": {
+   "effect": "update"
+  },
+  "cache_size_in_gb": {
+   "effect": "replace"
+  },
+  "default_access_policy": {
+   "effect": "update"
+  },
+  "default_access_policy.access_rule": {
+   "effect": "update"
+  },
+  "directory_active_directory": {
+   "effect": "update"
+  },
+  "directory_active_directory.cache_netbios_name": {
+   "effect": "update"
+  },
+  "directory_active_directory.dns_primary_ip": {
+   "effect": "update"
+  },
+  "directory_active_directory.dns_secondary_ip": {
+   "effect": "update"
+  },
+  "directory_active_directory.domain_name": {
+   "effect": "update"
+  },
+  "directory_active_directory.domain_netbios_name": {
+   "effect": "update"
+  },
+  "directory_active_directory.password": {
+   "effect": "update"
+  },
+  "directory_active_directory.username": {
+   "effect": "update"
+  },
+  "directory_flat_file": {
+   "effect": "update"
+  },
+  "directory_flat_file.group_file_uri": {
+   "effect": "update"
+  },
+  "directory_flat_file.password_file_uri": {
+   "effect": "update"
+  },
+  "directory_ldap": {
+   "effect": "update"
+  },
+  "directory_ldap.base_dn": {
+   "effect": "update"
+  },
+  "directory_ldap.bind": {
+   "effect": "update"
+  },
+  "directory_ldap.certificate_validation_uri": {
+   "effect": "update"
+  },
+  "directory_ldap.download_certificate_automatically": {
+   "effect": "update"
+  },
+  "directory_ldap.encrypted": {
+   "effect": "update"
+  },
+  "directory_ldap.server": {
+   "effect": "update"
+  },
+  "dns": {
+   "effect": "update"
+  },
+  "dns.search_domain": {
+   "effect": "update"
+  },
+  "dns.servers": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "replace"
+  },
+  "identity.identity_ids": {
+   "effect": "replace"
+  },
+  "identity.type": {
+   "effect": "replace"
+  },
+  "key_vault_key_id": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "mtu": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "ntp_server": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ },
+ "removed": "5.0.0"
+}

@@ -1,0 +1,123 @@
+{
+ "name": "azurerm_mongo_cluster",
+ "since": "4.9.0",
+ "properties": {
+  "administrator_password": {
+   "effect": "update"
+  },
+  "administrator_username": {
+   "effect": "replace"
+  },
+  "authentication_methods": {
+   "effect": "update",
+   "since": "4.55.0"
+  },
+  "compute_tier": {
+   "effect": "update"
+  },
+  "cosmos_db_network_bypass_enabled": {
+   "effect": "update",
+   "since": "5.6.0"
+  },
+  "create_mode": {
+   "effect": "replace",
+   "changelog": [
+    "4.37.0"
+   ],
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    },
+    {
+     "version": "4.55.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "customer_managed_key": {
+   "effect": "replace",
+   "since": "4.55.0"
+  },
+  "customer_managed_key.key_vault_key_id": {
+   "effect": "update",
+   "since": "4.55.0"
+  },
+  "customer_managed_key.user_assigned_identity_id": {
+   "effect": "update",
+   "since": "4.55.0"
+  },
+  "data_api_mode_enabled": {
+   "effect": "update",
+   "since": "4.55.0"
+  },
+  "high_availability_mode": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "conditional",
+   "since": "4.55.0"
+  },
+  "identity.identity_ids": {
+   "effect": "update",
+   "since": "4.55.0"
+  },
+  "identity.type": {
+   "effect": "update",
+   "since": "4.55.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "preview_features": {
+   "effect": "replace"
+  },
+  "public_network_access": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "restore": {
+   "effect": "replace",
+   "since": "4.55.0"
+  },
+  "restore.point_in_time_utc": {
+   "effect": "replace",
+   "since": "4.55.0"
+  },
+  "restore.source_id": {
+   "effect": "replace",
+   "since": "4.55.0"
+  },
+  "shard_count": {
+   "effect": "replace"
+  },
+  "source_location": {
+   "effect": "replace"
+  },
+  "source_server_id": {
+   "effect": "replace"
+  },
+  "storage_size_in_gb": {
+   "effect": "update"
+  },
+  "storage_type": {
+   "effect": "replace",
+   "since": "4.55.0"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "version": {
+   "effect": "update"
+  }
+ }
+}

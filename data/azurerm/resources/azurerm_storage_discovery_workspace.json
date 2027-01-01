@@ -1,0 +1,42 @@
+{
+ "name": "azurerm_storage_discovery_workspace",
+ "since": "5.6.0",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "scope": {
+   "effect": "conditional"
+  },
+  "scope.display_name": {
+   "effect": "update"
+  },
+  "scope.resource_types": {
+   "effect": "update"
+  },
+  "scope.tag_keys_only": {
+   "effect": "update"
+  },
+  "scope.tags": {
+   "effect": "update"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "workspace_roots": {
+   "effect": "replace"
+  }
+ }
+}

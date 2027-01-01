@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_log_analytics_datasource_windows_performance_counter",
+ "properties": {
+  "counter_name": {
+   "effect": "update"
+  },
+  "instance_name": {
+   "effect": "update"
+  },
+  "interval_seconds": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "object_name": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "workspace_name": {
+   "effect": "replace"
+  }
+ }
+}

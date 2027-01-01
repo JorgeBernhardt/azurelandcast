@@ -1,0 +1,24 @@
+{
+ "name": "azurerm_automation_runtime_environment_package",
+ "since": "4.69.0",
+ "properties": {
+  "automation_runtime_environment_id": {
+   "effect": "replace"
+  },
+  "content_uri": {
+   "effect": "replace"
+  },
+  "content_version": {
+   "effect": "replace"
+  },
+  "hash_algorithm": {
+   "effect": "replace"
+  },
+  "hash_value": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "name": "azurerm_subscription_policy_assignment",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "enforce": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "non_compliance_message": {
+   "effect": "update"
+  },
+  "non_compliance_message.content": {
+   "effect": "update"
+  },
+  "non_compliance_message.policy_definition_reference_id": {
+   "effect": "update"
+  },
+  "not_scopes": {
+   "effect": "update"
+  },
+  "override_selector.in": {
+   "effect": "update"
+  },
+  "override_selector.kind": {
+   "effect": "update",
+   "since": "4.43.0"
+  },
+  "override_selector.not_in": {
+   "effect": "update"
+  },
+  "overrides": {
+   "effect": "update"
+  },
+  "overrides.selectors": {
+   "effect": "update"
+  },
+  "overrides.value": {
+   "effect": "update"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "policy_definition_id": {
+   "effect": "replace"
+  },
+  "resource_selector.in": {
+   "effect": "update"
+  },
+  "resource_selector.kind": {
+   "effect": "update"
+  },
+  "resource_selector.not_in": {
+   "effect": "update"
+  },
+  "resource_selectors": {
+   "effect": "update"
+  },
+  "resource_selectors.name": {
+   "effect": "update"
+  },
+  "resource_selectors.selectors": {
+   "effect": "update"
+  },
+  "subscription_id": {
+   "effect": "replace"
+  }
+ }
+}

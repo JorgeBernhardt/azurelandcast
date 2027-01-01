@@ -1,0 +1,76 @@
+{
+ "version": "5.14.0",
+ "newResources": [
+  "azurerm_cognitive_account_project_connection_entra_id"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_data_protection_backup_vault",
+   "property": "alerts_for_all_job_failures_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "default_node_pool.security",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "security.secure_boot_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "security.vtpm_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "security",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "security.secure_boot_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "security.vtpm_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "maintenance_patch_level",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_private_endpoint",
+   "property": "ip_version_type",
+   "to": "conditional"
+  },
+  {
+   "resource": "azurerm_virtual_network",
+   "property": "advertised_gateway_prefixes",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "capacity_reservation_group_id",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "capacity_reservation_group_id",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": true
+  }
+ ]
+}

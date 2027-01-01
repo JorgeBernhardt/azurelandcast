@@ -1,0 +1,24 @@
+{
+ "name": "azurerm_api_management_global_schema",
+ "since": "4.29.0",
+ "properties": {
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "schema_id": {
+   "effect": "replace"
+  },
+  "type": {
+   "effect": "update"
+  },
+  "value": {
+   "effect": "update"
+  }
+ }
+}

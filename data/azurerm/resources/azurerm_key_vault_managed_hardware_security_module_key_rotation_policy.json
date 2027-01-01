@@ -1,0 +1,18 @@
+{
+ "name": "azurerm_key_vault_managed_hardware_security_module_key_rotation_policy",
+ "since": "4.3.0",
+ "properties": {
+  "expire_after": {
+   "effect": "update"
+  },
+  "managed_hsm_key_id": {
+   "effect": "replace"
+  },
+  "time_after_creation": {
+   "effect": "update"
+  },
+  "time_before_expiry": {
+   "effect": "update"
+  }
+ }
+}

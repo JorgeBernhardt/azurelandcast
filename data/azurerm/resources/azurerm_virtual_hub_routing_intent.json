@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_virtual_hub_routing_intent",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "routing_policy": {
+   "effect": "update"
+  },
+  "routing_policy.destinations": {
+   "effect": "update"
+  },
+  "routing_policy.name": {
+   "effect": "update"
+  },
+  "routing_policy.next_hop": {
+   "effect": "update"
+  },
+  "virtual_hub_id": {
+   "effect": "replace"
+  }
+ }
+}

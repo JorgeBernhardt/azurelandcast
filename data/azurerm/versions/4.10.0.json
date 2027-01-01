@@ -1,0 +1,68 @@
+{
+ "version": "4.10.0",
+ "newResources": [
+  "azurerm_netapp_backup_policy",
+  "azurerm_netapp_backup_vault"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_bastion_host",
+   "property": "zones",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_fluid_relay_servers",
+   "property": "customer_managed_key",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_fluid_relay_servers",
+   "property": "customer_managed_key.key_vault_key_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_fluid_relay_servers",
+   "property": "customer_managed_key.user_assigned_identity_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "data_protection_backup_policy",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "data_protection_backup_policy.backup_policy_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "data_protection_backup_policy.backup_vault_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "data_protection_backup_policy.policy_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_fluid_relay_servers",
+   "property": "encryption",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_fluid_relay_servers",
+   "property": "encryption.key_vault_key_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_fluid_relay_servers",
+   "property": "encryption.user_assigned_identity_id",
+   "from": "update"
+  }
+ ],
+ "changed": []
+}

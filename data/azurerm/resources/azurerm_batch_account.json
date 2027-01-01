@@ -1,0 +1,86 @@
+{
+ "name": "azurerm_batch_account",
+ "properties": {
+  "account_access.default_action": {
+   "effect": "update"
+  },
+  "account_access.ip_rule": {
+   "effect": "update"
+  },
+  "allowed_authentication_modes": {
+   "effect": "update"
+  },
+  "encryption": {
+   "effect": "update"
+  },
+  "encryption.key_vault_key_id": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "ip_rule.action": {
+   "effect": "update"
+  },
+  "ip_rule.ip_range": {
+   "effect": "update"
+  },
+  "key_vault_reference": {
+   "effect": "update"
+  },
+  "key_vault_reference.id": {
+   "effect": "update"
+  },
+  "key_vault_reference.url": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_profile": {
+   "effect": "update"
+  },
+  "network_profile.account_access": {
+   "effect": "update"
+  },
+  "network_profile.node_management_access": {
+   "effect": "update"
+  },
+  "node_management_access.default_action": {
+   "effect": "update"
+  },
+  "node_management_access.ip_rule": {
+   "effect": "update"
+  },
+  "pool_allocation_mode": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "storage_account_authentication_mode": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "update"
+  },
+  "storage_account_node_identity": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

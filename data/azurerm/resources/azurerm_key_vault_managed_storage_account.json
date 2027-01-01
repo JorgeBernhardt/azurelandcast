@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_key_vault_managed_storage_account",
+ "properties": {
+  "key_vault_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "regenerate_key_automatically": {
+   "effect": "update"
+  },
+  "regeneration_period": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "update"
+  },
+  "storage_account_key": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "replace"
+  }
+ }
+}

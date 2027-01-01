@@ -1,0 +1,89 @@
+{
+ "name": "azurerm_logic_app_workflow",
+ "properties": {
+  "access_control": {
+   "effect": "update"
+  },
+  "access_control.action": {
+   "effect": "update"
+  },
+  "access_control.content": {
+   "effect": "update"
+  },
+  "access_control.trigger": {
+   "effect": "update"
+  },
+  "access_control.workflow_management": {
+   "effect": "update"
+  },
+  "action.allowed_caller_ip_address_range": {
+   "effect": "update"
+  },
+  "claim.name": {
+   "effect": "update"
+  },
+  "claim.value": {
+   "effect": "update"
+  },
+  "content.allowed_caller_ip_address_range": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "integration_service_environment_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "logic_app_integration_account_id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "open_authentication_policy.claim": {
+   "effect": "update"
+  },
+  "open_authentication_policy.name": {
+   "effect": "update"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "trigger.allowed_caller_ip_address_range": {
+   "effect": "update"
+  },
+  "trigger.open_authentication_policy": {
+   "effect": "update"
+  },
+  "workflow_management.allowed_caller_ip_address_range": {
+   "effect": "update"
+  },
+  "workflow_parameters": {
+   "effect": "update"
+  },
+  "workflow_schema": {
+   "effect": "replace"
+  },
+  "workflow_version": {
+   "effect": "replace"
+  }
+ }
+}

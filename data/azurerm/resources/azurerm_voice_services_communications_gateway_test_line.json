@@ -1,0 +1,24 @@
+{
+ "name": "azurerm_voice_services_communications_gateway_test_line",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "phone_number": {
+   "effect": "update"
+  },
+  "purpose": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "voice_services_communications_gateway_id": {
+   "effect": "replace"
+  }
+ },
+ "removed": "4.77.0"
+}

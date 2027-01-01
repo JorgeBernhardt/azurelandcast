@@ -1,0 +1,68 @@
+{
+ "name": "azurerm_storage_share",
+ "properties": {
+  "access_policy.expiry": {
+   "effect": "update"
+  },
+  "access_policy.permissions": {
+   "effect": "update"
+  },
+  "access_policy.start": {
+   "effect": "update"
+  },
+  "access_tier": {
+   "effect": "update"
+  },
+  "acl": {
+   "effect": "update"
+  },
+  "acl.access_policy": {
+   "effect": "update"
+  },
+  "acl.id": {
+   "effect": "update"
+  },
+  "enabled_protocol": {
+   "effect": "replace"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "quota": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "replace",
+   "since": "4.9.0",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    },
+    {
+     "version": "5.0.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "storage_account_name": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ],
+   "removed": "5.0.0"
+  }
+ }
+}

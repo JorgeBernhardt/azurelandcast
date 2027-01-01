@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_data_factory_custom_dataset",
+ "properties": {
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "folder": {
+   "effect": "update"
+  },
+  "linked_service": {
+   "effect": "update"
+  },
+  "linked_service.name": {
+   "effect": "update"
+  },
+  "linked_service.parameters": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "schema_json": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "replace"
+  },
+  "type_properties_json": {
+   "effect": "update"
+  }
+ }
+}

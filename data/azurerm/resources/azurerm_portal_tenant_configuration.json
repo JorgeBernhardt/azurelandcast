@@ -1,0 +1,8 @@
+{
+ "name": "azurerm_portal_tenant_configuration",
+ "properties": {
+  "private_markdown_storage_enforced": {
+   "effect": "update"
+  }
+ }
+}

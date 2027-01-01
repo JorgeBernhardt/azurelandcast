@@ -1,0 +1,74 @@
+{
+ "name": "azurerm_firewall",
+ "properties": {
+  "dns_proxy_enabled": {
+   "effect": "update"
+  },
+  "dns_servers": {
+   "effect": "update"
+  },
+  "firewall_policy_id": {
+   "effect": "update"
+  },
+  "ip_configuration": {
+   "effect": "update"
+  },
+  "ip_configuration.name": {
+   "effect": "update"
+  },
+  "ip_configuration.public_ip_address_id": {
+   "effect": "update"
+  },
+  "ip_configuration.subnet_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "management_ip_configuration": {
+   "effect": "replace"
+  },
+  "management_ip_configuration.name": {
+   "effect": "update"
+  },
+  "management_ip_configuration.public_ip_address_id": {
+   "effect": "update"
+  },
+  "management_ip_configuration.subnet_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "private_ip_ranges": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "replace"
+  },
+  "sku_tier": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "threat_intel_mode": {
+   "effect": "update"
+  },
+  "virtual_hub": {
+   "effect": "update"
+  },
+  "virtual_hub.public_ip_count": {
+   "effect": "update"
+  },
+  "virtual_hub.virtual_hub_id": {
+   "effect": "update"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

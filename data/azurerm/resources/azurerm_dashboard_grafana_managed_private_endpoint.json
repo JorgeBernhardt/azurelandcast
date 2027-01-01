@@ -1,0 +1,34 @@
+{
+ "name": "azurerm_dashboard_grafana_managed_private_endpoint",
+ "since": "4.9.0",
+ "properties": {
+  "grafana_id": {
+   "effect": "replace"
+  },
+  "group_ids": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "private_link_resource_id": {
+   "effect": "replace"
+  },
+  "private_link_resource_region": {
+   "effect": "replace"
+  },
+  "private_link_service_url": {
+   "effect": "update",
+   "since": "4.31.0"
+  },
+  "request_message": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

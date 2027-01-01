@@ -1,0 +1,53 @@
+{
+ "name": "azurerm_route_map",
+ "properties": {
+  "action.parameter": {
+   "effect": "update"
+  },
+  "action.type": {
+   "effect": "update"
+  },
+  "match_criterion.as_path": {
+   "effect": "update"
+  },
+  "match_criterion.community": {
+   "effect": "update"
+  },
+  "match_criterion.match_condition": {
+   "effect": "update"
+  },
+  "match_criterion.route_prefix": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameter.as_path": {
+   "effect": "update"
+  },
+  "parameter.community": {
+   "effect": "update"
+  },
+  "parameter.route_prefix": {
+   "effect": "update"
+  },
+  "rule": {
+   "effect": "update"
+  },
+  "rule.action": {
+   "effect": "update"
+  },
+  "rule.match_criterion": {
+   "effect": "update"
+  },
+  "rule.name": {
+   "effect": "update"
+  },
+  "rule.next_step_if_matched": {
+   "effect": "update"
+  },
+  "virtual_hub_id": {
+   "effect": "replace"
+  }
+ }
+}

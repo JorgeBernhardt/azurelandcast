@@ -1,0 +1,50 @@
+{
+ "name": "azurerm_cdn_frontdoor_origin",
+ "properties": {
+  "cdn_frontdoor_origin_group_id": {
+   "effect": "replace"
+  },
+  "certificate_name_check_enabled": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "host_name": {
+   "effect": "update"
+  },
+  "http_port": {
+   "effect": "update"
+  },
+  "https_port": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "origin_host_header": {
+   "effect": "update"
+  },
+  "priority": {
+   "effect": "update"
+  },
+  "private_link": {
+   "effect": "update"
+  },
+  "private_link.location": {
+   "effect": "replace"
+  },
+  "private_link.private_link_target_id": {
+   "effect": "update"
+  },
+  "private_link.request_message": {
+   "effect": "update"
+  },
+  "private_link.target_type": {
+   "effect": "update"
+  },
+  "weight": {
+   "effect": "update"
+  }
+ }
+}

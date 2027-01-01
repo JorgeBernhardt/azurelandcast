@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_site_recovery_hyperv_network_mapping",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "recovery_vault_id": {
+   "effect": "replace"
+  },
+  "source_network_name": {
+   "effect": "replace"
+  },
+  "source_system_center_virtual_machine_manager_name": {
+   "effect": "replace"
+  },
+  "target_network_id": {
+   "effect": "replace"
+  }
+ }
+}

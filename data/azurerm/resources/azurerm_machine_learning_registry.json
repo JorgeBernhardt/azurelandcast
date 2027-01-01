@@ -1,0 +1,48 @@
+{
+ "name": "azurerm_machine_learning_registry",
+ "since": "5.16.0",
+ "properties": {
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access": {
+   "effect": "update"
+  },
+  "replication_region": {
+   "effect": "update"
+  },
+  "replication_region.location": {
+   "effect": "update"
+  },
+  "replication_region.system_created_storage_account_hierarchical_namespace_enabled": {
+   "effect": "replace"
+  },
+  "replication_region.system_created_storage_account_type": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "system_created_storage_account_hierarchical_namespace_enabled": {
+   "effect": "replace"
+  },
+  "system_created_storage_account_type": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

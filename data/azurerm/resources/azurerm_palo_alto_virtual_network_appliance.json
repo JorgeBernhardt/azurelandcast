@@ -1,0 +1,12 @@
+{
+ "name": "azurerm_palo_alto_virtual_network_appliance",
+ "since": "4.29.0",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "virtual_hub_id": {
+   "effect": "replace"
+  }
+ }
+}

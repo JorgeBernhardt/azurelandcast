@@ -1,0 +1,59 @@
+{
+ "name": "azurerm_stack_hci_logical_network",
+ "properties": {
+  "custom_location_id": {
+   "effect": "replace"
+  },
+  "dns_servers": {
+   "effect": "replace"
+  },
+  "ip_pool.end": {
+   "effect": "replace"
+  },
+  "ip_pool.start": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "route.address_prefix": {
+   "effect": "replace"
+  },
+  "route.name": {
+   "effect": "replace"
+  },
+  "route.next_hop_ip_address": {
+   "effect": "replace"
+  },
+  "subnet": {
+   "effect": "replace"
+  },
+  "subnet.address_prefix": {
+   "effect": "replace"
+  },
+  "subnet.ip_allocation_method": {
+   "effect": "replace"
+  },
+  "subnet.ip_pool": {
+   "effect": "replace"
+  },
+  "subnet.route": {
+   "effect": "replace"
+  },
+  "subnet.vlan_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_switch_name": {
+   "effect": "replace"
+  }
+ }
+}

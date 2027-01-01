@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_machine_learning_datastore_datalake_gen2",
+ "properties": {
+  "authority_url": {
+   "effect": "update"
+  },
+  "client_id": {
+   "effect": "update"
+  },
+  "client_secret": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "service_data_identity": {
+   "effect": "update"
+  },
+  "storage_container_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "replace"
+  },
+  "tenant_id": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

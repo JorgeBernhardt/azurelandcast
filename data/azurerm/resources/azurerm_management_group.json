@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_management_group",
+ "properties": {
+  "display_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parent_management_group_id": {
+   "effect": "update"
+  },
+  "subscription_ids": {
+   "effect": "update"
+  }
+ }
+}

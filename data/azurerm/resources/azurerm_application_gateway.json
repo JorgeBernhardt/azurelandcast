@@ -1,0 +1,701 @@
+{
+ "name": "azurerm_application_gateway",
+ "properties": {
+  "authentication_certificate": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "authentication_certificate.data": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "authentication_certificate.name": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "authentication_certificate_backend.name": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "autoscale_configuration": {
+   "effect": "update"
+  },
+  "autoscale_configuration.max_capacity": {
+   "effect": "update"
+  },
+  "autoscale_configuration.min_capacity": {
+   "effect": "update"
+  },
+  "backend": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "backend.client_ip_preservation_enabled": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "backend.host_name": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "backend.name": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "backend.port": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "backend.probe_name": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "backend.protocol": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "backend.timeout_in_seconds": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "backend.trusted_root_certificate_names": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "backend_address_pool": {
+   "effect": "update"
+  },
+  "backend_address_pool.fqdns": {
+   "effect": "update"
+  },
+  "backend_address_pool.ip_addresses": {
+   "effect": "update"
+  },
+  "backend_address_pool.name": {
+   "effect": "update"
+  },
+  "backend_http_settings": {
+   "effect": "update"
+  },
+  "backend_http_settings.affinity_cookie_name": {
+   "effect": "update"
+  },
+  "backend_http_settings.authentication_certificate": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "backend_http_settings.certificate_chain_validation_enabled": {
+   "effect": "update",
+   "since": "4.75.0"
+  },
+  "backend_http_settings.connection_draining": {
+   "effect": "update"
+  },
+  "backend_http_settings.cookie_based_affinity": {
+   "effect": "update"
+  },
+  "backend_http_settings.dedicated_backend_connection_enabled": {
+   "effect": "update",
+   "since": "4.52.0"
+  },
+  "backend_http_settings.host_name": {
+   "effect": "update"
+  },
+  "backend_http_settings.name": {
+   "effect": "update"
+  },
+  "backend_http_settings.path": {
+   "effect": "update"
+  },
+  "backend_http_settings.pick_host_name_from_backend_address": {
+   "effect": "update"
+  },
+  "backend_http_settings.port": {
+   "effect": "update"
+  },
+  "backend_http_settings.probe_name": {
+   "effect": "update"
+  },
+  "backend_http_settings.protocol": {
+   "effect": "update"
+  },
+  "backend_http_settings.request_timeout": {
+   "effect": "update"
+  },
+  "backend_http_settings.sni_name": {
+   "effect": "update",
+   "since": "4.75.0"
+  },
+  "backend_http_settings.sni_validation_enabled": {
+   "effect": "update",
+   "since": "4.75.0"
+  },
+  "backend_http_settings.trusted_root_certificate_names": {
+   "effect": "update"
+  },
+  "condition.ignore_case": {
+   "effect": "update"
+  },
+  "condition.negate": {
+   "effect": "update"
+  },
+  "condition.pattern": {
+   "effect": "update"
+  },
+  "condition.variable": {
+   "effect": "update"
+  },
+  "connection_draining.drain_timeout_sec": {
+   "effect": "update"
+  },
+  "connection_draining.enabled": {
+   "effect": "update"
+  },
+  "custom_error_configuration": {
+   "effect": "update"
+  },
+  "custom_error_configuration.custom_error_page_url": {
+   "effect": "update"
+  },
+  "custom_error_configuration.status_code": {
+   "effect": "update"
+  },
+  "disabled_rule_group.rule_group_name": {
+   "effect": "update"
+  },
+  "disabled_rule_group.rules": {
+   "effect": "update"
+  },
+  "enable_http2": {
+   "effect": "update",
+   "removed": "4.62.0"
+  },
+  "exclusion.match_variable": {
+   "effect": "update"
+  },
+  "exclusion.selector": {
+   "effect": "update"
+  },
+  "exclusion.selector_match_operator": {
+   "effect": "update"
+  },
+  "fips_enabled": {
+   "effect": "update"
+  },
+  "firewall_policy_id": {
+   "effect": "update"
+  },
+  "force_firewall_policy_association": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.name": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.private_ip_address": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.private_ip_address_allocation": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.private_link_configuration_name": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.public_ip_address_id": {
+   "effect": "update"
+  },
+  "frontend_ip_configuration.subnet_id": {
+   "effect": "update"
+  },
+  "frontend_port": {
+   "effect": "update"
+  },
+  "frontend_port.name": {
+   "effect": "update"
+  },
+  "frontend_port.port": {
+   "effect": "update"
+  },
+  "gateway_ip_configuration": {
+   "effect": "update"
+  },
+  "gateway_ip_configuration.name": {
+   "effect": "update"
+  },
+  "gateway_ip_configuration.subnet_id": {
+   "effect": "update"
+  },
+  "global": {
+   "effect": "update"
+  },
+  "global.request_buffering_enabled": {
+   "effect": "update"
+  },
+  "global.response_buffering_enabled": {
+   "effect": "update"
+  },
+  "http2_enabled": {
+   "effect": "update",
+   "since": "4.62.0"
+  },
+  "http_listener": {
+   "effect": "update"
+  },
+  "http_listener.custom_error_configuration": {
+   "effect": "update"
+  },
+  "http_listener.firewall_policy_id": {
+   "effect": "update"
+  },
+  "http_listener.frontend_ip_configuration_name": {
+   "effect": "update"
+  },
+  "http_listener.frontend_port_name": {
+   "effect": "update"
+  },
+  "http_listener.host_name": {
+   "effect": "update"
+  },
+  "http_listener.host_names": {
+   "effect": "update"
+  },
+  "http_listener.name": {
+   "effect": "update"
+  },
+  "http_listener.protocol": {
+   "effect": "update"
+  },
+  "http_listener.require_sni": {
+   "effect": "update"
+  },
+  "http_listener.ssl_certificate_name": {
+   "effect": "update"
+  },
+  "http_listener.ssl_profile_name": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "ip_configuration.name": {
+   "effect": "update"
+  },
+  "ip_configuration.primary": {
+   "effect": "update"
+  },
+  "ip_configuration.private_ip_address": {
+   "effect": "update"
+  },
+  "ip_configuration.private_ip_address_allocation": {
+   "effect": "update"
+  },
+  "ip_configuration.subnet_id": {
+   "effect": "update"
+  },
+  "listener": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "listener.frontend_ip_configuration_name": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "listener.frontend_port_name": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "listener.host_names": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "listener.name": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "listener.protocol": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "listener.ssl_certificate_name": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "listener.ssl_profile_name": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "match.body": {
+   "effect": "update"
+  },
+  "match.status_code": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "path_rule.backend_address_pool_name": {
+   "effect": "update"
+  },
+  "path_rule.backend_http_settings_name": {
+   "effect": "update"
+  },
+  "path_rule.firewall_policy_id": {
+   "effect": "update"
+  },
+  "path_rule.name": {
+   "effect": "update"
+  },
+  "path_rule.paths": {
+   "effect": "update"
+  },
+  "path_rule.redirect_configuration_name": {
+   "effect": "update"
+  },
+  "path_rule.rewrite_rule_set_name": {
+   "effect": "update"
+  },
+  "private_link_configuration": {
+   "effect": "update"
+  },
+  "private_link_configuration.ip_configuration": {
+   "effect": "update"
+  },
+  "private_link_configuration.name": {
+   "effect": "update"
+  },
+  "probe": {
+   "effect": "update"
+  },
+  "probe.host": {
+   "effect": "update"
+  },
+  "probe.interval": {
+   "effect": "update"
+  },
+  "probe.match": {
+   "effect": "update"
+  },
+  "probe.minimum_servers": {
+   "effect": "update"
+  },
+  "probe.name": {
+   "effect": "update"
+  },
+  "probe.path": {
+   "effect": "update"
+  },
+  "probe.pick_host_name_from_backend_http_settings": {
+   "effect": "update"
+  },
+  "probe.port": {
+   "effect": "update"
+  },
+  "probe.protocol": {
+   "effect": "update"
+  },
+  "probe.proxy_protocol_header_enabled": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "probe.timeout": {
+   "effect": "update"
+  },
+  "probe.unhealthy_threshold": {
+   "effect": "update"
+  },
+  "redirect_configuration": {
+   "effect": "update"
+  },
+  "redirect_configuration.include_path": {
+   "effect": "update"
+  },
+  "redirect_configuration.include_query_string": {
+   "effect": "update"
+  },
+  "redirect_configuration.name": {
+   "effect": "update"
+  },
+  "redirect_configuration.redirect_type": {
+   "effect": "update"
+  },
+  "redirect_configuration.target_listener_name": {
+   "effect": "update"
+  },
+  "redirect_configuration.target_url": {
+   "effect": "update"
+  },
+  "request_header_configuration.header_name": {
+   "effect": "update"
+  },
+  "request_header_configuration.header_value": {
+   "effect": "update"
+  },
+  "request_routing_rule": {
+   "effect": "update"
+  },
+  "request_routing_rule.backend_address_pool_name": {
+   "effect": "update"
+  },
+  "request_routing_rule.backend_http_settings_name": {
+   "effect": "update"
+  },
+  "request_routing_rule.http_listener_name": {
+   "effect": "update"
+  },
+  "request_routing_rule.name": {
+   "effect": "update"
+  },
+  "request_routing_rule.priority": {
+   "effect": "update"
+  },
+  "request_routing_rule.redirect_configuration_name": {
+   "effect": "update"
+  },
+  "request_routing_rule.rewrite_rule_set_name": {
+   "effect": "update"
+  },
+  "request_routing_rule.rule_type": {
+   "effect": "update"
+  },
+  "request_routing_rule.url_path_map_name": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "response_header_configuration.header_name": {
+   "effect": "update"
+  },
+  "response_header_configuration.header_value": {
+   "effect": "update"
+  },
+  "rewrite_rule.condition": {
+   "effect": "update"
+  },
+  "rewrite_rule.name": {
+   "effect": "update"
+  },
+  "rewrite_rule.request_header_configuration": {
+   "effect": "update"
+  },
+  "rewrite_rule.response_header_configuration": {
+   "effect": "update"
+  },
+  "rewrite_rule.rule_sequence": {
+   "effect": "update"
+  },
+  "rewrite_rule.url": {
+   "effect": "update"
+  },
+  "rewrite_rule_set": {
+   "effect": "update"
+  },
+  "rewrite_rule_set.name": {
+   "effect": "update"
+  },
+  "rewrite_rule_set.rewrite_rule": {
+   "effect": "update"
+  },
+  "routing_rule": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "routing_rule.backend_address_pool_name": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "routing_rule.backend_name": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "routing_rule.listener_name": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "routing_rule.name": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "routing_rule.priority": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "sku.capacity": {
+   "effect": "update"
+  },
+  "sku.name": {
+   "effect": "update"
+  },
+  "sku.tier": {
+   "effect": "update"
+  },
+  "ssl_certificate": {
+   "effect": "update"
+  },
+  "ssl_certificate.data": {
+   "effect": "update"
+  },
+  "ssl_certificate.key_vault_secret_id": {
+   "effect": "update"
+  },
+  "ssl_certificate.name": {
+   "effect": "update"
+  },
+  "ssl_certificate.password": {
+   "effect": "update"
+  },
+  "ssl_policy": {
+   "effect": "update"
+  },
+  "ssl_policy.cipher_suites": {
+   "effect": "update"
+  },
+  "ssl_policy.disabled_protocols": {
+   "effect": "update"
+  },
+  "ssl_policy.min_protocol_version": {
+   "effect": "update"
+  },
+  "ssl_policy.policy_name": {
+   "effect": "update"
+  },
+  "ssl_policy.policy_type": {
+   "effect": "update"
+  },
+  "ssl_profile": {
+   "effect": "update"
+  },
+  "ssl_profile.client_authentication_mode": {
+   "effect": "update",
+   "since": "5.9.0"
+  },
+  "ssl_profile.name": {
+   "effect": "update"
+  },
+  "ssl_profile.ssl_policy": {
+   "effect": "update"
+  },
+  "ssl_profile.trusted_client_certificate_names": {
+   "effect": "update"
+  },
+  "ssl_profile.verify_client_cert_issuer_dn": {
+   "effect": "update",
+   "removed": "4.62.0"
+  },
+  "ssl_profile.verify_client_certificate_issuer_dn": {
+   "effect": "update",
+   "since": "4.62.0"
+  },
+  "ssl_profile.verify_client_certificate_revocation": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "trusted_client_certificate": {
+   "effect": "update"
+  },
+  "trusted_client_certificate.data": {
+   "effect": "update"
+  },
+  "trusted_client_certificate.name": {
+   "effect": "update"
+  },
+  "trusted_root_certificate": {
+   "effect": "update"
+  },
+  "trusted_root_certificate.data": {
+   "effect": "update"
+  },
+  "trusted_root_certificate.key_vault_secret_id": {
+   "effect": "update"
+  },
+  "trusted_root_certificate.name": {
+   "effect": "update"
+  },
+  "url.components": {
+   "effect": "update"
+  },
+  "url.path": {
+   "effect": "update"
+  },
+  "url.query_string": {
+   "effect": "update"
+  },
+  "url.reroute": {
+   "effect": "update"
+  },
+  "url_path_map": {
+   "effect": "update"
+  },
+  "url_path_map.default_backend_address_pool_name": {
+   "effect": "update"
+  },
+  "url_path_map.default_backend_http_settings_name": {
+   "effect": "update"
+  },
+  "url_path_map.default_redirect_configuration_name": {
+   "effect": "update"
+  },
+  "url_path_map.default_rewrite_rule_set_name": {
+   "effect": "update"
+  },
+  "url_path_map.name": {
+   "effect": "update"
+  },
+  "url_path_map.path_rule": {
+   "effect": "update"
+  },
+  "waf_configuration": {
+   "effect": "update"
+  },
+  "waf_configuration.disabled_rule_group": {
+   "effect": "update"
+  },
+  "waf_configuration.enabled": {
+   "effect": "update"
+  },
+  "waf_configuration.exclusion": {
+   "effect": "update"
+  },
+  "waf_configuration.file_upload_limit_mb": {
+   "effect": "update"
+  },
+  "waf_configuration.firewall_mode": {
+   "effect": "update"
+  },
+  "waf_configuration.max_request_body_size_kb": {
+   "effect": "update"
+  },
+  "waf_configuration.request_body_check": {
+   "effect": "update"
+  },
+  "waf_configuration.request_body_enforcement": {
+   "effect": "update",
+   "removed": "4.2.0"
+  },
+  "waf_configuration.rule_set_type": {
+   "effect": "update"
+  },
+  "waf_configuration.rule_set_version": {
+   "effect": "update"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

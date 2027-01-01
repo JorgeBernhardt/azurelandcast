@@ -1,0 +1,18 @@
+{
+ "name": "azurerm_postgresql_configuration",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "server_name": {
+   "effect": "replace"
+  },
+  "value": {
+   "effect": "replace"
+  }
+ },
+ "removed": "5.0.0"
+}

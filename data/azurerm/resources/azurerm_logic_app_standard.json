@@ -1,0 +1,256 @@
+{
+ "name": "azurerm_logic_app_standard",
+ "properties": {
+  "app_service_plan_id": {
+   "effect": "update"
+  },
+  "app_settings": {
+   "effect": "update"
+  },
+  "bundle_version": {
+   "effect": "update"
+  },
+  "client_affinity_enabled": {
+   "effect": "update"
+  },
+  "client_certificate_mode": {
+   "effect": "update"
+  },
+  "connection_string": {
+   "effect": "update"
+  },
+  "connection_string.name": {
+   "effect": "update"
+  },
+  "connection_string.type": {
+   "effect": "update"
+  },
+  "connection_string.value": {
+   "effect": "update"
+  },
+  "cors.allowed_origins": {
+   "effect": "update"
+  },
+  "cors.support_credentials": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "ftp_publish_basic_authentication_enabled": {
+   "effect": "update",
+   "since": "4.20.0"
+  },
+  "headers.x_azure_fdid": {
+   "effect": "update"
+  },
+  "headers.x_fd_health_probe": {
+   "effect": "update"
+  },
+  "headers.x_forwarded_for": {
+   "effect": "update"
+  },
+  "headers.x_forwarded_host": {
+   "effect": "update"
+  },
+  "https_only": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "ip_restriction.action": {
+   "effect": "update"
+  },
+  "ip_restriction.description": {
+   "effect": "update",
+   "since": "4.40.0"
+  },
+  "ip_restriction.headers": {
+   "effect": "update"
+  },
+  "ip_restriction.ip_address": {
+   "effect": "update"
+  },
+  "ip_restriction.name": {
+   "effect": "update"
+  },
+  "ip_restriction.priority": {
+   "effect": "update"
+  },
+  "ip_restriction.service_tag": {
+   "effect": "update"
+  },
+  "ip_restriction.virtual_network_subnet_id": {
+   "effect": "update"
+  },
+  "key_vault_reference_identity_id": {
+   "effect": "update",
+   "since": "4.74.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access": {
+   "effect": "update",
+   "since": "4.12.0"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "scm_ip_restriction.action": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.description": {
+   "effect": "update",
+   "since": "4.40.0"
+  },
+  "scm_ip_restriction.headers": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.ip_address": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.name": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.priority": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.service_tag": {
+   "effect": "update"
+  },
+  "scm_ip_restriction.virtual_network_subnet_id": {
+   "effect": "update"
+  },
+  "scm_publish_basic_authentication_enabled": {
+   "effect": "update",
+   "since": "4.20.0"
+  },
+  "site_config": {
+   "effect": "update"
+  },
+  "site_config.always_on": {
+   "effect": "update"
+  },
+  "site_config.app_scale_limit": {
+   "effect": "update"
+  },
+  "site_config.auto_swap_slot_name": {
+   "effect": "update",
+   "since": "4.12.0"
+  },
+  "site_config.cors": {
+   "effect": "update"
+  },
+  "site_config.dotnet_framework_version": {
+   "effect": "update"
+  },
+  "site_config.elastic_instance_minimum": {
+   "effect": "update"
+  },
+  "site_config.ftps_state": {
+   "effect": "update"
+  },
+  "site_config.health_check_path": {
+   "effect": "update"
+  },
+  "site_config.http2_enabled": {
+   "effect": "update"
+  },
+  "site_config.ip_restriction": {
+   "effect": "update"
+  },
+  "site_config.ip_restriction_default_action": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "site_config.linux_fx_version": {
+   "effect": "update"
+  },
+  "site_config.min_tls_version": {
+   "effect": "update"
+  },
+  "site_config.pre_warmed_instance_count": {
+   "effect": "update"
+  },
+  "site_config.public_network_access_enabled": {
+   "effect": "update",
+   "removed": "4.12.0"
+  },
+  "site_config.runtime_scale_monitoring_enabled": {
+   "effect": "update"
+  },
+  "site_config.scm_ip_restriction": {
+   "effect": "update"
+  },
+  "site_config.scm_ip_restriction_default_action": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "site_config.scm_min_tls_version": {
+   "effect": "update"
+  },
+  "site_config.scm_type": {
+   "effect": "update"
+  },
+  "site_config.scm_use_main_ip_restriction": {
+   "effect": "update"
+  },
+  "site_config.use_32_bit_worker_process": {
+   "effect": "update"
+  },
+  "site_config.vnet_route_all_enabled": {
+   "effect": "update"
+  },
+  "site_config.websockets_enabled": {
+   "effect": "update"
+  },
+  "storage_account_access_key": {
+   "effect": "update"
+  },
+  "storage_account_name": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.81.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "storage_account_share_name": {
+   "effect": "update"
+  },
+  "storage_key_vault_secret_id": {
+   "effect": "update",
+   "since": "4.81.0"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "use_extension_bundle": {
+   "effect": "update"
+  },
+  "version": {
+   "effect": "update"
+  },
+  "virtual_network_subnet_id": {
+   "effect": "update"
+  },
+  "vnet_content_share_enabled": {
+   "effect": "update",
+   "since": "4.21.0"
+  }
+ }
+}

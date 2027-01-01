@@ -1,8 +1,20 @@
-node_modules/
-public/
-resources/
+/node_modules/
+/public/
+/resources/
 .wrangler/
 .hugo_build.lock
 assets/jsconfig.json
+/assets/azurerm/
 .env*
 .dev.vars*
+.cache/
+summary.md
+
+# Keep these even if a global gitignore excludes them.
+!tools/
+!tools/**
+!/data/
+!/data/**
+!/scripts/
+!/scripts/**
+!*.test.ts

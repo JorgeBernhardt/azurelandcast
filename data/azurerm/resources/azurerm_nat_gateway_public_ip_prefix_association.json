@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_nat_gateway_public_ip_prefix_association",
+ "properties": {
+  "nat_gateway_id": {
+   "effect": "replace"
+  },
+  "public_ip_prefix_id": {
+   "effect": "replace"
+  }
+ }
+}

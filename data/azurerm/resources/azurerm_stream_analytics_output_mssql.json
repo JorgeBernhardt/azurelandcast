@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_stream_analytics_output_mssql",
+ "properties": {
+  "authentication_mode": {
+   "effect": "update"
+  },
+  "database": {
+   "effect": "replace"
+  },
+  "max_batch_count": {
+   "effect": "update"
+  },
+  "max_writer_count": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "password": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "server": {
+   "effect": "replace"
+  },
+  "stream_analytics_job_name": {
+   "effect": "replace"
+  },
+  "table": {
+   "effect": "replace"
+  },
+  "user": {
+   "effect": "replace"
+  }
+ }
+}

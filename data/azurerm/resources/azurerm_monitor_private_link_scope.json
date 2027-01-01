@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_monitor_private_link_scope",
+ "properties": {
+  "ingestion_access_mode": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "query_access_mode": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

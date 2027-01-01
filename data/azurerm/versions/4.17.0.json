@@ -1,0 +1,83 @@
+{
+ "version": "4.17.0",
+ "newResources": [
+  "azurerm_cognitive_account_rai_policy",
+  "azurerm_mssql_job_target_group"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_cognitive_account",
+   "property": "network_acls.bypass",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_app_environment",
+   "property": "logs_destination",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance_transparent_data_encryption",
+   "property": "managed_hsm_key_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_stream_analytics_output_cosmosdb",
+   "property": "authentication_mode",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_stream_analytics_stream_input_blob",
+   "property": "authentication_mode",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_function_app_slot",
+   "property": "vnet_image_pull_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_container_app",
+   "property": "liveness_probe.termination_grace_period_seconds",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_container_app",
+   "property": "startup_probe.termination_grace_period_seconds",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_container_app_job",
+   "property": "liveness_probe.termination_grace_period_seconds",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_container_app_job",
+   "property": "startup_probe.termination_grace_period_seconds",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_key_vault",
+   "property": "contact",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_mssql_database",
+   "property": "enclave_type",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_mssql_elasticpool",
+   "property": "enclave_type",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": false
+  }
+ ]
+}

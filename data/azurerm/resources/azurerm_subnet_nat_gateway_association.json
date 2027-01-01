@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_subnet_nat_gateway_association",
+ "properties": {
+  "nat_gateway_id": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "replace"
+  }
+ }
+}

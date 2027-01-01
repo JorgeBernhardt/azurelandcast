@@ -1,0 +1,85 @@
+{
+ "name": "azurerm_consumption_budget_resource_group",
+ "properties": {
+  "amount": {
+   "effect": "update"
+  },
+  "dimension.name": {
+   "effect": "update"
+  },
+  "dimension.operator": {
+   "effect": "update"
+  },
+  "dimension.values": {
+   "effect": "update"
+  },
+  "filter": {
+   "effect": "update"
+  },
+  "filter.dimension": {
+   "effect": "update"
+  },
+  "filter.tag": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "notification": {
+   "effect": "update"
+  },
+  "notification.contact_emails": {
+   "effect": "update"
+  },
+  "notification.contact_groups": {
+   "effect": "update"
+  },
+  "notification.contact_roles": {
+   "effect": "update"
+  },
+  "notification.enabled": {
+   "effect": "update"
+  },
+  "notification.operator": {
+   "effect": "update"
+  },
+  "notification.threshold": {
+   "effect": "update"
+  },
+  "notification.threshold_type": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.7.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "resource_group_id": {
+   "effect": "replace"
+  },
+  "tag.name": {
+   "effect": "update"
+  },
+  "tag.operator": {
+   "effect": "update"
+  },
+  "tag.values": {
+   "effect": "update"
+  },
+  "time_grain": {
+   "effect": "replace"
+  },
+  "time_period": {
+   "effect": "update"
+  },
+  "time_period.end_date": {
+   "effect": "update"
+  },
+  "time_period.start_date": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "name": "azurerm_postgresql_server",
+ "properties": {
+  "administrator_login": {
+   "effect": "replace"
+  },
+  "administrator_login_password": {
+   "effect": "update"
+  },
+  "administrator_login_password_wo": {
+   "effect": "update",
+   "since": "4.21.0"
+  },
+  "administrator_login_password_wo_version": {
+   "effect": "update",
+   "since": "4.21.0"
+  },
+  "auto_grow_enabled": {
+   "effect": "update"
+  },
+  "backup_retention_days": {
+   "effect": "update"
+  },
+  "create_mode": {
+   "effect": "update"
+  },
+  "creation_source_server_id": {
+   "effect": "update"
+  },
+  "geo_redundant_backup_enabled": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "infrastructure_encryption_enabled": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "restore_point_in_time": {
+   "effect": "update"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "ssl_enforcement_enabled": {
+   "effect": "update"
+  },
+  "ssl_minimal_tls_version_enforced": {
+   "effect": "update"
+  },
+  "storage_mb": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "threat_detection_policy": {
+   "effect": "update"
+  },
+  "threat_detection_policy.disabled_alerts": {
+   "effect": "update"
+  },
+  "threat_detection_policy.email_account_admins": {
+   "effect": "update"
+  },
+  "threat_detection_policy.email_addresses": {
+   "effect": "update"
+  },
+  "threat_detection_policy.enabled": {
+   "effect": "update"
+  },
+  "threat_detection_policy.retention_days": {
+   "effect": "update"
+  },
+  "threat_detection_policy.storage_account_access_key": {
+   "effect": "update"
+  },
+  "threat_detection_policy.storage_endpoint": {
+   "effect": "update"
+  },
+  "version": {
+   "effect": "replace"
+  }
+ },
+ "removed": "5.0.0"
+}

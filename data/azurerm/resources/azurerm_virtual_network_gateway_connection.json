@@ -1,0 +1,121 @@
+{
+ "name": "azurerm_virtual_network_gateway_connection",
+ "properties": {
+  "authorization_key": {
+   "effect": "update"
+  },
+  "bgp_enabled": {
+   "effect": "update",
+   "since": "4.62.0"
+  },
+  "connection_mode": {
+   "effect": "update"
+  },
+  "connection_protocol": {
+   "effect": "replace"
+  },
+  "custom_bgp_addresses": {
+   "effect": "update"
+  },
+  "custom_bgp_addresses.primary": {
+   "effect": "update"
+  },
+  "custom_bgp_addresses.secondary": {
+   "effect": "update"
+  },
+  "dpd_timeout_seconds": {
+   "effect": "replace"
+  },
+  "egress_nat_rule_ids": {
+   "effect": "update"
+  },
+  "enable_bgp": {
+   "effect": "update",
+   "removed": "4.62.0"
+  },
+  "express_route_circuit_id": {
+   "effect": "replace"
+  },
+  "express_route_gateway_bypass": {
+   "effect": "update"
+  },
+  "ingress_nat_rule_ids": {
+   "effect": "update"
+  },
+  "ipsec_policy": {
+   "effect": "update"
+  },
+  "ipsec_policy.dh_group": {
+   "effect": "update"
+  },
+  "ipsec_policy.ike_encryption": {
+   "effect": "update"
+  },
+  "ipsec_policy.ike_integrity": {
+   "effect": "update"
+  },
+  "ipsec_policy.ipsec_encryption": {
+   "effect": "update"
+  },
+  "ipsec_policy.ipsec_integrity": {
+   "effect": "update"
+  },
+  "ipsec_policy.pfs_group": {
+   "effect": "update"
+  },
+  "ipsec_policy.sa_datasize": {
+   "effect": "update"
+  },
+  "ipsec_policy.sa_lifetime": {
+   "effect": "update"
+  },
+  "local_azure_ip_address_enabled": {
+   "effect": "replace"
+  },
+  "local_network_gateway_id": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "peer_virtual_network_gateway_id": {
+   "effect": "replace"
+  },
+  "private_link_fast_path_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "routing_weight": {
+   "effect": "update"
+  },
+  "shared_key": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "traffic_selector_policy": {
+   "effect": "update"
+  },
+  "traffic_selector_policy.local_address_cidrs": {
+   "effect": "update"
+  },
+  "traffic_selector_policy.remote_address_cidrs": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "replace"
+  },
+  "use_policy_based_traffic_selectors": {
+   "effect": "update"
+  },
+  "virtual_network_gateway_id": {
+   "effect": "replace"
+  }
+ }
+}

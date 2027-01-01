@@ -1,0 +1,92 @@
+{
+ "version": "4.53.0",
+ "newResources": [
+  "azurerm_api_management_workspace_certificate",
+  "azurerm_mongo_cluster_firewall_rule"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_api_management_backend",
+   "property": "circuit_breaker_rule",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_backend",
+   "property": "circuit_breaker_rule.accept_retry_after_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_backend",
+   "property": "circuit_breaker_rule.failure_condition",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_backend",
+   "property": "circuit_breaker_rule.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_backend",
+   "property": "circuit_breaker_rule.trip_duration",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_backend",
+   "property": "failure_condition.count",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_backend",
+   "property": "failure_condition.error_reasons",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_backend",
+   "property": "failure_condition.interval_duration",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_backend",
+   "property": "failure_condition.percentage",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_backend",
+   "property": "failure_condition.status_code_range",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_backend",
+   "property": "status_code_range.max",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_api_management_backend",
+   "property": "status_code_range.min",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "upgrade_settings.undrainable_node_behavior",
+   "to": "conditional"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "upgrade_settings.max_unavailable",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "upgrade_settings.undrainable_node_behavior",
+   "to": "conditional"
+  },
+  {
+   "resource": "azurerm_managed_redis",
+   "property": "public_network_access",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

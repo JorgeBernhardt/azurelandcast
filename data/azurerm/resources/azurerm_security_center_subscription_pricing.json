@@ -1,0 +1,31 @@
+{
+ "name": "azurerm_security_center_subscription_pricing",
+ "properties": {
+  "extension": {
+   "effect": "update"
+  },
+  "extension.additional_extension_properties": {
+   "effect": "update"
+  },
+  "extension.name": {
+   "effect": "update"
+  },
+  "resource_type": {
+   "effect": "update"
+  },
+  "subplan": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.21.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "tier": {
+   "effect": "update"
+  }
+ }
+}

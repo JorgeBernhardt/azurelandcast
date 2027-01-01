@@ -1,0 +1,125 @@
+{
+ "name": "azurerm_virtual_network",
+ "properties": {
+  "address_space": {
+   "effect": "update"
+  },
+  "advertised_gateway_prefixes": {
+   "effect": "update",
+   "since": "5.14.0"
+  },
+  "bgp_community": {
+   "effect": "update"
+  },
+  "ddos_protection_plan": {
+   "effect": "update"
+  },
+  "ddos_protection_plan.enable": {
+   "effect": "update"
+  },
+  "ddos_protection_plan.id": {
+   "effect": "update"
+  },
+  "delegation.name": {
+   "effect": "update"
+  },
+  "delegation.service_delegation": {
+   "effect": "update"
+  },
+  "dns_servers": {
+   "effect": "update"
+  },
+  "edge_zone": {
+   "effect": "replace"
+  },
+  "encryption": {
+   "effect": "update"
+  },
+  "encryption.enforcement": {
+   "effect": "update"
+  },
+  "flow_timeout_in_minutes": {
+   "effect": "update"
+  },
+  "ip_address_pool": {
+   "effect": "update",
+   "since": "4.32.0"
+  },
+  "ip_address_pool.id": {
+   "effect": "update",
+   "since": "4.32.0"
+  },
+  "ip_address_pool.number_of_ip_addresses": {
+   "effect": "update",
+   "since": "4.32.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "private_endpoint_vnet_policies": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "service_delegation.actions": {
+   "effect": "update"
+  },
+  "service_delegation.name": {
+   "effect": "update"
+  },
+  "service_endpoint.network_identifier": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "service_endpoint.service": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "subnet": {
+   "effect": "update"
+  },
+  "subnet.address_prefixes": {
+   "effect": "update"
+  },
+  "subnet.default_outbound_access_enabled": {
+   "effect": "update"
+  },
+  "subnet.delegation": {
+   "effect": "update"
+  },
+  "subnet.name": {
+   "effect": "update"
+  },
+  "subnet.private_endpoint_network_policies": {
+   "effect": "update"
+  },
+  "subnet.private_link_service_network_policies_enabled": {
+   "effect": "update"
+  },
+  "subnet.route_table_id": {
+   "effect": "update"
+  },
+  "subnet.security_group": {
+   "effect": "update"
+  },
+  "subnet.service_endpoint": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "subnet.service_endpoint_policy_ids": {
+   "effect": "update"
+  },
+  "subnet.service_endpoints": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

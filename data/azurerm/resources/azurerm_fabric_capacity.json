@@ -1,0 +1,30 @@
+{
+ "name": "azurerm_fabric_capacity",
+ "since": "4.14.0",
+ "properties": {
+  "administration_members": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "sku.name": {
+   "effect": "update"
+  },
+  "sku.tier": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

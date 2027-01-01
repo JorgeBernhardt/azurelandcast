@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_digital_twins_endpoint_eventgrid",
+ "properties": {
+  "dead_letter_storage_secret": {
+   "effect": "update"
+  },
+  "digital_twins_id": {
+   "effect": "replace"
+  },
+  "eventgrid_topic_endpoint": {
+   "effect": "update"
+  },
+  "eventgrid_topic_primary_access_key": {
+   "effect": "update"
+  },
+  "eventgrid_topic_secondary_access_key": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

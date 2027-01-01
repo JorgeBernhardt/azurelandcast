@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_storage_mover_project",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "storage_mover_id": {
+   "effect": "replace"
+  }
+ }
+}

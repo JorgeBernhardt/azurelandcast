@@ -1,0 +1,12 @@
+{
+ "name": "azurerm_managed_redis_geo_replication",
+ "since": "4.50.0",
+ "properties": {
+  "linked_managed_redis_ids": {
+   "effect": "update"
+  },
+  "managed_redis_id": {
+   "effect": "replace"
+  }
+ }
+}

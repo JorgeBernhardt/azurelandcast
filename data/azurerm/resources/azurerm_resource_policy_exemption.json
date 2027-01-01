@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_resource_policy_exemption",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "exemption_category": {
+   "effect": "update"
+  },
+  "expires_on": {
+   "effect": "update"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "policy_assignment_id": {
+   "effect": "replace"
+  },
+  "policy_definition_reference_ids": {
+   "effect": "update"
+  },
+  "resource_id": {
+   "effect": "replace"
+  }
+ }
+}

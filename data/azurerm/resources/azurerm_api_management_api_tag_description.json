@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_api_management_api_tag_description",
+ "properties": {
+  "api_tag_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "external_documentation_description": {
+   "effect": "update"
+  },
+  "external_documentation_url": {
+   "effect": "update"
+  }
+ }
+}

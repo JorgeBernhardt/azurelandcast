@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_web_pubsub_custom_certificate",
+ "properties": {
+  "custom_certificate_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "web_pubsub_id": {
+   "effect": "replace"
+  }
+ }
+}

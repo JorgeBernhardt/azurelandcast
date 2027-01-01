@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_subscription",
+ "properties": {
+  "alias": {
+   "effect": "replace"
+  },
+  "billing_scope_id": {
+   "effect": "update"
+  },
+  "subscription_id": {
+   "effect": "replace"
+  },
+  "subscription_name": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "workload": {
+   "effect": "replace"
+  }
+ }
+}

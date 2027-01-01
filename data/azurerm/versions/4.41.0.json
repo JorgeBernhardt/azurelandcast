@@ -1,0 +1,37 @@
+{
+ "version": "4.41.0",
+ "newResources": [
+  "azurerm_network_manager_ipam_pool_static_cidr",
+  "azurerm_network_manager_routing_rule_collection"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_cdn_frontdoor_profile",
+   "property": "log_scrubbing_rule",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_profile",
+   "property": "log_scrubbing_rule.match_variable",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_account_encryption",
+   "property": "cross_tenant_key_vault_resource_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_account_encryption",
+   "property": "federated_client_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_pool",
+   "property": "custom_throughput_mibps",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

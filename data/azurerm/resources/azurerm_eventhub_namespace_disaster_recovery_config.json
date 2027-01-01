@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_eventhub_namespace_disaster_recovery_config",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "namespace_name": {
+   "effect": "replace"
+  },
+  "partner_namespace_id": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

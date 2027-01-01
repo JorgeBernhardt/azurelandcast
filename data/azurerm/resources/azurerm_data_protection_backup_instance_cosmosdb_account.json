@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_data_protection_backup_instance_cosmosdb_account",
+ "since": "5.13.0",
+ "properties": {
+  "cosmosdb_account_id": {
+   "effect": "replace"
+  },
+  "data_protection_backup_policy_cosmosdb_account_id": {
+   "effect": "update"
+  },
+  "data_protection_backup_vault_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

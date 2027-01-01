@@ -1,0 +1,74 @@
+{
+ "name": "azurerm_mssql_elasticpool",
+ "properties": {
+  "enclave_type": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.17.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "high_availability_replica_count": {
+   "effect": "update",
+   "since": "4.67.0"
+  },
+  "license_type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "maintenance_configuration_name": {
+   "effect": "update"
+  },
+  "max_size_bytes": {
+   "effect": "update"
+  },
+  "max_size_gb": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "per_database_settings": {
+   "effect": "update"
+  },
+  "per_database_settings.max_capacity": {
+   "effect": "update"
+  },
+  "per_database_settings.min_capacity": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "server_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "sku.capacity": {
+   "effect": "update"
+  },
+  "sku.family": {
+   "effect": "update"
+  },
+  "sku.name": {
+   "effect": "update"
+  },
+  "sku.tier": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zone_redundant": {
+   "effect": "update"
+  }
+ }
+}

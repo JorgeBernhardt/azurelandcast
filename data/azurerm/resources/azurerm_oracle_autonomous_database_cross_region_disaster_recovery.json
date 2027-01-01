@@ -1,0 +1,30 @@
+{
+ "name": "azurerm_oracle_autonomous_database_cross_region_disaster_recovery",
+ "since": "5.8.0",
+ "properties": {
+  "display_name": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "replicate_automatic_backups_enabled": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "source_autonomous_database_id": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "replace"
+  }
+ }
+}

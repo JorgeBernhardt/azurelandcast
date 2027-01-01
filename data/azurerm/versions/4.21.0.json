@@ -1,0 +1,114 @@
+{
+ "version": "4.21.0",
+ "newResources": [
+  "azurerm_function_app_flex_consumption",
+  "azurerm_network_manager_verifier_workspace"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "upgrade_override",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "upgrade_override.effective_until",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "upgrade_override.force_upgrade_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_logic_app_standard",
+   "property": "vnet_content_share_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_job_credential",
+   "property": "password_wo",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_job_credential",
+   "property": "password_wo_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "database_format",
+   "to": "conditional"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "hybrid_secondary_usage",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_server",
+   "property": "administrator_login_password_wo",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_server",
+   "property": "administrator_login_password_wo_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mysql_flexible_server",
+   "property": "administrator_password_wo",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mysql_flexible_server",
+   "property": "administrator_password_wo_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_postgresql_flexible_server",
+   "property": "administrator_password_wo",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_postgresql_flexible_server",
+   "property": "administrator_password_wo_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_postgresql_server",
+   "property": "administrator_login_password_wo",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_postgresql_server",
+   "property": "administrator_login_password_wo_version",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_key_vault_secret",
+   "property": "expiration_date",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_security_center_subscription_pricing",
+   "property": "subplan",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "immutability_policy.state",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": false
+  }
+ ]
+}

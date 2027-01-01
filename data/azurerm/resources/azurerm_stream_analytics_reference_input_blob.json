@@ -1,0 +1,47 @@
+{
+ "name": "azurerm_stream_analytics_reference_input_blob",
+ "properties": {
+  "authentication_mode": {
+   "effect": "update"
+  },
+  "date_format": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "path_pattern": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "serialization": {
+   "effect": "update"
+  },
+  "serialization.encoding": {
+   "effect": "update"
+  },
+  "serialization.field_delimiter": {
+   "effect": "update"
+  },
+  "serialization.type": {
+   "effect": "update"
+  },
+  "storage_account_key": {
+   "effect": "update"
+  },
+  "storage_account_name": {
+   "effect": "update"
+  },
+  "storage_container_name": {
+   "effect": "update"
+  },
+  "stream_analytics_job_name": {
+   "effect": "replace"
+  },
+  "time_format": {
+   "effect": "update"
+  }
+ }
+}

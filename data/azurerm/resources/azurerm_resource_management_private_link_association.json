@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_resource_management_private_link_association",
+ "properties": {
+  "management_group_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "replace"
+  },
+  "resource_management_private_link_id": {
+   "effect": "replace"
+  }
+ }
+}

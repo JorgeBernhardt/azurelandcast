@@ -1,0 +1,19 @@
+{
+ "name": "azurerm_cognitive_account_rai_blocklist",
+ "since": "4.14.0",
+ "properties": {
+  "cognitive_account_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update",
+   "since": "4.66.0"
+  }
+ }
+}

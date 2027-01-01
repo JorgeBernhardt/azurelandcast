@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_kubernetes_fleet_update_strategy",
+ "properties": {
+  "group.name": {
+   "effect": "update"
+  },
+  "kubernetes_fleet_manager_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "stage": {
+   "effect": "update"
+  },
+  "stage.after_stage_wait_in_seconds": {
+   "effect": "update"
+  },
+  "stage.group": {
+   "effect": "update"
+  },
+  "stage.name": {
+   "effect": "update"
+  }
+ }
+}

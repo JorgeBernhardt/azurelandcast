@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_network_manager",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "scope": {
+   "effect": "update"
+  },
+  "scope.management_group_ids": {
+   "effect": "update"
+  },
+  "scope.subscription_ids": {
+   "effect": "update"
+  },
+  "scope_accesses": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

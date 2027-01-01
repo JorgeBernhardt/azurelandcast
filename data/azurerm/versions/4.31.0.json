@@ -1,0 +1,212 @@
+{
+ "version": "4.31.0",
+ "newResources": [
+  "azurerm_network_manager_routing_configuration"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_automation_account",
+   "property": "encryption",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_automation_account",
+   "property": "identity",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_automation_account",
+   "property": "tags",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_dashboard_grafana_managed_private_endpoint",
+   "property": "private_link_service_url",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_dynatrace_tag_rules",
+   "property": "metric_rule.sending_metrics_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_function_app_flex_consumption",
+   "property": "https_only",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_monitor_diagnostic_setting",
+   "property": "enabled_metric",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_monitor_diagnostic_setting",
+   "property": "enabled_metric.category",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_service_fabric_managed_cluster",
+   "property": "subnet_id",
+   "to": "replace"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_automation_account",
+   "property": "encryption.encryption",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_automation_account",
+   "property": "encryption.identity",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_automation_account",
+   "property": "encryption.tags",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_data_protection_backup_policy_blob_storage",
+   "property": "retention_rule.duration",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_monitor_diagnostic_setting",
+   "property": "metric",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_monitor_diagnostic_setting",
+   "property": "metric.category",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_monitor_diagnostic_setting",
+   "property": "metric.enabled",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "edge_node.uninstall_script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "head_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "worker_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "zookeeper_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "head_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "worker_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "zookeeper_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "head_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "worker_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "zookeeper_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "head_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "kafka_management_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "worker_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "zookeeper_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "head_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "worker_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "zookeeper_node.script_actions",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  }
+ ]
+}

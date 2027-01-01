@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_storage_mover_source_endpoint",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "export": {
+   "effect": "replace"
+  },
+  "host": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "nfs_version": {
+   "effect": "replace"
+  },
+  "storage_mover_id": {
+   "effect": "replace"
+  }
+ }
+}

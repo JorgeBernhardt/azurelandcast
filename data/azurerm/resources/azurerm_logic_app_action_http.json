@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_logic_app_action_http",
+ "properties": {
+  "body": {
+   "effect": "update"
+  },
+  "headers": {
+   "effect": "update"
+  },
+  "logic_app_id": {
+   "effect": "replace"
+  },
+  "method": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "queries": {
+   "effect": "update"
+  },
+  "run_after": {
+   "effect": "update"
+  },
+  "run_after.action_name": {
+   "effect": "update"
+  },
+  "run_after.action_result": {
+   "effect": "update"
+  },
+  "uri": {
+   "effect": "update"
+  }
+ }
+}

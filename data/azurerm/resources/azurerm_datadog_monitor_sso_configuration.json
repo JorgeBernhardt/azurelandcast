@@ -1,0 +1,22 @@
+{
+ "name": "azurerm_datadog_monitor_sso_configuration",
+ "properties": {
+  "datadog_monitor_id": {
+   "effect": "replace"
+  },
+  "enterprise_application_id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "update"
+  },
+  "single_sign_on": {
+   "effect": "update",
+   "since": "4.23.0"
+  },
+  "single_sign_on_enabled": {
+   "effect": "update",
+   "removed": "4.23.0"
+  }
+ }
+}

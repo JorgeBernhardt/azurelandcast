@@ -1,0 +1,41 @@
+{
+ "name": "azurerm_storage_share_file",
+ "properties": {
+  "content_disposition": {
+   "effect": "update"
+  },
+  "content_encoding": {
+   "effect": "update"
+  },
+  "content_md5": {
+   "effect": "replace"
+  },
+  "content_type": {
+   "effect": "update"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "path": {
+   "effect": "replace"
+  },
+  "source": {
+   "effect": "replace"
+  },
+  "source_content": {
+   "effect": "replace",
+   "since": "5.0.0"
+  },
+  "storage_share_id": {
+   "effect": "replace",
+   "removed": "4.54.0"
+  },
+  "storage_share_url": {
+   "effect": "replace",
+   "since": "4.54.0"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_capacity_reservation",
+ "properties": {
+  "capacity_reservation_group_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "sku.capacity": {
+   "effect": "update"
+  },
+  "sku.name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zone": {
+   "effect": "replace"
+  }
+ }
+}

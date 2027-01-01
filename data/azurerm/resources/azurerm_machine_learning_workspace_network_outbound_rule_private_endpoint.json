@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_machine_learning_workspace_network_outbound_rule_private_endpoint",
+ "since": "4.15.0",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "service_resource_id": {
+   "effect": "replace"
+  },
+  "spark_enabled": {
+   "effect": "replace"
+  },
+  "sub_resource_target": {
+   "effect": "replace"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

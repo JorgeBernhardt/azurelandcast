@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_api_management_standalone_gateway",
+ "since": "4.39.0",
+ "properties": {
+  "backend_subnet_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "sku.capacity": {
+   "effect": "update"
+  },
+  "sku.name": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "replace"
+  },
+  "virtual_network_type": {
+   "effect": "replace"
+  }
+ }
+}

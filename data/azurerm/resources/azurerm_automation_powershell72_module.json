@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_automation_powershell72_module",
+ "properties": {
+  "automation_account_id": {
+   "effect": "replace"
+  },
+  "hash.algorithm": {
+   "effect": "update"
+  },
+  "hash.value": {
+   "effect": "update"
+  },
+  "module_link": {
+   "effect": "update"
+  },
+  "module_link.hash": {
+   "effect": "update"
+  },
+  "module_link.uri": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

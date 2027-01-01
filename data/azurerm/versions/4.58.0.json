@@ -1,0 +1,118 @@
+{
+ "version": "4.58.0",
+ "newResources": [
+  "azurerm_network_security_perimeter",
+  "azurerm_network_security_perimeter_access_rule",
+  "azurerm_network_security_perimeter_association",
+  "azurerm_network_security_perimeter_profile"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_backup_policy_file_share",
+   "property": "backup_tier",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_backup_policy_file_share",
+   "property": "snapshot_retention_in_days",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kusto_eventhub_data_connection",
+   "property": "retrieval_start_date",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kusto_iothub_data_connection",
+   "property": "retrieval_start_date",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kusto_script",
+   "property": "principal_permissions_action",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kusto_script",
+   "property": "script_level",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_network_manager_routing_configuration",
+   "property": "route_table_usage_mode",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_storage_account_customer_managed_key",
+   "property": "key_vault_key_id",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_batch_pool",
+   "property": "certificate",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_batch_pool",
+   "property": "certificate.id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_batch_pool",
+   "property": "certificate.store_location",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_batch_pool",
+   "property": "certificate.store_name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_batch_pool",
+   "property": "certificate.visibility",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "customer_managed_key.managed_hsm_key_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account_customer_managed_key",
+   "property": "key_name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account_customer_managed_key",
+   "property": "key_vault_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account_customer_managed_key",
+   "property": "key_vault_uri",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account_customer_managed_key",
+   "property": "key_version",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account_customer_managed_key",
+   "property": "managed_hsm_key_id",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "network_profile.network_policy",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": true
+  }
+ ]
+}

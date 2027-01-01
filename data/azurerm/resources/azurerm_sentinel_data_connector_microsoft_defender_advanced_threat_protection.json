@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_sentinel_data_connector_microsoft_defender_advanced_threat_protection",
+ "properties": {
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tenant_id": {
+   "effect": "replace"
+  }
+ }
+}

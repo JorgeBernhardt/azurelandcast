@@ -1,0 +1,27 @@
+{
+ "name": "azurerm_eventgrid_partner_configuration",
+ "since": "4.27.0",
+ "properties": {
+  "default_maximum_expiration_time_in_days": {
+   "effect": "update"
+  },
+  "partner_authorization": {
+   "effect": "update"
+  },
+  "partner_authorization.authorization_expiration_time_in_utc": {
+   "effect": "update"
+  },
+  "partner_authorization.partner_name": {
+   "effect": "update"
+  },
+  "partner_authorization.partner_registration_id": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

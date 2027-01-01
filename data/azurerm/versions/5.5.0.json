@@ -1,0 +1,28 @@
+{
+ "version": "5.5.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_storage_account",
+   "property": "public_network_access",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_storage_account",
+   "property": "public_network_access_enabled",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_resource_group",
+   "property": "managed_by",
+   "from": "update",
+   "to": "replace",
+   "confirmed": true
+  }
+ ]
+}

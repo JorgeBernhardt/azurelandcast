@@ -1,0 +1,37 @@
+{
+ "name": "azurerm_mssql_server_security_alert_policy",
+ "properties": {
+  "disabled_alerts": {
+   "effect": "update"
+  },
+  "email_account_admins": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "email_account_admins_enabled": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "email_addresses": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "retention_days": {
+   "effect": "update"
+  },
+  "server_name": {
+   "effect": "replace"
+  },
+  "state": {
+   "effect": "update"
+  },
+  "storage_account_access_key": {
+   "effect": "update"
+  },
+  "storage_endpoint": {
+   "effect": "update"
+  }
+ }
+}

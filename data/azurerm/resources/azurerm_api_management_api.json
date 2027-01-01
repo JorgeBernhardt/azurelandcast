@@ -1,0 +1,122 @@
+{
+ "name": "azurerm_api_management_api",
+ "properties": {
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "api_type": {
+   "effect": "update"
+  },
+  "contact": {
+   "effect": "update"
+  },
+  "contact.email": {
+   "effect": "update"
+  },
+  "contact.name": {
+   "effect": "update"
+  },
+  "contact.url": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "import": {
+   "effect": "update"
+  },
+  "import.content_format": {
+   "effect": "update"
+  },
+  "import.content_value": {
+   "effect": "update"
+  },
+  "import.wsdl_selector": {
+   "effect": "update"
+  },
+  "license": {
+   "effect": "update"
+  },
+  "license.name": {
+   "effect": "update"
+  },
+  "license.url": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "oauth2_authorization": {
+   "effect": "update"
+  },
+  "oauth2_authorization.authorization_server_name": {
+   "effect": "update"
+  },
+  "oauth2_authorization.scope": {
+   "effect": "update"
+  },
+  "openid_authentication": {
+   "effect": "update"
+  },
+  "openid_authentication.bearer_token_sending_methods": {
+   "effect": "update"
+  },
+  "openid_authentication.openid_provider_name": {
+   "effect": "update"
+  },
+  "path": {
+   "effect": "update"
+  },
+  "protocols": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "revision": {
+   "effect": "replace"
+  },
+  "revision_description": {
+   "effect": "update"
+  },
+  "service_url": {
+   "effect": "update"
+  },
+  "source_api_id": {
+   "effect": "update"
+  },
+  "subscription_key_parameter_names": {
+   "effect": "update"
+  },
+  "subscription_key_parameter_names.header": {
+   "effect": "update"
+  },
+  "subscription_key_parameter_names.query": {
+   "effect": "update"
+  },
+  "subscription_required": {
+   "effect": "update"
+  },
+  "terms_of_service_url": {
+   "effect": "update"
+  },
+  "version": {
+   "effect": "update"
+  },
+  "version_description": {
+   "effect": "update"
+  },
+  "version_set_id": {
+   "effect": "update"
+  },
+  "wsdl_selector.endpoint_name": {
+   "effect": "update"
+  },
+  "wsdl_selector.service_name": {
+   "effect": "update"
+  }
+ }
+}

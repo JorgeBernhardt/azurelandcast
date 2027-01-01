@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_storage_container_immutability_policy",
+ "properties": {
+  "immutability_period_in_days": {
+   "effect": "update"
+  },
+  "locked": {
+   "effect": "update"
+  },
+  "protected_append_writes_all_enabled": {
+   "effect": "update"
+  },
+  "protected_append_writes_enabled": {
+   "effect": "update"
+  },
+  "storage_container_resource_manager_id": {
+   "effect": "replace"
+  }
+ }
+}

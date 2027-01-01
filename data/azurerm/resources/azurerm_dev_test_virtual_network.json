@@ -1,0 +1,41 @@
+{
+ "name": "azurerm_dev_test_virtual_network",
+ "properties": {
+  "allowed_ports.backend_port": {
+   "effect": "update"
+  },
+  "allowed_ports.transport_protocol": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "lab_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "shared_public_ip_address.allowed_ports": {
+   "effect": "update"
+  },
+  "subnet": {
+   "effect": "update"
+  },
+  "subnet.shared_public_ip_address": {
+   "effect": "update"
+  },
+  "subnet.use_in_virtual_machine_creation": {
+   "effect": "update"
+  },
+  "subnet.use_public_ip_address": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

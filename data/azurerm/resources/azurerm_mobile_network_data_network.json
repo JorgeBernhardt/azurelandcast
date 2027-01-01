@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_mobile_network_data_network",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "mobile_network_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.57.0"
+}

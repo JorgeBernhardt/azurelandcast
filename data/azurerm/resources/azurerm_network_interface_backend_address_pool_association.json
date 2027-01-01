@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_network_interface_backend_address_pool_association",
+ "properties": {
+  "backend_address_pool_id": {
+   "effect": "replace"
+  },
+  "ip_configuration_name": {
+   "effect": "replace"
+  },
+  "network_interface_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "version": "5.2.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_redhat_openshift_cluster",
+   "property": "identity",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_redhat_openshift_cluster",
+   "property": "identity.identity_ids",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_redhat_openshift_cluster",
+   "property": "identity.type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_redhat_openshift_cluster",
+   "property": "load_balancer_profile.managed_outbound_ip_count",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_redhat_openshift_cluster",
+   "property": "network_profile.load_balancer_profile",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_redhat_openshift_cluster",
+   "property": "platform_workload_identity.identity_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_redhat_openshift_cluster",
+   "property": "platform_workload_identity.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_redhat_openshift_cluster",
+   "property": "platform_workload_identity_profile",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_redhat_openshift_cluster",
+   "property": "platform_workload_identity_profile.platform_workload_identity",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_redhat_openshift_cluster",
+   "property": "platform_workload_identity_profile.upgradeable_to",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_redhat_openshift_cluster",
+   "property": "network_profile",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_role_assignment",
+   "property": "condition",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_role_assignment",
+   "property": "condition_version",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_role_assignment",
+   "property": "description",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  }
+ ]
+}

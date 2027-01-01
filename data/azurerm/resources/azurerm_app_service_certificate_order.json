@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_app_service_certificate_order",
+ "properties": {
+  "auto_renew": {
+   "effect": "update"
+  },
+  "csr": {
+   "effect": "update"
+  },
+  "distinguished_name": {
+   "effect": "update"
+  },
+  "key_size": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "product_type": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "validity_in_years": {
+   "effect": "update"
+  }
+ }
+}

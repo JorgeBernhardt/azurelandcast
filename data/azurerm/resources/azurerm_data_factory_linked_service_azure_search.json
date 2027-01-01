@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_data_factory_linked_service_azure_search",
+ "properties": {
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "integration_runtime_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "search_service_key": {
+   "effect": "update"
+  },
+  "url": {
+   "effect": "update"
+  }
+ }
+}

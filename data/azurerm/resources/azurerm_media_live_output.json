@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_media_live_output",
+ "properties": {
+  "archive_window_duration": {
+   "effect": "replace"
+  },
+  "asset_name": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "replace"
+  },
+  "hls_fragments_per_ts_segment": {
+   "effect": "replace"
+  },
+  "live_event_id": {
+   "effect": "replace"
+  },
+  "manifest_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "output_snap_time_in_seconds": {
+   "effect": "replace"
+  },
+  "rewind_window_duration": {
+   "effect": "replace"
+  }
+ },
+ "removed": "4.1.0"
+}

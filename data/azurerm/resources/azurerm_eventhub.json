@@ -1,0 +1,108 @@
+{
+ "name": "azurerm_eventhub",
+ "properties": {
+  "capture_description": {
+   "effect": "update"
+  },
+  "capture_description.destination": {
+   "effect": "update"
+  },
+  "capture_description.enabled": {
+   "effect": "update"
+  },
+  "capture_description.encoding": {
+   "effect": "update"
+  },
+  "capture_description.interval_in_seconds": {
+   "effect": "update"
+  },
+  "capture_description.size_limit_in_bytes": {
+   "effect": "update"
+  },
+  "capture_description.skip_empty_archives": {
+   "effect": "update"
+  },
+  "destination.archive_name_format": {
+   "effect": "update"
+  },
+  "destination.blob_container_name": {
+   "effect": "update"
+  },
+  "destination.name": {
+   "effect": "update"
+  },
+  "destination.storage_account_id": {
+   "effect": "update"
+  },
+  "destination.storage_authentication_id": {
+   "effect": "update",
+   "since": "4.71.0"
+  },
+  "destination.storage_authentication_type": {
+   "effect": "update",
+   "since": "4.71.0"
+  },
+  "message_retention": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "namespace_id": {
+   "effect": "replace",
+   "since": "4.12.0",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    },
+    {
+     "version": "5.0.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "namespace_name": {
+   "effect": "replace",
+   "removed": "4.12.0"
+  },
+  "partition_count": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace",
+   "removed": "4.12.0"
+  },
+  "retention_description": {
+   "effect": "update",
+   "since": "4.37.0"
+  },
+  "retention_description.cleanup_policy": {
+   "effect": "replace",
+   "since": "4.37.0",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "retention_description.retention_time_in_hours": {
+   "effect": "update",
+   "since": "4.37.0"
+  },
+  "retention_description.tombstone_retention_time_in_hours": {
+   "effect": "update",
+   "since": "4.37.0"
+  },
+  "status": {
+   "effect": "update"
+  }
+ }
+}

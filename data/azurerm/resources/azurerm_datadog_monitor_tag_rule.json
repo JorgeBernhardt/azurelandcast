@@ -1,0 +1,41 @@
+{
+ "name": "azurerm_datadog_monitor_tag_rule",
+ "properties": {
+  "datadog_monitor_id": {
+   "effect": "replace"
+  },
+  "filter.action": {
+   "effect": "update"
+  },
+  "filter.name": {
+   "effect": "update"
+  },
+  "filter.value": {
+   "effect": "update"
+  },
+  "log": {
+   "effect": "update"
+  },
+  "log.aad_log_enabled": {
+   "effect": "update"
+  },
+  "log.filter": {
+   "effect": "update"
+  },
+  "log.resource_log_enabled": {
+   "effect": "update"
+  },
+  "log.subscription_log_enabled": {
+   "effect": "update"
+  },
+  "metric": {
+   "effect": "update"
+  },
+  "metric.filter": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "update"
+  }
+ }
+}

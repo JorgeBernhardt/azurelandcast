@@ -1,0 +1,128 @@
+{
+ "name": "azurerm_monitor_metric_alert",
+ "properties": {
+  "action": {
+   "effect": "update"
+  },
+  "action.action_group_id": {
+   "effect": "update"
+  },
+  "action.webhook_properties": {
+   "effect": "update"
+  },
+  "application_insights_web_test_location_availability_criteria": {
+   "effect": "update"
+  },
+  "application_insights_web_test_location_availability_criteria.component_id": {
+   "effect": "update"
+  },
+  "application_insights_web_test_location_availability_criteria.failed_location_count": {
+   "effect": "update"
+  },
+  "application_insights_web_test_location_availability_criteria.web_test_id": {
+   "effect": "update"
+  },
+  "auto_mitigate": {
+   "effect": "update"
+  },
+  "criteria": {
+   "effect": "update"
+  },
+  "criteria.aggregation": {
+   "effect": "update"
+  },
+  "criteria.dimension": {
+   "effect": "update"
+  },
+  "criteria.metric_name": {
+   "effect": "update"
+  },
+  "criteria.metric_namespace": {
+   "effect": "update"
+  },
+  "criteria.operator": {
+   "effect": "update"
+  },
+  "criteria.skip_metric_validation": {
+   "effect": "update"
+  },
+  "criteria.threshold": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "dimension.name": {
+   "effect": "update"
+  },
+  "dimension.operator": {
+   "effect": "update"
+  },
+  "dimension.values": {
+   "effect": "update"
+  },
+  "dynamic_criteria": {
+   "effect": "update"
+  },
+  "dynamic_criteria.aggregation": {
+   "effect": "update"
+  },
+  "dynamic_criteria.alert_sensitivity": {
+   "effect": "update"
+  },
+  "dynamic_criteria.dimension": {
+   "effect": "update"
+  },
+  "dynamic_criteria.evaluation_failure_count": {
+   "effect": "update"
+  },
+  "dynamic_criteria.evaluation_total_count": {
+   "effect": "update"
+  },
+  "dynamic_criteria.ignore_data_before": {
+   "effect": "update"
+  },
+  "dynamic_criteria.metric_name": {
+   "effect": "update"
+  },
+  "dynamic_criteria.metric_namespace": {
+   "effect": "update"
+  },
+  "dynamic_criteria.operator": {
+   "effect": "update"
+  },
+  "dynamic_criteria.skip_metric_validation": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "frequency": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "scopes": {
+   "effect": "update"
+  },
+  "severity": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "target_resource_location": {
+   "effect": "update"
+  },
+  "target_resource_type": {
+   "effect": "update"
+  },
+  "window_size": {
+   "effect": "update"
+  }
+ }
+}

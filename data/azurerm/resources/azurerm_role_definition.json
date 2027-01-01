@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_role_definition",
+ "properties": {
+  "assignable_scopes": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "update"
+  },
+  "permissions": {
+   "effect": "update"
+  },
+  "permissions.actions": {
+   "effect": "update"
+  },
+  "permissions.data_actions": {
+   "effect": "update"
+  },
+  "permissions.not_actions": {
+   "effect": "update"
+  },
+  "permissions.not_data_actions": {
+   "effect": "update"
+  },
+  "role_definition_id": {
+   "effect": "replace"
+  },
+  "scope": {
+   "effect": "replace"
+  }
+ }
+}

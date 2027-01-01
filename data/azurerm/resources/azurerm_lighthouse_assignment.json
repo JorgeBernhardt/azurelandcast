@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_lighthouse_assignment",
+ "properties": {
+  "lighthouse_definition_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "scope": {
+   "effect": "replace"
+  }
+ }
+}

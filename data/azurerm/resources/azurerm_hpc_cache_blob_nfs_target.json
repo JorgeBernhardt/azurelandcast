@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_hpc_cache_blob_nfs_target",
+ "properties": {
+  "access_policy_name": {
+   "effect": "update"
+  },
+  "cache_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "namespace_path": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "storage_container_id": {
+   "effect": "replace"
+  },
+  "usage_model": {
+   "effect": "update"
+  },
+  "verification_timer_in_seconds": {
+   "effect": "update"
+  },
+  "write_back_timer_in_seconds": {
+   "effect": "update"
+  }
+ },
+ "removed": "5.0.0"
+}

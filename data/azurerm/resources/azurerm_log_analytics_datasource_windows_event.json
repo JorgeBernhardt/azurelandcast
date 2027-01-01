@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_log_analytics_datasource_windows_event",
+ "properties": {
+  "event_log_name": {
+   "effect": "update"
+  },
+  "event_types": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "workspace_name": {
+   "effect": "replace"
+  }
+ }
+}

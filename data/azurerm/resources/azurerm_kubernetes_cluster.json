@@ -1,0 +1,967 @@
+{
+ "name": "azurerm_kubernetes_cluster",
+ "properties": {
+  "aci_connector_linux": {
+   "effect": "update"
+  },
+  "aci_connector_linux.subnet_name": {
+   "effect": "update"
+  },
+  "advanced_networking.observability_enabled": {
+   "effect": "update",
+   "since": "4.45.0"
+  },
+  "advanced_networking.security_enabled": {
+   "effect": "update",
+   "since": "4.45.0"
+  },
+  "ai_toolchain_operator_enabled": {
+   "effect": "update",
+   "since": "4.48.0"
+  },
+  "allowed.day": {
+   "effect": "update"
+  },
+  "allowed.hours": {
+   "effect": "update"
+  },
+  "allowed_host_ports.port_end": {
+   "effect": "update"
+  },
+  "allowed_host_ports.port_start": {
+   "effect": "update"
+  },
+  "allowed_host_ports.protocol": {
+   "effect": "update"
+  },
+  "api_server_access_profile": {
+   "effect": "update"
+  },
+  "api_server_access_profile.authorized_ip_ranges": {
+   "effect": "update"
+  },
+  "api_server_access_profile.subnet_id": {
+   "effect": "update",
+   "since": "4.46.0"
+  },
+  "api_server_access_profile.virtual_network_integration_enabled": {
+   "effect": "update",
+   "since": "4.46.0"
+  },
+  "auto_scaler_profile": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.balance_similar_node_groups": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.daemonset_eviction_for_empty_nodes_enabled": {
+   "effect": "update",
+   "since": "4.8.0"
+  },
+  "auto_scaler_profile.daemonset_eviction_for_occupied_nodes_enabled": {
+   "effect": "update",
+   "since": "4.8.0"
+  },
+  "auto_scaler_profile.empty_bulk_delete_max": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.expander": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.ignore_daemonsets_utilization_enabled": {
+   "effect": "update",
+   "since": "4.8.0"
+  },
+  "auto_scaler_profile.max_graceful_termination_sec": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.max_node_provisioning_time": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.max_unready_nodes": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.max_unready_percentage": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.new_pod_scale_up_delay": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.scale_down_delay_after_add": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.scale_down_delay_after_delete": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.scale_down_delay_after_failure": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.scale_down_unneeded": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.scale_down_unready": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.scale_down_utilization_threshold": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.scan_interval": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.skip_nodes_with_local_storage": {
+   "effect": "update"
+  },
+  "auto_scaler_profile.skip_nodes_with_system_pods": {
+   "effect": "update"
+  },
+  "automatic_upgrade_channel": {
+   "effect": "update"
+  },
+  "azure_active_directory_role_based_access_control": {
+   "effect": "update"
+  },
+  "azure_active_directory_role_based_access_control.admin_group_object_ids": {
+   "effect": "update"
+  },
+  "azure_active_directory_role_based_access_control.azure_rbac_enabled": {
+   "effect": "update"
+  },
+  "azure_active_directory_role_based_access_control.tenant_id": {
+   "effect": "update"
+  },
+  "azure_policy_enabled": {
+   "effect": "update"
+  },
+  "bootstrap_profile": {
+   "effect": "update",
+   "since": "4.44.0"
+  },
+  "bootstrap_profile.artifact_source": {
+   "effect": "update",
+   "since": "4.44.0"
+  },
+  "bootstrap_profile.container_registry_id": {
+   "effect": "update",
+   "since": "4.44.0"
+  },
+  "certificate_authority.cert_chain_object_name": {
+   "effect": "update"
+  },
+  "certificate_authority.cert_object_name": {
+   "effect": "update"
+  },
+  "certificate_authority.key_object_name": {
+   "effect": "update"
+  },
+  "certificate_authority.key_vault_id": {
+   "effect": "update"
+  },
+  "certificate_authority.root_cert_object_name": {
+   "effect": "update"
+  },
+  "confidential_computing": {
+   "effect": "update"
+  },
+  "confidential_computing.sgx_quote_helper_enabled": {
+   "effect": "update"
+  },
+  "cost_analysis_enabled": {
+   "effect": "update"
+  },
+  "custom_ca_trust_certificates_base64": {
+   "effect": "update",
+   "since": "4.36.0"
+  },
+  "default_node_pool": {
+   "effect": "update"
+  },
+  "default_node_pool.auto_scaling_enabled": {
+   "effect": "update"
+  },
+  "default_node_pool.capacity_reservation_group_id": {
+   "effect": "replace"
+  },
+  "default_node_pool.fips_enabled": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.36.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "default_node_pool.gpu_driver": {
+   "effect": "replace",
+   "since": "4.54.0"
+  },
+  "default_node_pool.gpu_instance": {
+   "effect": "replace"
+  },
+  "default_node_pool.host_encryption_enabled": {
+   "effect": "update"
+  },
+  "default_node_pool.host_group_id": {
+   "effect": "replace"
+  },
+  "default_node_pool.kubelet_config": {
+   "effect": "update"
+  },
+  "default_node_pool.kubelet_disk_type": {
+   "effect": "update"
+  },
+  "default_node_pool.linux_os_config": {
+   "effect": "update"
+  },
+  "default_node_pool.max_count": {
+   "effect": "update"
+  },
+  "default_node_pool.max_pods": {
+   "effect": "update"
+  },
+  "default_node_pool.min_count": {
+   "effect": "update"
+  },
+  "default_node_pool.name": {
+   "effect": "update"
+  },
+  "default_node_pool.node_count": {
+   "effect": "update"
+  },
+  "default_node_pool.node_labels": {
+   "effect": "update"
+  },
+  "default_node_pool.node_network_profile": {
+   "effect": "update"
+  },
+  "default_node_pool.node_public_ip_enabled": {
+   "effect": "update"
+  },
+  "default_node_pool.node_public_ip_prefix_id": {
+   "effect": "replace"
+  },
+  "default_node_pool.only_critical_addons_enabled": {
+   "effect": "update"
+  },
+  "default_node_pool.orchestrator_version": {
+   "effect": "update"
+  },
+  "default_node_pool.os_disk_size_gb": {
+   "effect": "update"
+  },
+  "default_node_pool.os_disk_type": {
+   "effect": "update"
+  },
+  "default_node_pool.os_sku": {
+   "effect": "update"
+  },
+  "default_node_pool.pod_subnet_id": {
+   "effect": "update"
+  },
+  "default_node_pool.proximity_placement_group_id": {
+   "effect": "replace"
+  },
+  "default_node_pool.scale_down_mode": {
+   "effect": "update"
+  },
+  "default_node_pool.security": {
+   "effect": "update",
+   "since": "5.14.0"
+  },
+  "default_node_pool.snapshot_id": {
+   "effect": "update"
+  },
+  "default_node_pool.tags": {
+   "effect": "update"
+  },
+  "default_node_pool.temporary_name_for_rotation": {
+   "effect": "update"
+  },
+  "default_node_pool.type": {
+   "effect": "replace"
+  },
+  "default_node_pool.ultra_ssd_enabled": {
+   "effect": "update"
+  },
+  "default_node_pool.upgrade_settings": {
+   "effect": "update"
+  },
+  "default_node_pool.vm_size": {
+   "effect": "update"
+  },
+  "default_node_pool.vnet_subnet_id": {
+   "effect": "update"
+  },
+  "default_node_pool.workload_runtime": {
+   "effect": "update"
+  },
+  "default_node_pool.zones": {
+   "effect": "update"
+  },
+  "disk_encryption_set_id": {
+   "effect": "replace"
+  },
+  "dns_prefix": {
+   "effect": "replace"
+  },
+  "dns_prefix_private_cluster": {
+   "effect": "replace"
+  },
+  "edge_zone": {
+   "effect": "replace"
+  },
+  "gmsa.default_node_pools": {
+   "effect": "update",
+   "since": "4.57.0"
+  },
+  "gmsa.dns_server": {
+   "effect": "update"
+  },
+  "gmsa.mode": {
+   "effect": "update",
+   "since": "4.57.0"
+  },
+  "gmsa.root_domain": {
+   "effect": "update"
+  },
+  "http_application_routing_enabled": {
+   "effect": "update"
+  },
+  "http_proxy_config": {
+   "effect": "update"
+  },
+  "http_proxy_config.http_proxy": {
+   "effect": "update"
+  },
+  "http_proxy_config.https_proxy": {
+   "effect": "update"
+  },
+  "http_proxy_config.no_proxy": {
+   "effect": "update"
+  },
+  "http_proxy_config.trusted_ca": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "image_cleaner_enabled": {
+   "effect": "update"
+  },
+  "image_cleaner_interval_hours": {
+   "effect": "update"
+  },
+  "ingress_application_gateway": {
+   "effect": "update"
+  },
+  "ingress_application_gateway.gateway_id": {
+   "effect": "update"
+  },
+  "ingress_application_gateway.gateway_name": {
+   "effect": "update"
+  },
+  "ingress_application_gateway.subnet_cidr": {
+   "effect": "update"
+  },
+  "ingress_application_gateway.subnet_id": {
+   "effect": "update"
+  },
+  "key_management_service": {
+   "effect": "update"
+  },
+  "key_management_service.key_vault_id": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "key_management_service.key_vault_key_id": {
+   "effect": "update"
+  },
+  "key_management_service.key_vault_network_access": {
+   "effect": "update"
+  },
+  "key_vault_secrets_provider": {
+   "effect": "update"
+  },
+  "key_vault_secrets_provider.secret_rotation_enabled": {
+   "effect": "update"
+  },
+  "key_vault_secrets_provider.secret_rotation_interval": {
+   "effect": "update"
+  },
+  "kubelet_config.allowed_unsafe_sysctls": {
+   "effect": "update"
+  },
+  "kubelet_config.container_log_max_files": {
+   "effect": "update",
+   "since": "4.71.0"
+  },
+  "kubelet_config.container_log_max_line": {
+   "effect": "update",
+   "removed": "4.71.0"
+  },
+  "kubelet_config.container_log_max_size_mb": {
+   "effect": "update"
+  },
+  "kubelet_config.cpu_cfs_quota_enabled": {
+   "effect": "update"
+  },
+  "kubelet_config.cpu_cfs_quota_period": {
+   "effect": "update"
+  },
+  "kubelet_config.cpu_manager_policy": {
+   "effect": "update"
+  },
+  "kubelet_config.image_gc_high_threshold": {
+   "effect": "update"
+  },
+  "kubelet_config.image_gc_low_threshold": {
+   "effect": "update"
+  },
+  "kubelet_config.pod_max_pid": {
+   "effect": "update"
+  },
+  "kubelet_config.topology_manager_policy": {
+   "effect": "update"
+  },
+  "kubelet_identity": {
+   "effect": "update"
+  },
+  "kubelet_identity.client_id": {
+   "effect": "replace"
+  },
+  "kubelet_identity.object_id": {
+   "effect": "replace"
+  },
+  "kubelet_identity.user_assigned_identity_id": {
+   "effect": "replace"
+  },
+  "kubernetes_version": {
+   "effect": "update"
+  },
+  "linux_os_config.swap_file_size_mb": {
+   "effect": "update"
+  },
+  "linux_os_config.sysctl_config": {
+   "effect": "update"
+  },
+  "linux_os_config.transparent_huge_page": {
+   "effect": "update",
+   "since": "4.36.0"
+  },
+  "linux_os_config.transparent_huge_page_defrag": {
+   "effect": "update"
+  },
+  "linux_os_config.transparent_huge_page_enabled": {
+   "effect": "update",
+   "removed": "4.36.0"
+  },
+  "linux_profile": {
+   "effect": "update"
+  },
+  "linux_profile.admin_username": {
+   "effect": "replace"
+  },
+  "linux_profile.ssh_key": {
+   "effect": "update"
+  },
+  "load_balancer_profile.backend_pool_type": {
+   "effect": "update",
+   "since": "4.8.0"
+  },
+  "load_balancer_profile.idle_timeout_in_minutes": {
+   "effect": "update"
+  },
+  "load_balancer_profile.managed_outbound_ip_count": {
+   "effect": "update"
+  },
+  "load_balancer_profile.managed_outbound_ipv6_count": {
+   "effect": "update"
+  },
+  "load_balancer_profile.outbound_ip_address_ids": {
+   "effect": "update"
+  },
+  "load_balancer_profile.outbound_ip_prefix_ids": {
+   "effect": "update"
+  },
+  "load_balancer_profile.outbound_ports_allocated": {
+   "effect": "update"
+  },
+  "local_account_disabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "maintenance_window": {
+   "effect": "update"
+  },
+  "maintenance_window.allowed": {
+   "effect": "update"
+  },
+  "maintenance_window.not_allowed": {
+   "effect": "update"
+  },
+  "maintenance_window_auto_upgrade": {
+   "effect": "update"
+  },
+  "maintenance_window_auto_upgrade.day_of_month": {
+   "effect": "update"
+  },
+  "maintenance_window_auto_upgrade.day_of_week": {
+   "effect": "update"
+  },
+  "maintenance_window_auto_upgrade.duration": {
+   "effect": "update"
+  },
+  "maintenance_window_auto_upgrade.frequency": {
+   "effect": "update"
+  },
+  "maintenance_window_auto_upgrade.interval": {
+   "effect": "update"
+  },
+  "maintenance_window_auto_upgrade.not_allowed": {
+   "effect": "update"
+  },
+  "maintenance_window_auto_upgrade.start_date": {
+   "effect": "update"
+  },
+  "maintenance_window_auto_upgrade.start_time": {
+   "effect": "update"
+  },
+  "maintenance_window_auto_upgrade.utc_offset": {
+   "effect": "update"
+  },
+  "maintenance_window_auto_upgrade.week_index": {
+   "effect": "update"
+  },
+  "maintenance_window_node_os": {
+   "effect": "update"
+  },
+  "maintenance_window_node_os.day_of_month": {
+   "effect": "update"
+  },
+  "maintenance_window_node_os.day_of_week": {
+   "effect": "update"
+  },
+  "maintenance_window_node_os.duration": {
+   "effect": "update"
+  },
+  "maintenance_window_node_os.frequency": {
+   "effect": "update"
+  },
+  "maintenance_window_node_os.interval": {
+   "effect": "update"
+  },
+  "maintenance_window_node_os.not_allowed": {
+   "effect": "update"
+  },
+  "maintenance_window_node_os.start_date": {
+   "effect": "update"
+  },
+  "maintenance_window_node_os.start_time": {
+   "effect": "update"
+  },
+  "maintenance_window_node_os.utc_offset": {
+   "effect": "update"
+  },
+  "maintenance_window_node_os.week_index": {
+   "effect": "update"
+  },
+  "microsoft_defender": {
+   "effect": "update"
+  },
+  "microsoft_defender.log_analytics_workspace_id": {
+   "effect": "update"
+  },
+  "monitor_metrics": {
+   "effect": "update"
+  },
+  "monitor_metrics.annotations_allowed": {
+   "effect": "update"
+  },
+  "monitor_metrics.labels_allowed": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "nat_gateway_profile.idle_timeout_in_minutes": {
+   "effect": "update"
+  },
+  "nat_gateway_profile.managed_outbound_ip_count": {
+   "effect": "update"
+  },
+  "network_profile": {
+   "effect": "replace"
+  },
+  "network_profile.advanced_networking": {
+   "effect": "update",
+   "since": "4.45.0"
+  },
+  "network_profile.dns_service_ip": {
+   "effect": "replace"
+  },
+  "network_profile.ip_versions": {
+   "effect": "replace"
+  },
+  "network_profile.load_balancer_profile": {
+   "effect": "replace"
+  },
+  "network_profile.load_balancer_sku": {
+   "effect": "replace"
+  },
+  "network_profile.nat_gateway_profile": {
+   "effect": "replace"
+  },
+  "network_profile.network_data_plane": {
+   "effect": "conditional"
+  },
+  "network_profile.network_mode": {
+   "effect": "replace"
+  },
+  "network_profile.network_plugin": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.66.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "network_profile.network_plugin_mode": {
+   "effect": "update"
+  },
+  "network_profile.network_policy": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.58.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": true
+    }
+   ]
+  },
+  "network_profile.outbound_type": {
+   "effect": "update"
+  },
+  "network_profile.pod_cidr": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.66.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "network_profile.pod_cidrs": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.66.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "network_profile.service_cidr": {
+   "effect": "replace"
+  },
+  "network_profile.service_cidrs": {
+   "effect": "replace"
+  },
+  "node_network_profile.allowed_host_ports": {
+   "effect": "update"
+  },
+  "node_network_profile.application_security_group_ids": {
+   "effect": "update"
+  },
+  "node_network_profile.node_public_ip_tags": {
+   "effect": "replace"
+  },
+  "node_os_upgrade_channel": {
+   "effect": "update"
+  },
+  "node_provisioning_profile": {
+   "effect": "update",
+   "since": "4.57.0"
+  },
+  "node_resource_group": {
+   "effect": "replace"
+  },
+  "not_allowed.end": {
+   "effect": "update"
+  },
+  "not_allowed.start": {
+   "effect": "update"
+  },
+  "oidc_issuer_enabled": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.68.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": true
+    }
+   ]
+  },
+  "oms_agent": {
+   "effect": "update"
+  },
+  "oms_agent.log_analytics_workspace_id": {
+   "effect": "update"
+  },
+  "oms_agent.msi_auth_for_monitoring_enabled": {
+   "effect": "update"
+  },
+  "oms_agent.retina_flow_logs_enabled": {
+   "effect": "update",
+   "since": "5.3.0"
+  },
+  "open_service_mesh_enabled": {
+   "effect": "update"
+  },
+  "private_cluster_enabled": {
+   "effect": "replace"
+  },
+  "private_cluster_public_fqdn_enabled": {
+   "effect": "update"
+  },
+  "private_dns_zone_id": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "role_based_access_control_enabled": {
+   "effect": "replace"
+  },
+  "run_command_enabled": {
+   "effect": "update"
+  },
+  "security.secure_boot_enabled": {
+   "effect": "update",
+   "since": "5.14.0"
+  },
+  "security.vtpm_enabled": {
+   "effect": "update",
+   "since": "5.14.0"
+  },
+  "service_mesh_profile": {
+   "effect": "update"
+  },
+  "service_mesh_profile.certificate_authority": {
+   "effect": "update"
+  },
+  "service_mesh_profile.external_ingress_gateway_enabled": {
+   "effect": "update"
+  },
+  "service_mesh_profile.internal_ingress_gateway_enabled": {
+   "effect": "update"
+  },
+  "service_mesh_profile.mode": {
+   "effect": "update"
+  },
+  "service_mesh_profile.revisions": {
+   "effect": "update"
+  },
+  "service_principal": {
+   "effect": "update"
+  },
+  "service_principal.client_id": {
+   "effect": "update"
+  },
+  "service_principal.client_secret": {
+   "effect": "update"
+  },
+  "sku_tier": {
+   "effect": "update"
+  },
+  "ssh_key.key_data": {
+   "effect": "replace"
+  },
+  "storage_profile": {
+   "effect": "update"
+  },
+  "storage_profile.blob_driver_enabled": {
+   "effect": "update"
+  },
+  "storage_profile.disk_driver_enabled": {
+   "effect": "update"
+  },
+  "storage_profile.file_driver_enabled": {
+   "effect": "update"
+  },
+  "storage_profile.snapshot_controller_enabled": {
+   "effect": "update"
+  },
+  "support_plan": {
+   "effect": "update"
+  },
+  "sysctl_config.fs_aio_max_nr": {
+   "effect": "update"
+  },
+  "sysctl_config.fs_file_max": {
+   "effect": "update"
+  },
+  "sysctl_config.fs_inotify_max_user_watches": {
+   "effect": "update"
+  },
+  "sysctl_config.fs_nr_open": {
+   "effect": "update"
+  },
+  "sysctl_config.kernel_threads_max": {
+   "effect": "update"
+  },
+  "sysctl_config.net_core_netdev_max_backlog": {
+   "effect": "update"
+  },
+  "sysctl_config.net_core_optmem_max": {
+   "effect": "update"
+  },
+  "sysctl_config.net_core_rmem_default": {
+   "effect": "update"
+  },
+  "sysctl_config.net_core_rmem_max": {
+   "effect": "update"
+  },
+  "sysctl_config.net_core_somaxconn": {
+   "effect": "update"
+  },
+  "sysctl_config.net_core_wmem_default": {
+   "effect": "update"
+  },
+  "sysctl_config.net_core_wmem_max": {
+   "effect": "update"
+  },
+  "sysctl_config.net_ipv4_ip_local_port_range_max": {
+   "effect": "update"
+  },
+  "sysctl_config.net_ipv4_ip_local_port_range_min": {
+   "effect": "update"
+  },
+  "sysctl_config.net_ipv4_neigh_default_gc_thresh1": {
+   "effect": "update"
+  },
+  "sysctl_config.net_ipv4_neigh_default_gc_thresh2": {
+   "effect": "update"
+  },
+  "sysctl_config.net_ipv4_neigh_default_gc_thresh3": {
+   "effect": "update"
+  },
+  "sysctl_config.net_ipv4_tcp_fin_timeout": {
+   "effect": "update"
+  },
+  "sysctl_config.net_ipv4_tcp_keepalive_intvl": {
+   "effect": "update"
+  },
+  "sysctl_config.net_ipv4_tcp_keepalive_probes": {
+   "effect": "update"
+  },
+  "sysctl_config.net_ipv4_tcp_keepalive_time": {
+   "effect": "update"
+  },
+  "sysctl_config.net_ipv4_tcp_max_syn_backlog": {
+   "effect": "update"
+  },
+  "sysctl_config.net_ipv4_tcp_max_tw_buckets": {
+   "effect": "update"
+  },
+  "sysctl_config.net_ipv4_tcp_tw_reuse": {
+   "effect": "update"
+  },
+  "sysctl_config.net_netfilter_nf_conntrack_buckets": {
+   "effect": "update"
+  },
+  "sysctl_config.net_netfilter_nf_conntrack_max": {
+   "effect": "update"
+  },
+  "sysctl_config.vm_max_map_count": {
+   "effect": "update"
+  },
+  "sysctl_config.vm_swappiness": {
+   "effect": "update"
+  },
+  "sysctl_config.vm_vfs_cache_pressure": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "upgrade_override": {
+   "effect": "update",
+   "since": "4.21.0"
+  },
+  "upgrade_override.effective_until": {
+   "effect": "update",
+   "since": "4.21.0"
+  },
+  "upgrade_override.force_upgrade_enabled": {
+   "effect": "update",
+   "since": "4.21.0"
+  },
+  "upgrade_settings.drain_timeout_in_minutes": {
+   "effect": "conditional"
+  },
+  "upgrade_settings.max_surge": {
+   "effect": "update"
+  },
+  "upgrade_settings.node_soak_duration_in_minutes": {
+   "effect": "update"
+  },
+  "upgrade_settings.undrainable_node_behavior": {
+   "effect": "conditional",
+   "since": "4.53.0"
+  },
+  "web_app_routing": {
+   "effect": "update"
+  },
+  "web_app_routing.default_nginx_controller": {
+   "effect": "update",
+   "since": "4.36.0"
+  },
+  "web_app_routing.dns_zone_ids": {
+   "effect": "update"
+  },
+  "windows_profile": {
+   "effect": "update"
+  },
+  "windows_profile.admin_password": {
+   "effect": "update"
+  },
+  "windows_profile.admin_username": {
+   "effect": "replace"
+  },
+  "windows_profile.gmsa": {
+   "effect": "update"
+  },
+  "windows_profile.license": {
+   "effect": "update"
+  },
+  "workload_autoscaler_profile": {
+   "effect": "update"
+  },
+  "workload_autoscaler_profile.keda_enabled": {
+   "effect": "update"
+  },
+  "workload_autoscaler_profile.vertical_pod_autoscaler_enabled": {
+   "effect": "update"
+  },
+  "workload_identity_enabled": {
+   "effect": "update"
+  }
+ }
+}

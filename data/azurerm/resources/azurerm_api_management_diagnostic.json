@@ -1,0 +1,105 @@
+{
+ "name": "azurerm_api_management_diagnostic",
+ "properties": {
+  "always_log_errors": {
+   "effect": "update"
+  },
+  "api_management_logger_id": {
+   "effect": "update"
+  },
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "backend_request": {
+   "effect": "update"
+  },
+  "backend_request.body_bytes": {
+   "effect": "update"
+  },
+  "backend_request.data_masking": {
+   "effect": "update"
+  },
+  "backend_request.headers_to_log": {
+   "effect": "update"
+  },
+  "backend_response": {
+   "effect": "update"
+  },
+  "backend_response.body_bytes": {
+   "effect": "update"
+  },
+  "backend_response.data_masking": {
+   "effect": "update"
+  },
+  "backend_response.headers_to_log": {
+   "effect": "update"
+  },
+  "data_masking.headers": {
+   "effect": "update"
+  },
+  "data_masking.query_params": {
+   "effect": "update"
+  },
+  "frontend_request": {
+   "effect": "update"
+  },
+  "frontend_request.body_bytes": {
+   "effect": "update"
+  },
+  "frontend_request.data_masking": {
+   "effect": "update"
+  },
+  "frontend_request.headers_to_log": {
+   "effect": "update"
+  },
+  "frontend_response": {
+   "effect": "update"
+  },
+  "frontend_response.body_bytes": {
+   "effect": "update"
+  },
+  "frontend_response.data_masking": {
+   "effect": "update"
+  },
+  "frontend_response.headers_to_log": {
+   "effect": "update"
+  },
+  "headers.mode": {
+   "effect": "update"
+  },
+  "headers.value": {
+   "effect": "update"
+  },
+  "http_correlation_protocol": {
+   "effect": "update"
+  },
+  "identifier": {
+   "effect": "replace"
+  },
+  "log_client_ip": {
+   "effect": "update"
+  },
+  "metrics_enabled": {
+   "effect": "update",
+   "since": "5.11.0"
+  },
+  "operation_name_format": {
+   "effect": "update"
+  },
+  "query_params.mode": {
+   "effect": "update"
+  },
+  "query_params.value": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sampling_percentage": {
+   "effect": "update"
+  },
+  "verbosity": {
+   "effect": "update"
+  }
+ }
+}

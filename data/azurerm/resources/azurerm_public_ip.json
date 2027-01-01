@@ -1,0 +1,68 @@
+{
+ "name": "azurerm_public_ip",
+ "properties": {
+  "allocation_method": {
+   "effect": "update"
+  },
+  "ddos_protection_mode": {
+   "effect": "update"
+  },
+  "ddos_protection_plan_id": {
+   "effect": "update"
+  },
+  "domain_name_label": {
+   "effect": "update"
+  },
+  "domain_name_label_scope": {
+   "effect": "update",
+   "since": "4.9.0",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "edge_zone": {
+   "effect": "replace"
+  },
+  "idle_timeout_in_minutes": {
+   "effect": "update"
+  },
+  "ip_tags": {
+   "effect": "replace"
+  },
+  "ip_version": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_ip_prefix_id": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "reverse_fqdn": {
+   "effect": "update"
+  },
+  "sku": {
+   "effect": "replace"
+  },
+  "sku_tier": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

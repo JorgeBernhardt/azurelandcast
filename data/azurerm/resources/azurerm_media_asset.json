@@ -1,0 +1,27 @@
+{
+ "name": "azurerm_media_asset",
+ "properties": {
+  "alternate_id": {
+   "effect": "update"
+  },
+  "container": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "media_services_account_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "storage_account_name": {
+   "effect": "replace"
+  }
+ },
+ "removed": "4.1.0"
+}

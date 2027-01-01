@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_spring_cloud_application_insights_application_performance_monitoring",
+ "properties": {
+  "connection_string": {
+   "effect": "update"
+  },
+  "globally_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "role_instance": {
+   "effect": "update"
+  },
+  "role_name": {
+   "effect": "update"
+  },
+  "sampling_percentage": {
+   "effect": "update"
+  },
+  "sampling_requests_per_second": {
+   "effect": "update"
+  },
+  "spring_cloud_service_id": {
+   "effect": "replace"
+  }
+ }
+}

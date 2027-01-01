@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_management_lock",
+ "properties": {
+  "lock_level": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "notes": {
+   "effect": "replace"
+  },
+  "scope": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_postgresql_active_directory_administrator",
+ "properties": {
+  "login": {
+   "effect": "update"
+  },
+  "object_id": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "server_name": {
+   "effect": "replace"
+  },
+  "tenant_id": {
+   "effect": "update"
+  }
+ },
+ "removed": "5.0.0"
+}

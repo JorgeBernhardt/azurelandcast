@@ -1,0 +1,64 @@
+{
+ "name": "azurerm_notification_hub",
+ "properties": {
+  "apns_credential": {
+   "effect": "conditional"
+  },
+  "apns_credential.application_mode": {
+   "effect": "update"
+  },
+  "apns_credential.bundle_id": {
+   "effect": "update"
+  },
+  "apns_credential.key_id": {
+   "effect": "update"
+  },
+  "apns_credential.team_id": {
+   "effect": "update"
+  },
+  "apns_credential.token": {
+   "effect": "update"
+  },
+  "browser_credential": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "browser_credential.subject": {
+   "effect": "update"
+  },
+  "browser_credential.vapid_private_key": {
+   "effect": "update"
+  },
+  "browser_credential.vapid_public_key": {
+   "effect": "update"
+  },
+  "gcm_credential": {
+   "effect": "conditional"
+  },
+  "gcm_credential.api_key": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "namespace_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

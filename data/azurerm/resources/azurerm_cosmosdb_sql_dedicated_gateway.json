@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_cosmosdb_sql_dedicated_gateway",
+ "properties": {
+  "cosmosdb_account_id": {
+   "effect": "replace"
+  },
+  "instance_count": {
+   "effect": "update"
+  },
+  "instance_size": {
+   "effect": "replace"
+  }
+ }
+}

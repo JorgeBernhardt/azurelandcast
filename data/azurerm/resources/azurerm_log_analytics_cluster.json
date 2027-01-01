@@ -1,0 +1,37 @@
+{
+ "name": "azurerm_log_analytics_cluster",
+ "properties": {
+  "identity": {
+   "effect": "replace"
+  },
+  "identity.identity_ids": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "identity.type": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "size_gb": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

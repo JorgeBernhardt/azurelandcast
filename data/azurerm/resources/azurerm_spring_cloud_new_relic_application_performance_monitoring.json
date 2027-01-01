@@ -1,0 +1,41 @@
+{
+ "name": "azurerm_spring_cloud_new_relic_application_performance_monitoring",
+ "properties": {
+  "agent_enabled": {
+   "effect": "update"
+  },
+  "app_name": {
+   "effect": "update"
+  },
+  "app_server_port": {
+   "effect": "update"
+  },
+  "audit_mode_enabled": {
+   "effect": "update"
+  },
+  "auto_app_naming_enabled": {
+   "effect": "update"
+  },
+  "auto_transaction_naming_enabled": {
+   "effect": "update"
+  },
+  "custom_tracing_enabled": {
+   "effect": "update"
+  },
+  "globally_enabled": {
+   "effect": "update"
+  },
+  "labels": {
+   "effect": "update"
+  },
+  "license_key": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "spring_cloud_service_id": {
+   "effect": "replace"
+  }
+ }
+}

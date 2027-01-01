@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_databricks_virtual_network_peering",
+ "properties": {
+  "address_space_prefixes": {
+   "effect": "update"
+  },
+  "allow_forwarded_traffic": {
+   "effect": "update"
+  },
+  "allow_gateway_transit": {
+   "effect": "update"
+  },
+  "allow_virtual_network_access": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "remote_address_space_prefixes": {
+   "effect": "replace"
+  },
+  "remote_virtual_network_id": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "use_remote_gateways": {
+   "effect": "update"
+  },
+  "virtual_network_id": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

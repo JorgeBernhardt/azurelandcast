@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_maintenance_assignment_dynamic_scope",
+ "properties": {
+  "filter": {
+   "effect": "update"
+  },
+  "filter.locations": {
+   "effect": "update"
+  },
+  "filter.os_types": {
+   "effect": "update"
+  },
+  "filter.resource_groups": {
+   "effect": "update"
+  },
+  "filter.resource_types": {
+   "effect": "update"
+  },
+  "filter.tag_filter": {
+   "effect": "update"
+  },
+  "filter.tags": {
+   "effect": "update"
+  },
+  "maintenance_configuration_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags.tag": {
+   "effect": "update"
+  },
+  "tags.values": {
+   "effect": "update"
+  }
+ }
+}

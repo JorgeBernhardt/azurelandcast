@@ -1,0 +1,101 @@
+{
+ "name": "azurerm_key_vault_certificate",
+ "properties": {
+  "action.action_type": {
+   "effect": "update"
+  },
+  "certificate": {
+   "effect": "update"
+  },
+  "certificate.contents": {
+   "effect": "update"
+  },
+  "certificate.password": {
+   "effect": "update"
+  },
+  "certificate_policy": {
+   "effect": "update"
+  },
+  "certificate_policy.issuer_parameters": {
+   "effect": "update"
+  },
+  "certificate_policy.key_properties": {
+   "effect": "update"
+  },
+  "certificate_policy.lifetime_action": {
+   "effect": "update"
+  },
+  "certificate_policy.secret_properties": {
+   "effect": "update"
+  },
+  "certificate_policy.x509_certificate_properties": {
+   "effect": "update"
+  },
+  "issuer_parameters.name": {
+   "effect": "update"
+  },
+  "key_properties.curve": {
+   "effect": "update"
+  },
+  "key_properties.exportable": {
+   "effect": "update"
+  },
+  "key_properties.key_size": {
+   "effect": "update"
+  },
+  "key_properties.key_type": {
+   "effect": "update"
+  },
+  "key_properties.reuse_key": {
+   "effect": "update"
+  },
+  "key_vault_id": {
+   "effect": "replace"
+  },
+  "lifetime_action.action": {
+   "effect": "update"
+  },
+  "lifetime_action.trigger": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "secret_properties.content_type": {
+   "effect": "update"
+  },
+  "subject_alternative_names.dns_names": {
+   "effect": "update"
+  },
+  "subject_alternative_names.emails": {
+   "effect": "update"
+  },
+  "subject_alternative_names.upns": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "trigger.days_before_expiry": {
+   "effect": "update"
+  },
+  "trigger.lifetime_percentage": {
+   "effect": "update"
+  },
+  "x509_certificate_properties.extended_key_usage": {
+   "effect": "update"
+  },
+  "x509_certificate_properties.key_usage": {
+   "effect": "update"
+  },
+  "x509_certificate_properties.subject": {
+   "effect": "update"
+  },
+  "x509_certificate_properties.subject_alternative_names": {
+   "effect": "update"
+  },
+  "x509_certificate_properties.validity_in_months": {
+   "effect": "update"
+  }
+ }
+}

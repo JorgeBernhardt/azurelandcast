@@ -1,0 +1,59 @@
+{
+ "version": "4.7.0",
+ "newResources": [
+  "azurerm_dev_center_project_pool",
+  "azurerm_oracle_autonomous_database_regular",
+  "azurerm_video_indexer_account"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_container_app",
+   "property": "readiness_probe.initial_delay",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_app",
+   "property": "startup_probe.initial_delay",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_consumption_budget_management_group",
+   "property": "notification.threshold_type",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_consumption_budget_resource_group",
+   "property": "notification.threshold_type",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_consumption_budget_subscription",
+   "property": "notification.threshold_type",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_cosmosdb_sql_container",
+   "property": "partition_key_version",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "storage_account_type",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  }
+ ]
+}

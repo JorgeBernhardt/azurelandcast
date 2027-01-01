@@ -1,0 +1,107 @@
+{
+ "name": "azurerm_netapp_account",
+ "properties": {
+  "active_directory": {
+   "effect": "update"
+  },
+  "active_directory.administrator_users": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "active_directory.aes_encryption_enabled": {
+   "effect": "update"
+  },
+  "active_directory.backup_users": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "active_directory.dns_servers": {
+   "effect": "update"
+  },
+  "active_directory.domain": {
+   "effect": "update"
+  },
+  "active_directory.domain_controller_connection_encryption_enabled": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "active_directory.kerberos_ad_name": {
+   "effect": "update"
+  },
+  "active_directory.kerberos_kdc_ip": {
+   "effect": "update"
+  },
+  "active_directory.ldap_client_preferred_servers": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "active_directory.ldap_over_tls_enabled": {
+   "effect": "update"
+  },
+  "active_directory.ldap_search_scope": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "active_directory.ldap_signing_enabled": {
+   "effect": "update"
+  },
+  "active_directory.local_nfs_users_with_ldap_allowed": {
+   "effect": "update"
+  },
+  "active_directory.organizational_unit": {
+   "effect": "update"
+  },
+  "active_directory.password": {
+   "effect": "update"
+  },
+  "active_directory.security_users": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "active_directory.server_root_ca_certificate": {
+   "effect": "update"
+  },
+  "active_directory.site_name": {
+   "effect": "update"
+  },
+  "active_directory.smb_server_name": {
+   "effect": "update"
+  },
+  "active_directory.username": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "ldap_search_scope.group_dn": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "ldap_search_scope.group_membership_filter": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "ldap_search_scope.user_dn": {
+   "effect": "update",
+   "since": "5.13.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

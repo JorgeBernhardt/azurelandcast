@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_synapse_firewall_rule",
+ "properties": {
+  "end_ip_address": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "start_ip_address": {
+   "effect": "update"
+  },
+  "synapse_workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

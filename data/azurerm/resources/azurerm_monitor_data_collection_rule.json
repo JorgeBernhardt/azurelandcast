@@ -1,0 +1,299 @@
+{
+ "name": "azurerm_monitor_data_collection_rule",
+ "properties": {
+  "azure_monitor_metrics.name": {
+   "effect": "update"
+  },
+  "column.name": {
+   "effect": "update"
+  },
+  "column.type": {
+   "effect": "update"
+  },
+  "data_collection_endpoint_id": {
+   "effect": "update"
+  },
+  "data_flow": {
+   "effect": "update"
+  },
+  "data_flow.built_in_transform": {
+   "effect": "update"
+  },
+  "data_flow.destinations": {
+   "effect": "update"
+  },
+  "data_flow.output_stream": {
+   "effect": "update"
+  },
+  "data_flow.streams": {
+   "effect": "update"
+  },
+  "data_flow.transform_kql": {
+   "effect": "update"
+  },
+  "data_import.event_hub_data_source": {
+   "effect": "update"
+  },
+  "data_sources": {
+   "effect": "update"
+  },
+  "data_sources.data_import": {
+   "effect": "update"
+  },
+  "data_sources.extension": {
+   "effect": "update"
+  },
+  "data_sources.iis_log": {
+   "effect": "update"
+  },
+  "data_sources.log_file": {
+   "effect": "update"
+  },
+  "data_sources.performance_counter": {
+   "effect": "update"
+  },
+  "data_sources.platform_telemetry": {
+   "effect": "update"
+  },
+  "data_sources.prometheus_forwarder": {
+   "effect": "update"
+  },
+  "data_sources.syslog": {
+   "effect": "update"
+  },
+  "data_sources.windows_event_log": {
+   "effect": "update"
+  },
+  "data_sources.windows_firewall_log": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "destinations": {
+   "effect": "update"
+  },
+  "destinations.azure_monitor_metrics": {
+   "effect": "update"
+  },
+  "destinations.event_hub": {
+   "effect": "update"
+  },
+  "destinations.event_hub_direct": {
+   "effect": "update"
+  },
+  "destinations.log_analytics": {
+   "effect": "update"
+  },
+  "destinations.monitor_account": {
+   "effect": "update"
+  },
+  "destinations.storage_blob": {
+   "effect": "update"
+  },
+  "destinations.storage_blob_direct": {
+   "effect": "update"
+  },
+  "destinations.storage_table_direct": {
+   "effect": "update"
+  },
+  "event_hub.event_hub_id": {
+   "effect": "update"
+  },
+  "event_hub.name": {
+   "effect": "update"
+  },
+  "event_hub_data_source.consumer_group": {
+   "effect": "update"
+  },
+  "event_hub_data_source.name": {
+   "effect": "update"
+  },
+  "event_hub_data_source.stream": {
+   "effect": "update"
+  },
+  "event_hub_direct.event_hub_id": {
+   "effect": "update"
+  },
+  "event_hub_direct.name": {
+   "effect": "update"
+  },
+  "extension.extension_json": {
+   "effect": "update"
+  },
+  "extension.extension_name": {
+   "effect": "update"
+  },
+  "extension.input_data_sources": {
+   "effect": "update"
+  },
+  "extension.name": {
+   "effect": "update"
+  },
+  "extension.streams": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "iis_log.log_directories": {
+   "effect": "update"
+  },
+  "iis_log.name": {
+   "effect": "update"
+  },
+  "iis_log.streams": {
+   "effect": "update"
+  },
+  "kind": {
+   "effect": "conditional"
+  },
+  "label_include_filter.label": {
+   "effect": "update"
+  },
+  "label_include_filter.value": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "log_analytics.name": {
+   "effect": "update"
+  },
+  "log_analytics.workspace_resource_id": {
+   "effect": "update"
+  },
+  "log_file.file_patterns": {
+   "effect": "update"
+  },
+  "log_file.format": {
+   "effect": "update"
+  },
+  "log_file.name": {
+   "effect": "update"
+  },
+  "log_file.settings": {
+   "effect": "update"
+  },
+  "log_file.streams": {
+   "effect": "update"
+  },
+  "monitor_account.monitor_account_id": {
+   "effect": "update"
+  },
+  "monitor_account.name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "performance_counter.counter_specifiers": {
+   "effect": "update"
+  },
+  "performance_counter.name": {
+   "effect": "update"
+  },
+  "performance_counter.sampling_frequency_in_seconds": {
+   "effect": "update"
+  },
+  "performance_counter.streams": {
+   "effect": "update"
+  },
+  "platform_telemetry.name": {
+   "effect": "update"
+  },
+  "platform_telemetry.streams": {
+   "effect": "update"
+  },
+  "prometheus_forwarder.label_include_filter": {
+   "effect": "update"
+  },
+  "prometheus_forwarder.name": {
+   "effect": "update"
+  },
+  "prometheus_forwarder.streams": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "settings.text": {
+   "effect": "update"
+  },
+  "storage_blob.container_name": {
+   "effect": "update"
+  },
+  "storage_blob.name": {
+   "effect": "update"
+  },
+  "storage_blob.storage_account_id": {
+   "effect": "update"
+  },
+  "storage_blob_direct.container_name": {
+   "effect": "update"
+  },
+  "storage_blob_direct.name": {
+   "effect": "update"
+  },
+  "storage_blob_direct.storage_account_id": {
+   "effect": "update"
+  },
+  "storage_table_direct.name": {
+   "effect": "update"
+  },
+  "storage_table_direct.storage_account_id": {
+   "effect": "update"
+  },
+  "storage_table_direct.table_name": {
+   "effect": "update"
+  },
+  "stream_declaration": {
+   "effect": "update"
+  },
+  "stream_declaration.column": {
+   "effect": "update"
+  },
+  "stream_declaration.stream_name": {
+   "effect": "update"
+  },
+  "syslog.facility_names": {
+   "effect": "update"
+  },
+  "syslog.log_levels": {
+   "effect": "update"
+  },
+  "syslog.name": {
+   "effect": "update"
+  },
+  "syslog.streams": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "text.record_start_timestamp_format": {
+   "effect": "update"
+  },
+  "windows_event_log.name": {
+   "effect": "update"
+  },
+  "windows_event_log.streams": {
+   "effect": "update"
+  },
+  "windows_event_log.x_path_queries": {
+   "effect": "update"
+  },
+  "windows_firewall_log.name": {
+   "effect": "update"
+  },
+  "windows_firewall_log.streams": {
+   "effect": "update"
+  }
+ }
+}

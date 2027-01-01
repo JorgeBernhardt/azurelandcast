@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_nginx_certificate",
+ "properties": {
+  "certificate_virtual_path": {
+   "effect": "update"
+  },
+  "key_vault_secret_id": {
+   "effect": "update"
+  },
+  "key_virtual_path": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "nginx_deployment_id": {
+   "effect": "replace"
+  }
+ }
+}

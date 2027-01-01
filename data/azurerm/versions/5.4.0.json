@@ -1,0 +1,34 @@
+{
+ "version": "5.4.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_lb_probe",
+   "property": "no_healthy_backends_behavior",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "breakthrough_mode_enabled",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_postgresql_flexible_server",
+   "property": "storage_iops",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_postgresql_flexible_server",
+   "property": "storage_throughput",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_postgresql_flexible_server",
+   "property": "storage_type",
+   "to": "replace"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

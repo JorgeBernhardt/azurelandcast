@@ -1,0 +1,68 @@
+{
+ "name": "azurerm_gallery_application_version",
+ "properties": {
+  "config_file": {
+   "effect": "replace"
+  },
+  "enable_health_check": {
+   "effect": "update"
+  },
+  "end_of_life_date": {
+   "effect": "update"
+  },
+  "exclude_from_latest": {
+   "effect": "update"
+  },
+  "gallery_application_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "manage_action": {
+   "effect": "update"
+  },
+  "manage_action.install": {
+   "effect": "replace"
+  },
+  "manage_action.remove": {
+   "effect": "replace"
+  },
+  "manage_action.update": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "package_file": {
+   "effect": "replace"
+  },
+  "source": {
+   "effect": "update"
+  },
+  "source.default_configuration_link": {
+   "effect": "replace"
+  },
+  "source.media_link": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "target_region": {
+   "effect": "update"
+  },
+  "target_region.exclude_from_latest": {
+   "effect": "update"
+  },
+  "target_region.name": {
+   "effect": "update"
+  },
+  "target_region.regional_replica_count": {
+   "effect": "update"
+  },
+  "target_region.storage_account_type": {
+   "effect": "update"
+  }
+ }
+}

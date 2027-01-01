@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_static_web_app_function_app_registration",
+ "properties": {
+  "function_app_id": {
+   "effect": "replace"
+  },
+  "static_web_app_id": {
+   "effect": "replace"
+  }
+ }
+}

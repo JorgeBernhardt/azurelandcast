@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_security_center_assessment_policy",
+ "properties": {
+  "categories": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "implementation_effort": {
+   "effect": "update"
+  },
+  "remediation_description": {
+   "effect": "update"
+  },
+  "severity": {
+   "effect": "update"
+  },
+  "threats": {
+   "effect": "update"
+  },
+  "user_impact": {
+   "effect": "update"
+  }
+ }
+}

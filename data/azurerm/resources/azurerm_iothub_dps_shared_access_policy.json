@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_iothub_dps_shared_access_policy",
+ "properties": {
+  "enrollment_read": {
+   "effect": "update"
+  },
+  "enrollment_write": {
+   "effect": "update"
+  },
+  "iothub_dps_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "registration_read": {
+   "effect": "update"
+  },
+  "registration_write": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "service_config": {
+   "effect": "update"
+  }
+ }
+}

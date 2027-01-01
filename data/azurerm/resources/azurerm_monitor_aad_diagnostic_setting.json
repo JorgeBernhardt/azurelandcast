@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_monitor_aad_diagnostic_setting",
+ "properties": {
+  "enabled_log": {
+   "effect": "update"
+  },
+  "enabled_log.category": {
+   "effect": "update"
+  },
+  "enabled_log.retention_policy": {
+   "effect": "update",
+   "removed": "4.11.0"
+  },
+  "eventhub_authorization_rule_id": {
+   "effect": "replace"
+  },
+  "eventhub_name": {
+   "effect": "replace"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "retention_policy.days": {
+   "effect": "update",
+   "removed": "4.11.0"
+  },
+  "retention_policy.enabled": {
+   "effect": "update",
+   "removed": "4.11.0"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  }
+ }
+}

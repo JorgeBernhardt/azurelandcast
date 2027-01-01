@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_web_pubsub_custom_domain",
+ "properties": {
+  "domain_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "web_pubsub_custom_certificate_id": {
+   "effect": "replace"
+  },
+  "web_pubsub_id": {
+   "effect": "replace"
+  }
+ }
+}

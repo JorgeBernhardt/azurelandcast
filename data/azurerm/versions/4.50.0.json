@@ -1,0 +1,17 @@
+{
+ "version": "4.50.0",
+ "newResources": [
+  "azurerm_managed_redis",
+  "azurerm_managed_redis_geo_replication"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_container_app_environment",
+   "property": "public_network_access",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

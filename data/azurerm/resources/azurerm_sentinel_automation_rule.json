@@ -1,0 +1,84 @@
+{
+ "name": "azurerm_sentinel_automation_rule",
+ "properties": {
+  "action_incident": {
+   "effect": "update"
+  },
+  "action_incident.classification": {
+   "effect": "update"
+  },
+  "action_incident.classification_comment": {
+   "effect": "update"
+  },
+  "action_incident.labels": {
+   "effect": "update"
+  },
+  "action_incident.order": {
+   "effect": "update"
+  },
+  "action_incident.owner_id": {
+   "effect": "update"
+  },
+  "action_incident.severity": {
+   "effect": "update"
+  },
+  "action_incident.status": {
+   "effect": "update"
+  },
+  "action_incident_task": {
+   "effect": "update",
+   "since": "4.43.0"
+  },
+  "action_incident_task.description": {
+   "effect": "update",
+   "since": "4.43.0"
+  },
+  "action_incident_task.order": {
+   "effect": "update",
+   "since": "4.43.0"
+  },
+  "action_incident_task.title": {
+   "effect": "update",
+   "since": "4.43.0"
+  },
+  "action_playbook": {
+   "effect": "update"
+  },
+  "action_playbook.logic_app_id": {
+   "effect": "update"
+  },
+  "action_playbook.order": {
+   "effect": "update"
+  },
+  "action_playbook.tenant_id": {
+   "effect": "update"
+  },
+  "condition_json": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "expiration": {
+   "effect": "update"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "order": {
+   "effect": "update"
+  },
+  "triggers_on": {
+   "effect": "update"
+  },
+  "triggers_when": {
+   "effect": "update"
+  }
+ }
+}

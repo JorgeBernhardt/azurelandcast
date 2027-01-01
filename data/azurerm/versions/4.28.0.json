@@ -1,0 +1,26 @@
+{
+ "version": "4.28.0",
+ "newResources": [
+  "azurerm_nginx_api_key"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_ai_foundry_project",
+   "property": "primary_user_assigned_identity",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "web_application_firewall",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "web_application_firewall.activation_state_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

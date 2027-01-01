@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_mssql_managed_instance_failover_group",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "managed_instance_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "partner_managed_instance_id": {
+   "effect": "replace"
+  },
+  "read_write_endpoint_failover_policy": {
+   "effect": "update"
+  },
+  "read_write_endpoint_failover_policy.grace_minutes": {
+   "effect": "update"
+  },
+  "read_write_endpoint_failover_policy.mode": {
+   "effect": "update"
+  },
+  "readonly_endpoint_failover_policy_enabled": {
+   "effect": "update"
+  },
+  "secondary_type": {
+   "effect": "update",
+   "since": "4.19.0"
+  }
+ }
+}

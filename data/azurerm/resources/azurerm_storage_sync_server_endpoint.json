@@ -1,0 +1,40 @@
+{
+ "name": "azurerm_storage_sync_server_endpoint",
+ "properties": {
+  "cloud_tiering_enabled": {
+   "effect": "update"
+  },
+  "initial_download_policy": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "local_cache_mode": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "registered_server_id": {
+   "effect": "replace"
+  },
+  "server_local_path": {
+   "effect": "replace"
+  },
+  "storage_sync_group_id": {
+   "effect": "replace"
+  },
+  "tier_files_older_than_days": {
+   "effect": "update"
+  },
+  "volume_free_space_percent": {
+   "effect": "update"
+  }
+ }
+}

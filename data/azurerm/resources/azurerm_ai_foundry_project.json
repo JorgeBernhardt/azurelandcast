@@ -1,0 +1,40 @@
+{
+ "name": "azurerm_ai_foundry_project",
+ "since": "4.19.0",
+ "properties": {
+  "ai_services_hub_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "friendly_name": {
+   "effect": "update"
+  },
+  "high_business_impact_enabled": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "primary_user_assigned_identity": {
+   "effect": "update",
+   "since": "4.28.0"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

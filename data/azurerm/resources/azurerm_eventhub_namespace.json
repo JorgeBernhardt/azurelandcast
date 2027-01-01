@@ -1,0 +1,80 @@
+{
+ "name": "azurerm_eventhub_namespace",
+ "properties": {
+  "auto_inflate_enabled": {
+   "effect": "update"
+  },
+  "capacity": {
+   "effect": "update"
+  },
+  "dedicated_cluster_id": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "ip_rule.action": {
+   "effect": "update"
+  },
+  "ip_rule.ip_mask": {
+   "effect": "update"
+  },
+  "local_authentication_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "maximum_throughput_units": {
+   "effect": "update"
+  },
+  "minimum_tls_version": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_rulesets": {
+   "effect": "update"
+  },
+  "network_rulesets.default_action": {
+   "effect": "update"
+  },
+  "network_rulesets.ip_rule": {
+   "effect": "update"
+  },
+  "network_rulesets.public_network_access_enabled": {
+   "effect": "update"
+  },
+  "network_rulesets.trusted_service_access_enabled": {
+   "effect": "update"
+  },
+  "network_rulesets.virtual_network_rule": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "conditional"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_network_rule.ignore_missing_virtual_network_service_endpoint": {
+   "effect": "update"
+  },
+  "virtual_network_rule.subnet_id": {
+   "effect": "update"
+  }
+ }
+}

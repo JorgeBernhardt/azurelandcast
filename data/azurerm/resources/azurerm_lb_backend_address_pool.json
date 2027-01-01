@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_lb_backend_address_pool",
+ "properties": {
+  "loadbalancer_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "synchronous_mode": {
+   "effect": "replace"
+  },
+  "tunnel_interface": {
+   "effect": "update"
+  },
+  "tunnel_interface.identifier": {
+   "effect": "update"
+  },
+  "tunnel_interface.port": {
+   "effect": "update"
+  },
+  "tunnel_interface.protocol": {
+   "effect": "update"
+  },
+  "tunnel_interface.type": {
+   "effect": "update"
+  },
+  "virtual_network_id": {
+   "effect": "update"
+  }
+ }
+}

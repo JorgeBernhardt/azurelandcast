@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_network_function_collector_policy",
+ "properties": {
+  "ipfx_emission": {
+   "effect": "replace"
+  },
+  "ipfx_emission.destination_types": {
+   "effect": "replace"
+  },
+  "ipfx_ingestion": {
+   "effect": "replace"
+  },
+  "ipfx_ingestion.source_resource_ids": {
+   "effect": "replace",
+   "changelog": [
+    "4.14.0"
+   ]
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "traffic_collector_id": {
+   "effect": "replace"
+  }
+ }
+}

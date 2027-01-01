@@ -1,0 +1,71 @@
+{
+ "name": "azurerm_logic_app_integration_account_batch_configuration",
+ "properties": {
+  "batch_group_name": {
+   "effect": "replace"
+  },
+  "integration_account_name": {
+   "effect": "replace"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "monthly.week": {
+   "effect": "update"
+  },
+  "monthly.weekday": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "recurrence.end_time": {
+   "effect": "update"
+  },
+  "recurrence.frequency": {
+   "effect": "update"
+  },
+  "recurrence.interval": {
+   "effect": "update"
+  },
+  "recurrence.schedule": {
+   "effect": "update"
+  },
+  "recurrence.start_time": {
+   "effect": "update"
+  },
+  "recurrence.time_zone": {
+   "effect": "update"
+  },
+  "release_criteria": {
+   "effect": "update"
+  },
+  "release_criteria.batch_size": {
+   "effect": "update"
+  },
+  "release_criteria.message_count": {
+   "effect": "update"
+  },
+  "release_criteria.recurrence": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "schedule.hours": {
+   "effect": "update"
+  },
+  "schedule.minutes": {
+   "effect": "update"
+  },
+  "schedule.month_days": {
+   "effect": "update"
+  },
+  "schedule.monthly": {
+   "effect": "update"
+  },
+  "schedule.week_days": {
+   "effect": "update"
+  }
+ }
+}

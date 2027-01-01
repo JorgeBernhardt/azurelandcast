@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_api_management_gateway_host_name_configuration",
+ "properties": {
+  "api_management_id": {
+   "effect": "replace"
+  },
+  "certificate_id": {
+   "effect": "update"
+  },
+  "gateway_name": {
+   "effect": "replace"
+  },
+  "host_name": {
+   "effect": "update"
+  },
+  "http2_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "request_client_certificate_enabled": {
+   "effect": "update"
+  },
+  "tls10_enabled": {
+   "effect": "update"
+  },
+  "tls11_enabled": {
+   "effect": "update"
+  }
+ }
+}

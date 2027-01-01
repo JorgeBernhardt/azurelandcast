@@ -1,0 +1,56 @@
+{
+ "name": "azurerm_storage_account_local_user",
+ "properties": {
+  "home_directory": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "permission_scope": {
+   "effect": "update"
+  },
+  "permission_scope.permissions": {
+   "effect": "update"
+  },
+  "permission_scope.resource_name": {
+   "effect": "update"
+  },
+  "permission_scope.service": {
+   "effect": "update"
+  },
+  "permissions.create": {
+   "effect": "update"
+  },
+  "permissions.delete": {
+   "effect": "update"
+  },
+  "permissions.list": {
+   "effect": "update"
+  },
+  "permissions.read": {
+   "effect": "update"
+  },
+  "permissions.write": {
+   "effect": "update"
+  },
+  "ssh_authorized_key": {
+   "effect": "update"
+  },
+  "ssh_authorized_key.description": {
+   "effect": "update"
+  },
+  "ssh_authorized_key.key": {
+   "effect": "update"
+  },
+  "ssh_key_enabled": {
+   "effect": "update"
+  },
+  "ssh_password_enabled": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_private_dns_ptr_record",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "private_dns_zone_id": {
+   "effect": "replace",
+   "since": "5.0.0"
+  },
+  "records": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace",
+   "removed": "5.0.0"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "ttl": {
+   "effect": "update"
+  },
+  "zone_name": {
+   "effect": "replace",
+   "removed": "5.0.0"
+  }
+ }
+}

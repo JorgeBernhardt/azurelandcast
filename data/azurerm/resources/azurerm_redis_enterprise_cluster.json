@@ -1,0 +1,27 @@
+{
+ "name": "azurerm_redis_enterprise_cluster",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "minimum_tls_version": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ },
+ "removed": "5.0.0"
+}

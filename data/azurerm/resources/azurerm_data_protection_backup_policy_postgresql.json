@@ -1,0 +1,54 @@
+{
+ "name": "azurerm_data_protection_backup_policy_postgresql",
+ "properties": {
+  "backup_repeating_time_intervals": {
+   "effect": "replace"
+  },
+  "criteria.absolute_criteria": {
+   "effect": "replace"
+  },
+  "criteria.days_of_week": {
+   "effect": "replace"
+  },
+  "criteria.months_of_year": {
+   "effect": "replace"
+  },
+  "criteria.scheduled_backup_times": {
+   "effect": "replace"
+  },
+  "criteria.weeks_of_month": {
+   "effect": "replace"
+  },
+  "default_retention_duration": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "retention_rule": {
+   "effect": "replace"
+  },
+  "retention_rule.criteria": {
+   "effect": "replace"
+  },
+  "retention_rule.duration": {
+   "effect": "replace"
+  },
+  "retention_rule.name": {
+   "effect": "replace"
+  },
+  "retention_rule.priority": {
+   "effect": "replace"
+  },
+  "time_zone": {
+   "effect": "replace"
+  },
+  "vault_name": {
+   "effect": "replace"
+  }
+ },
+ "removed": "5.0.0"
+}

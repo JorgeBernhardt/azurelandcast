@@ -1,0 +1,179 @@
+{
+ "name": "azurerm_postgresql_flexible_server",
+ "properties": {
+  "administrator_login": {
+   "effect": "conditional"
+  },
+  "administrator_password": {
+   "effect": "update"
+  },
+  "administrator_password_wo": {
+   "effect": "update",
+   "since": "4.21.0"
+  },
+  "administrator_password_wo_version": {
+   "effect": "update",
+   "since": "4.21.0"
+  },
+  "authentication": {
+   "effect": "update"
+  },
+  "authentication.active_directory_auth_enabled": {
+   "effect": "update"
+  },
+  "authentication.password_auth_enabled": {
+   "effect": "update"
+  },
+  "authentication.tenant_id": {
+   "effect": "update"
+  },
+  "auto_grow_enabled": {
+   "effect": "update"
+  },
+  "backup_retention_days": {
+   "effect": "update"
+  },
+  "cluster": {
+   "effect": "update",
+   "since": "4.60.0"
+  },
+  "cluster.default_database_name": {
+   "effect": "replace",
+   "since": "4.60.0"
+  },
+  "cluster.size": {
+   "effect": "update",
+   "since": "4.60.0"
+  },
+  "create_mode": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.27.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "customer_managed_key": {
+   "effect": "replace"
+  },
+  "customer_managed_key.geo_backup_key_vault_key_id": {
+   "effect": "update"
+  },
+  "customer_managed_key.geo_backup_user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "customer_managed_key.key_vault_key_id": {
+   "effect": "update"
+  },
+  "customer_managed_key.primary_user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "delegated_subnet_id": {
+   "effect": "replace"
+  },
+  "geo_redundant_backup_enabled": {
+   "effect": "replace"
+  },
+  "high_availability": {
+   "effect": "update"
+  },
+  "high_availability.mode": {
+   "effect": "update"
+  },
+  "high_availability.standby_availability_zone": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.33.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "maintenance_window": {
+   "effect": "update"
+  },
+  "maintenance_window.day_of_week": {
+   "effect": "update"
+  },
+  "maintenance_window.start_hour": {
+   "effect": "update"
+  },
+  "maintenance_window.start_minute": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "point_in_time_restore_time_in_utc": {
+   "effect": "replace"
+  },
+  "private_dns_zone_id": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "replication_role": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "source_server_id": {
+   "effect": "replace"
+  },
+  "storage_iops": {
+   "effect": "update",
+   "since": "5.4.0"
+  },
+  "storage_mb": {
+   "effect": "update",
+   "changelog": [
+    "4.27.0"
+   ]
+  },
+  "storage_throughput": {
+   "effect": "update",
+   "since": "5.4.0"
+  },
+  "storage_tier": {
+   "effect": "update"
+  },
+  "storage_type": {
+   "effect": "replace",
+   "since": "5.4.0"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "version": {
+   "effect": "conditional",
+   "changelog": [
+    "4.27.0"
+   ]
+  },
+  "zone": {
+   "effect": "update"
+  }
+ }
+}

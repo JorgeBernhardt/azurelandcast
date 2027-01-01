@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_attestation_provider",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "open_enclave_policy_base64": {
+   "effect": "update"
+  },
+  "policy_signing_certificate_data": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sev_snp_policy_base64": {
+   "effect": "update"
+  },
+  "sgx_enclave_policy_base64": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "tpm_policy_base64": {
+   "effect": "update"
+  }
+ }
+}

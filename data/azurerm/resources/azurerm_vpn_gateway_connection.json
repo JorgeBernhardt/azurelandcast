@@ -1,0 +1,129 @@
+{
+ "name": "azurerm_vpn_gateway_connection",
+ "properties": {
+  "custom_bgp_address.ip_address": {
+   "effect": "update"
+  },
+  "custom_bgp_address.ip_configuration_id": {
+   "effect": "update"
+  },
+  "internet_security_enabled": {
+   "effect": "update"
+  },
+  "ipsec_policy.dh_group": {
+   "effect": "update"
+  },
+  "ipsec_policy.encryption_algorithm": {
+   "effect": "update"
+  },
+  "ipsec_policy.ike_encryption_algorithm": {
+   "effect": "update"
+  },
+  "ipsec_policy.ike_integrity_algorithm": {
+   "effect": "update"
+  },
+  "ipsec_policy.integrity_algorithm": {
+   "effect": "update"
+  },
+  "ipsec_policy.pfs_group": {
+   "effect": "update"
+  },
+  "ipsec_policy.sa_data_size_kb": {
+   "effect": "update"
+  },
+  "ipsec_policy.sa_lifetime_sec": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "propagated_route_table.labels": {
+   "effect": "update"
+  },
+  "propagated_route_table.route_table_ids": {
+   "effect": "update"
+  },
+  "remote_vpn_site_id": {
+   "effect": "replace"
+  },
+  "routing": {
+   "effect": "update"
+  },
+  "routing.associated_route_table": {
+   "effect": "update"
+  },
+  "routing.inbound_route_map_id": {
+   "effect": "update"
+  },
+  "routing.outbound_route_map_id": {
+   "effect": "update"
+  },
+  "routing.propagated_route_table": {
+   "effect": "update"
+  },
+  "traffic_selector_policy": {
+   "effect": "update"
+  },
+  "traffic_selector_policy.local_address_ranges": {
+   "effect": "update"
+  },
+  "traffic_selector_policy.remote_address_ranges": {
+   "effect": "update"
+  },
+  "vpn_gateway_id": {
+   "effect": "replace"
+  },
+  "vpn_link": {
+   "effect": "update"
+  },
+  "vpn_link.bandwidth_mbps": {
+   "effect": "update"
+  },
+  "vpn_link.bgp_enabled": {
+   "effect": "replace"
+  },
+  "vpn_link.connection_mode": {
+   "effect": "update"
+  },
+  "vpn_link.custom_bgp_address": {
+   "effect": "update"
+  },
+  "vpn_link.dpd_timeout_seconds": {
+   "effect": "update",
+   "since": "4.37.0"
+  },
+  "vpn_link.egress_nat_rule_ids": {
+   "effect": "update"
+  },
+  "vpn_link.ingress_nat_rule_ids": {
+   "effect": "update"
+  },
+  "vpn_link.ipsec_policy": {
+   "effect": "update"
+  },
+  "vpn_link.local_azure_ip_address_enabled": {
+   "effect": "update"
+  },
+  "vpn_link.name": {
+   "effect": "update"
+  },
+  "vpn_link.policy_based_traffic_selector_enabled": {
+   "effect": "update"
+  },
+  "vpn_link.protocol": {
+   "effect": "update"
+  },
+  "vpn_link.ratelimit_enabled": {
+   "effect": "update"
+  },
+  "vpn_link.route_weight": {
+   "effect": "update"
+  },
+  "vpn_link.shared_key": {
+   "effect": "update"
+  },
+  "vpn_link.vpn_site_link_id": {
+   "effect": "replace"
+  }
+ }
+}

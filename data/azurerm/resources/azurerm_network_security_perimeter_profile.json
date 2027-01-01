@@ -1,0 +1,12 @@
+{
+ "name": "azurerm_network_security_perimeter_profile",
+ "since": "4.58.0",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "network_security_perimeter_id": {
+   "effect": "replace"
+  }
+ }
+}

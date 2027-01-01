@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_bot_channel_slack",
+ "properties": {
+  "bot_name": {
+   "effect": "replace"
+  },
+  "client_id": {
+   "effect": "update"
+  },
+  "client_secret": {
+   "effect": "update"
+  },
+  "landing_page_url": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "signing_secret": {
+   "effect": "update"
+  },
+  "verification_token": {
+   "effect": "update"
+  }
+ }
+}

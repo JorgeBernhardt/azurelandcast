@@ -1,0 +1,27 @@
+{
+ "name": "azurerm_container_app_environment_storage",
+ "properties": {
+  "access_key": {
+   "effect": "update"
+  },
+  "access_mode": {
+   "effect": "replace"
+  },
+  "account_name": {
+   "effect": "replace"
+  },
+  "container_app_environment_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "nfs_server_url": {
+   "effect": "replace",
+   "since": "4.29.0"
+  },
+  "share_name": {
+   "effect": "replace"
+  }
+ }
+}

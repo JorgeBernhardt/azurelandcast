@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_app_service_certificate",
+ "properties": {
+  "app_service_plan_id": {
+   "effect": "replace"
+  },
+  "key_vault_id": {
+   "effect": "replace"
+  },
+  "key_vault_secret_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "password": {
+   "effect": "replace"
+  },
+  "pfx_blob": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

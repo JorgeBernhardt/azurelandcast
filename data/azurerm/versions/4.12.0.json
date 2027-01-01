@@ -1,0 +1,498 @@
+{
+ "version": "4.12.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_databricks_workspace",
+   "property": "enhanced_security_compliance",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_databricks_workspace",
+   "property": "enhanced_security_compliance.automatic_cluster_update_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_databricks_workspace",
+   "property": "enhanced_security_compliance.compliance_security_profile_enabled",
+   "to": "conditional"
+  },
+  {
+   "resource": "azurerm_databricks_workspace",
+   "property": "enhanced_security_compliance.compliance_security_profile_standards",
+   "to": "conditional"
+  },
+  {
+   "resource": "azurerm_databricks_workspace",
+   "property": "enhanced_security_compliance.enhanced_security_monitoring_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventhub",
+   "property": "namespace_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_logic_app_standard",
+   "property": "public_network_access",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_logic_app_standard",
+   "property": "site_config.auto_swap_slot_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_search_service",
+   "property": "identity.identity_ids",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_eventhub",
+   "property": "namespace_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_eventhub",
+   "property": "resource_group_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_logic_app_standard",
+   "property": "site_config.public_network_access_enabled",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "admin_password",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "backup_retention_period_in_days",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "character_set",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "compute_model",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "customer_contacts",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "db_version",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "db_workload",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "display_name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "license_model",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "mtls_connection_required",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "national_character_set",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "resource_group_name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "subnet_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_autonomous_database",
+   "property": "virtual_network_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "backup_subnet_cidr",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "cloud_exadata_infrastructure_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "cluster_name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "cpu_core_count",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "data_collection_options",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "data_collection_options.diagnostics_events_enabled",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "data_collection_options.health_monitoring_enabled",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "data_collection_options.incident_logs_enabled",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "data_storage_percentage",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "data_storage_size_in_tbs",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "db_node_storage_size_in_gbs",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "db_servers",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "display_name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "domain",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "gi_version",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "hostname",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "license_model",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "local_backup_enabled",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "location",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "memory_size_in_gbs",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "resource_group_name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "scan_listener_port_tcp",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "scan_listener_port_tcp_ssl",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "sparse_diskgroup_enabled",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "ssh_public_keys",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "subnet_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "time_zone",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "virtual_network_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "zone_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "compute_count",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "customer_contacts",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "display_name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "maintenance_window",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "maintenance_window.days_of_week",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "maintenance_window.hours_of_day",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "maintenance_window.lead_time_in_weeks",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "maintenance_window.months",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "maintenance_window.patching_mode",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "maintenance_window.preference",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "maintenance_window.weeks_of_month",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "resource_group_name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "shape",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "storage_count",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_oracle_exadata_infrastructure",
+   "property": "zones",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  }
+ ]
+}

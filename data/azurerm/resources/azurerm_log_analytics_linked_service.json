@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_log_analytics_linked_service",
+ "properties": {
+  "read_access_id": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "workspace_id": {
+   "effect": "update"
+  },
+  "write_access_id": {
+   "effect": "update"
+  }
+ }
+}

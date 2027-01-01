@@ -1,0 +1,37 @@
+{
+ "name": "azurerm_bot_channel_direct_line_speech",
+ "properties": {
+  "bot_name": {
+   "effect": "replace"
+  },
+  "cognitive_account_id": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.71.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": false
+    }
+   ]
+  },
+  "cognitive_service_access_key": {
+   "effect": "update"
+  },
+  "cognitive_service_location": {
+   "effect": "update"
+  },
+  "custom_speech_model_id": {
+   "effect": "update"
+  },
+  "custom_voice_deployment_id": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "name": "azurerm_mssql_virtual_machine",
+ "properties": {
+  "assessment": {
+   "effect": "update"
+  },
+  "assessment.enabled": {
+   "effect": "update"
+  },
+  "assessment.run_immediately": {
+   "effect": "update"
+  },
+  "assessment.schedule": {
+   "effect": "update"
+  },
+  "auto_backup": {
+   "effect": "conditional"
+  },
+  "auto_backup.encryption_enabled": {
+   "effect": "update",
+   "removed": "4.20.0"
+  },
+  "auto_backup.encryption_password": {
+   "effect": "update"
+  },
+  "auto_backup.manual_schedule": {
+   "effect": "update"
+  },
+  "auto_backup.retention_period_in_days": {
+   "effect": "update"
+  },
+  "auto_backup.storage_account_access_key": {
+   "effect": "update"
+  },
+  "auto_backup.storage_blob_endpoint": {
+   "effect": "update"
+  },
+  "auto_backup.system_databases_backup_enabled": {
+   "effect": "update"
+  },
+  "auto_patching": {
+   "effect": "update"
+  },
+  "auto_patching.day_of_week": {
+   "effect": "update"
+  },
+  "auto_patching.maintenance_window_duration_in_minutes": {
+   "effect": "update"
+  },
+  "auto_patching.maintenance_window_starting_hour": {
+   "effect": "update"
+  },
+  "key_vault_credential": {
+   "effect": "update"
+  },
+  "key_vault_credential.key_vault_url": {
+   "effect": "replace"
+  },
+  "key_vault_credential.name": {
+   "effect": "update"
+  },
+  "key_vault_credential.service_principal_name": {
+   "effect": "replace"
+  },
+  "key_vault_credential.service_principal_secret": {
+   "effect": "replace"
+  },
+  "manual_schedule.days_of_week": {
+   "effect": "update"
+  },
+  "manual_schedule.full_backup_frequency": {
+   "effect": "update"
+  },
+  "manual_schedule.full_backup_start_hour": {
+   "effect": "update"
+  },
+  "manual_schedule.full_backup_window_in_hours": {
+   "effect": "update"
+  },
+  "manual_schedule.log_backup_frequency_in_minutes": {
+   "effect": "update"
+  },
+  "r_services_enabled": {
+   "effect": "update"
+  },
+  "schedule.day_of_week": {
+   "effect": "update"
+  },
+  "schedule.monthly_occurrence": {
+   "effect": "update"
+  },
+  "schedule.start_time": {
+   "effect": "update"
+  },
+  "schedule.weekly_interval": {
+   "effect": "update"
+  },
+  "sql_connectivity_port": {
+   "effect": "update"
+  },
+  "sql_connectivity_type": {
+   "effect": "update"
+  },
+  "sql_connectivity_update_password": {
+   "effect": "update"
+  },
+  "sql_connectivity_update_username": {
+   "effect": "update"
+  },
+  "sql_instance": {
+   "effect": "update"
+  },
+  "sql_instance.adhoc_workloads_optimization_enabled": {
+   "effect": "update"
+  },
+  "sql_instance.collation": {
+   "effect": "replace"
+  },
+  "sql_instance.instant_file_initialization_enabled": {
+   "effect": "replace"
+  },
+  "sql_instance.lock_pages_in_memory_enabled": {
+   "effect": "replace"
+  },
+  "sql_instance.max_dop": {
+   "effect": "update"
+  },
+  "sql_instance.max_server_memory_mb": {
+   "effect": "update"
+  },
+  "sql_instance.min_server_memory_mb": {
+   "effect": "update"
+  },
+  "sql_license_type": {
+   "effect": "replace"
+  },
+  "sql_virtual_machine_group_id": {
+   "effect": "update"
+  },
+  "storage_configuration": {
+   "effect": "update"
+  },
+  "storage_configuration.data_settings": {
+   "effect": "update"
+  },
+  "storage_configuration.disk_type": {
+   "effect": "update"
+  },
+  "storage_configuration.log_settings": {
+   "effect": "update"
+  },
+  "storage_configuration.storage_workload_type": {
+   "effect": "update"
+  },
+  "storage_configuration.system_db_on_data_disk_enabled": {
+   "effect": "update"
+  },
+  "storage_configuration.temp_db_settings": {
+   "effect": "update"
+  },
+  "storage_settings.default_file_path": {
+   "effect": "update"
+  },
+  "storage_settings.luns": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "temp_db_settings.data_file_count": {
+   "effect": "update"
+  },
+  "temp_db_settings.data_file_growth_in_mb": {
+   "effect": "update"
+  },
+  "temp_db_settings.data_file_size_mb": {
+   "effect": "update"
+  },
+  "temp_db_settings.default_file_path": {
+   "effect": "update"
+  },
+  "temp_db_settings.log_file_growth_mb": {
+   "effect": "update"
+  },
+  "temp_db_settings.log_file_size_mb": {
+   "effect": "update"
+  },
+  "temp_db_settings.luns": {
+   "effect": "update"
+  },
+  "virtual_machine_id": {
+   "effect": "replace"
+  },
+  "wsfc_domain_credential": {
+   "effect": "update"
+  },
+  "wsfc_domain_credential.cluster_bootstrap_account_password": {
+   "effect": "update"
+  },
+  "wsfc_domain_credential.cluster_operator_account_password": {
+   "effect": "update"
+  },
+  "wsfc_domain_credential.sql_service_account_password": {
+   "effect": "update"
+  }
+ }
+}

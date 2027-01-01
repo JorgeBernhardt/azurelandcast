@@ -1,0 +1,225 @@
+{
+ "name": "azurerm_web_application_firewall_policy",
+ "properties": {
+  "custom_rules": {
+   "effect": "update"
+  },
+  "custom_rules.action": {
+   "effect": "update"
+  },
+  "custom_rules.enabled": {
+   "effect": "update"
+  },
+  "custom_rules.group_rate_limit_by": {
+   "effect": "update"
+  },
+  "custom_rules.match_conditions": {
+   "effect": "update"
+  },
+  "custom_rules.name": {
+   "effect": "update"
+  },
+  "custom_rules.priority": {
+   "effect": "update"
+  },
+  "custom_rules.rate_limit_duration": {
+   "effect": "update"
+  },
+  "custom_rules.rate_limit_threshold": {
+   "effect": "update"
+  },
+  "custom_rules.rule_type": {
+   "effect": "update"
+  },
+  "exception.exception_rule_set": {
+   "effect": "update",
+   "since": "5.15.0"
+  },
+  "exception.match_variable": {
+   "effect": "update",
+   "since": "5.15.0"
+  },
+  "exception.selector": {
+   "effect": "update",
+   "since": "5.15.0"
+  },
+  "exception.selector_match_operator": {
+   "effect": "update",
+   "since": "5.15.0"
+  },
+  "exception.value_match_operator": {
+   "effect": "update",
+   "since": "5.15.0"
+  },
+  "exception.values": {
+   "effect": "update",
+   "since": "5.15.0"
+  },
+  "exception_rule_set.rule_group": {
+   "effect": "update",
+   "since": "5.15.0"
+  },
+  "exception_rule_set.type": {
+   "effect": "update",
+   "since": "5.15.0"
+  },
+  "exception_rule_set.version": {
+   "effect": "update",
+   "since": "5.15.0"
+  },
+  "excluded_rule_set.rule_group": {
+   "effect": "update"
+  },
+  "excluded_rule_set.type": {
+   "effect": "update"
+  },
+  "excluded_rule_set.version": {
+   "effect": "update"
+  },
+  "exclusion.excluded_rule_set": {
+   "effect": "update"
+  },
+  "exclusion.match_variable": {
+   "effect": "update"
+  },
+  "exclusion.selector": {
+   "effect": "update"
+  },
+  "exclusion.selector_match_operator": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "log_scrubbing.enabled": {
+   "effect": "update"
+  },
+  "log_scrubbing.rule": {
+   "effect": "update"
+  },
+  "managed_rule_set.rule_group_override": {
+   "effect": "update"
+  },
+  "managed_rule_set.type": {
+   "effect": "update"
+  },
+  "managed_rule_set.version": {
+   "effect": "update"
+  },
+  "managed_rules": {
+   "effect": "update"
+  },
+  "managed_rules.exception": {
+   "effect": "update",
+   "since": "5.15.0"
+  },
+  "managed_rules.exclusion": {
+   "effect": "update"
+  },
+  "managed_rules.managed_rule_set": {
+   "effect": "update"
+  },
+  "match_conditions.match_values": {
+   "effect": "update"
+  },
+  "match_conditions.match_variables": {
+   "effect": "update"
+  },
+  "match_conditions.negation_condition": {
+   "effect": "update"
+  },
+  "match_conditions.operator": {
+   "effect": "update"
+  },
+  "match_conditions.transforms": {
+   "effect": "update"
+  },
+  "match_variables.selector": {
+   "effect": "update"
+  },
+  "match_variables.variable_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "policy_settings": {
+   "effect": "update"
+  },
+  "policy_settings.enabled": {
+   "effect": "update"
+  },
+  "policy_settings.file_upload_enforcement": {
+   "effect": "update",
+   "since": "4.8.0"
+  },
+  "policy_settings.file_upload_limit_in_mb": {
+   "effect": "update"
+  },
+  "policy_settings.js_challenge_cookie_expiration_in_minutes": {
+   "effect": "update"
+  },
+  "policy_settings.log_scrubbing": {
+   "effect": "update"
+  },
+  "policy_settings.max_request_body_size_in_kb": {
+   "effect": "update"
+  },
+  "policy_settings.mode": {
+   "effect": "update"
+  },
+  "policy_settings.request_body_check": {
+   "effect": "update"
+  },
+  "policy_settings.request_body_enforcement": {
+   "effect": "update",
+   "since": "4.2.0"
+  },
+  "policy_settings.request_body_inspect_limit_in_kb": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "rule.action": {
+   "effect": "update"
+  },
+  "rule.enabled": {
+   "effect": "update"
+  },
+  "rule.id": {
+   "effect": "update"
+  },
+  "rule_group.excluded_rules": {
+   "effect": "update"
+  },
+  "rule_group.rule_group_name": {
+   "effect": "update"
+  },
+  "rule_group.rules": {
+   "effect": "update",
+   "since": "5.15.0"
+  },
+  "rule_group_override.rule": {
+   "effect": "update"
+  },
+  "rule_group_override.rule_group_name": {
+   "effect": "update"
+  },
+  "scrubbing_rule.enabled": {
+   "effect": "update"
+  },
+  "scrubbing_rule.match_variable": {
+   "effect": "update"
+  },
+  "scrubbing_rule.selector": {
+   "effect": "update"
+  },
+  "scrubbing_rule.selector_match_operator": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "name": "azurerm_machine_learning_workspace",
+ "properties": {
+  "application_insights_id": {
+   "effect": "replace"
+  },
+  "container_registry_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "encryption": {
+   "effect": "replace"
+  },
+  "encryption.key_id": {
+   "effect": "update"
+  },
+  "encryption.key_vault_id": {
+   "effect": "update"
+  },
+  "encryption.user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "feature_store": {
+   "effect": "update"
+  },
+  "feature_store.computer_spark_runtime_version": {
+   "effect": "update"
+  },
+  "feature_store.offline_connection_name": {
+   "effect": "update"
+  },
+  "feature_store.online_connection_name": {
+   "effect": "update"
+  },
+  "friendly_name": {
+   "effect": "update"
+  },
+  "high_business_impact": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "image_build_compute_name": {
+   "effect": "update"
+  },
+  "key_vault_id": {
+   "effect": "replace"
+  },
+  "kind": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_network": {
+   "effect": "update"
+  },
+  "managed_network.isolation_mode": {
+   "effect": "update"
+  },
+  "managed_network.provision_on_creation_enabled": {
+   "effect": "replace",
+   "since": "4.40.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "primary_user_assigned_identity": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "serverless_compute": {
+   "effect": "update"
+  },
+  "serverless_compute.public_ip_enabled": {
+   "effect": "update"
+  },
+  "serverless_compute.subnet_id": {
+   "effect": "update"
+  },
+  "service_side_encryption_enabled": {
+   "effect": "replace",
+   "since": "4.46.0"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "storage_account_access_type": {
+   "effect": "update",
+   "since": "4.77.0"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "v1_legacy_mode_enabled": {
+   "effect": "update"
+  }
+ }
+}

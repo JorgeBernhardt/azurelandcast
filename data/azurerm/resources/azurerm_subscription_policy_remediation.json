@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_subscription_policy_remediation",
+ "properties": {
+  "failure_percentage": {
+   "effect": "update"
+  },
+  "location_filters": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parallel_deployments": {
+   "effect": "update"
+  },
+  "policy_assignment_id": {
+   "effect": "update"
+  },
+  "policy_definition_reference_id": {
+   "effect": "update"
+  },
+  "resource_count": {
+   "effect": "update"
+  },
+  "resource_discovery_mode": {
+   "effect": "update"
+  },
+  "subscription_id": {
+   "effect": "replace"
+  }
+ }
+}

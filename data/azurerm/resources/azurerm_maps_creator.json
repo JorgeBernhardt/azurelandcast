@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_maps_creator",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "maps_account_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "storage_units": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ },
+ "removed": "5.0.0"
+}

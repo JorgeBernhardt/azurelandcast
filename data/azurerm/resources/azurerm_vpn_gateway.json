@@ -1,0 +1,47 @@
+{
+ "name": "azurerm_vpn_gateway",
+ "properties": {
+  "bgp_route_translation_for_nat_enabled": {
+   "effect": "update"
+  },
+  "bgp_settings": {
+   "effect": "update"
+  },
+  "bgp_settings.asn": {
+   "effect": "replace"
+  },
+  "bgp_settings.instance_0_bgp_peering_address": {
+   "effect": "update"
+  },
+  "bgp_settings.instance_1_bgp_peering_address": {
+   "effect": "update"
+  },
+  "bgp_settings.peer_weight": {
+   "effect": "replace"
+  },
+  "instance_bgp_peering_address.custom_ips": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "routing_preference": {
+   "effect": "replace"
+  },
+  "scale_unit": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_hub_id": {
+   "effect": "replace"
+  }
+ }
+}

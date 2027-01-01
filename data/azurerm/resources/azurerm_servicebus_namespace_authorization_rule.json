@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_servicebus_namespace_authorization_rule",
+ "properties": {
+  "listen": {
+   "effect": "update"
+  },
+  "manage": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "namespace_id": {
+   "effect": "replace"
+  },
+  "send": {
+   "effect": "update"
+  }
+ }
+}

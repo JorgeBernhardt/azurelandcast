@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_automation_connection_service_principal",
+ "properties": {
+  "application_id": {
+   "effect": "update"
+  },
+  "automation_account_name": {
+   "effect": "replace"
+  },
+  "certificate_thumbprint": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "subscription_id": {
+   "effect": "update"
+  },
+  "tenant_id": {
+   "effect": "update"
+  }
+ }
+}

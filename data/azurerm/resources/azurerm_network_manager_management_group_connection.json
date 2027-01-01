@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_network_manager_management_group_connection",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "management_group_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_manager_id": {
+   "effect": "replace"
+  }
+ }
+}

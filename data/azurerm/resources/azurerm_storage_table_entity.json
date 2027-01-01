@@ -1,0 +1,31 @@
+{
+ "name": "azurerm_storage_table_entity",
+ "properties": {
+  "entity": {
+   "effect": "update"
+  },
+  "partition_key": {
+   "effect": "replace"
+  },
+  "row_key": {
+   "effect": "replace"
+  },
+  "storage_table_id": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    },
+    {
+     "version": "5.0.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  }
+ }
+}

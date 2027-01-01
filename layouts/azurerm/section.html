@@ -1,0 +1,6 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<p class="lead">{{ .Description }}</p>
+<p>Upgrading the provider? <a href="/tools/azurerm-changes/">Compare two versions</a>.</p>
+<ul class="names">{{ range .RegularPages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+{{ end }}

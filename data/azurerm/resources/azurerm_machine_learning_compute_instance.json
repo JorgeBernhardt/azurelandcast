@@ -1,0 +1,56 @@
+{
+ "name": "azurerm_machine_learning_compute_instance",
+ "properties": {
+  "assign_to_user": {
+   "effect": "replace"
+  },
+  "assign_to_user.object_id": {
+   "effect": "update"
+  },
+  "assign_to_user.tenant_id": {
+   "effect": "update"
+  },
+  "authorization_type": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "replace"
+  },
+  "identity.identity_ids": {
+   "effect": "replace"
+  },
+  "identity.type": {
+   "effect": "replace"
+  },
+  "local_auth_enabled": {
+   "effect": "replace"
+  },
+  "machine_learning_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "node_public_ip_enabled": {
+   "effect": "replace"
+  },
+  "ssh": {
+   "effect": "replace"
+  },
+  "ssh.public_key": {
+   "effect": "update"
+  },
+  "subnet_resource_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "replace"
+  },
+  "virtual_machine_size": {
+   "effect": "replace"
+  }
+ }
+}

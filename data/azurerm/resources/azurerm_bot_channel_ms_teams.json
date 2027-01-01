@@ -1,0 +1,28 @@
+{
+ "name": "azurerm_bot_channel_ms_teams",
+ "properties": {
+  "bot_name": {
+   "effect": "replace"
+  },
+  "calling_enabled": {
+   "effect": "update",
+   "since": "4.51.0"
+  },
+  "calling_web_hook": {
+   "effect": "update"
+  },
+  "deployment_environment": {
+   "effect": "update"
+  },
+  "enable_calling": {
+   "effect": "update",
+   "removed": "4.51.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

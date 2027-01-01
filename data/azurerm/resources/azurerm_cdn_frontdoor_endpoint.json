@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_cdn_frontdoor_endpoint",
+ "properties": {
+  "cdn_frontdoor_profile_id": {
+   "effect": "replace"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

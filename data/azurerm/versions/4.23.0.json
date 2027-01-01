@@ -1,0 +1,42 @@
+{
+ "version": "4.23.0",
+ "newResources": [
+  "azurerm_network_manager_ipam_pool"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_datadog_monitor_sso_configuration",
+   "property": "single_sign_on",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_key_vault_secret",
+   "property": "value_wo",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_key_vault_secret",
+   "property": "value_wo_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_virtual_machine_restore_point",
+   "property": "virtual_machine_restore_point_collection_id",
+   "to": "replace"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_datadog_monitor_sso_configuration",
+   "property": "single_sign_on_enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_virtual_machine_restore_point",
+   "property": "restore_point_collection_id",
+   "from": "replace"
+  }
+ ],
+ "changed": []
+}

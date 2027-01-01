@@ -1,0 +1,49 @@
+{
+ "name": "azurerm_public_ip_prefix",
+ "properties": {
+  "custom_ip_prefix_id": {
+   "effect": "replace",
+   "since": "4.36.0"
+  },
+  "edge_zone": {
+   "effect": "replace",
+   "since": "5.16.0"
+  },
+  "ip_version": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "prefix_length": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "5.8.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "sku_tier": {
+   "effect": "replace",
+   "since": "4.9.0"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

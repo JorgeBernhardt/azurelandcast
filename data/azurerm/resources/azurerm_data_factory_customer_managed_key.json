@@ -1,0 +1,15 @@
+{
+ "name": "azurerm_data_factory_customer_managed_key",
+ "since": "4.40.0",
+ "properties": {
+  "customer_managed_key_id": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "user_assigned_identity_id": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_automation_dsc_configuration",
+ "properties": {
+  "automation_account_name": {
+   "effect": "replace"
+  },
+  "content_embedded": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "log_verbose": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

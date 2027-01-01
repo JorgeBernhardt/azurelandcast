@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_data_factory_linked_service_kusto",
+ "properties": {
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "integration_runtime_name": {
+   "effect": "update"
+  },
+  "kusto_database_name": {
+   "effect": "update"
+  },
+  "kusto_endpoint": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "service_principal_id": {
+   "effect": "update"
+  },
+  "service_principal_key": {
+   "effect": "update"
+  },
+  "tenant": {
+   "effect": "update"
+  },
+  "use_managed_identity": {
+   "effect": "update"
+  }
+ }
+}

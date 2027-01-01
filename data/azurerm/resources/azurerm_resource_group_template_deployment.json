@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_resource_group_template_deployment",
+ "properties": {
+  "debug_level": {
+   "effect": "update"
+  },
+  "deployment_mode": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters_content": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "template_content": {
+   "effect": "update"
+  },
+  "template_spec_version_id": {
+   "effect": "update"
+  }
+ }
+}

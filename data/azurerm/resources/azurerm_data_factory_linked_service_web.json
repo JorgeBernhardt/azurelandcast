@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_data_factory_linked_service_web",
+ "properties": {
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "authentication_type": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "integration_runtime_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "password": {
+   "effect": "update"
+  },
+  "url": {
+   "effect": "update"
+  },
+  "username": {
+   "effect": "update"
+  }
+ }
+}

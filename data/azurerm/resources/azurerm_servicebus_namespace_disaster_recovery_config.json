@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_servicebus_namespace_disaster_recovery_config",
+ "properties": {
+  "alias_authorization_rule_id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "partner_namespace_id": {
+   "effect": "update"
+  },
+  "primary_namespace_id": {
+   "effect": "replace"
+  }
+ }
+}

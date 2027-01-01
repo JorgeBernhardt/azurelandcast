@@ -1,0 +1,59 @@
+{
+ "name": "azurerm_app_service_source_control_slot",
+ "properties": {
+  "branch": {
+   "effect": "replace"
+  },
+  "code_configuration.runtime_stack": {
+   "effect": "replace"
+  },
+  "code_configuration.runtime_version": {
+   "effect": "replace"
+  },
+  "container_configuration.image_name": {
+   "effect": "replace"
+  },
+  "container_configuration.registry_password": {
+   "effect": "replace"
+  },
+  "container_configuration.registry_url": {
+   "effect": "replace"
+  },
+  "container_configuration.registry_username": {
+   "effect": "replace"
+  },
+  "github_action_configuration": {
+   "effect": "replace"
+  },
+  "github_action_configuration.code_configuration": {
+   "effect": "replace"
+  },
+  "github_action_configuration.container_configuration": {
+   "effect": "update"
+  },
+  "github_action_configuration.generate_workflow_file": {
+   "effect": "replace"
+  },
+  "github_action_configuration.linux_action": {
+   "effect": "update"
+  },
+  "repo_url": {
+   "effect": "replace"
+  },
+  "rollback_enabled": {
+   "effect": "replace"
+  },
+  "slot_id": {
+   "effect": "replace"
+  },
+  "use_local_git": {
+   "effect": "replace"
+  },
+  "use_manual_integration": {
+   "effect": "replace"
+  },
+  "use_mercurial": {
+   "effect": "replace"
+  }
+ }
+}

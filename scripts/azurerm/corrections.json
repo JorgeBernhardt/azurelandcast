@@ -1,0 +1,13 @@
+{
+  "checkedAgainst": "5.16.0",
+  "replace": [
+    "azurerm_automation_runtime_environment.description",
+    "azurerm_automation_runtime_environment.tags",
+    "azurerm_kubernetes_automatic_cluster.hosted_system.node_subnet_id",
+    "azurerm_kusto_attached_database_configuration.cluster_id",
+    "azurerm_log_analytics_saved_search.category",
+    "azurerm_network_security_perimeter.resource_group_name",
+    "azurerm_postgresql_flexible_server.cluster",
+    "azurerm_virtual_network_gateway_connection.connection_mode"
+  ]
+}

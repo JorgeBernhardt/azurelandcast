@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_sentinel_data_connector_office_365",
+ "properties": {
+  "exchange_enabled": {
+   "effect": "update"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "sharepoint_enabled": {
+   "effect": "update"
+  },
+  "teams_enabled": {
+   "effect": "update"
+  },
+  "tenant_id": {
+   "effect": "replace"
+  }
+ }
+}

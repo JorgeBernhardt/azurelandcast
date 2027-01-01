@@ -1,0 +1,74 @@
+{
+ "name": "azurerm_data_factory_trigger_schedule",
+ "properties": {
+  "activated": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "end_time": {
+   "effect": "update"
+  },
+  "frequency": {
+   "effect": "update"
+  },
+  "interval": {
+   "effect": "update"
+  },
+  "monthly.week": {
+   "effect": "update"
+  },
+  "monthly.weekday": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "pipeline": {
+   "effect": "update"
+  },
+  "pipeline.name": {
+   "effect": "update"
+  },
+  "pipeline.parameters": {
+   "effect": "update"
+  },
+  "pipeline_name": {
+   "effect": "update"
+  },
+  "pipeline_parameters": {
+   "effect": "update"
+  },
+  "schedule": {
+   "effect": "update"
+  },
+  "schedule.days_of_month": {
+   "effect": "update"
+  },
+  "schedule.days_of_week": {
+   "effect": "update"
+  },
+  "schedule.hours": {
+   "effect": "update"
+  },
+  "schedule.minutes": {
+   "effect": "update"
+  },
+  "schedule.monthly": {
+   "effect": "update"
+  },
+  "start_time": {
+   "effect": "update"
+  },
+  "time_zone": {
+   "effect": "update"
+  }
+ }
+}

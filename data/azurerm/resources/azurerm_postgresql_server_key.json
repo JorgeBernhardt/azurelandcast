@@ -1,0 +1,12 @@
+{
+ "name": "azurerm_postgresql_server_key",
+ "properties": {
+  "key_vault_key_id": {
+   "effect": "update"
+  },
+  "server_id": {
+   "effect": "replace"
+  }
+ },
+ "removed": "5.0.0"
+}

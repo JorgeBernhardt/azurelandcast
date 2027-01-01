@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_virtual_desktop_host_pool_registration_info",
+ "properties": {
+  "expiration_date": {
+   "effect": "update"
+  },
+  "hostpool_id": {
+   "effect": "replace"
+  }
+ }
+}

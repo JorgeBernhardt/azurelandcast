@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_api_management_email_template",
+ "properties": {
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "body": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "subject": {
+   "effect": "update"
+  },
+  "template_name": {
+   "effect": "replace"
+  }
+ }
+}

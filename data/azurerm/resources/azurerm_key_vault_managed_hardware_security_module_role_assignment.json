@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_key_vault_managed_hardware_security_module_role_assignment",
+ "properties": {
+  "managed_hsm_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "principal_id": {
+   "effect": "replace"
+  },
+  "role_definition_id": {
+   "effect": "replace"
+  },
+  "scope": {
+   "effect": "replace"
+  }
+ }
+}

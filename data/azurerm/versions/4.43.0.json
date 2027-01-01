@@ -1,0 +1,56 @@
+{
+ "version": "4.43.0",
+ "newResources": [
+  "azurerm_oracle_autonomous_database_backup"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_dev_center_project_pool",
+   "property": "single_sign_on_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_management_group_policy_assignment",
+   "property": "override_selector.kind",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_resource_group_policy_assignment",
+   "property": "override_selector.kind",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_resource_policy_assignment",
+   "property": "override_selector.kind",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_sentinel_automation_rule",
+   "property": "action_incident_task",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_sentinel_automation_rule",
+   "property": "action_incident_task.description",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_sentinel_automation_rule",
+   "property": "action_incident_task.order",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_sentinel_automation_rule",
+   "property": "action_incident_task.title",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_subscription_policy_assignment",
+   "property": "override_selector.kind",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

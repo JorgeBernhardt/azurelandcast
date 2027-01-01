@@ -1,0 +1,250 @@
+{
+ "name": "azurerm_netapp_volume",
+ "properties": {
+  "accept_grow_capacity_pool_for_short_term_clone_split": {
+   "effect": "replace",
+   "since": "4.44.0"
+  },
+  "account_name": {
+   "effect": "replace"
+  },
+  "azure_vmware_data_store_enabled": {
+   "effect": "replace"
+  },
+  "breakthrough_mode_enabled": {
+   "effect": "replace",
+   "since": "5.4.0"
+  },
+  "cool_access": {
+   "effect": "update",
+   "since": "4.36.0"
+  },
+  "cool_access.coolness_period_in_days": {
+   "effect": "update",
+   "since": "4.36.0"
+  },
+  "cool_access.retrieval_policy": {
+   "effect": "update",
+   "since": "4.36.0"
+  },
+  "cool_access.tiering_policy": {
+   "effect": "update",
+   "since": "4.36.0"
+  },
+  "create_from_snapshot_resource_id": {
+   "effect": "replace"
+  },
+  "data_protection_advanced_ransomware": {
+   "effect": "update",
+   "since": "4.68.0"
+  },
+  "data_protection_advanced_ransomware.protection_enabled": {
+   "effect": "update",
+   "since": "4.68.0"
+  },
+  "data_protection_backup_policy": {
+   "effect": "update",
+   "since": "4.10.0"
+  },
+  "data_protection_backup_policy.backup_policy_id": {
+   "effect": "update",
+   "since": "4.10.0"
+  },
+  "data_protection_backup_policy.backup_vault_id": {
+   "effect": "update",
+   "since": "4.10.0"
+  },
+  "data_protection_backup_policy.policy_enabled": {
+   "effect": "update",
+   "since": "4.10.0"
+  },
+  "data_protection_replication": {
+   "effect": "replace"
+  },
+  "data_protection_replication.endpoint_type": {
+   "effect": "update"
+  },
+  "data_protection_replication.remote_volume_location": {
+   "effect": "replace"
+  },
+  "data_protection_replication.remote_volume_resource_id": {
+   "effect": "update"
+  },
+  "data_protection_replication.replication_frequency": {
+   "effect": "update"
+  },
+  "data_protection_snapshot_policy": {
+   "effect": "update"
+  },
+  "data_protection_snapshot_policy.snapshot_policy_id": {
+   "effect": "update"
+  },
+  "encryption_key_source": {
+   "effect": "replace"
+  },
+  "export_policy_rule": {
+   "effect": "update"
+  },
+  "export_policy_rule.allowed_clients": {
+   "effect": "update"
+  },
+  "export_policy_rule.kerberos_5_read_only_enabled": {
+   "effect": "update"
+  },
+  "export_policy_rule.kerberos_5_read_write_enabled": {
+   "effect": "update"
+  },
+  "export_policy_rule.kerberos_5i_read_only_enabled": {
+   "effect": "update"
+  },
+  "export_policy_rule.kerberos_5i_read_write_enabled": {
+   "effect": "update"
+  },
+  "export_policy_rule.kerberos_5p_read_only_enabled": {
+   "effect": "update"
+  },
+  "export_policy_rule.kerberos_5p_read_write_enabled": {
+   "effect": "update"
+  },
+  "export_policy_rule.protocol": {
+   "effect": "update",
+   "since": "4.37.0"
+  },
+  "export_policy_rule.protocols_enabled": {
+   "effect": "update",
+   "removed": "4.37.0"
+  },
+  "export_policy_rule.root_access_enabled": {
+   "effect": "update"
+  },
+  "export_policy_rule.rule_index": {
+   "effect": "update"
+  },
+  "export_policy_rule.unix_read_only": {
+   "effect": "update"
+  },
+  "export_policy_rule.unix_read_write": {
+   "effect": "update"
+  },
+  "kerberos_enabled": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.32.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "key_vault_private_endpoint_id": {
+   "effect": "replace"
+  },
+  "large_volume_enabled": {
+   "effect": "update",
+   "since": "4.32.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_features": {
+   "effect": "update"
+  },
+  "pool_name": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.26.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "protocols": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.46.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "security_style": {
+   "effect": "replace"
+  },
+  "service_level": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.26.0",
+     "from": "replace",
+     "to": "conditional",
+     "confirmed": true
+    }
+   ]
+  },
+  "smb3_protocol_encryption_enabled": {
+   "effect": "replace",
+   "since": "4.1.0",
+   "changes": [
+    {
+     "version": "4.32.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "smb_access_based_enumeration_enabled": {
+   "effect": "update"
+  },
+  "smb_continuous_availability_enabled": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.32.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "smb_non_browsable_enabled": {
+   "effect": "update"
+  },
+  "snapshot_directory_visible": {
+   "effect": "update"
+  },
+  "storage_quota_in_gb": {
+   "effect": "update"
+  },
+  "subnet_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "throughput_in_mibps": {
+   "effect": "update"
+  },
+  "unix_permissions": {
+   "effect": "update",
+   "since": "5.10.0"
+  },
+  "volume_path": {
+   "effect": "replace"
+  },
+  "zone": {
+   "effect": "replace"
+  }
+ }
+}

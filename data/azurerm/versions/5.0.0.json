@@ -1,0 +1,2278 @@
+{
+ "version": "5.0.0",
+ "newResources": [],
+ "removedResources": [
+  "azurerm_ai_services",
+  "azurerm_app_service",
+  "azurerm_app_service_active_slot",
+  "azurerm_app_service_hybrid_connection",
+  "azurerm_app_service_plan",
+  "azurerm_app_service_slot",
+  "azurerm_app_service_source_control_token",
+  "azurerm_automation_software_update_configuration",
+  "azurerm_batch_certificate",
+  "azurerm_data_protection_backup_instance_postgresql",
+  "azurerm_data_protection_backup_policy_postgresql",
+  "azurerm_function_app",
+  "azurerm_function_app_slot",
+  "azurerm_hpc_cache",
+  "azurerm_hpc_cache_access_policy",
+  "azurerm_hpc_cache_blob_nfs_target",
+  "azurerm_hpc_cache_blob_target",
+  "azurerm_hpc_cache_nfs_target",
+  "azurerm_maps_creator",
+  "azurerm_orbital_contact",
+  "azurerm_orbital_contact_profile",
+  "azurerm_orbital_spacecraft",
+  "azurerm_postgresql_active_directory_administrator",
+  "azurerm_postgresql_configuration",
+  "azurerm_postgresql_database",
+  "azurerm_postgresql_firewall_rule",
+  "azurerm_postgresql_server",
+  "azurerm_postgresql_server_key",
+  "azurerm_postgresql_virtual_network_rule",
+  "azurerm_redis_enterprise_cluster",
+  "azurerm_redis_enterprise_database",
+  "azurerm_security_center_auto_provisioning",
+  "azurerm_static_site",
+  "azurerm_static_site_custom_domain"
+ ],
+ "added": [
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "actions.modify_request_header",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "actions.modify_response_header",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "actions.route_configuration_override",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "actions.url_redirect",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "actions.url_rewrite",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "behaviour_on_match",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "caching.behaviour",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "caching.compression_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "caching.duration",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "caching.query_string_behaviour",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "caching.query_string_parameters",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "client_port.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "client_port.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.client_port",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.device_type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.host_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.http_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.post_argument",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.query_string",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.remote_address",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.request_body",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.request_cookies",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.request_file_extension",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.request_filename",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.request_header",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.request_method",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.request_path",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.request_scheme",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.request_url",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.server_port",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.socket_address",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.ssl_protocol",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "device_type.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "device_type.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "host_name.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "host_name.transforms",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "host_name.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "http_version.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "http_version.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "modify_request_header.header_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "modify_request_header.header_value",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "modify_request_header.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "modify_response_header.header_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "modify_response_header.header_value",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "modify_response_header.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "origin_group.cdn_frontdoor_origin_group_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "origin_group.forwarding_protocol",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "post_argument.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "post_argument.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "post_argument.transforms",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "post_argument.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "query_string.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "query_string.transforms",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "query_string.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "remote_address.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "remote_address.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_body.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_body.transforms",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_body.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_cookies.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_cookies.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_cookies.transforms",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_cookies.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_file_extension.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_file_extension.transforms",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_file_extension.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_filename.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_filename.transforms",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_filename.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_header.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_header.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_header.transforms",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_header.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_method.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_method.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_path.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_path.transforms",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_path.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_scheme.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_scheme.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_url.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_url.transforms",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_url.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "route_configuration_override.caching",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "route_configuration_override.origin_group",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "server_port.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "server_port.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "socket_address.operator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "socket_address.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "ssl_protocol_condition.values",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_redirect.destination_fragment",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_redirect.destination_host_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_redirect.destination_path",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_redirect.query_string",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_redirect.redirect_protocol",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_redirect.redirect_type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_rewrite.destination_path",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_rewrite.preserve_unmatched_path_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_rewrite.source_pattern",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_registry",
+   "property": "georeplications.global_endpoint_routing_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_pipeline",
+   "property": "monitor_metrics_after_duration",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_event_subscription",
+   "property": "eventhub_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_event_subscription",
+   "property": "hybrid_connection_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_event_subscription",
+   "property": "service_bus_queue_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_event_subscription",
+   "property": "service_bus_topic_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_system_topic_event_subscription",
+   "property": "eventhub_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_system_topic_event_subscription",
+   "property": "hybrid_connection_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_system_topic_event_subscription",
+   "property": "service_bus_queue_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_system_topic_event_subscription",
+   "property": "service_bus_topic_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "storage_account.storage_account_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "storage_account.storage_container_url",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "storage_account_gen2.storage_account_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "storage_account_gen2.user_assigned_identity_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "storage_account.storage_account_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "storage_account.storage_container_url",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "storage_account_gen2.storage_account_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "storage_account_gen2.user_assigned_identity_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "storage_account.storage_account_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "storage_account.storage_container_url",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "storage_account_gen2.storage_account_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "storage_account_gen2.user_assigned_identity_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "storage_account.storage_account_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "storage_account.storage_container_url",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "storage_account_gen2.storage_account_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "storage_account_gen2.user_assigned_identity_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "storage_account.storage_account_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "storage_account.storage_container_url",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "storage_account_gen2.storage_account_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "storage_account_gen2.user_assigned_identity_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.acr_authentication",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.agent_send_unutilized_msg",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.baseline",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.edge_hub_mem_optimize",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.edge_logging_option",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.inconsistent_module_settings",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.install_agent",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.ip_filter_deny_all",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.ip_filter_permissive_rule",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.open_ports",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.permissive_firewall_policy",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.permissive_input_firewall_rules",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.permissive_output_firewall_rules",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.privileged_docker_options",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.shared_credentials",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations.vulnerable_tls_cipher_suite",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "automatic_os_upgrade_policy.automatic_os_upgrade_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "automatic_os_upgrade_policy.automatic_rollback_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "network_interface.accelerated_networking_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "network_interface.ip_forwarding_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_log_analytics_workspace",
+   "property": "internet_ingestion_access_type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_log_analytics_workspace",
+   "property": "internet_query_access_type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_database",
+   "property": "threat_detection_policy.email_account_admins_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_database_extended_auditing_policy",
+   "property": "blob_storage_endpoint",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_server_extended_auditing_policy",
+   "property": "blob_storage_endpoint",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_server_security_alert_policy",
+   "property": "email_account_admins_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_private_dns_a_record",
+   "property": "private_dns_zone_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_aaaa_record",
+   "property": "private_dns_zone_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_cname_record",
+   "property": "private_dns_zone_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_mx_record",
+   "property": "private_dns_zone_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_ptr_record",
+   "property": "private_dns_zone_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_srv_record",
+   "property": "private_dns_zone_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_txt_record",
+   "property": "private_dns_zone_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_zone_virtual_network_link",
+   "property": "private_dns_zone_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "ip_configuration.failover_test_public_ip_address_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "ip_configuration.failover_test_static_ip",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "ip_configuration.failover_test_subnet_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "ip_configuration.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "ip_configuration.primary",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "ip_configuration.recovery_load_balancer_backend_address_pool_ids",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "ip_configuration.recovery_public_ip_address_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "ip_configuration.target_static_ip",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "ip_configuration.target_subnet_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "network_interface.ip_configuration",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_storage_share_file",
+   "property": "source_content",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_subnet",
+   "property": "network_security_group_id_wo",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_subnet",
+   "property": "network_security_group_id_wo_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_subnet",
+   "property": "route_table_id_wo",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_subnet",
+   "property": "route_table_id_wo_version",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_subnet",
+   "property": "service_endpoint",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_subnet",
+   "property": "service_endpoint.network_identifier",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_subnet",
+   "property": "service_endpoint.service",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_virtual_network",
+   "property": "service_endpoint.network_identifier",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_virtual_network",
+   "property": "service_endpoint.service",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_virtual_network",
+   "property": "subnet.service_endpoint",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "automatic_os_upgrade_policy.automatic_os_upgrade_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "automatic_os_upgrade_policy.automatic_rollback_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "automatic_updates_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "network_interface.accelerated_networking_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "network_interface.ip_forwarding_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "authentication_certificate",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "authentication_certificate.data",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "authentication_certificate.name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "authentication_certificate_backend.name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "backend_http_settings.authentication_certificate",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "actions.request_header_action",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "actions.response_header_action",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "actions.route_configuration_override_action",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "actions.url_redirect_action",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "actions.url_rewrite_action",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "behavior_on_match",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "client_port_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "client_port_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "client_port_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.client_port_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.cookies_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.host_name_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.http_version_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.is_device_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.post_args_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.query_string_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.remote_address_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.request_body_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.request_header_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.request_method_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.request_scheme_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.request_uri_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.server_port_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.socket_address_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.ssl_protocol_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.url_file_extension_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.url_filename_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "conditions.url_path_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "cookies_condition.cookie_name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "cookies_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "cookies_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "cookies_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "cookies_condition.transforms",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "host_name_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "host_name_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "host_name_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "host_name_condition.transforms",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "http_version_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "http_version_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "http_version_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "is_device_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "is_device_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "is_device_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "post_args_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "post_args_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "post_args_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "post_args_condition.post_args_name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "post_args_condition.transforms",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "query_string_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "query_string_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "query_string_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "query_string_condition.transforms",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "remote_address_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "remote_address_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "remote_address_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_body_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_body_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_body_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_body_condition.transforms",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_header_action.header_action",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_header_action.header_name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_header_action.value",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_header_condition.header_name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_header_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_header_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_header_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_header_condition.transforms",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_method_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_method_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_method_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_scheme_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_scheme_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_scheme_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_uri_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_uri_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_uri_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "request_uri_condition.transforms",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "response_header_action.header_action",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "response_header_action.header_name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "response_header_action.value",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "route_configuration_override_action.cache_behavior",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "route_configuration_override_action.cache_duration",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "route_configuration_override_action.cdn_frontdoor_origin_group_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "route_configuration_override_action.compression_enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "route_configuration_override_action.forwarding_protocol",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "route_configuration_override_action.query_string_caching_behavior",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "route_configuration_override_action.query_string_parameters",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "server_port_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "server_port_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "server_port_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "socket_address_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "socket_address_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "socket_address_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "ssl_protocol_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "ssl_protocol_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_file_extension_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_file_extension_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_file_extension_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_file_extension_condition.transforms",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_filename_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_filename_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_filename_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_filename_condition.transforms",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_path_condition.match_values",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_path_condition.negate_condition",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_path_condition.operator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_path_condition.transforms",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_redirect_action.destination_fragment",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_redirect_action.destination_hostname",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_redirect_action.destination_path",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_redirect_action.query_string",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_redirect_action.redirect_protocol",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_redirect_action.redirect_type",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_rewrite_action.destination",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_rewrite_action.preserve_unmatched_path",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_cdn_frontdoor_rule",
+   "property": "url_rewrite_action.source_pattern",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_container_registry",
+   "property": "georeplications.regional_endpoint_enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_container_registry",
+   "property": "trust_policy_enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_data_factory_pipeline",
+   "property": "moniter_metrics_after_duration",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_disk_encryption_set",
+   "property": "managed_hsm_key_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_event_subscription",
+   "property": "eventhub_endpoint_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_event_subscription",
+   "property": "hybrid_connection_endpoint_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_event_subscription",
+   "property": "service_bus_queue_endpoint_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_event_subscription",
+   "property": "service_bus_topic_endpoint_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_system_topic_event_subscription",
+   "property": "eventhub_endpoint_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_system_topic_event_subscription",
+   "property": "hybrid_connection_endpoint_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_system_topic_event_subscription",
+   "property": "service_bus_queue_endpoint_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_eventgrid_system_topic_event_subscription",
+   "property": "service_bus_topic_endpoint_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "storage_account.storage_container_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "storage_account.storage_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "storage_account_gen2.managed_identity_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hadoop_cluster",
+   "property": "storage_account_gen2.storage_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "storage_account.storage_container_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "storage_account.storage_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "storage_account_gen2.managed_identity_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_hbase_cluster",
+   "property": "storage_account_gen2.storage_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "storage_account.storage_container_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "storage_account.storage_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "storage_account_gen2.managed_identity_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_interactive_query_cluster",
+   "property": "storage_account_gen2.storage_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "storage_account.storage_container_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "storage_account.storage_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "storage_account_gen2.managed_identity_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_kafka_cluster",
+   "property": "storage_account_gen2.storage_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "storage_account.storage_container_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "storage_account.storage_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "storage_account_gen2.managed_identity_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_hdinsight_spark_cluster",
+   "property": "storage_account_gen2.storage_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.acr_authentication",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.agent_send_unutilized_msg",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.baseline",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.edge_hub_mem_optimize",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.edge_logging_option",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.inconsistent_module_settings",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.install_agent",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.ip_filter_deny_all",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.ip_filter_permissive_rule",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.open_ports",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.permissive_firewall_policy",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.permissive_input_firewall_rules",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.permissive_output_firewall_rules",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.privileged_docker_options",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.shared_credentials",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_iot_security_solution",
+   "property": "recommendations_enabled.vulnerable_tls_cipher_suite",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "automatic_os_upgrade_policy.disable_automatic_rollback",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "automatic_os_upgrade_policy.enable_automatic_os_upgrade",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "network_interface.enable_accelerated_networking",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "network_interface.enable_ip_forwarding",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_linux_web_app",
+   "property": "application_stack.ruby_version",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_linux_web_app_slot",
+   "property": "application_stack.ruby_version",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_log_analytics_workspace",
+   "property": "internet_ingestion_enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_log_analytics_workspace",
+   "property": "internet_query_enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_mssql_database",
+   "property": "threat_detection_policy.email_account_admins",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_mssql_database_extended_auditing_policy",
+   "property": "storage_endpoint",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_mssql_server_extended_auditing_policy",
+   "property": "storage_endpoint",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_mssql_server_security_alert_policy",
+   "property": "email_account_admins",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_mysql_flexible_server",
+   "property": "customer_managed_key.managed_hsm_key_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_private_dns_a_record",
+   "property": "resource_group_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_a_record",
+   "property": "zone_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_aaaa_record",
+   "property": "resource_group_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_aaaa_record",
+   "property": "zone_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_cname_record",
+   "property": "resource_group_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_cname_record",
+   "property": "zone_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_mx_record",
+   "property": "resource_group_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_mx_record",
+   "property": "zone_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_ptr_record",
+   "property": "resource_group_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_ptr_record",
+   "property": "zone_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_srv_record",
+   "property": "resource_group_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_srv_record",
+   "property": "zone_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_txt_record",
+   "property": "resource_group_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_txt_record",
+   "property": "zone_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_zone_virtual_network_link",
+   "property": "private_dns_zone_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_private_dns_zone_virtual_network_link",
+   "property": "resource_group_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_site_recovery_protection_container_mapping",
+   "property": "automatic_update.enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "network_interface.failover_test_public_ip_address_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "network_interface.failover_test_static_ip",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "network_interface.failover_test_subnet_name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "network_interface.recovery_public_ip_address_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "network_interface.target_static_ip",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "network_interface.target_subnet_name",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "network_interface.recovery_load_balancer_backend_address_pool_ids",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "hour_metrics.enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "hour_metrics.include_apis",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "hour_metrics.retention_policy_days",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "hour_metrics.version",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "logging.delete",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "logging.read",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "logging.retention_policy_days",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "logging.version",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "logging.write",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "minute_metrics.enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "minute_metrics.include_apis",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "minute_metrics.retention_policy_days",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "minute_metrics.version",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "queue_properties",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "queue_properties.cors_rule",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "queue_properties.hour_metrics",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "queue_properties.logging",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "queue_properties.minute_metrics",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "static_website",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "static_website.error_404_document",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_account",
+   "property": "static_website.index_document",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_storage_blob",
+   "property": "storage_account_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_storage_blob",
+   "property": "storage_container_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_storage_container",
+   "property": "storage_account_name",
+   "from": "conditional"
+  },
+  {
+   "resource": "azurerm_storage_queue",
+   "property": "storage_account_name",
+   "from": "conditional"
+  },
+  {
+   "resource": "azurerm_storage_share",
+   "property": "storage_account_name",
+   "from": "conditional"
+  },
+  {
+   "resource": "azurerm_storage_table",
+   "property": "storage_account_name",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_subnet",
+   "property": "service_endpoints",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_virtual_network",
+   "property": "subnet.service_endpoints",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "automatic_os_upgrade_policy.disable_automatic_rollback",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "automatic_os_upgrade_policy.enable_automatic_os_upgrade",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "enable_automatic_updates",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "network_interface.enable_accelerated_networking",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "network_interface.enable_ip_forwarding",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_eventhub",
+   "property": "namespace_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_log_analytics_storage_insights",
+   "property": "storage_account_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_sentinel_alert_rule_anomaly_built_in",
+   "property": "display_name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_sentinel_alert_rule_anomaly_built_in",
+   "property": "name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_sentinel_threat_intelligence_indicator",
+   "property": "description",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_sentinel_threat_intelligence_indicator",
+   "property": "display_name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_sentinel_threat_intelligence_indicator",
+   "property": "validate_from_utc",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_container",
+   "property": "storage_account_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_queue",
+   "property": "storage_account_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_share",
+   "property": "storage_account_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_storage_table_entity",
+   "property": "storage_table_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  }
+ ]
+}

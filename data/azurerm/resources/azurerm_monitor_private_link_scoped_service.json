@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_monitor_private_link_scoped_service",
+ "properties": {
+  "linked_resource_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "scope_name": {
+   "effect": "replace"
+  }
+ }
+}

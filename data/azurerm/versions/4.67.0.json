@@ -1,0 +1,188 @@
+{
+ "version": "4.67.0",
+ "newResources": [
+  "azurerm_data_protection_backup_policy_data_lake_storage",
+  "azurerm_eventgrid_namespace_topic",
+  "azurerm_kubernetes_cluster_deployment_safeguard",
+  "azurerm_resource_provider_feature_registration"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "backend",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "backend.client_ip_preservation_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "backend.host_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "backend.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "backend.port",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "backend.probe_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "backend.protocol",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "backend.timeout_in_seconds",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "backend.trusted_root_certificate_names",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "listener",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "listener.frontend_ip_configuration_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "listener.frontend_port_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "listener.host_names",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "listener.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "listener.protocol",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "listener.ssl_certificate_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "listener.ssl_profile_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "probe.proxy_protocol_header_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "routing_rule",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "routing_rule.backend_address_pool_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "routing_rule.backend_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "routing_rule.listener_name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "routing_rule.name",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_application_gateway",
+   "property": "routing_rule.priority",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kusto_attached_database_configuration",
+   "property": "database_name_override",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kusto_attached_database_configuration",
+   "property": "database_name_prefix",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kusto_attached_database_configuration",
+   "property": "sharing.functions_to_exclude",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kusto_attached_database_configuration",
+   "property": "sharing.functions_to_include",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_logic_app_standard",
+   "property": "site_config.ip_restriction_default_action",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_logic_app_standard",
+   "property": "site_config.scm_ip_restriction_default_action",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_elasticpool",
+   "property": "high_availability_replica_count",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_cosmosdb_account",
+   "property": "managed_hsm_key_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "diagnose_support_enabled",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_nat_gateway",
+   "property": "sku_name",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  }
+ ]
+}

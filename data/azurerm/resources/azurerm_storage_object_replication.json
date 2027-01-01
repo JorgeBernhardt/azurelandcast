@@ -1,0 +1,46 @@
+{
+ "name": "azurerm_storage_object_replication",
+ "properties": {
+  "destination_storage_account_id": {
+   "effect": "replace"
+  },
+  "metrics_enabled": {
+   "effect": "update",
+   "since": "4.77.0"
+  },
+  "rules": {
+   "effect": "update"
+  },
+  "rules.copy_blobs_created_after": {
+   "effect": "update"
+  },
+  "rules.destination_container_name": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.3.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "rules.filter_out_blobs_with_prefix": {
+   "effect": "update"
+  },
+  "rules.source_container_name": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.3.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "source_storage_account_id": {
+   "effect": "replace"
+  }
+ }
+}

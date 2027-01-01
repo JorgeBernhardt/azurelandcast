@@ -1,0 +1,18 @@
+{
+ "name": "azurerm_api_management_workspace",
+ "since": "4.38.0",
+ "properties": {
+  "api_management_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

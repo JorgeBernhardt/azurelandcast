@@ -1,0 +1,81 @@
+{
+ "name": "azurerm_oracle_autonomous_database_clone_from_database",
+ "since": "4.48.0",
+ "properties": {
+  "admin_password": {
+   "effect": "replace"
+  },
+  "allowed_ip_addresses": {
+   "effect": "replace"
+  },
+  "auto_scaling_enabled": {
+   "effect": "replace"
+  },
+  "auto_scaling_for_storage_enabled": {
+   "effect": "replace"
+  },
+  "backup_retention_period_in_days": {
+   "effect": "replace"
+  },
+  "character_set": {
+   "effect": "replace"
+  },
+  "clone_type": {
+   "effect": "replace"
+  },
+  "compute_count": {
+   "effect": "replace"
+  },
+  "compute_model": {
+   "effect": "replace"
+  },
+  "customer_contacts": {
+   "effect": "replace"
+  },
+  "data_storage_size_in_tb": {
+   "effect": "replace"
+  },
+  "database_version": {
+   "effect": "replace"
+  },
+  "database_workload": {
+   "effect": "replace"
+  },
+  "display_name": {
+   "effect": "replace"
+  },
+  "license_model": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "mtls_connection_required": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "national_character_set": {
+   "effect": "replace"
+  },
+  "refreshable_model": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "source_autonomous_database_id": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "replace"
+  },
+  "virtual_network_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "name": "azurerm_app_configuration_feature",
+ "properties": {
+  "configuration_store_id": {
+   "effect": "replace",
+   "changelog": [
+    "4.27.0"
+   ]
+  },
+  "custom_filter": {
+   "effect": "update",
+   "since": "4.68.0"
+  },
+  "custom_filter.name": {
+   "effect": "update",
+   "since": "4.68.0"
+  },
+  "custom_filter.parameters": {
+   "effect": "update",
+   "since": "4.68.0"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "groups.name": {
+   "effect": "update"
+  },
+  "groups.rollout_percentage": {
+   "effect": "update"
+  },
+  "key": {
+   "effect": "replace"
+  },
+  "label": {
+   "effect": "replace"
+  },
+  "locked": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters.name": {
+   "effect": "update",
+   "since": "4.68.0"
+  },
+  "parameters.value": {
+   "effect": "update",
+   "since": "4.68.0"
+  },
+  "percentage_filter_value": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "targeting_filter": {
+   "effect": "update"
+  },
+  "targeting_filter.default_rollout_percentage": {
+   "effect": "update"
+  },
+  "targeting_filter.groups": {
+   "effect": "update"
+  },
+  "targeting_filter.users": {
+   "effect": "update"
+  },
+  "timewindow_filter": {
+   "effect": "update"
+  },
+  "timewindow_filter.end": {
+   "effect": "update"
+  },
+  "timewindow_filter.start": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "name": "azurerm_iothub",
+ "properties": {
+  "cloud_to_device": {
+   "effect": "update"
+  },
+  "cloud_to_device.default_ttl": {
+   "effect": "update"
+  },
+  "cloud_to_device.feedback": {
+   "effect": "update"
+  },
+  "cloud_to_device.max_delivery_count": {
+   "effect": "update"
+  },
+  "endpoint": {
+   "effect": "update"
+  },
+  "endpoint.authentication_type": {
+   "effect": "update"
+  },
+  "endpoint.batch_frequency_in_seconds": {
+   "effect": "update"
+  },
+  "endpoint.connection_string": {
+   "effect": "update"
+  },
+  "endpoint.container_name": {
+   "effect": "update"
+  },
+  "endpoint.encoding": {
+   "effect": "replace"
+  },
+  "endpoint.endpoint_uri": {
+   "effect": "update"
+  },
+  "endpoint.entity_path": {
+   "effect": "update"
+  },
+  "endpoint.file_name_format": {
+   "effect": "update"
+  },
+  "endpoint.identity_id": {
+   "effect": "update"
+  },
+  "endpoint.max_chunk_size_in_bytes": {
+   "effect": "update"
+  },
+  "endpoint.name": {
+   "effect": "update"
+  },
+  "endpoint.resource_group_name": {
+   "effect": "update"
+  },
+  "endpoint.subscription_id": {
+   "effect": "update",
+   "since": "4.42.0"
+  },
+  "endpoint.type": {
+   "effect": "update"
+  },
+  "enrichment": {
+   "effect": "update"
+  },
+  "enrichment.endpoint_names": {
+   "effect": "update"
+  },
+  "enrichment.key": {
+   "effect": "update"
+  },
+  "enrichment.value": {
+   "effect": "update"
+  },
+  "event_hub_partition_count": {
+   "effect": "update"
+  },
+  "event_hub_retention_in_days": {
+   "effect": "update"
+  },
+  "fallback_route": {
+   "effect": "update"
+  },
+  "fallback_route.condition": {
+   "effect": "update"
+  },
+  "fallback_route.enabled": {
+   "effect": "update"
+  },
+  "fallback_route.endpoint_names": {
+   "effect": "update"
+  },
+  "fallback_route.source": {
+   "effect": "update"
+  },
+  "feedback.lock_duration": {
+   "effect": "update"
+  },
+  "feedback.max_delivery_count": {
+   "effect": "update"
+  },
+  "feedback.time_to_live": {
+   "effect": "update"
+  },
+  "file_upload": {
+   "effect": "update"
+  },
+  "file_upload.authentication_type": {
+   "effect": "update"
+  },
+  "file_upload.connection_string": {
+   "effect": "update"
+  },
+  "file_upload.container_name": {
+   "effect": "update"
+  },
+  "file_upload.default_ttl": {
+   "effect": "update"
+  },
+  "file_upload.identity_id": {
+   "effect": "update"
+  },
+  "file_upload.lock_duration": {
+   "effect": "update"
+  },
+  "file_upload.max_delivery_count": {
+   "effect": "update"
+  },
+  "file_upload.notifications": {
+   "effect": "update"
+  },
+  "file_upload.sas_ttl": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "ip_rule.action": {
+   "effect": "update"
+  },
+  "ip_rule.ip_mask": {
+   "effect": "update"
+  },
+  "ip_rule.name": {
+   "effect": "update"
+  },
+  "local_authentication_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "min_tls_version": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_rule_set": {
+   "effect": "update"
+  },
+  "network_rule_set.apply_to_builtin_eventhub_endpoint": {
+   "effect": "update"
+  },
+  "network_rule_set.default_action": {
+   "effect": "update"
+  },
+  "network_rule_set.ip_rule": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "route": {
+   "effect": "update"
+  },
+  "route.condition": {
+   "effect": "update"
+  },
+  "route.enabled": {
+   "effect": "update"
+  },
+  "route.endpoint_names": {
+   "effect": "update"
+  },
+  "route.name": {
+   "effect": "update"
+  },
+  "route.source": {
+   "effect": "update"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "sku.capacity": {
+   "effect": "update"
+  },
+  "sku.name": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

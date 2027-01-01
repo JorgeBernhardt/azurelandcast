@@ -1,0 +1,56 @@
+{
+ "name": "azurerm_spring_cloud_configuration_service",
+ "properties": {
+  "generation": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "refresh_interval_in_seconds": {
+   "effect": "update"
+  },
+  "repository": {
+   "effect": "update"
+  },
+  "repository.ca_certificate_id": {
+   "effect": "update"
+  },
+  "repository.host_key": {
+   "effect": "update"
+  },
+  "repository.host_key_algorithm": {
+   "effect": "update"
+  },
+  "repository.label": {
+   "effect": "update"
+  },
+  "repository.name": {
+   "effect": "update"
+  },
+  "repository.password": {
+   "effect": "update"
+  },
+  "repository.patterns": {
+   "effect": "update"
+  },
+  "repository.private_key": {
+   "effect": "update"
+  },
+  "repository.search_paths": {
+   "effect": "update"
+  },
+  "repository.strict_host_key_checking": {
+   "effect": "update"
+  },
+  "repository.uri": {
+   "effect": "update"
+  },
+  "repository.username": {
+   "effect": "update"
+  },
+  "spring_cloud_service_id": {
+   "effect": "replace"
+  }
+ }
+}

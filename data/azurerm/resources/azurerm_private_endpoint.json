@@ -1,0 +1,76 @@
+{
+ "name": "azurerm_private_endpoint",
+ "properties": {
+  "custom_network_interface_name": {
+   "effect": "replace"
+  },
+  "edge_zone": {
+   "effect": "replace",
+   "since": "4.81.0"
+  },
+  "ip_configuration": {
+   "effect": "update"
+  },
+  "ip_configuration.member_name": {
+   "effect": "replace"
+  },
+  "ip_configuration.name": {
+   "effect": "replace"
+  },
+  "ip_configuration.private_ip_address": {
+   "effect": "replace"
+  },
+  "ip_configuration.subresource_name": {
+   "effect": "replace"
+  },
+  "ip_version_type": {
+   "effect": "conditional",
+   "since": "5.14.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "private_dns_zone_group": {
+   "effect": "update"
+  },
+  "private_dns_zone_group.name": {
+   "effect": "update"
+  },
+  "private_dns_zone_group.private_dns_zone_ids": {
+   "effect": "update"
+  },
+  "private_service_connection": {
+   "effect": "update"
+  },
+  "private_service_connection.is_manual_connection": {
+   "effect": "replace"
+  },
+  "private_service_connection.name": {
+   "effect": "replace"
+  },
+  "private_service_connection.private_connection_resource_alias": {
+   "effect": "replace"
+  },
+  "private_service_connection.private_connection_resource_id": {
+   "effect": "replace"
+  },
+  "private_service_connection.request_message": {
+   "effect": "update"
+  },
+  "private_service_connection.subresource_names": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "name": "azurerm_eventgrid_topic",
+ "properties": {
+  "data_residency_boundary": {
+   "effect": "update",
+   "since": "5.10.0"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "inbound_ip_rule": {
+   "effect": "update"
+  },
+  "inbound_ip_rule.action": {
+   "effect": "update"
+  },
+  "inbound_ip_rule.ip_mask": {
+   "effect": "update"
+  },
+  "input_mapping_default_values": {
+   "effect": "replace"
+  },
+  "input_mapping_default_values.data_version": {
+   "effect": "replace"
+  },
+  "input_mapping_default_values.event_type": {
+   "effect": "replace"
+  },
+  "input_mapping_default_values.subject": {
+   "effect": "replace"
+  },
+  "input_mapping_fields": {
+   "effect": "replace"
+  },
+  "input_mapping_fields.data_version": {
+   "effect": "replace"
+  },
+  "input_mapping_fields.event_time": {
+   "effect": "replace"
+  },
+  "input_mapping_fields.event_type": {
+   "effect": "replace"
+  },
+  "input_mapping_fields.id": {
+   "effect": "replace"
+  },
+  "input_mapping_fields.subject": {
+   "effect": "replace"
+  },
+  "input_mapping_fields.topic": {
+   "effect": "replace"
+  },
+  "input_schema": {
+   "effect": "replace"
+  },
+  "local_auth_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "minimum_tls_version": {
+   "effect": "update",
+   "since": "5.10.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

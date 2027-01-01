@@ -1,0 +1,42 @@
+{
+ "name": "azurerm_arc_kubernetes_provisioned_cluster",
+ "since": "4.15.0",
+ "properties": {
+  "arc_agent_auto_upgrade_enabled": {
+   "effect": "update"
+  },
+  "arc_agent_desired_version": {
+   "effect": "update"
+  },
+  "azure_active_directory": {
+   "effect": "update"
+  },
+  "azure_active_directory.admin_group_object_ids": {
+   "effect": "update"
+  },
+  "azure_active_directory.azure_rbac_enabled": {
+   "effect": "update"
+  },
+  "azure_active_directory.tenant_id": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "replace"
+  },
+  "identity.type": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

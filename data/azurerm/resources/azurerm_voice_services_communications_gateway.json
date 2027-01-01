@@ -1,0 +1,63 @@
+{
+ "name": "azurerm_voice_services_communications_gateway",
+ "properties": {
+  "api_bridge": {
+   "effect": "update"
+  },
+  "auto_generated_domain_name_label_scope": {
+   "effect": "replace"
+  },
+  "codecs": {
+   "effect": "update"
+  },
+  "connectivity": {
+   "effect": "replace"
+  },
+  "e911_type": {
+   "effect": "update"
+  },
+  "emergency_dial_strings": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "microsoft_teams_voicemail_pilot_number": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "on_prem_mcp_enabled": {
+   "effect": "update"
+  },
+  "platforms": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "service_location": {
+   "effect": "update"
+  },
+  "service_location.allowed_media_source_address_prefixes": {
+   "effect": "update"
+  },
+  "service_location.allowed_signaling_source_address_prefixes": {
+   "effect": "update"
+  },
+  "service_location.esrp_addresses": {
+   "effect": "update"
+  },
+  "service_location.location": {
+   "effect": "update"
+  },
+  "service_location.operator_addresses": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.77.0"
+}

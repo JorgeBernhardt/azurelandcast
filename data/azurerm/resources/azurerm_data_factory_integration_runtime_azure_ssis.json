@@ -1,0 +1,176 @@
+{
+ "name": "azurerm_data_factory_integration_runtime_azure_ssis",
+ "properties": {
+  "catalog_info": {
+   "effect": "update"
+  },
+  "catalog_info.administrator_login": {
+   "effect": "update"
+  },
+  "catalog_info.administrator_password": {
+   "effect": "update"
+  },
+  "catalog_info.dual_standby_pair_name": {
+   "effect": "update"
+  },
+  "catalog_info.elastic_pool_name": {
+   "effect": "update"
+  },
+  "catalog_info.pricing_tier": {
+   "effect": "update"
+  },
+  "catalog_info.server_endpoint": {
+   "effect": "update"
+  },
+  "command_key.key_vault_password": {
+   "effect": "update"
+  },
+  "command_key.password": {
+   "effect": "update"
+  },
+  "command_key.target_name": {
+   "effect": "update"
+  },
+  "command_key.user_name": {
+   "effect": "update"
+  },
+  "component.key_vault_license": {
+   "effect": "update"
+  },
+  "component.license": {
+   "effect": "update"
+  },
+  "component.name": {
+   "effect": "update"
+  },
+  "copy_compute_scale": {
+   "effect": "update"
+  },
+  "copy_compute_scale.data_integration_unit": {
+   "effect": "update"
+  },
+  "copy_compute_scale.time_to_live": {
+   "effect": "update"
+  },
+  "credential_name": {
+   "effect": "update"
+  },
+  "custom_setup_script": {
+   "effect": "update"
+  },
+  "custom_setup_script.blob_container_uri": {
+   "effect": "update"
+  },
+  "custom_setup_script.sas_token": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "edition": {
+   "effect": "update"
+  },
+  "express_custom_setup": {
+   "effect": "update"
+  },
+  "express_custom_setup.command_key": {
+   "effect": "update"
+  },
+  "express_custom_setup.component": {
+   "effect": "update"
+  },
+  "express_custom_setup.environment": {
+   "effect": "update"
+  },
+  "express_custom_setup.powershell_version": {
+   "effect": "update"
+  },
+  "express_vnet_integration": {
+   "effect": "update"
+  },
+  "express_vnet_integration.subnet_id": {
+   "effect": "update"
+  },
+  "key_vault_secret_reference.linked_service_name": {
+   "effect": "update"
+  },
+  "key_vault_secret_reference.parameters": {
+   "effect": "update"
+  },
+  "key_vault_secret_reference.secret_name": {
+   "effect": "update"
+  },
+  "key_vault_secret_reference.secret_version": {
+   "effect": "update"
+  },
+  "license_type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "max_parallel_executions_per_node": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "node_size": {
+   "effect": "update"
+  },
+  "number_of_nodes": {
+   "effect": "update"
+  },
+  "package_store": {
+   "effect": "update"
+  },
+  "package_store.linked_service_name": {
+   "effect": "update"
+  },
+  "package_store.name": {
+   "effect": "update"
+  },
+  "pipeline_external_compute_scale": {
+   "effect": "update"
+  },
+  "pipeline_external_compute_scale.number_of_external_nodes": {
+   "effect": "update"
+  },
+  "pipeline_external_compute_scale.number_of_pipeline_nodes": {
+   "effect": "update"
+  },
+  "pipeline_external_compute_scale.time_to_live": {
+   "effect": "update"
+  },
+  "proxy": {
+   "effect": "update"
+  },
+  "proxy.path": {
+   "effect": "update"
+  },
+  "proxy.self_hosted_integration_runtime_name": {
+   "effect": "update"
+  },
+  "proxy.staging_storage_linked_service_name": {
+   "effect": "update"
+  },
+  "vnet_integration": {
+   "effect": "update"
+  },
+  "vnet_integration.public_ips": {
+   "effect": "update"
+  },
+  "vnet_integration.subnet_id": {
+   "effect": "update"
+  },
+  "vnet_integration.subnet_name": {
+   "effect": "update"
+  },
+  "vnet_integration.vnet_id": {
+   "effect": "update"
+  }
+ }
+}

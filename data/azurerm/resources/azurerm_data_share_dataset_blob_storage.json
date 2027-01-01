@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_data_share_dataset_blob_storage",
+ "properties": {
+  "container_name": {
+   "effect": "replace"
+  },
+  "data_share_id": {
+   "effect": "replace"
+  },
+  "file_path": {
+   "effect": "replace"
+  },
+  "folder_path": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "storage_account": {
+   "effect": "replace"
+  },
+  "storage_account.name": {
+   "effect": "replace"
+  },
+  "storage_account.resource_group_name": {
+   "effect": "replace"
+  },
+  "storage_account.subscription_id": {
+   "effect": "replace"
+  }
+ }
+}

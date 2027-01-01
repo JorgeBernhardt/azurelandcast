@@ -1,0 +1,200 @@
+{
+ "name": "azurerm_api_management_api_operation",
+ "properties": {
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "api_name": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "example.description": {
+   "effect": "update"
+  },
+  "example.external_value": {
+   "effect": "update"
+  },
+  "example.name": {
+   "effect": "update"
+  },
+  "example.summary": {
+   "effect": "update"
+  },
+  "example.value": {
+   "effect": "update"
+  },
+  "form_parameter.default_value": {
+   "effect": "update"
+  },
+  "form_parameter.description": {
+   "effect": "update"
+  },
+  "form_parameter.example": {
+   "effect": "update"
+  },
+  "form_parameter.name": {
+   "effect": "update"
+  },
+  "form_parameter.required": {
+   "effect": "update"
+  },
+  "form_parameter.schema_id": {
+   "effect": "update"
+  },
+  "form_parameter.type": {
+   "effect": "update"
+  },
+  "form_parameter.type_name": {
+   "effect": "update"
+  },
+  "form_parameter.values": {
+   "effect": "update"
+  },
+  "header.default_value": {
+   "effect": "update"
+  },
+  "header.description": {
+   "effect": "update"
+  },
+  "header.example": {
+   "effect": "update"
+  },
+  "header.name": {
+   "effect": "update"
+  },
+  "header.required": {
+   "effect": "update"
+  },
+  "header.schema_id": {
+   "effect": "update"
+  },
+  "header.type": {
+   "effect": "update"
+  },
+  "header.type_name": {
+   "effect": "update"
+  },
+  "header.values": {
+   "effect": "update"
+  },
+  "method": {
+   "effect": "update"
+  },
+  "operation_id": {
+   "effect": "replace"
+  },
+  "query_parameter.default_value": {
+   "effect": "update"
+  },
+  "query_parameter.description": {
+   "effect": "update"
+  },
+  "query_parameter.example": {
+   "effect": "update"
+  },
+  "query_parameter.name": {
+   "effect": "update"
+  },
+  "query_parameter.required": {
+   "effect": "update"
+  },
+  "query_parameter.schema_id": {
+   "effect": "update"
+  },
+  "query_parameter.type": {
+   "effect": "update"
+  },
+  "query_parameter.type_name": {
+   "effect": "update"
+  },
+  "query_parameter.values": {
+   "effect": "update"
+  },
+  "representation.content_type": {
+   "effect": "update"
+  },
+  "representation.example": {
+   "effect": "update"
+  },
+  "representation.form_parameter": {
+   "effect": "update"
+  },
+  "representation.schema_id": {
+   "effect": "update"
+  },
+  "representation.type_name": {
+   "effect": "update"
+  },
+  "request": {
+   "effect": "update"
+  },
+  "request.description": {
+   "effect": "update"
+  },
+  "request.header": {
+   "effect": "update"
+  },
+  "request.query_parameter": {
+   "effect": "update"
+  },
+  "request.representation": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "response": {
+   "effect": "update"
+  },
+  "response.description": {
+   "effect": "update"
+  },
+  "response.header": {
+   "effect": "update"
+  },
+  "response.representation": {
+   "effect": "update"
+  },
+  "response.status_code": {
+   "effect": "update"
+  },
+  "template_parameter": {
+   "effect": "update"
+  },
+  "template_parameter.default_value": {
+   "effect": "update"
+  },
+  "template_parameter.description": {
+   "effect": "update"
+  },
+  "template_parameter.example": {
+   "effect": "update"
+  },
+  "template_parameter.name": {
+   "effect": "update"
+  },
+  "template_parameter.required": {
+   "effect": "update"
+  },
+  "template_parameter.schema_id": {
+   "effect": "update"
+  },
+  "template_parameter.type": {
+   "effect": "update"
+  },
+  "template_parameter.type_name": {
+   "effect": "update"
+  },
+  "template_parameter.values": {
+   "effect": "update"
+  },
+  "url_template": {
+   "effect": "update"
+  }
+ }
+}

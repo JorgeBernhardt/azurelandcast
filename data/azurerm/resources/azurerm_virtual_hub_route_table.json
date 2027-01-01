@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_virtual_hub_route_table",
+ "properties": {
+  "labels": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "route": {
+   "effect": "update"
+  },
+  "route.destinations": {
+   "effect": "update"
+  },
+  "route.destinations_type": {
+   "effect": "update"
+  },
+  "route.name": {
+   "effect": "update"
+  },
+  "route.next_hop": {
+   "effect": "update"
+  },
+  "route.next_hop_type": {
+   "effect": "update"
+  },
+  "virtual_hub_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_api_management_workspace_policy_fragment",
+ "since": "4.49.0",
+ "properties": {
+  "api_management_workspace_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "xml_content": {
+   "effect": "update"
+  },
+  "xml_format": {
+   "effect": "update"
+  }
+ }
+}

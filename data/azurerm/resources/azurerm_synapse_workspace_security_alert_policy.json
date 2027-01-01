@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_synapse_workspace_security_alert_policy",
+ "properties": {
+  "disabled_alerts": {
+   "effect": "update"
+  },
+  "email_account_admins_enabled": {
+   "effect": "update"
+  },
+  "email_addresses": {
+   "effect": "update"
+  },
+  "policy_state": {
+   "effect": "update"
+  },
+  "retention_days": {
+   "effect": "update"
+  },
+  "storage_account_access_key": {
+   "effect": "update"
+  },
+  "storage_endpoint": {
+   "effect": "update"
+  },
+  "synapse_workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_route_server",
+ "properties": {
+  "branch_to_branch_traffic_enabled": {
+   "effect": "update"
+  },
+  "hub_routing_preference": {
+   "effect": "update",
+   "since": "4.18.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_ip_address_id": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

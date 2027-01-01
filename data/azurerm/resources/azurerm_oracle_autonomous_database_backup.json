@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_oracle_autonomous_database_backup",
+ "since": "4.43.0",
+ "properties": {
+  "autonomous_database_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "retention_period_in_days": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  }
+ }
+}

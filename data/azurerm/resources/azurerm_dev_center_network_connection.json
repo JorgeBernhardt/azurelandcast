@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_dev_center_network_connection",
+ "properties": {
+  "domain_join_type": {
+   "effect": "replace"
+  },
+  "domain_name": {
+   "effect": "update"
+  },
+  "domain_password": {
+   "effect": "update"
+  },
+  "domain_username": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "organization_unit": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_web_app_hybrid_connection",
+ "properties": {
+  "hostname": {
+   "effect": "update"
+  },
+  "port": {
+   "effect": "update"
+  },
+  "relay_id": {
+   "effect": "replace"
+  },
+  "send_key_name": {
+   "effect": "update"
+  },
+  "web_app_id": {
+   "effect": "replace"
+  }
+ }
+}

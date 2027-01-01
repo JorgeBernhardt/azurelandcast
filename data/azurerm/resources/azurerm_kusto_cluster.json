@@ -1,0 +1,122 @@
+{
+ "name": "azurerm_kusto_cluster",
+ "properties": {
+  "allowed_fqdns": {
+   "effect": "update"
+  },
+  "allowed_ip_ranges": {
+   "effect": "update"
+  },
+  "auto_stop_enabled": {
+   "effect": "update"
+  },
+  "disk_encryption_enabled": {
+   "effect": "update"
+  },
+  "double_encryption_enabled": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "language_extension": {
+   "effect": "update",
+   "since": "4.45.0"
+  },
+  "language_extension.image": {
+   "effect": "update",
+   "since": "4.45.0"
+  },
+  "language_extension.name": {
+   "effect": "update",
+   "since": "4.45.0"
+  },
+  "language_extensions": {
+   "effect": "update",
+   "removed": "4.45.0"
+  },
+  "language_extensions.image": {
+   "effect": "update",
+   "since": "4.42.0",
+   "removed": "4.45.0"
+  },
+  "language_extensions.name": {
+   "effect": "update",
+   "since": "4.42.0",
+   "removed": "4.45.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "optimized_auto_scale": {
+   "effect": "update"
+  },
+  "optimized_auto_scale.maximum_instances": {
+   "effect": "update"
+  },
+  "optimized_auto_scale.minimum_instances": {
+   "effect": "update"
+  },
+  "outbound_network_access_restricted": {
+   "effect": "update"
+  },
+  "public_ip_type": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "purge_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "sku.capacity": {
+   "effect": "update"
+  },
+  "sku.name": {
+   "effect": "update"
+  },
+  "streaming_ingestion_enabled": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "trusted_external_tenants": {
+   "effect": "update"
+  },
+  "virtual_network_configuration": {
+   "effect": "conditional",
+   "removed": "4.38.0"
+  },
+  "virtual_network_configuration.data_management_public_ip_id": {
+   "effect": "update",
+   "removed": "4.38.0"
+  },
+  "virtual_network_configuration.engine_public_ip_id": {
+   "effect": "update",
+   "removed": "4.38.0"
+  },
+  "virtual_network_configuration.subnet_id": {
+   "effect": "update",
+   "removed": "4.38.0"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

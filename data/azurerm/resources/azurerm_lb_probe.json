@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_lb_probe",
+ "properties": {
+  "interval_in_seconds": {
+   "effect": "update"
+  },
+  "loadbalancer_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "no_healthy_backends_behavior": {
+   "effect": "update",
+   "since": "5.4.0"
+  },
+  "number_of_probes": {
+   "effect": "update"
+  },
+  "port": {
+   "effect": "update"
+  },
+  "probe_threshold": {
+   "effect": "update"
+  },
+  "protocol": {
+   "effect": "update"
+  },
+  "request_path": {
+   "effect": "update"
+  }
+ }
+}

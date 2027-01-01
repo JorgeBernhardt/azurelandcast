@@ -1,0 +1,24 @@
+{
+ "name": "azurerm_orbital_contact",
+ "properties": {
+  "contact_profile_id": {
+   "effect": "replace"
+  },
+  "ground_station_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "reservation_end_time": {
+   "effect": "replace"
+  },
+  "reservation_start_time": {
+   "effect": "replace"
+  },
+  "spacecraft_id": {
+   "effect": "replace"
+  }
+ },
+ "removed": "5.0.0"
+}

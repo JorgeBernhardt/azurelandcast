@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_api_management_policy",
+ "properties": {
+  "api_management_id": {
+   "effect": "replace"
+  },
+  "xml_content": {
+   "effect": "update"
+  },
+  "xml_link": {
+   "effect": "update"
+  }
+ }
+}

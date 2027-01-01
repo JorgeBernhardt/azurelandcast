@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_dedicated_host_group",
+ "properties": {
+  "automatic_placement_enabled": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "platform_fault_domain_count": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zone": {
+   "effect": "replace"
+  }
+ }
+}

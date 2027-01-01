@@ -1,0 +1,54 @@
+{
+ "version": "4.69.0",
+ "newResources": [
+  "azurerm_automation_runtime_environment_package",
+  "azurerm_container_app_environment_managed_certificate"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_bot_channels_registration",
+   "property": "microsoft_app_tenant_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_bot_channels_registration",
+   "property": "microsoft_app_type",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_bot_channels_registration",
+   "property": "microsoft_app_user_assigned_identity_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_monitor_scheduled_query_rules_alert_v2",
+   "property": "action.email_subject",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_private_dns_resolver_inbound_endpoint",
+   "property": "ip_configurations.private_ip_address",
+   "from": "update",
+   "to": "replace",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_private_dns_resolver_inbound_endpoint",
+   "property": "ip_configurations.private_ip_allocation_method",
+   "from": "update",
+   "to": "replace",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_private_dns_resolver_inbound_endpoint",
+   "property": "ip_configurations.subnet_id",
+   "from": "update",
+   "to": "replace",
+   "confirmed": true
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "name": "azurerm_automation_runtime_environment",
+ "since": "4.57.0",
+ "properties": {
+  "automation_account_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "runtime_default_packages": {
+   "effect": "update"
+  },
+  "runtime_language": {
+   "effect": "replace"
+  },
+  "runtime_version": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

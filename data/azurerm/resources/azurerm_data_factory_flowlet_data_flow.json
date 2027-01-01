@@ -1,0 +1,125 @@
+{
+ "name": "azurerm_data_factory_flowlet_data_flow",
+ "properties": {
+  "annotations": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "dataset.name": {
+   "effect": "update"
+  },
+  "dataset.parameters": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "flowlet.dataset_parameters": {
+   "effect": "update"
+  },
+  "flowlet.name": {
+   "effect": "update"
+  },
+  "flowlet.parameters": {
+   "effect": "update"
+  },
+  "folder": {
+   "effect": "update"
+  },
+  "linked_service.name": {
+   "effect": "update"
+  },
+  "linked_service.parameters": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "rejected_linked_service.name": {
+   "effect": "update"
+  },
+  "rejected_linked_service.parameters": {
+   "effect": "update"
+  },
+  "schema_linked_service.name": {
+   "effect": "update"
+  },
+  "schema_linked_service.parameters": {
+   "effect": "update"
+  },
+  "script": {
+   "effect": "update"
+  },
+  "script_lines": {
+   "effect": "update"
+  },
+  "sink": {
+   "effect": "update"
+  },
+  "sink.dataset": {
+   "effect": "update"
+  },
+  "sink.description": {
+   "effect": "update"
+  },
+  "sink.flowlet": {
+   "effect": "update"
+  },
+  "sink.linked_service": {
+   "effect": "update"
+  },
+  "sink.name": {
+   "effect": "update"
+  },
+  "sink.rejected_linked_service": {
+   "effect": "update"
+  },
+  "sink.schema_linked_service": {
+   "effect": "update"
+  },
+  "source": {
+   "effect": "update"
+  },
+  "source.dataset": {
+   "effect": "update"
+  },
+  "source.description": {
+   "effect": "update"
+  },
+  "source.flowlet": {
+   "effect": "update"
+  },
+  "source.linked_service": {
+   "effect": "update"
+  },
+  "source.name": {
+   "effect": "update"
+  },
+  "source.rejected_linked_service": {
+   "effect": "update"
+  },
+  "source.schema_linked_service": {
+   "effect": "update"
+  },
+  "transformation": {
+   "effect": "update"
+  },
+  "transformation.dataset": {
+   "effect": "update"
+  },
+  "transformation.description": {
+   "effect": "update"
+  },
+  "transformation.flowlet": {
+   "effect": "update"
+  },
+  "transformation.linked_service": {
+   "effect": "update"
+  },
+  "transformation.name": {
+   "effect": "update"
+  }
+ }
+}

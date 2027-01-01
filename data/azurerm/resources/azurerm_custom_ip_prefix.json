@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_custom_ip_prefix",
+ "properties": {
+  "cidr": {
+   "effect": "replace"
+  },
+  "commissioning_enabled": {
+   "effect": "update"
+  },
+  "internet_advertising_disabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parent_custom_ip_prefix_id": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "roa_validity_end_date": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "wan_validation_signed_message": {
+   "effect": "replace"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

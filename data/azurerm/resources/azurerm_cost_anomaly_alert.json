@@ -1,0 +1,27 @@
+{
+ "name": "azurerm_cost_anomaly_alert",
+ "properties": {
+  "display_name": {
+   "effect": "update"
+  },
+  "email_addresses": {
+   "effect": "update"
+  },
+  "email_subject": {
+   "effect": "update"
+  },
+  "message": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "notification_email": {
+   "effect": "update",
+   "since": "4.16.0"
+  },
+  "subscription_id": {
+   "effect": "replace"
+  }
+ }
+}

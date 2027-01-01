@@ -3,15 +3,18 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "hugo server",
-    "check": "tsc --noEmit",
+    "dev": "npm run site && hugo server",
+    "check": "tsc --noEmit && tsc --noEmit -p scripts",
     "test": "vitest run",
     "verify": "npm run check && npm test",
-    "build": "npm run verify && hugo --environment production --gc --minify --cleanDestinationDir",
-    "build:dev": "npm run verify && hugo --environment dev --gc --minify --cleanDestinationDir",
-    "preview": "wrangler dev"
+    "build": "npm run verify && npm run site && hugo --environment production --gc --minify --cleanDestinationDir",
+    "build:dev": "npm run verify && npm run site && hugo --environment dev --gc --minify --cleanDestinationDir",
+    "preview": "wrangler dev",
+    "data:azurerm": "node scripts/azurerm/update.ts",
+    "site": "node scripts/azurerm/site.ts"
   },
   "devDependencies": {
+    "@types/node": "^24.19.5",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2",
     "wrangler": "^4.177.0"

@@ -1,0 +1,19 @@
+{
+ "name": "azurerm_storage_share_directory",
+ "properties": {
+  "metadata": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "storage_share_id": {
+   "effect": "replace",
+   "removed": "4.54.0"
+  },
+  "storage_share_url": {
+   "effect": "replace",
+   "since": "4.54.0"
+  }
+ }
+}

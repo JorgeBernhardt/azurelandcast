@@ -1,0 +1,18 @@
+{
+ "name": "azurerm_network_security_perimeter_association",
+ "since": "4.58.0",
+ "properties": {
+  "access_mode": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_security_perimeter_profile_id": {
+   "effect": "replace"
+  },
+  "resource_id": {
+   "effect": "replace"
+  }
+ }
+}

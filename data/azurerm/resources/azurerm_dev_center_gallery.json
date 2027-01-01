@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_dev_center_gallery",
+ "properties": {
+  "dev_center_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "shared_gallery_id": {
+   "effect": "replace"
+  }
+ }
+}

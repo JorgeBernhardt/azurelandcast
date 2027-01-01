@@ -1,0 +1,55 @@
+{
+ "name": "azurerm_data_protection_backup_instance_kubernetes_cluster",
+ "properties": {
+  "backup_datasource_parameters": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "backup_datasource_parameters.cluster_scoped_resources_enabled": {
+   "effect": "replace"
+  },
+  "backup_datasource_parameters.excluded_namespaces": {
+   "effect": "replace"
+  },
+  "backup_datasource_parameters.excluded_resource_types": {
+   "effect": "replace"
+  },
+  "backup_datasource_parameters.included_namespaces": {
+   "effect": "replace"
+  },
+  "backup_datasource_parameters.included_resource_types": {
+   "effect": "replace"
+  },
+  "backup_datasource_parameters.label_selectors": {
+   "effect": "replace"
+  },
+  "backup_datasource_parameters.volume_snapshot_enabled": {
+   "effect": "replace"
+  },
+  "backup_policy_id": {
+   "effect": "replace"
+  },
+  "kubernetes_cluster_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "snapshot_resource_group_name": {
+   "effect": "replace"
+  },
+  "vault_id": {
+   "effect": "replace"
+  }
+ }
+}

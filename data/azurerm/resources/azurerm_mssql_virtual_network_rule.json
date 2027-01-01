@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_mssql_virtual_network_rule",
+ "properties": {
+  "ignore_missing_vnet_service_endpoint": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "server_id": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "update"
+  }
+ }
+}

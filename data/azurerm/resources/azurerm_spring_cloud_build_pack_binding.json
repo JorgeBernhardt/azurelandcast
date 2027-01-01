@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_spring_cloud_build_pack_binding",
+ "properties": {
+  "binding_type": {
+   "effect": "update"
+  },
+  "launch": {
+   "effect": "update"
+  },
+  "launch.properties": {
+   "effect": "update"
+  },
+  "launch.secrets": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "spring_cloud_builder_id": {
+   "effect": "replace"
+  }
+ }
+}

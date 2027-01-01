@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_route_table",
+ "properties": {
+  "bgp_route_propagation_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "route": {
+   "effect": "update"
+  },
+  "route.address_prefix": {
+   "effect": "update"
+  },
+  "route.name": {
+   "effect": "update"
+  },
+  "route.next_hop_in_ip_address": {
+   "effect": "update"
+  },
+  "route.next_hop_type": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

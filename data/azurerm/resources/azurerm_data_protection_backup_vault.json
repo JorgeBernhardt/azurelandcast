@@ -1,0 +1,59 @@
+{
+ "name": "azurerm_data_protection_backup_vault",
+ "properties": {
+  "alerts_for_all_job_failures_enabled": {
+   "effect": "update",
+   "since": "5.14.0"
+  },
+  "cross_region_restore_enabled": {
+   "effect": "update",
+   "since": "4.2.0"
+  },
+  "datastore_type": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update",
+   "since": "4.49.0"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "immutability": {
+   "effect": "update",
+   "since": "4.16.0",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "conditional",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "redundancy": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "retention_duration_in_days": {
+   "effect": "update"
+  },
+  "soft_delete": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

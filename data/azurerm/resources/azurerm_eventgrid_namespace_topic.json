@@ -1,0 +1,15 @@
+{
+ "name": "azurerm_eventgrid_namespace_topic",
+ "since": "4.67.0",
+ "properties": {
+  "event_retention_in_days": {
+   "effect": "update"
+  },
+  "eventgrid_namespace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

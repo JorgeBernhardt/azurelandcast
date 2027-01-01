@@ -1,0 +1,68 @@
+{
+ "name": "azurerm_network_security_group",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "security_rule": {
+   "effect": "update"
+  },
+  "security_rule.access": {
+   "effect": "update"
+  },
+  "security_rule.description": {
+   "effect": "update"
+  },
+  "security_rule.destination_address_prefix": {
+   "effect": "update"
+  },
+  "security_rule.destination_address_prefixes": {
+   "effect": "update"
+  },
+  "security_rule.destination_application_security_group_ids": {
+   "effect": "update"
+  },
+  "security_rule.destination_port_range": {
+   "effect": "update"
+  },
+  "security_rule.destination_port_ranges": {
+   "effect": "update"
+  },
+  "security_rule.direction": {
+   "effect": "update"
+  },
+  "security_rule.name": {
+   "effect": "update"
+  },
+  "security_rule.priority": {
+   "effect": "update"
+  },
+  "security_rule.protocol": {
+   "effect": "update"
+  },
+  "security_rule.source_address_prefix": {
+   "effect": "update"
+  },
+  "security_rule.source_address_prefixes": {
+   "effect": "update"
+  },
+  "security_rule.source_application_security_group_ids": {
+   "effect": "update"
+  },
+  "security_rule.source_port_range": {
+   "effect": "update"
+  },
+  "security_rule.source_port_ranges": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

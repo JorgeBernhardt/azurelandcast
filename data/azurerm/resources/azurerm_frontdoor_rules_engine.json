@@ -1,0 +1,74 @@
+{
+ "name": "azurerm_frontdoor_rules_engine",
+ "properties": {
+  "action.request_header": {
+   "effect": "update"
+  },
+  "action.response_header": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "frontdoor_name": {
+   "effect": "replace"
+  },
+  "match_condition.negate_condition": {
+   "effect": "update"
+  },
+  "match_condition.operator": {
+   "effect": "update"
+  },
+  "match_condition.selector": {
+   "effect": "update"
+  },
+  "match_condition.transform": {
+   "effect": "update"
+  },
+  "match_condition.value": {
+   "effect": "update"
+  },
+  "match_condition.variable": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "request_header.header_action_type": {
+   "effect": "update"
+  },
+  "request_header.header_name": {
+   "effect": "update"
+  },
+  "request_header.value": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "response_header.header_action_type": {
+   "effect": "update"
+  },
+  "response_header.header_name": {
+   "effect": "update"
+  },
+  "response_header.value": {
+   "effect": "update"
+  },
+  "rule": {
+   "effect": "update"
+  },
+  "rule.action": {
+   "effect": "update"
+  },
+  "rule.match_condition": {
+   "effect": "update"
+  },
+  "rule.name": {
+   "effect": "update"
+  },
+  "rule.priority": {
+   "effect": "update"
+  }
+ }
+}

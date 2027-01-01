@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_source_control_token",
+ "properties": {
+  "token": {
+   "effect": "update"
+  },
+  "token_secret": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "update"
+  }
+ }
+}

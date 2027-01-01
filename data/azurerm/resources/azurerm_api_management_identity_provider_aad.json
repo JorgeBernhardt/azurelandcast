@@ -1,0 +1,26 @@
+{
+ "name": "azurerm_api_management_identity_provider_aad",
+ "properties": {
+  "allowed_tenants": {
+   "effect": "update"
+  },
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "client_id": {
+   "effect": "update"
+  },
+  "client_library": {
+   "effect": "update"
+  },
+  "client_secret": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "signin_tenant": {
+   "effect": "update"
+  }
+ }
+}

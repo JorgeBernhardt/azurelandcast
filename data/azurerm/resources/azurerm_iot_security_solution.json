@@ -1,0 +1,189 @@
+{
+ "name": "azurerm_iot_security_solution",
+ "properties": {
+  "additional_workspace": {
+   "effect": "update"
+  },
+  "additional_workspace.data_types": {
+   "effect": "update"
+  },
+  "additional_workspace.workspace_id": {
+   "effect": "update"
+  },
+  "disabled_data_sources": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "events_to_export": {
+   "effect": "update"
+  },
+  "iothub_ids": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "update"
+  },
+  "log_unmasked_ips_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "query_for_resources": {
+   "effect": "update"
+  },
+  "query_subscription_ids": {
+   "effect": "update"
+  },
+  "recommendations": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.acr_authentication": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.agent_send_unutilized_msg": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.baseline": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.edge_hub_mem_optimize": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.edge_logging_option": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.inconsistent_module_settings": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.install_agent": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.ip_filter_deny_all": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.ip_filter_permissive_rule": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.open_ports": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.permissive_firewall_policy": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.permissive_input_firewall_rules": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.permissive_output_firewall_rules": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.privileged_docker_options": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.shared_credentials": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations.vulnerable_tls_cipher_suite": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "recommendations_enabled": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.acr_authentication": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.agent_send_unutilized_msg": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.baseline": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.edge_hub_mem_optimize": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.edge_logging_option": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.inconsistent_module_settings": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.install_agent": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.ip_filter_deny_all": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.ip_filter_permissive_rule": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.open_ports": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.permissive_firewall_policy": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.permissive_input_firewall_rules": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.permissive_output_firewall_rules": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.privileged_docker_options": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.shared_credentials": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recommendations_enabled.vulnerable_tls_cipher_suite": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "version": "4.38.0",
+ "newResources": [
+  "azurerm_api_management_workspace",
+  "azurerm_application_load_balancer_security_policy",
+  "azurerm_eventgrid_partner_registration",
+  "azurerm_mssql_managed_instance_sql_start_stop_schedule"
+ ],
+ "removedResources": [
+  "azurerm_apimanagement_workspace"
+ ],
+ "added": [
+  {
+   "resource": "azurerm_dev_center",
+   "property": "project_catalog_item_sync_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_dev_center_project_pool",
+   "property": "managed_virtual_network_regions",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_dynatrace_monitor",
+   "property": "environment_info.environment_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_dynatrace_monitor",
+   "property": "environment_properties",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_dynatrace_monitor",
+   "property": "environment_properties.environment_info",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_managed_lustre_file_system",
+   "property": "root_squash",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_managed_lustre_file_system",
+   "property": "root_squash.mode",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_managed_lustre_file_system",
+   "property": "root_squash.no_squash_nids",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_managed_lustre_file_system",
+   "property": "root_squash.squash_gid",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_managed_lustre_file_system",
+   "property": "root_squash.squash_uid",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "file_system_configuration",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "file_system_configuration.mount_point",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_oracle_cloud_vm_cluster",
+   "property": "file_system_configuration.size_in_gb",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_subnet",
+   "property": "ip_address_pool",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_subnet",
+   "property": "ip_address_pool.id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_subnet",
+   "property": "ip_address_pool.number_of_ip_addresses",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_video_indexer_account",
+   "property": "public_network_access",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_kusto_cluster",
+   "property": "virtual_network_configuration",
+   "from": "conditional"
+  },
+  {
+   "resource": "azurerm_kusto_cluster",
+   "property": "virtual_network_configuration.data_management_public_ip_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_kusto_cluster",
+   "property": "virtual_network_configuration.engine_public_ip_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_kusto_cluster",
+   "property": "virtual_network_configuration.subnet_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance",
+   "property": "minimum_tls_version",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_management_group_policy_set_definition",
+   "property": "parameters",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": true
+  },
+  {
+   "resource": "azurerm_policy_set_definition",
+   "property": "parameters",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": true
+  }
+ ]
+}

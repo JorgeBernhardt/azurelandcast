@@ -1,0 +1,95 @@
+{
+ "name": "azurerm_palo_alto_local_rulestack_rule",
+ "properties": {
+  "action": {
+   "effect": "update"
+  },
+  "applications": {
+   "effect": "update"
+  },
+  "audit_comment": {
+   "effect": "update"
+  },
+  "category": {
+   "effect": "update"
+  },
+  "category.custom_urls": {
+   "effect": "update"
+  },
+  "category.feeds": {
+   "effect": "update"
+  },
+  "decryption_rule_type": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "destination": {
+   "effect": "update"
+  },
+  "destination.cidrs": {
+   "effect": "update"
+  },
+  "destination.countries": {
+   "effect": "update"
+  },
+  "destination.feeds": {
+   "effect": "update"
+  },
+  "destination.local_rulestack_fqdn_list_ids": {
+   "effect": "update"
+  },
+  "destination.local_rulestack_prefix_list_ids": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "inspection_certificate_id": {
+   "effect": "update"
+  },
+  "logging_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "update"
+  },
+  "negate_destination": {
+   "effect": "update"
+  },
+  "negate_source": {
+   "effect": "update"
+  },
+  "priority": {
+   "effect": "replace"
+  },
+  "protocol": {
+   "effect": "update"
+  },
+  "protocol_ports": {
+   "effect": "update"
+  },
+  "rulestack_id": {
+   "effect": "replace"
+  },
+  "source": {
+   "effect": "update"
+  },
+  "source.cidrs": {
+   "effect": "update"
+  },
+  "source.countries": {
+   "effect": "update"
+  },
+  "source.feeds": {
+   "effect": "update"
+  },
+  "source.local_rulestack_prefix_list_ids": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

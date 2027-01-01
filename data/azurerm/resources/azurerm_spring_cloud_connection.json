@@ -1,0 +1,50 @@
+{
+ "name": "azurerm_spring_cloud_connection",
+ "properties": {
+  "authentication": {
+   "effect": "update"
+  },
+  "authentication.certificate": {
+   "effect": "update"
+  },
+  "authentication.client_id": {
+   "effect": "update"
+  },
+  "authentication.client_type": {
+   "effect": "update"
+  },
+  "authentication.name": {
+   "effect": "update"
+  },
+  "authentication.principal_id": {
+   "effect": "update"
+  },
+  "authentication.secret": {
+   "effect": "update"
+  },
+  "authentication.secret_store": {
+   "effect": "update"
+  },
+  "authentication.subscription_id": {
+   "effect": "update"
+  },
+  "authentication.type": {
+   "effect": "replace"
+  },
+  "authentication.vnet_solution": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "secret_store.key_vault_id": {
+   "effect": "update"
+  },
+  "spring_cloud_id": {
+   "effect": "replace"
+  },
+  "target_resource_id": {
+   "effect": "replace"
+  }
+ }
+}

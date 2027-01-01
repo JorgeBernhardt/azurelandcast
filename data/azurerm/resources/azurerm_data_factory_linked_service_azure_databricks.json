@@ -1,0 +1,100 @@
+{
+ "name": "azurerm_data_factory_linked_service_azure_databricks",
+ "properties": {
+  "access_token": {
+   "effect": "update"
+  },
+  "adb_domain": {
+   "effect": "update"
+  },
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "existing_cluster_id": {
+   "effect": "update"
+  },
+  "instance_pool": {
+   "effect": "update"
+  },
+  "instance_pool.cluster_version": {
+   "effect": "update"
+  },
+  "instance_pool.instance_pool_id": {
+   "effect": "update"
+  },
+  "instance_pool.max_number_of_workers": {
+   "effect": "update"
+  },
+  "instance_pool.min_number_of_workers": {
+   "effect": "update"
+  },
+  "integration_runtime_name": {
+   "effect": "update"
+  },
+  "key_vault_password": {
+   "effect": "update"
+  },
+  "key_vault_password.linked_service_name": {
+   "effect": "update"
+  },
+  "key_vault_password.secret_name": {
+   "effect": "update"
+  },
+  "msi_work_space_resource_id": {
+   "effect": "update",
+   "removed": "4.61.0"
+  },
+  "msi_workspace_id": {
+   "effect": "update",
+   "since": "4.61.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "new_cluster_config": {
+   "effect": "update"
+  },
+  "new_cluster_config.cluster_version": {
+   "effect": "update"
+  },
+  "new_cluster_config.custom_tags": {
+   "effect": "update"
+  },
+  "new_cluster_config.driver_node_type": {
+   "effect": "update"
+  },
+  "new_cluster_config.init_scripts": {
+   "effect": "update"
+  },
+  "new_cluster_config.log_destination": {
+   "effect": "update"
+  },
+  "new_cluster_config.max_number_of_workers": {
+   "effect": "update"
+  },
+  "new_cluster_config.min_number_of_workers": {
+   "effect": "update"
+  },
+  "new_cluster_config.node_type": {
+   "effect": "update"
+  },
+  "new_cluster_config.spark_config": {
+   "effect": "update"
+  },
+  "new_cluster_config.spark_environment_variables": {
+   "effect": "update"
+  },
+  "parameters": {
+   "effect": "update"
+  }
+ }
+}

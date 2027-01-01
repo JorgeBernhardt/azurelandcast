@@ -1,0 +1,63 @@
+{
+ "name": "azurerm_kusto_eventgrid_data_connection",
+ "properties": {
+  "blob_storage_event_type": {
+   "effect": "update"
+  },
+  "cluster_name": {
+   "effect": "replace"
+  },
+  "data_format": {
+   "effect": "update"
+  },
+  "database_name": {
+   "effect": "replace"
+  },
+  "database_routing_type": {
+   "effect": "replace"
+  },
+  "eventgrid_event_subscription_id": {
+   "effect": "update",
+   "since": "4.20.0"
+  },
+  "eventgrid_resource_id": {
+   "effect": "update",
+   "removed": "4.20.0"
+  },
+  "eventhub_consumer_group_name": {
+   "effect": "replace"
+  },
+  "eventhub_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_identity_id": {
+   "effect": "update",
+   "since": "4.20.0"
+  },
+  "managed_identity_resource_id": {
+   "effect": "update",
+   "removed": "4.20.0"
+  },
+  "mapping_rule_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "skip_first_record": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  },
+  "table_name": {
+   "effect": "update"
+  }
+ }
+}

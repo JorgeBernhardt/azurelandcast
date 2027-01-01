@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_stream_analytics_output_function",
+ "properties": {
+  "api_key": {
+   "effect": "update"
+  },
+  "batch_max_count": {
+   "effect": "update"
+  },
+  "batch_max_in_bytes": {
+   "effect": "update"
+  },
+  "function_app": {
+   "effect": "update"
+  },
+  "function_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "stream_analytics_job_name": {
+   "effect": "replace"
+  }
+ }
+}

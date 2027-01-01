@@ -1,0 +1,81 @@
+{
+ "name": "azurerm_container_app_environment",
+ "properties": {
+  "dapr_application_insights_connection_string": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update",
+   "since": "4.37.0"
+  },
+  "identity.identity_ids": {
+   "effect": "update",
+   "since": "4.37.0"
+  },
+  "identity.type": {
+   "effect": "update",
+   "since": "4.37.0"
+  },
+  "infrastructure_resource_group_name": {
+   "effect": "replace"
+  },
+  "infrastructure_subnet_id": {
+   "effect": "replace"
+  },
+  "internal_load_balancer_enabled": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.8.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "logs_destination": {
+   "effect": "update",
+   "since": "4.17.0"
+  },
+  "mutual_tls_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access": {
+   "effect": "update",
+   "since": "4.50.0"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "workload_profile": {
+   "effect": "update"
+  },
+  "workload_profile.maximum_count": {
+   "effect": "update"
+  },
+  "workload_profile.minimum_count": {
+   "effect": "update"
+  },
+  "workload_profile.name": {
+   "effect": "update"
+  },
+  "workload_profile.workload_profile_type": {
+   "effect": "conditional"
+  },
+  "zone_redundancy_enabled": {
+   "effect": "replace"
+  }
+ }
+}

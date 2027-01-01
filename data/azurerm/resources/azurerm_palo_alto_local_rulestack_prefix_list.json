@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_palo_alto_local_rulestack_prefix_list",
+ "properties": {
+  "audit_comment": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "update"
+  },
+  "prefix_list": {
+   "effect": "update"
+  },
+  "rulestack_id": {
+   "effect": "replace"
+  }
+ }
+}

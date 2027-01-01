@@ -1,0 +1,59 @@
+{
+ "name": "azurerm_servicebus_queue",
+ "properties": {
+  "auto_delete_on_idle": {
+   "effect": "update"
+  },
+  "batched_operations_enabled": {
+   "effect": "update"
+  },
+  "dead_lettering_on_message_expiration": {
+   "effect": "update"
+  },
+  "default_message_ttl": {
+   "effect": "update"
+  },
+  "duplicate_detection_history_time_window": {
+   "effect": "update"
+  },
+  "express_enabled": {
+   "effect": "update"
+  },
+  "forward_dead_lettered_messages_to": {
+   "effect": "update"
+  },
+  "forward_to": {
+   "effect": "update"
+  },
+  "lock_duration": {
+   "effect": "update"
+  },
+  "max_delivery_count": {
+   "effect": "update"
+  },
+  "max_message_size_in_kilobytes": {
+   "effect": "update"
+  },
+  "max_size_in_megabytes": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "namespace_id": {
+   "effect": "replace"
+  },
+  "partitioning_enabled": {
+   "effect": "replace"
+  },
+  "requires_duplicate_detection": {
+   "effect": "replace"
+  },
+  "requires_session": {
+   "effect": "replace"
+  },
+  "status": {
+   "effect": "update"
+  }
+ }
+}

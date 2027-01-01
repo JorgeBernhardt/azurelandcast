@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_spring_cloud_app_cosmosdb_association",
+ "properties": {
+  "api_type": {
+   "effect": "replace"
+  },
+  "cosmosdb_access_key": {
+   "effect": "update"
+  },
+  "cosmosdb_account_id": {
+   "effect": "replace"
+  },
+  "cosmosdb_cassandra_keyspace_name": {
+   "effect": "update"
+  },
+  "cosmosdb_gremlin_database_name": {
+   "effect": "update"
+  },
+  "cosmosdb_gremlin_graph_name": {
+   "effect": "update"
+  },
+  "cosmosdb_mongo_database_name": {
+   "effect": "update"
+  },
+  "cosmosdb_sql_database_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "spring_cloud_app_id": {
+   "effect": "replace"
+  }
+ }
+}

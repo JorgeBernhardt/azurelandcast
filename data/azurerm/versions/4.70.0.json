@@ -1,0 +1,39 @@
+{
+ "version": "4.70.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_backup_policy_vm",
+   "property": "consistency_type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_bot_web_app",
+   "property": "microsoft_app_tenant_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_bot_web_app",
+   "property": "microsoft_app_type",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_bot_web_app",
+   "property": "microsoft_app_user_assigned_identity_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_dashboard_grafana",
+   "property": "sku_size",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_synapse_managed_private_endpoint",
+   "property": "fully_qualified_domain_names",
+   "to": "replace"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

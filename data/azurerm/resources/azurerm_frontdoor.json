@@ -1,0 +1,185 @@
+{
+ "name": "azurerm_frontdoor",
+ "properties": {
+  "backend.address": {
+   "effect": "update"
+  },
+  "backend.enabled": {
+   "effect": "update"
+  },
+  "backend.host_header": {
+   "effect": "update"
+  },
+  "backend.http_port": {
+   "effect": "update"
+  },
+  "backend.https_port": {
+   "effect": "update"
+  },
+  "backend.priority": {
+   "effect": "update"
+  },
+  "backend.weight": {
+   "effect": "update"
+  },
+  "backend_pool": {
+   "effect": "update"
+  },
+  "backend_pool.backend": {
+   "effect": "update"
+  },
+  "backend_pool.health_probe_name": {
+   "effect": "update"
+  },
+  "backend_pool.load_balancing_name": {
+   "effect": "update"
+  },
+  "backend_pool.name": {
+   "effect": "update"
+  },
+  "backend_pool_health_probe": {
+   "effect": "update"
+  },
+  "backend_pool_health_probe.enabled": {
+   "effect": "update"
+  },
+  "backend_pool_health_probe.interval_in_seconds": {
+   "effect": "update"
+  },
+  "backend_pool_health_probe.name": {
+   "effect": "update"
+  },
+  "backend_pool_health_probe.path": {
+   "effect": "update"
+  },
+  "backend_pool_health_probe.probe_method": {
+   "effect": "update"
+  },
+  "backend_pool_health_probe.protocol": {
+   "effect": "update"
+  },
+  "backend_pool_load_balancing": {
+   "effect": "update"
+  },
+  "backend_pool_load_balancing.additional_latency_milliseconds": {
+   "effect": "update"
+  },
+  "backend_pool_load_balancing.name": {
+   "effect": "update"
+  },
+  "backend_pool_load_balancing.sample_size": {
+   "effect": "update"
+  },
+  "backend_pool_load_balancing.successful_samples_required": {
+   "effect": "update"
+  },
+  "backend_pool_settings": {
+   "effect": "update"
+  },
+  "backend_pool_settings.backend_pools_send_receive_timeout_seconds": {
+   "effect": "update"
+  },
+  "backend_pool_settings.enforce_backend_pools_certificate_name_check": {
+   "effect": "update"
+  },
+  "forwarding_configuration.backend_pool_name": {
+   "effect": "update"
+  },
+  "forwarding_configuration.cache_duration": {
+   "effect": "update"
+  },
+  "forwarding_configuration.cache_enabled": {
+   "effect": "update"
+  },
+  "forwarding_configuration.cache_query_parameter_strip_directive": {
+   "effect": "update"
+  },
+  "forwarding_configuration.cache_query_parameters": {
+   "effect": "update"
+  },
+  "forwarding_configuration.cache_use_dynamic_compression": {
+   "effect": "update"
+  },
+  "forwarding_configuration.custom_forwarding_path": {
+   "effect": "update"
+  },
+  "forwarding_configuration.forwarding_protocol": {
+   "effect": "update"
+  },
+  "friendly_name": {
+   "effect": "update"
+  },
+  "frontend_endpoint": {
+   "effect": "update"
+  },
+  "frontend_endpoint.host_name": {
+   "effect": "update"
+  },
+  "frontend_endpoint.name": {
+   "effect": "update"
+  },
+  "frontend_endpoint.session_affinity_enabled": {
+   "effect": "update"
+  },
+  "frontend_endpoint.session_affinity_ttl_seconds": {
+   "effect": "update"
+  },
+  "frontend_endpoint.web_application_firewall_policy_link_id": {
+   "effect": "update"
+  },
+  "load_balancer_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "redirect_configuration.custom_fragment": {
+   "effect": "update"
+  },
+  "redirect_configuration.custom_host": {
+   "effect": "update"
+  },
+  "redirect_configuration.custom_path": {
+   "effect": "update"
+  },
+  "redirect_configuration.custom_query_string": {
+   "effect": "update"
+  },
+  "redirect_configuration.redirect_protocol": {
+   "effect": "update"
+  },
+  "redirect_configuration.redirect_type": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "routing_rule": {
+   "effect": "update"
+  },
+  "routing_rule.accepted_protocols": {
+   "effect": "update"
+  },
+  "routing_rule.enabled": {
+   "effect": "update"
+  },
+  "routing_rule.forwarding_configuration": {
+   "effect": "update"
+  },
+  "routing_rule.frontend_endpoints": {
+   "effect": "update"
+  },
+  "routing_rule.name": {
+   "effect": "update"
+  },
+  "routing_rule.patterns_to_match": {
+   "effect": "update"
+  },
+  "routing_rule.redirect_configuration": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_network_manager_security_admin_configuration",
+ "properties": {
+  "apply_on_network_intent_policy_based_services": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_manager_id": {
+   "effect": "replace"
+  }
+ }
+}

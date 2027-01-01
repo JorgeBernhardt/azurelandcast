@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_site_recovery_protection_container",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "recovery_fabric_name": {
+   "effect": "replace"
+  },
+  "recovery_vault_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_key_vault_managed_hardware_security_module_key",
+ "properties": {
+  "curve": {
+   "effect": "replace"
+  },
+  "expiration_date": {
+   "effect": "update"
+  },
+  "key_opts": {
+   "effect": "update"
+  },
+  "key_size": {
+   "effect": "replace"
+  },
+  "key_type": {
+   "effect": "replace"
+  },
+  "managed_hsm_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "not_before_date": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "name": "azurerm_disk_sas_token",
+ "properties": {
+  "access_level": {
+   "effect": "replace"
+  },
+  "duration_in_seconds": {
+   "effect": "replace"
+  },
+  "managed_disk_id": {
+   "effect": "replace"
+  }
+ },
+ "removed": "4.29.0"
+}

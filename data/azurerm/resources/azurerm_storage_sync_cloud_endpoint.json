@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_storage_sync_cloud_endpoint",
+ "properties": {
+  "file_share_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  },
+  "storage_account_tenant_id": {
+   "effect": "replace"
+  },
+  "storage_sync_group_id": {
+   "effect": "replace"
+  }
+ }
+}

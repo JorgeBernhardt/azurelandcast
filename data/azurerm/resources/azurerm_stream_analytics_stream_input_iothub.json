@@ -1,0 +1,41 @@
+{
+ "name": "azurerm_stream_analytics_stream_input_iothub",
+ "properties": {
+  "endpoint": {
+   "effect": "update"
+  },
+  "eventhub_consumer_group_name": {
+   "effect": "update"
+  },
+  "iothub_namespace": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "serialization": {
+   "effect": "update"
+  },
+  "serialization.encoding": {
+   "effect": "update"
+  },
+  "serialization.field_delimiter": {
+   "effect": "update"
+  },
+  "serialization.type": {
+   "effect": "update"
+  },
+  "shared_access_policy_key": {
+   "effect": "replace"
+  },
+  "shared_access_policy_name": {
+   "effect": "update"
+  },
+  "stream_analytics_job_name": {
+   "effect": "replace"
+  }
+ }
+}

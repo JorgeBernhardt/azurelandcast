@@ -1,0 +1,44 @@
+{
+ "name": "azurerm_elastic_san_volume_group",
+ "properties": {
+  "elastic_san_id": {
+   "effect": "replace"
+  },
+  "encryption": {
+   "effect": "update"
+  },
+  "encryption.key_vault_key_id": {
+   "effect": "update"
+  },
+  "encryption.user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "encryption_type": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_rule": {
+   "effect": "update"
+  },
+  "network_rule.action": {
+   "effect": "update"
+  },
+  "network_rule.subnet_id": {
+   "effect": "update"
+  },
+  "protocol_type": {
+   "effect": "update"
+  }
+ }
+}

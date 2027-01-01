@@ -1,0 +1,39 @@
+{
+ "name": "azurerm_redis_enterprise_database",
+ "properties": {
+  "client_protocol": {
+   "effect": "replace"
+  },
+  "cluster_id": {
+   "effect": "replace"
+  },
+  "clustering_policy": {
+   "effect": "replace"
+  },
+  "eviction_policy": {
+   "effect": "replace"
+  },
+  "linked_database_group_nickname": {
+   "effect": "replace"
+  },
+  "linked_database_id": {
+   "effect": "update"
+  },
+  "module": {
+   "effect": "replace"
+  },
+  "module.args": {
+   "effect": "replace"
+  },
+  "module.name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "port": {
+   "effect": "replace"
+  }
+ },
+ "removed": "5.0.0"
+}

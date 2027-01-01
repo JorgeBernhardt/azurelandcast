@@ -1,0 +1,53 @@
+{
+ "version": "4.6.0",
+ "newResources": [
+  "azurerm_dev_center_attached_network",
+  "azurerm_oracle_cloud_vm_cluster",
+  "azurerm_oracle_exadata_infrastructure"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_container_app",
+   "property": "max_inactive_revisions",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_fluid_relay_servers",
+   "property": "encryption",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_fluid_relay_servers",
+   "property": "encryption.key_vault_key_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_fluid_relay_servers",
+   "property": "encryption.user_assigned_identity_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_virtual_hub",
+   "property": "virtual_router_auto_scale_min_capacity",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_app_configuration",
+   "property": "sku",
+   "from": "update",
+   "to": "conditional",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_nginx_deployment",
+   "property": "sku",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  }
+ ]
+}

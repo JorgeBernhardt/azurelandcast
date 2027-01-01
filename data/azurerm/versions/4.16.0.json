@@ -1,0 +1,433 @@
+{
+ "version": "4.16.0",
+ "newResources": [
+  "azurerm_container_registry_credential_set",
+  "azurerm_mssql_job",
+  "azurerm_mssql_job_schedule"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_container_app",
+   "property": "template.termination_grace_period_seconds",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_cost_anomaly_alert",
+   "property": "notification_email",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_data_protection_backup_vault",
+   "property": "immutability",
+   "to": "conditional"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "temporary_name_for_rotation",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "fips_enabled",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "host_encryption_enabled",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "kubelet_config",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "kubelet_config.allowed_unsafe_sysctls",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "kubelet_config.container_log_max_line",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "kubelet_config.container_log_max_size_mb",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "kubelet_config.cpu_cfs_quota_enabled",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "kubelet_config.cpu_cfs_quota_period",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "kubelet_config.cpu_manager_policy",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "kubelet_config.image_gc_high_threshold",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "kubelet_config.image_gc_low_threshold",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "kubelet_config.pod_max_pid",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "kubelet_config.topology_manager_policy",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "linux_os_config",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "linux_os_config.swap_file_size_mb",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "linux_os_config.sysctl_config",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "linux_os_config.transparent_huge_page_defrag",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "linux_os_config.transparent_huge_page_enabled",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "max_pods",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "node_public_ip_enabled",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "os_disk_size_gb",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "os_disk_type",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "pod_subnet_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "snapshot_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.fs_aio_max_nr",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.fs_file_max",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.fs_inotify_max_user_watches",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.fs_nr_open",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.kernel_threads_max",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_core_netdev_max_backlog",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_core_optmem_max",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_core_rmem_default",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_core_rmem_max",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_core_somaxconn",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_core_wmem_default",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_core_wmem_max",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_ipv4_ip_local_port_range_max",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_ipv4_ip_local_port_range_min",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_ipv4_neigh_default_gc_thresh1",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_ipv4_neigh_default_gc_thresh2",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_ipv4_neigh_default_gc_thresh3",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_ipv4_tcp_fin_timeout",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_ipv4_tcp_keepalive_intvl",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_ipv4_tcp_keepalive_probes",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_ipv4_tcp_keepalive_time",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_ipv4_tcp_max_syn_backlog",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_ipv4_tcp_max_tw_buckets",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_ipv4_tcp_tw_reuse",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_netfilter_nf_conntrack_buckets",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.net_netfilter_nf_conntrack_max",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.vm_max_map_count",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.vm_swappiness",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "sysctl_config.vm_vfs_cache_pressure",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "ultra_ssd_enabled",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "vm_size",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "vnet_subnet_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "zones",
+   "from": "replace",
+   "to": "update",
+   "confirmed": false
+  }
+ ]
+}

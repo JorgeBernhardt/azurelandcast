@@ -1,0 +1,883 @@
+{
+ "name": "azurerm_cdn_frontdoor_rule",
+ "properties": {
+  "actions": {
+   "effect": "update"
+  },
+  "actions.modify_request_header": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "actions.modify_response_header": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "actions.request_header_action": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "actions.response_header_action": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "actions.route_configuration_override": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "actions.route_configuration_override_action": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "actions.url_redirect": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "actions.url_redirect_action": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "actions.url_rewrite": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "actions.url_rewrite_action": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "behavior_on_match": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "behaviour_on_match": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "caching.behaviour": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "caching.compression_enabled": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "caching.duration": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "caching.query_string_behaviour": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "caching.query_string_parameters": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "cdn_frontdoor_rule_set_id": {
+   "effect": "replace"
+  },
+  "client_port.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "client_port.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "client_port_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "client_port_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "client_port_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions": {
+   "effect": "update"
+  },
+  "conditions.client_port": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.client_port_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.cookies_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.device_type": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.host_name": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.host_name_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.http_version": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.http_version_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.is_device_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.post_args_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.post_argument": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.query_string": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.query_string_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.remote_address": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.remote_address_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.request_body": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.request_body_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.request_cookies": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.request_file_extension": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.request_filename": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.request_header": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.request_header_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.request_method": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.request_method_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.request_path": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.request_scheme": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.request_scheme_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.request_uri_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.request_url": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.server_port": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.server_port_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.socket_address": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.socket_address_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.ssl_protocol": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "conditions.ssl_protocol_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.url_file_extension_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.url_filename_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "conditions.url_path_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "cookies_condition.cookie_name": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "cookies_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "cookies_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "cookies_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "cookies_condition.transforms": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "device_type.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "device_type.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "host_name.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "host_name.transforms": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "host_name.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "host_name_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "host_name_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "host_name_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "host_name_condition.transforms": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "http_version.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "http_version.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "http_version_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "http_version_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "http_version_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "is_device_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "is_device_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "is_device_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "modify_request_header.header_name": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "modify_request_header.header_value": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "modify_request_header.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "modify_response_header.header_name": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "modify_response_header.header_value": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "modify_response_header.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "order": {
+   "effect": "conditional"
+  },
+  "origin_group.cdn_frontdoor_origin_group_id": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "origin_group.forwarding_protocol": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "post_args_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "post_args_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "post_args_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "post_args_condition.post_args_name": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "post_args_condition.transforms": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "post_argument.name": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "post_argument.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "post_argument.transforms": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "post_argument.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "query_string.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "query_string.transforms": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "query_string.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "query_string_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "query_string_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "query_string_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "query_string_condition.transforms": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "remote_address.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "remote_address.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "remote_address_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "remote_address_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "remote_address_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_body.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_body.transforms": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_body.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_body_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_body_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_body_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_body_condition.transforms": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_cookies.name": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_cookies.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_cookies.transforms": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_cookies.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_file_extension.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_file_extension.transforms": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_file_extension.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_filename.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_filename.transforms": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_filename.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_header.name": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_header.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_header.transforms": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_header.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_header_action.header_action": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_header_action.header_name": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_header_action.value": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_header_condition.header_name": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_header_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_header_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_header_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_header_condition.transforms": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_method.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_method.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_method_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_method_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_method_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_path.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_path.transforms": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_path.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_scheme.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_scheme.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_scheme_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_scheme_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_scheme_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_uri_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_uri_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_uri_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_uri_condition.transforms": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "request_url.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_url.transforms": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "request_url.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "response_header_action.header_action": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "response_header_action.header_name": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "response_header_action.value": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "route_configuration_override.caching": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "route_configuration_override.origin_group": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "route_configuration_override_action.cache_behavior": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "route_configuration_override_action.cache_duration": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "route_configuration_override_action.cdn_frontdoor_origin_group_id": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "route_configuration_override_action.compression_enabled": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "route_configuration_override_action.forwarding_protocol": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "route_configuration_override_action.query_string_caching_behavior": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "route_configuration_override_action.query_string_parameters": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "server_port.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "server_port.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "server_port_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "server_port_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "server_port_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "socket_address.operator": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "socket_address.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "socket_address_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "socket_address_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "socket_address_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "ssl_protocol_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "ssl_protocol_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "ssl_protocol_condition.operator": {
+   "effect": "update"
+  },
+  "ssl_protocol_condition.values": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "url_file_extension_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_file_extension_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_file_extension_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_file_extension_condition.transforms": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_filename_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_filename_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_filename_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_filename_condition.transforms": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_path_condition.match_values": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_path_condition.negate_condition": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_path_condition.operator": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_path_condition.transforms": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_redirect.destination_fragment": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "url_redirect.destination_host_name": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "url_redirect.destination_path": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "url_redirect.query_string": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "url_redirect.redirect_protocol": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "url_redirect.redirect_type": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "url_redirect_action.destination_fragment": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_redirect_action.destination_hostname": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_redirect_action.destination_path": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_redirect_action.query_string": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_redirect_action.redirect_protocol": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_redirect_action.redirect_type": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_rewrite.destination_path": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "url_rewrite.preserve_unmatched_path_enabled": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "url_rewrite.source_pattern": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "url_rewrite_action.destination": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_rewrite_action.preserve_unmatched_path": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "url_rewrite_action.source_pattern": {
+   "effect": "update",
+   "removed": "5.0.0"
+  }
+ }
+}

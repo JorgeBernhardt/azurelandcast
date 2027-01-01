@@ -1,0 +1,105 @@
+{
+ "name": "azurerm_system_center_virtual_machine_manager_virtual_machine_instance",
+ "since": "4.22.0",
+ "properties": {
+  "custom_location_id": {
+   "effect": "replace"
+  },
+  "hardware": {
+   "effect": "replace"
+  },
+  "hardware.cpu_count": {
+   "effect": "update"
+  },
+  "hardware.dynamic_memory_max_in_mb": {
+   "effect": "update"
+  },
+  "hardware.dynamic_memory_min_in_mb": {
+   "effect": "update"
+  },
+  "hardware.limit_cpu_for_migration_enabled": {
+   "effect": "update"
+  },
+  "hardware.memory_in_mb": {
+   "effect": "update"
+  },
+  "infrastructure": {
+   "effect": "update"
+  },
+  "infrastructure.checkpoint_type": {
+   "effect": "update"
+  },
+  "infrastructure.system_center_virtual_machine_manager_cloud_id": {
+   "effect": "replace"
+  },
+  "infrastructure.system_center_virtual_machine_manager_inventory_item_id": {
+   "effect": "replace"
+  },
+  "infrastructure.system_center_virtual_machine_manager_template_id": {
+   "effect": "replace"
+  },
+  "infrastructure.system_center_virtual_machine_manager_virtual_machine_server_id": {
+   "effect": "replace"
+  },
+  "network_interface": {
+   "effect": "update"
+  },
+  "network_interface.ipv4_address_type": {
+   "effect": "update"
+  },
+  "network_interface.ipv6_address_type": {
+   "effect": "update"
+  },
+  "network_interface.mac_address_type": {
+   "effect": "update"
+  },
+  "network_interface.name": {
+   "effect": "update"
+  },
+  "network_interface.virtual_network_id": {
+   "effect": "update"
+  },
+  "operating_system": {
+   "effect": "replace"
+  },
+  "operating_system.admin_password": {
+   "effect": "replace"
+  },
+  "operating_system.computer_name": {
+   "effect": "replace"
+  },
+  "scoped_resource_id": {
+   "effect": "replace"
+  },
+  "storage_disk": {
+   "effect": "update"
+  },
+  "storage_disk.bus": {
+   "effect": "update"
+  },
+  "storage_disk.bus_type": {
+   "effect": "update"
+  },
+  "storage_disk.disk_size_gb": {
+   "effect": "update"
+  },
+  "storage_disk.lun": {
+   "effect": "update"
+  },
+  "storage_disk.name": {
+   "effect": "update"
+  },
+  "storage_disk.storage_qos_policy_name": {
+   "effect": "update"
+  },
+  "storage_disk.template_disk_id": {
+   "effect": "replace"
+  },
+  "storage_disk.vhd_type": {
+   "effect": "update"
+  },
+  "system_center_virtual_machine_manager_availability_set_ids": {
+   "effect": "update"
+  }
+ }
+}

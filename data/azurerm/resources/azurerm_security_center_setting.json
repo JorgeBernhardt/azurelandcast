@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_security_center_setting",
+ "properties": {
+  "enabled": {
+   "effect": "update"
+  },
+  "setting_name": {
+   "effect": "replace"
+  }
+ }
+}

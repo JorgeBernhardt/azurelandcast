@@ -1,0 +1,83 @@
+{
+ "name": "azurerm_cosmosdb_postgresql_cluster",
+ "properties": {
+  "administrator_login_password": {
+   "effect": "update"
+  },
+  "citus_version": {
+   "effect": "update"
+  },
+  "coordinator_public_ip_access_enabled": {
+   "effect": "update"
+  },
+  "coordinator_server_edition": {
+   "effect": "update"
+  },
+  "coordinator_storage_quota_in_mb": {
+   "effect": "update"
+  },
+  "coordinator_vcore_count": {
+   "effect": "update"
+  },
+  "ha_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "maintenance_window": {
+   "effect": "update"
+  },
+  "maintenance_window.day_of_week": {
+   "effect": "update"
+  },
+  "maintenance_window.start_hour": {
+   "effect": "update"
+  },
+  "maintenance_window.start_minute": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "node_count": {
+   "effect": "update"
+  },
+  "node_public_ip_access_enabled": {
+   "effect": "update"
+  },
+  "node_server_edition": {
+   "effect": "update"
+  },
+  "node_storage_quota_in_mb": {
+   "effect": "update"
+  },
+  "node_vcores": {
+   "effect": "update"
+  },
+  "point_in_time_in_utc": {
+   "effect": "replace"
+  },
+  "preferred_primary_zone": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "shards_on_coordinator_enabled": {
+   "effect": "update"
+  },
+  "source_location": {
+   "effect": "replace"
+  },
+  "source_resource_id": {
+   "effect": "replace"
+  },
+  "sql_version": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "name": "azurerm_bastion_host",
+ "properties": {
+  "copy_paste_enabled": {
+   "effect": "update"
+  },
+  "file_copy_enabled": {
+   "effect": "update"
+  },
+  "ip_configuration": {
+   "effect": "replace"
+  },
+  "ip_configuration.name": {
+   "effect": "replace"
+  },
+  "ip_configuration.public_ip_address_id": {
+   "effect": "replace"
+  },
+  "ip_configuration.subnet_id": {
+   "effect": "replace"
+  },
+  "ip_connect_enabled": {
+   "effect": "update"
+  },
+  "kerberos_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "scale_units": {
+   "effect": "update"
+  },
+  "session_recording_enabled": {
+   "effect": "update",
+   "since": "4.5.0"
+  },
+  "shareable_link_enabled": {
+   "effect": "update"
+  },
+  "sku": {
+   "effect": "conditional"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "tunneling_enabled": {
+   "effect": "update"
+  },
+  "virtual_network_id": {
+   "effect": "replace"
+  },
+  "zones": {
+   "effect": "replace",
+   "since": "4.10.0"
+  }
+ }
+}

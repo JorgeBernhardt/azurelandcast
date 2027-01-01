@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_eventgrid_domain_topic",
+ "properties": {
+  "domain_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

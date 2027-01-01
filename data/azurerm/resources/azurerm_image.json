@@ -1,0 +1,77 @@
+{
+ "name": "azurerm_image",
+ "properties": {
+  "data_disk": {
+   "effect": "update"
+  },
+  "data_disk.blob_uri": {
+   "effect": "update"
+  },
+  "data_disk.caching": {
+   "effect": "update"
+  },
+  "data_disk.disk_encryption_set_id": {
+   "effect": "replace"
+  },
+  "data_disk.lun": {
+   "effect": "update"
+  },
+  "data_disk.managed_disk_id": {
+   "effect": "replace"
+  },
+  "data_disk.size_gb": {
+   "effect": "update"
+  },
+  "data_disk.storage_type": {
+   "effect": "replace"
+  },
+  "hyper_v_generation": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "os_disk": {
+   "effect": "replace"
+  },
+  "os_disk.blob_uri": {
+   "effect": "replace"
+  },
+  "os_disk.caching": {
+   "effect": "update"
+  },
+  "os_disk.disk_encryption_set_id": {
+   "effect": "replace"
+  },
+  "os_disk.managed_disk_id": {
+   "effect": "update"
+  },
+  "os_disk.os_state": {
+   "effect": "update"
+  },
+  "os_disk.os_type": {
+   "effect": "update"
+  },
+  "os_disk.size_gb": {
+   "effect": "replace"
+  },
+  "os_disk.storage_type": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "source_virtual_machine_id": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zone_resilient": {
+   "effect": "replace"
+  }
+ }
+}

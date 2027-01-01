@@ -1,3 +1,4 @@
+import { el } from "../../lib/dom";
 import {
   buildResourceId, cliCommand, parseResourceId, powershellCommand, splitInput, terraformFiles,
   type CodeFile, type ImportItem, type ParsedId,
@@ -5,15 +6,6 @@ import {
 
 const S = "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-hub-prod/providers";
 const EXAMPLE = `${S}/Microsoft.Network/virtualNetworks/vnet-hub/subnets/snet-app\n${S}/Microsoft.KeyVault/vaults/kv-hub-prod`;
-
-type Child = Node | string;
-function el<K extends keyof HTMLElementTagNameMap>(
-  tag: K, props: Partial<Omit<HTMLElementTagNameMap[K], "style">> = {}, ...children: Child[]
-): HTMLElementTagNameMap[K] {
-  const node = Object.assign(document.createElement(tag), props);
-  node.append(...children);
-  return node;
-}
 
 function codeBlock(file: CodeFile): HTMLElement {
   const button = el("button", { type: "button", className: "quiet" }, "Copy");
@@ -46,9 +38,11 @@ function resourceView(r: ParsedId): HTMLElement {
   if (provider.value === "azurerm" && r.terraformTypes.length > 1) {
     const select = el("select", {}, ...r.terraformTypes.map((t) => el("option", { value: t }, t)));
     select.value = chosen.get(r.id) ?? r.terraformTypes[0]!;
-    select.onchange = () => { chosen.set(r.id, select.value); renderCode(); };
+    select.onchange = () => { chosen.set(r.id, select.value); render(); };
     view.append(el("label", { className: "choice" }, "This ID matches several Terraform resources. Choose one: ", select));
   }
+  const type = chosen.get(r.id) ?? r.terraformTypes[0];
+  if (type) view.append(el("p", {}, el("a", { href: `/azurerm/${type.slice(8)}/` }, `See what replaces ${type}`)));
   return view;
 }
 

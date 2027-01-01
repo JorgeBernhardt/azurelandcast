@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_subnet_network_security_group_association",
+ "properties": {
+  "network_security_group_id": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "replace"
+  }
+ }
+}

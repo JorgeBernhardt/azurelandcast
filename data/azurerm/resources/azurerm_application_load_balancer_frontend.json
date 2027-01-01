@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_application_load_balancer_frontend",
+ "properties": {
+  "application_load_balancer_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "name": "azurerm_virtual_desktop_scaling_plan",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "exclusion_tag": {
+   "effect": "update"
+  },
+  "friendly_name": {
+   "effect": "update"
+  },
+  "host_pool": {
+   "effect": "update"
+  },
+  "host_pool.hostpool_id": {
+   "effect": "update"
+  },
+  "host_pool.scaling_plan_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "schedule": {
+   "effect": "update"
+  },
+  "schedule.days_of_week": {
+   "effect": "update"
+  },
+  "schedule.name": {
+   "effect": "update"
+  },
+  "schedule.off_peak_load_balancing_algorithm": {
+   "effect": "update"
+  },
+  "schedule.off_peak_start_time": {
+   "effect": "update"
+  },
+  "schedule.peak_load_balancing_algorithm": {
+   "effect": "update"
+  },
+  "schedule.peak_start_time": {
+   "effect": "update"
+  },
+  "schedule.ramp_down_capacity_threshold_percent": {
+   "effect": "update"
+  },
+  "schedule.ramp_down_force_logoff_users": {
+   "effect": "update"
+  },
+  "schedule.ramp_down_load_balancing_algorithm": {
+   "effect": "update"
+  },
+  "schedule.ramp_down_minimum_hosts_percent": {
+   "effect": "update"
+  },
+  "schedule.ramp_down_notification_message": {
+   "effect": "update"
+  },
+  "schedule.ramp_down_start_time": {
+   "effect": "update"
+  },
+  "schedule.ramp_down_stop_hosts_when": {
+   "effect": "update"
+  },
+  "schedule.ramp_down_wait_time_minutes": {
+   "effect": "update"
+  },
+  "schedule.ramp_up_capacity_threshold_percent": {
+   "effect": "update"
+  },
+  "schedule.ramp_up_load_balancing_algorithm": {
+   "effect": "update"
+  },
+  "schedule.ramp_up_minimum_hosts_percent": {
+   "effect": "update"
+  },
+  "schedule.ramp_up_start_time": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "time_zone": {
+   "effect": "update"
+  }
+ }
+}

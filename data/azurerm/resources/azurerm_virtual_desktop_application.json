@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_virtual_desktop_application",
+ "properties": {
+  "application_group_id": {
+   "effect": "replace"
+  },
+  "command_line_argument_policy": {
+   "effect": "update"
+  },
+  "command_line_arguments": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "friendly_name": {
+   "effect": "update"
+  },
+  "icon_index": {
+   "effect": "update"
+  },
+  "icon_path": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "path": {
+   "effect": "update"
+  },
+  "show_in_portal": {
+   "effect": "update"
+  }
+ }
+}

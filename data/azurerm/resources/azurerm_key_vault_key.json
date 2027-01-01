@@ -1,0 +1,70 @@
+{
+ "name": "azurerm_key_vault_key",
+ "properties": {
+  "automatic.time_after_creation": {
+   "effect": "update"
+  },
+  "automatic.time_before_expiry": {
+   "effect": "update"
+  },
+  "curve": {
+   "effect": "replace"
+  },
+  "expiration_date": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.8.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": true
+    }
+   ]
+  },
+  "key_opts": {
+   "effect": "update"
+  },
+  "key_size": {
+   "effect": "replace"
+  },
+  "key_type": {
+   "effect": "replace"
+  },
+  "key_vault_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "not_before_date": {
+   "effect": "update"
+  },
+  "release_policy": {
+   "effect": "replace",
+   "since": "4.76.0"
+  },
+  "release_policy.immutable": {
+   "effect": "conditional",
+   "since": "4.76.0"
+  },
+  "release_policy.json": {
+   "effect": "update",
+   "since": "4.76.0"
+  },
+  "rotation_policy": {
+   "effect": "update"
+  },
+  "rotation_policy.automatic": {
+   "effect": "update"
+  },
+  "rotation_policy.expire_after": {
+   "effect": "update"
+  },
+  "rotation_policy.notify_before_expiry": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_management_group_subscription_association",
+ "properties": {
+  "management_group_id": {
+   "effect": "replace"
+  },
+  "subscription_id": {
+   "effect": "replace"
+  }
+ }
+}

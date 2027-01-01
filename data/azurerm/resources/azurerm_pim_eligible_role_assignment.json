@@ -1,0 +1,52 @@
+{
+ "name": "azurerm_pim_eligible_role_assignment",
+ "properties": {
+  "condition": {
+   "effect": "replace",
+   "since": "4.20.0"
+  },
+  "condition_version": {
+   "effect": "replace",
+   "since": "4.20.0"
+  },
+  "expiration.duration_days": {
+   "effect": "replace"
+  },
+  "expiration.duration_hours": {
+   "effect": "replace"
+  },
+  "expiration.end_date_time": {
+   "effect": "replace"
+  },
+  "justification": {
+   "effect": "replace"
+  },
+  "principal_id": {
+   "effect": "replace"
+  },
+  "role_definition_id": {
+   "effect": "replace"
+  },
+  "schedule": {
+   "effect": "replace"
+  },
+  "schedule.expiration": {
+   "effect": "update"
+  },
+  "schedule.start_date_time": {
+   "effect": "replace"
+  },
+  "scope": {
+   "effect": "replace"
+  },
+  "ticket": {
+   "effect": "replace"
+  },
+  "ticket.number": {
+   "effect": "replace"
+  },
+  "ticket.system": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_security_center_workspace",
+ "properties": {
+  "scope": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "update"
+  }
+ }
+}

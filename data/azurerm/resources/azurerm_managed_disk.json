@@ -1,0 +1,128 @@
+{
+ "name": "azurerm_managed_disk",
+ "properties": {
+  "create_option": {
+   "effect": "replace"
+  },
+  "disk_access_id": {
+   "effect": "update"
+  },
+  "disk_encryption_key.secret_url": {
+   "effect": "update"
+  },
+  "disk_encryption_key.source_vault_id": {
+   "effect": "update"
+  },
+  "disk_encryption_set_id": {
+   "effect": "update"
+  },
+  "disk_iops_read_only": {
+   "effect": "update"
+  },
+  "disk_iops_read_write": {
+   "effect": "update"
+  },
+  "disk_mbps_read_only": {
+   "effect": "update"
+  },
+  "disk_mbps_read_write": {
+   "effect": "update"
+  },
+  "disk_size_gb": {
+   "effect": "update"
+  },
+  "edge_zone": {
+   "effect": "replace"
+  },
+  "encryption_settings": {
+   "effect": "conditional"
+  },
+  "encryption_settings.disk_encryption_key": {
+   "effect": "update"
+  },
+  "encryption_settings.key_encryption_key": {
+   "effect": "update"
+  },
+  "gallery_image_reference_id": {
+   "effect": "replace"
+  },
+  "hyper_v_generation": {
+   "effect": "replace"
+  },
+  "image_reference_id": {
+   "effect": "replace"
+  },
+  "key_encryption_key.key_url": {
+   "effect": "update"
+  },
+  "key_encryption_key.source_vault_id": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "logical_sector_size": {
+   "effect": "replace"
+  },
+  "max_shares": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_access_policy": {
+   "effect": "update"
+  },
+  "on_demand_bursting_enabled": {
+   "effect": "update"
+  },
+  "optimized_frequent_attach_enabled": {
+   "effect": "update"
+  },
+  "os_type": {
+   "effect": "update"
+  },
+  "performance_plus_enabled": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "secure_vm_disk_encryption_set_id": {
+   "effect": "replace"
+  },
+  "security_type": {
+   "effect": "replace"
+  },
+  "source_resource_id": {
+   "effect": "replace"
+  },
+  "source_uri": {
+   "effect": "replace"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  },
+  "storage_account_type": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "tier": {
+   "effect": "update"
+  },
+  "trusted_launch_enabled": {
+   "effect": "replace"
+  },
+  "upload_size_bytes": {
+   "effect": "replace"
+  },
+  "zone": {
+   "effect": "replace"
+  }
+ }
+}

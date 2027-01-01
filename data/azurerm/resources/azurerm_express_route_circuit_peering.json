@@ -1,0 +1,80 @@
+{
+ "name": "azurerm_express_route_circuit_peering",
+ "properties": {
+  "express_route_circuit_name": {
+   "effect": "replace"
+  },
+  "ipv4_enabled": {
+   "effect": "update"
+  },
+  "ipv6": {
+   "effect": "update"
+  },
+  "ipv6.enabled": {
+   "effect": "update"
+  },
+  "ipv6.microsoft_peering": {
+   "effect": "update"
+  },
+  "ipv6.primary_peer_address_prefix": {
+   "effect": "update"
+  },
+  "ipv6.route_filter_id": {
+   "effect": "update"
+  },
+  "ipv6.secondary_peer_address_prefix": {
+   "effect": "update"
+  },
+  "microsoft_peering.advertised_communities": {
+   "effect": "update"
+  },
+  "microsoft_peering.advertised_public_prefixes": {
+   "effect": "update"
+  },
+  "microsoft_peering.customer_asn": {
+   "effect": "update"
+  },
+  "microsoft_peering.routing_registry_name": {
+   "effect": "update"
+  },
+  "microsoft_peering_config": {
+   "effect": "update"
+  },
+  "microsoft_peering_config.advertised_communities": {
+   "effect": "update"
+  },
+  "microsoft_peering_config.advertised_public_prefixes": {
+   "effect": "update"
+  },
+  "microsoft_peering_config.customer_asn": {
+   "effect": "update"
+  },
+  "microsoft_peering_config.routing_registry_name": {
+   "effect": "update"
+  },
+  "peer_asn": {
+   "effect": "update"
+  },
+  "peering_type": {
+   "effect": "update"
+  },
+  "primary_peer_address_prefix": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "route_filter_id": {
+   "effect": "update"
+  },
+  "secondary_peer_address_prefix": {
+   "effect": "update"
+  },
+  "shared_key": {
+   "effect": "update"
+  },
+  "vlan_id": {
+   "effect": "update"
+  }
+ }
+}

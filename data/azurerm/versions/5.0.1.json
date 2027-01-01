@@ -1,0 +1,14 @@
+{
+ "version": "5.0.1",
+ "newResources": [],
+ "removedResources": [],
+ "added": [],
+ "removed": [
+  {
+   "resource": "azurerm_mssql_database",
+   "property": "long_term_retention_policy.immutable_backups_enabled",
+   "from": "update"
+  }
+ ],
+ "changed": []
+}

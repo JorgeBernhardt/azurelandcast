@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_application_insights_analytics_item",
+ "properties": {
+  "application_insights_id": {
+   "effect": "replace"
+  },
+  "content": {
+   "effect": "update"
+  },
+  "function_alias": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "scope": {
+   "effect": "replace"
+  },
+  "type": {
+   "effect": "replace"
+  }
+ }
+}

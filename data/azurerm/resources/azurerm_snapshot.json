@@ -1,0 +1,65 @@
+{
+ "name": "azurerm_snapshot",
+ "properties": {
+  "create_option": {
+   "effect": "update"
+  },
+  "disk_access_id": {
+   "effect": "update"
+  },
+  "disk_encryption_key.secret_url": {
+   "effect": "update"
+  },
+  "disk_encryption_key.source_vault_id": {
+   "effect": "update"
+  },
+  "disk_size_gb": {
+   "effect": "update"
+  },
+  "encryption_settings": {
+   "effect": "conditional"
+  },
+  "encryption_settings.disk_encryption_key": {
+   "effect": "update"
+  },
+  "encryption_settings.key_encryption_key": {
+   "effect": "update"
+  },
+  "incremental_enabled": {
+   "effect": "replace"
+  },
+  "key_encryption_key.key_url": {
+   "effect": "update"
+  },
+  "key_encryption_key.source_vault_id": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_access_policy": {
+   "effect": "update"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "source_resource_id": {
+   "effect": "replace"
+  },
+  "source_uri": {
+   "effect": "replace"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

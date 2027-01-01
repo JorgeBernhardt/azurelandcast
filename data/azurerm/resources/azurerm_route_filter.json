@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_route_filter",
+ "properties": {
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "rule": {
+   "effect": "update"
+  },
+  "rule.access": {
+   "effect": "update"
+  },
+  "rule.communities": {
+   "effect": "update"
+  },
+  "rule.name": {
+   "effect": "update"
+  },
+  "rule.rule_type": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

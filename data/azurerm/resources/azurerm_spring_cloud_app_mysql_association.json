@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_spring_cloud_app_mysql_association",
+ "properties": {
+  "database_name": {
+   "effect": "update"
+  },
+  "mysql_server_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "password": {
+   "effect": "update"
+  },
+  "spring_cloud_app_id": {
+   "effect": "replace"
+  },
+  "username": {
+   "effect": "update"
+  }
+ }
+}

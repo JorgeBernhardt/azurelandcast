@@ -1,0 +1,67 @@
+{
+ "version": "4.20.0",
+ "newResources": [
+  "azurerm_data_protection_backup_vault_customer_managed_key"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_kusto_attached_database_configuration",
+   "property": "cluster_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_kusto_eventgrid_data_connection",
+   "property": "eventgrid_event_subscription_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_kusto_eventgrid_data_connection",
+   "property": "managed_identity_id",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_logic_app_standard",
+   "property": "ftp_publish_basic_authentication_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_logic_app_standard",
+   "property": "scm_publish_basic_authentication_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_pim_eligible_role_assignment",
+   "property": "condition",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_pim_eligible_role_assignment",
+   "property": "condition_version",
+   "to": "replace"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_kusto_attached_database_configuration",
+   "property": "cluster_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_kusto_eventgrid_data_connection",
+   "property": "eventgrid_resource_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_kusto_eventgrid_data_connection",
+   "property": "managed_identity_resource_id",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_mssql_virtual_machine",
+   "property": "auto_backup.encryption_enabled",
+   "from": "update"
+  }
+ ],
+ "changed": []
+}

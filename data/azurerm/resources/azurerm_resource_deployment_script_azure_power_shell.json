@@ -1,0 +1,80 @@
+{
+ "name": "azurerm_resource_deployment_script_azure_power_shell",
+ "properties": {
+  "cleanup_preference": {
+   "effect": "replace"
+  },
+  "command_line": {
+   "effect": "replace"
+  },
+  "container": {
+   "effect": "replace"
+  },
+  "container.container_group_name": {
+   "effect": "update"
+  },
+  "environment_variable": {
+   "effect": "replace"
+  },
+  "environment_variable.name": {
+   "effect": "update"
+  },
+  "environment_variable.secure_value": {
+   "effect": "update"
+  },
+  "environment_variable.value": {
+   "effect": "update"
+  },
+  "force_update_tag": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "replace"
+  },
+  "identity.identity_ids": {
+   "effect": "replace"
+  },
+  "identity.type": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "primary_script_uri": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "retention_interval": {
+   "effect": "replace"
+  },
+  "script_content": {
+   "effect": "replace"
+  },
+  "storage_account": {
+   "effect": "replace"
+  },
+  "storage_account.key": {
+   "effect": "update"
+  },
+  "storage_account.name": {
+   "effect": "update"
+  },
+  "supporting_script_uris": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "timeout": {
+   "effect": "replace"
+  },
+  "version": {
+   "effect": "replace"
+  }
+ }
+}

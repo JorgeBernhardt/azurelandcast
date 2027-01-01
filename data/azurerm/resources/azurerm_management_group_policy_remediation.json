@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_management_group_policy_remediation",
+ "properties": {
+  "failure_percentage": {
+   "effect": "update"
+  },
+  "location_filters": {
+   "effect": "update"
+  },
+  "management_group_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parallel_deployments": {
+   "effect": "update"
+  },
+  "policy_assignment_id": {
+   "effect": "update"
+  },
+  "policy_definition_reference_id": {
+   "effect": "update"
+  },
+  "resource_count": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_sentinel_data_connector_threat_intelligence_taxii",
+ "properties": {
+  "api_root_url": {
+   "effect": "update"
+  },
+  "collection_id": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "lookback_date": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "password": {
+   "effect": "update"
+  },
+  "polling_frequency": {
+   "effect": "update"
+  },
+  "tenant_id": {
+   "effect": "replace"
+  },
+  "user_name": {
+   "effect": "update"
+  }
+ }
+}

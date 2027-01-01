@@ -1,0 +1,32 @@
+{
+ "version": "4.1.0",
+ "newResources": [],
+ "removedResources": [
+  "azurerm_media_asset",
+  "azurerm_media_asset_filter",
+  "azurerm_media_content_key_policy",
+  "azurerm_media_job",
+  "azurerm_media_live_event",
+  "azurerm_media_live_output",
+  "azurerm_media_services_account",
+  "azurerm_media_services_account_filter",
+  "azurerm_media_streaming_endpoint",
+  "azurerm_media_streaming_locator",
+  "azurerm_media_streaming_policy",
+  "azurerm_media_transform"
+ ],
+ "added": [
+  {
+   "resource": "azurerm_api_management_logger",
+   "property": "application_insights.connection_string",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_netapp_volume",
+   "property": "smb3_protocol_encryption_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

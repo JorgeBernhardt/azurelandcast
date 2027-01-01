@@ -1,0 +1,54 @@
+{
+ "name": "azurerm_cdn_frontdoor_custom_domain",
+ "properties": {
+  "cdn_frontdoor_profile_id": {
+   "effect": "replace"
+  },
+  "cipher_suite.custom_ciphers": {
+   "effect": "update",
+   "since": "4.72.0"
+  },
+  "cipher_suite.type": {
+   "effect": "update",
+   "since": "4.72.0"
+  },
+  "custom_ciphers.tls12": {
+   "effect": "update",
+   "since": "4.72.0"
+  },
+  "custom_ciphers.tls13": {
+   "effect": "update",
+   "since": "4.72.0"
+  },
+  "dns_zone_id": {
+   "effect": "update"
+  },
+  "host_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "tls": {
+   "effect": "update"
+  },
+  "tls.cdn_frontdoor_secret_id": {
+   "effect": "update"
+  },
+  "tls.certificate_type": {
+   "effect": "update"
+  },
+  "tls.cipher_suite": {
+   "effect": "update",
+   "since": "4.72.0"
+  },
+  "tls.minimum_tls_version": {
+   "effect": "update",
+   "removed": "4.72.0"
+  },
+  "tls.minimum_version": {
+   "effect": "update",
+   "since": "4.72.0"
+  }
+ }
+}

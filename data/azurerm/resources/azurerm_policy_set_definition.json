@@ -1,0 +1,72 @@
+{
+ "name": "azurerm_policy_set_definition",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "management_group_id": {
+   "effect": "replace",
+   "removed": "4.35.0"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "conditional",
+   "changes": [
+    {
+     "version": "4.38.0",
+     "from": "update",
+     "to": "conditional",
+     "confirmed": true
+    }
+   ]
+  },
+  "policy_definition_group": {
+   "effect": "update"
+  },
+  "policy_definition_group.additional_metadata_resource_id": {
+   "effect": "update"
+  },
+  "policy_definition_group.category": {
+   "effect": "update"
+  },
+  "policy_definition_group.description": {
+   "effect": "update"
+  },
+  "policy_definition_group.display_name": {
+   "effect": "update"
+  },
+  "policy_definition_group.name": {
+   "effect": "update"
+  },
+  "policy_definition_reference": {
+   "effect": "update"
+  },
+  "policy_definition_reference.parameter_values": {
+   "effect": "update"
+  },
+  "policy_definition_reference.policy_definition_id": {
+   "effect": "update"
+  },
+  "policy_definition_reference.policy_group_names": {
+   "effect": "update"
+  },
+  "policy_definition_reference.reference_id": {
+   "effect": "update"
+  },
+  "policy_definition_reference.version": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "policy_type": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_storage_account_customer_managed_key",
+ "properties": {
+  "federated_identity_client_id": {
+   "effect": "update"
+  },
+  "key_name": {
+   "effect": "update",
+   "removed": "4.58.0"
+  },
+  "key_vault_id": {
+   "effect": "update",
+   "removed": "4.58.0"
+  },
+  "key_vault_key_id": {
+   "effect": "update",
+   "since": "4.58.0"
+  },
+  "key_vault_uri": {
+   "effect": "update",
+   "removed": "4.58.0"
+  },
+  "key_version": {
+   "effect": "update",
+   "removed": "4.58.0"
+  },
+  "managed_hsm_key_id": {
+   "effect": "update",
+   "removed": "4.58.0"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  },
+  "user_assigned_identity_id": {
+   "effect": "update"
+  }
+ }
+}

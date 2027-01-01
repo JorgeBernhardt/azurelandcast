@@ -1,0 +1,59 @@
+{
+ "name": "azurerm_network_security_rule",
+ "properties": {
+  "access": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "destination_address_prefix": {
+   "effect": "update"
+  },
+  "destination_address_prefixes": {
+   "effect": "update"
+  },
+  "destination_application_security_group_ids": {
+   "effect": "update"
+  },
+  "destination_port_range": {
+   "effect": "update"
+  },
+  "destination_port_ranges": {
+   "effect": "update"
+  },
+  "direction": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_security_group_name": {
+   "effect": "replace"
+  },
+  "priority": {
+   "effect": "update"
+  },
+  "protocol": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "source_address_prefix": {
+   "effect": "update"
+  },
+  "source_address_prefixes": {
+   "effect": "update"
+  },
+  "source_application_security_group_ids": {
+   "effect": "update"
+  },
+  "source_port_range": {
+   "effect": "update"
+  },
+  "source_port_ranges": {
+   "effect": "update"
+  }
+ }
+}

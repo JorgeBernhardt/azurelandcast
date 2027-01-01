@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_stream_analytics_output_table",
+ "properties": {
+  "batch_size": {
+   "effect": "update"
+  },
+  "columns_to_remove": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "partition_key": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "row_key": {
+   "effect": "update"
+  },
+  "storage_account_key": {
+   "effect": "update"
+  },
+  "storage_account_name": {
+   "effect": "update"
+  },
+  "stream_analytics_job_name": {
+   "effect": "replace"
+  },
+  "table": {
+   "effect": "update"
+  }
+ }
+}

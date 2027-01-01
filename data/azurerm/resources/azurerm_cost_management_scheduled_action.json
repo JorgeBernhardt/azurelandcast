@@ -1,0 +1,47 @@
+{
+ "name": "azurerm_cost_management_scheduled_action",
+ "properties": {
+  "day_of_month": {
+   "effect": "update"
+  },
+  "days_of_week": {
+   "effect": "update"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "email_address_sender": {
+   "effect": "update"
+  },
+  "email_addresses": {
+   "effect": "update"
+  },
+  "email_subject": {
+   "effect": "update"
+  },
+  "end_date": {
+   "effect": "update"
+  },
+  "frequency": {
+   "effect": "update"
+  },
+  "hour_of_day": {
+   "effect": "update"
+  },
+  "message": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "start_date": {
+   "effect": "update"
+  },
+  "view_id": {
+   "effect": "replace"
+  },
+  "weeks_of_month": {
+   "effect": "update"
+  }
+ }
+}

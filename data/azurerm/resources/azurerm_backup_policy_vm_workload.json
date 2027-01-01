@@ -1,0 +1,107 @@
+{
+ "name": "azurerm_backup_policy_vm_workload",
+ "properties": {
+  "backup.frequency": {
+   "effect": "update"
+  },
+  "backup.frequency_in_minutes": {
+   "effect": "update"
+  },
+  "backup.time": {
+   "effect": "update"
+  },
+  "backup.weekdays": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "protection_policy": {
+   "effect": "update"
+  },
+  "protection_policy.backup": {
+   "effect": "update"
+  },
+  "protection_policy.policy_type": {
+   "effect": "update"
+  },
+  "protection_policy.retention_daily": {
+   "effect": "update"
+  },
+  "protection_policy.retention_monthly": {
+   "effect": "update"
+  },
+  "protection_policy.retention_weekly": {
+   "effect": "update"
+  },
+  "protection_policy.retention_yearly": {
+   "effect": "update"
+  },
+  "protection_policy.simple_retention": {
+   "effect": "update"
+  },
+  "recovery_vault_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "retention_daily.count": {
+   "effect": "update"
+  },
+  "retention_monthly.count": {
+   "effect": "update"
+  },
+  "retention_monthly.format_type": {
+   "effect": "update"
+  },
+  "retention_monthly.monthdays": {
+   "effect": "update"
+  },
+  "retention_monthly.weekdays": {
+   "effect": "update"
+  },
+  "retention_monthly.weeks": {
+   "effect": "update"
+  },
+  "retention_weekly.count": {
+   "effect": "update"
+  },
+  "retention_weekly.weekdays": {
+   "effect": "update"
+  },
+  "retention_yearly.count": {
+   "effect": "update"
+  },
+  "retention_yearly.format_type": {
+   "effect": "update"
+  },
+  "retention_yearly.monthdays": {
+   "effect": "update"
+  },
+  "retention_yearly.months": {
+   "effect": "update"
+  },
+  "retention_yearly.weekdays": {
+   "effect": "update"
+  },
+  "retention_yearly.weeks": {
+   "effect": "update"
+  },
+  "settings": {
+   "effect": "update"
+  },
+  "settings.compression_enabled": {
+   "effect": "update"
+  },
+  "settings.time_zone": {
+   "effect": "update"
+  },
+  "simple_retention.count": {
+   "effect": "update"
+  },
+  "workload_type": {
+   "effect": "replace"
+  }
+ }
+}

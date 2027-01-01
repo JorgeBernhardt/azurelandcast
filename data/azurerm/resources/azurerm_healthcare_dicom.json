@@ -1,0 +1,74 @@
+{
+ "name": "azurerm_healthcare_dicom",
+ "properties": {
+  "cors": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "cors.allow_credentials": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "cors.allowed_headers": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "cors.allowed_methods": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "cors.allowed_origins": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "cors.max_age_in_seconds": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "data_partitions_enabled": {
+   "effect": "replace",
+   "since": "4.15.0"
+  },
+  "encryption_key_url": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "storage": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "storage.file_system_name": {
+   "effect": "replace",
+   "since": "4.15.0"
+  },
+  "storage.storage_account_id": {
+   "effect": "replace",
+   "since": "4.15.0"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ },
+ "removed": "4.29.0"
+}

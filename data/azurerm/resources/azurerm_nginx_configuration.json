@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_nginx_configuration",
+ "properties": {
+  "config_file": {
+   "effect": "update"
+  },
+  "config_file.content": {
+   "effect": "update"
+  },
+  "config_file.virtual_path": {
+   "effect": "update"
+  },
+  "nginx_deployment_id": {
+   "effect": "replace"
+  },
+  "package_data": {
+   "effect": "update"
+  },
+  "protected_file": {
+   "effect": "update"
+  },
+  "protected_file.content": {
+   "effect": "update"
+  },
+  "protected_file.virtual_path": {
+   "effect": "update"
+  },
+  "root_file": {
+   "effect": "update"
+  }
+ }
+}

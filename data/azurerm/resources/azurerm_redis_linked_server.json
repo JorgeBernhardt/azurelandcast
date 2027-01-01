@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_redis_linked_server",
+ "properties": {
+  "linked_redis_cache_id": {
+   "effect": "replace"
+  },
+  "linked_redis_cache_location": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "server_role": {
+   "effect": "replace"
+  },
+  "target_redis_cache_name": {
+   "effect": "replace"
+  }
+ }
+}

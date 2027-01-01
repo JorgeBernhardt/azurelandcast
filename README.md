@@ -40,3 +40,23 @@ Domains are set in `routes` in `wrangler.jsonc`, not in the dashboard.
 The catalog updates itself. Use the CSS color variables so both themes work.
 The CSP (`static/_headers`) blocks every network request from the pages; if a tool
 needs to load its own data, change `connect-src 'none'` to `'self'`.
+
+## azurerm data
+
+`data/azurerm` records, for every azurerm resource since 4.0.0, which properties replace the
+resource when they change, and in which version that changed. It is read from the provider docs.
+
+```bash
+npm run data:azurerm   # adds the versions we do not have yet
+```
+
+`.github/workflows/azurerm-data.yml` runs it every day and opens a pull request to `dev`.
+It stops without touching the data when the numbers look wrong; after checking why,
+`npm run data:azurerm -- --force` applies the version anyway.
+
+- `effect`: `replace`, `conditional` (depends on the values) or `update` (no replacement documented).
+- `confirmed`: the provider changelog reports the change. If `false`, it may only be a docs fix.
+
+`npm run site` turns that data into `assets/azurerm` (not committed): the comparison in
+`/tools/azurerm-changes/` and one page per resource in `/azurerm/`. `npm run dev` and both
+builds run it. `scripts/azurerm/corrections.json` lists known errors in the provider docs.

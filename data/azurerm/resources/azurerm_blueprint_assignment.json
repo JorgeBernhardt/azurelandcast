@@ -1,0 +1,41 @@
+{
+ "name": "azurerm_blueprint_assignment",
+ "properties": {
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "lock_exclude_actions": {
+   "effect": "update"
+  },
+  "lock_exclude_principals": {
+   "effect": "update"
+  },
+  "lock_mode": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameter_values": {
+   "effect": "update"
+  },
+  "resource_groups": {
+   "effect": "update"
+  },
+  "target_subscription_id": {
+   "effect": "replace"
+  },
+  "version_id": {
+   "effect": "update"
+  }
+ }
+}

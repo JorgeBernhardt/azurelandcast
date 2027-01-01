@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_sentinel_alert_rule_threat_intelligence",
+ "properties": {
+  "alert_rule_template_guid": {
+   "effect": "replace"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

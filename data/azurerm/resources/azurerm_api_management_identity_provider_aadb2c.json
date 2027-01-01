@@ -1,0 +1,41 @@
+{
+ "name": "azurerm_api_management_identity_provider_aadb2c",
+ "properties": {
+  "allowed_tenant": {
+   "effect": "update"
+  },
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "authority": {
+   "effect": "update"
+  },
+  "client_id": {
+   "effect": "update"
+  },
+  "client_library": {
+   "effect": "update"
+  },
+  "client_secret": {
+   "effect": "update"
+  },
+  "password_reset_policy": {
+   "effect": "update"
+  },
+  "profile_editing_policy": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "signin_policy": {
+   "effect": "update"
+  },
+  "signin_tenant": {
+   "effect": "update"
+  },
+  "signup_policy": {
+   "effect": "update"
+  }
+ }
+}

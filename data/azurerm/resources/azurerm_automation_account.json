@@ -1,0 +1,59 @@
+{
+ "name": "azurerm_automation_account",
+ "properties": {
+  "encryption": {
+   "effect": "update",
+   "since": "4.31.0"
+  },
+  "encryption.encryption": {
+   "effect": "update",
+   "removed": "4.31.0"
+  },
+  "encryption.identity": {
+   "effect": "update",
+   "removed": "4.31.0"
+  },
+  "encryption.key_vault_key_id": {
+   "effect": "update"
+  },
+  "encryption.tags": {
+   "effect": "update",
+   "removed": "4.31.0"
+  },
+  "encryption.user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update",
+   "since": "4.31.0"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "local_authentication_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update",
+   "since": "4.31.0"
+  }
+ }
+}

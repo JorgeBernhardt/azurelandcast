@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_synapse_workspace_sql_aad_admin",
+ "properties": {
+  "login": {
+   "effect": "update"
+  },
+  "object_id": {
+   "effect": "update"
+  },
+  "synapse_workspace_id": {
+   "effect": "update"
+  },
+  "tenant_id": {
+   "effect": "update"
+  }
+ }
+}

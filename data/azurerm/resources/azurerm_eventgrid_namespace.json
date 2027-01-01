@@ -1,0 +1,86 @@
+{
+ "name": "azurerm_eventgrid_namespace",
+ "since": "4.11.0",
+ "properties": {
+  "capacity": {
+   "effect": "update"
+  },
+  "dynamic_routing_enrichment.key": {
+   "effect": "update"
+  },
+  "dynamic_routing_enrichment.value": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "inbound_ip_rule": {
+   "effect": "update"
+  },
+  "inbound_ip_rule.action": {
+   "effect": "update"
+  },
+  "inbound_ip_rule.ip_mask": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "static_routing_enrichment.key": {
+   "effect": "update"
+  },
+  "static_routing_enrichment.value": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "topic_spaces_configuration": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "topic_spaces_configuration.alternative_authentication_name_source": {
+   "effect": "update"
+  },
+  "topic_spaces_configuration.dynamic_routing_enrichment": {
+   "effect": "update"
+  },
+  "topic_spaces_configuration.maximum_client_sessions_per_authentication_name": {
+   "effect": "update"
+  },
+  "topic_spaces_configuration.maximum_session_expiry_in_hours": {
+   "effect": "update"
+  },
+  "topic_spaces_configuration.route_topic_id": {
+   "effect": "update"
+  },
+  "topic_spaces_configuration.static_routing_enrichment": {
+   "effect": "update"
+  }
+ }
+}

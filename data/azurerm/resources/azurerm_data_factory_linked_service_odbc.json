@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_data_factory_linked_service_odbc",
+ "properties": {
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "basic_authentication": {
+   "effect": "update"
+  },
+  "basic_authentication.password": {
+   "effect": "update"
+  },
+  "basic_authentication.username": {
+   "effect": "update"
+  },
+  "connection_string": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "integration_runtime_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  }
+ }
+}

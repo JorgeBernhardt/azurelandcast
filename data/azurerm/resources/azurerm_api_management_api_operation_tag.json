@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_api_management_api_operation_tag",
+ "properties": {
+  "api_operation_id": {
+   "effect": "replace"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "version": "4.40.0",
+ "newResources": [
+  "azurerm_data_factory_customer_managed_key"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_eventgrid_system_topic",
+   "property": "source_resource_id",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_kubernetes_cluster_node_pool",
+   "property": "gpu_driver",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_logic_app_standard",
+   "property": "ip_restriction.description",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_logic_app_standard",
+   "property": "scm_ip_restriction.description",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_machine_learning_workspace",
+   "property": "managed_network.provision_on_creation_enabled",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_mobile_network_slice",
+   "property": "slice_differentiator",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mobile_network_slice",
+   "property": "slice_service_type",
+   "to": "update"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_eventgrid_system_topic",
+   "property": "source_arm_resource_id",
+   "from": "replace"
+  },
+  {
+   "resource": "azurerm_mobile_network_slice",
+   "property": "single_network_slice_selection_assistance_information",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_mobile_network_slice",
+   "property": "single_network_slice_selection_assistance_information.slice_differentiator",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_mobile_network_slice",
+   "property": "single_network_slice_selection_assistance_information.slice_service_type",
+   "from": "update"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_service_plan",
+   "property": "zone_balancing_enabled",
+   "from": "replace",
+   "to": "conditional",
+   "confirmed": false
+  }
+ ]
+}

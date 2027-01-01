@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_virtual_machine_data_disk_attachment",
+ "properties": {
+  "caching": {
+   "effect": "update"
+  },
+  "create_option": {
+   "effect": "replace"
+  },
+  "lun": {
+   "effect": "replace"
+  },
+  "managed_disk_id": {
+   "effect": "replace"
+  },
+  "virtual_machine_id": {
+   "effect": "replace"
+  },
+  "write_accelerator_enabled": {
+   "effect": "update"
+  }
+ }
+}

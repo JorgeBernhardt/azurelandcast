@@ -1,0 +1,217 @@
+{
+ "name": "azurerm_site_recovery_replicated_vm",
+ "properties": {
+  "disk_encryption_key.secret_url": {
+   "effect": "replace"
+  },
+  "disk_encryption_key.vault_id": {
+   "effect": "replace"
+  },
+  "ip_configuration.failover_test_public_ip_address_id": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "ip_configuration.failover_test_static_ip": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "ip_configuration.failover_test_subnet_name": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "ip_configuration.name": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "ip_configuration.primary": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "ip_configuration.recovery_load_balancer_backend_address_pool_ids": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "ip_configuration.recovery_public_ip_address_id": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "ip_configuration.target_static_ip": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "ip_configuration.target_subnet_name": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "key_encryption_key.key_url": {
+   "effect": "replace"
+  },
+  "key_encryption_key.vault_id": {
+   "effect": "replace"
+  },
+  "managed_disk": {
+   "effect": "replace",
+   "changelog": [
+    "5.3.0"
+   ]
+  },
+  "managed_disk.disk_id": {
+   "effect": "replace"
+  },
+  "managed_disk.staging_storage_account_id": {
+   "effect": "replace"
+  },
+  "managed_disk.target_disk_encryption": {
+   "effect": "update"
+  },
+  "managed_disk.target_disk_encryption_set_id": {
+   "effect": "replace"
+  },
+  "managed_disk.target_disk_type": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "5.3.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "managed_disk.target_replica_disk_type": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "5.3.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "managed_disk.target_resource_group_id": {
+   "effect": "replace"
+  },
+  "multi_vm_group_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_interface": {
+   "effect": "update"
+  },
+  "network_interface.failover_test_public_ip_address_id": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "network_interface.failover_test_static_ip": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "network_interface.failover_test_subnet_name": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "network_interface.ip_configuration": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "network_interface.recovery_load_balancer_backend_address_pool_ids": {
+   "effect": "update",
+   "since": "4.15.0",
+   "removed": "5.0.0"
+  },
+  "network_interface.recovery_public_ip_address_id": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "network_interface.source_network_interface_id": {
+   "effect": "update"
+  },
+  "network_interface.target_static_ip": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "network_interface.target_subnet_name": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "recovery_replication_policy_id": {
+   "effect": "replace"
+  },
+  "recovery_vault_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "source_recovery_fabric_name": {
+   "effect": "replace"
+  },
+  "source_recovery_protection_container_name": {
+   "effect": "replace"
+  },
+  "source_vm_id": {
+   "effect": "replace"
+  },
+  "target_availability_set_id": {
+   "effect": "update"
+  },
+  "target_boot_diagnostic_storage_account_id": {
+   "effect": "update"
+  },
+  "target_capacity_reservation_group_id": {
+   "effect": "update"
+  },
+  "target_disk_encryption.disk_encryption_key": {
+   "effect": "update"
+  },
+  "target_disk_encryption.key_encryption_key": {
+   "effect": "update"
+  },
+  "target_edge_zone": {
+   "effect": "replace"
+  },
+  "target_network_id": {
+   "effect": "update"
+  },
+  "target_proximity_placement_group_id": {
+   "effect": "update"
+  },
+  "target_recovery_fabric_id": {
+   "effect": "replace"
+  },
+  "target_recovery_protection_container_id": {
+   "effect": "replace"
+  },
+  "target_resource_group_id": {
+   "effect": "replace"
+  },
+  "target_virtual_machine_scale_set_id": {
+   "effect": "update"
+  },
+  "target_virtual_machine_size": {
+   "effect": "update",
+   "since": "4.4.0"
+  },
+  "target_zone": {
+   "effect": "replace"
+  },
+  "test_network_id": {
+   "effect": "update"
+  },
+  "unmanaged_disk": {
+   "effect": "replace"
+  },
+  "unmanaged_disk.disk_uri": {
+   "effect": "replace"
+  },
+  "unmanaged_disk.staging_storage_account_id": {
+   "effect": "replace"
+  },
+  "unmanaged_disk.target_storage_account_id": {
+   "effect": "replace"
+  }
+ }
+}

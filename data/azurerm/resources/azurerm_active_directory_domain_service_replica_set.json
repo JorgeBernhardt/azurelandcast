@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_active_directory_domain_service_replica_set",
+ "properties": {
+  "domain_service_id": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "subnet_id": {
+   "effect": "replace"
+  }
+ }
+}

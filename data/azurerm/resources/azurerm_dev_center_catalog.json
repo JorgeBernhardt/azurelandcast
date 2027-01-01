@@ -1,0 +1,45 @@
+{
+ "name": "azurerm_dev_center_catalog",
+ "since": "4.29.0",
+ "properties": {
+  "catalog_adogit": {
+   "effect": "update"
+  },
+  "catalog_adogit.branch": {
+   "effect": "update"
+  },
+  "catalog_adogit.key_vault_key_url": {
+   "effect": "update"
+  },
+  "catalog_adogit.path": {
+   "effect": "update"
+  },
+  "catalog_adogit.uri": {
+   "effect": "update"
+  },
+  "catalog_github": {
+   "effect": "update"
+  },
+  "catalog_github.branch": {
+   "effect": "update"
+  },
+  "catalog_github.key_vault_key_url": {
+   "effect": "update"
+  },
+  "catalog_github.path": {
+   "effect": "update"
+  },
+  "catalog_github.uri": {
+   "effect": "update"
+  },
+  "dev_center_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

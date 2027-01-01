@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_eventhub_namespace_customer_managed_key",
+ "properties": {
+  "eventhub_namespace_id": {
+   "effect": "replace"
+  },
+  "infrastructure_encryption_enabled": {
+   "effect": "replace"
+  },
+  "key_vault_key_ids": {
+   "effect": "update"
+  },
+  "user_assigned_identity_id": {
+   "effect": "update"
+  }
+ }
+}

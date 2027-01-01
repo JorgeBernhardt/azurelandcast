@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_signalr_service_custom_certificate",
+ "properties": {
+  "custom_certificate_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "signalr_service_id": {
+   "effect": "replace"
+  }
+ }
+}

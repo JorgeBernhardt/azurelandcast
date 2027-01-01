@@ -1,0 +1,18 @@
+{
+ "name": "azurerm_network_manager_ipam_pool_static_cidr",
+ "since": "4.41.0",
+ "properties": {
+  "address_prefixes": {
+   "effect": "update"
+  },
+  "ipam_pool_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "number_of_ip_addresses_to_allocate": {
+   "effect": "update"
+  }
+ }
+}

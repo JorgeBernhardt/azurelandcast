@@ -1,0 +1,59 @@
+{
+ "name": "azurerm_cdn_frontdoor_route",
+ "properties": {
+  "cache": {
+   "effect": "update"
+  },
+  "cache.compression_enabled": {
+   "effect": "update"
+  },
+  "cache.content_types_to_compress": {
+   "effect": "update"
+  },
+  "cache.query_string_caching_behavior": {
+   "effect": "update"
+  },
+  "cache.query_strings": {
+   "effect": "update"
+  },
+  "cdn_frontdoor_custom_domain_ids": {
+   "effect": "update"
+  },
+  "cdn_frontdoor_endpoint_id": {
+   "effect": "replace"
+  },
+  "cdn_frontdoor_origin_group_id": {
+   "effect": "update"
+  },
+  "cdn_frontdoor_origin_ids": {
+   "effect": "update"
+  },
+  "cdn_frontdoor_origin_path": {
+   "effect": "update"
+  },
+  "cdn_frontdoor_rule_set_ids": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "forwarding_protocol": {
+   "effect": "update"
+  },
+  "https_redirect_enabled": {
+   "effect": "update"
+  },
+  "link_to_default_domain": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "patterns_to_match": {
+   "effect": "update"
+  },
+  "supported_protocols": {
+   "effect": "update"
+  }
+ }
+}

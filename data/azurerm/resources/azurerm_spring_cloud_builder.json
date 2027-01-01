@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_spring_cloud_builder",
+ "properties": {
+  "build_pack_group": {
+   "effect": "update"
+  },
+  "build_pack_group.build_pack_ids": {
+   "effect": "update"
+  },
+  "build_pack_group.name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "spring_cloud_service_id": {
+   "effect": "replace"
+  },
+  "stack": {
+   "effect": "update"
+  },
+  "stack.id": {
+   "effect": "update"
+  },
+  "stack.version": {
+   "effect": "update"
+  }
+ }
+}

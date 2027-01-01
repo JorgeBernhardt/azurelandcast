@@ -1,0 +1,58 @@
+{
+ "name": "azurerm_monitor_diagnostic_setting",
+ "properties": {
+  "enabled_log": {
+   "effect": "update"
+  },
+  "enabled_log.category": {
+   "effect": "update"
+  },
+  "enabled_log.category_group": {
+   "effect": "update"
+  },
+  "enabled_metric": {
+   "effect": "update",
+   "since": "4.31.0"
+  },
+  "enabled_metric.category": {
+   "effect": "update",
+   "since": "4.31.0"
+  },
+  "eventhub_authorization_rule_id": {
+   "effect": "update"
+  },
+  "eventhub_name": {
+   "effect": "update"
+  },
+  "log_analytics_destination_type": {
+   "effect": "update"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "update"
+  },
+  "metric": {
+   "effect": "update",
+   "removed": "4.31.0"
+  },
+  "metric.category": {
+   "effect": "update",
+   "removed": "4.31.0"
+  },
+  "metric.enabled": {
+   "effect": "update",
+   "removed": "4.31.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "partner_solution_id": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "update"
+  },
+  "target_resource_id": {
+   "effect": "replace"
+  }
+ }
+}

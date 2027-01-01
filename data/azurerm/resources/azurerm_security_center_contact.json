@@ -1,0 +1,28 @@
+{
+ "name": "azurerm_security_center_contact",
+ "properties": {
+  "alert_notifications": {
+   "effect": "update"
+  },
+  "alerts_to_admins": {
+   "effect": "update"
+  },
+  "email": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.15.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "phone": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "name": "azurerm_data_factory",
+ "properties": {
+  "customer_managed_key_id": {
+   "effect": "update"
+  },
+  "customer_managed_key_identity_id": {
+   "effect": "update"
+  },
+  "github_configuration": {
+   "effect": "update"
+  },
+  "github_configuration.account_name": {
+   "effect": "update"
+  },
+  "github_configuration.branch_name": {
+   "effect": "update"
+  },
+  "github_configuration.git_url": {
+   "effect": "update"
+  },
+  "github_configuration.last_commit_id": {
+   "effect": "update",
+   "since": "5.16.0"
+  },
+  "github_configuration.publishing_enabled": {
+   "effect": "update"
+  },
+  "github_configuration.repository_name": {
+   "effect": "update"
+  },
+  "github_configuration.root_folder": {
+   "effect": "update"
+  },
+  "global_parameter": {
+   "effect": "update"
+  },
+  "global_parameter.name": {
+   "effect": "update"
+  },
+  "global_parameter.type": {
+   "effect": "update"
+  },
+  "global_parameter.value": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "managed_virtual_network_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_enabled": {
+   "effect": "update"
+  },
+  "purview_id": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "vsts_configuration": {
+   "effect": "update"
+  },
+  "vsts_configuration.account_name": {
+   "effect": "update"
+  },
+  "vsts_configuration.branch_name": {
+   "effect": "update"
+  },
+  "vsts_configuration.project_name": {
+   "effect": "update"
+  },
+  "vsts_configuration.publishing_enabled": {
+   "effect": "update"
+  },
+  "vsts_configuration.repository_name": {
+   "effect": "update"
+  },
+  "vsts_configuration.root_folder": {
+   "effect": "update"
+  },
+  "vsts_configuration.tenant_id": {
+   "effect": "update"
+  }
+ }
+}

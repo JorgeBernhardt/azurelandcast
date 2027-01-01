@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_application_insights_api_key",
+ "properties": {
+  "application_insights_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "read_permissions": {
+   "effect": "replace"
+  },
+  "write_permissions": {
+   "effect": "replace"
+  }
+ }
+}

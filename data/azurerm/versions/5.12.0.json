@@ -1,0 +1,19 @@
+{
+ "version": "5.12.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_application_insights_standard_web_test",
+   "property": "validation_rules.ignore_status_code",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_database",
+   "property": "recover_database_id",
+   "to": "replace"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

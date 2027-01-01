@@ -1,0 +1,83 @@
+{
+ "name": "azurerm_sentinel_alert_rule_anomaly_duplicate",
+ "properties": {
+  "built_in_rule_id": {
+   "effect": "replace"
+  },
+  "display_name": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "mode": {
+   "effect": "update"
+  },
+  "multi_select_observation": {
+   "effect": "update"
+  },
+  "multi_select_observation.description": {
+   "effect": "update"
+  },
+  "multi_select_observation.name": {
+   "effect": "update"
+  },
+  "multi_select_observation.supported_values": {
+   "effect": "update"
+  },
+  "multi_select_observation.values": {
+   "effect": "update"
+  },
+  "prioritized_exclude_observation": {
+   "effect": "update"
+  },
+  "prioritized_exclude_observation.description": {
+   "effect": "update"
+  },
+  "prioritized_exclude_observation.exclude": {
+   "effect": "update"
+  },
+  "prioritized_exclude_observation.name": {
+   "effect": "update"
+  },
+  "prioritized_exclude_observation.prioritize": {
+   "effect": "update"
+  },
+  "single_select_observation": {
+   "effect": "update"
+  },
+  "single_select_observation.description": {
+   "effect": "update"
+  },
+  "single_select_observation.name": {
+   "effect": "update"
+  },
+  "single_select_observation.supported_values": {
+   "effect": "update"
+  },
+  "single_select_observation.value": {
+   "effect": "update"
+  },
+  "threshold_observation": {
+   "effect": "update"
+  },
+  "threshold_observation.description": {
+   "effect": "update"
+  },
+  "threshold_observation.max": {
+   "effect": "update"
+  },
+  "threshold_observation.min": {
+   "effect": "update"
+  },
+  "threshold_observation.name": {
+   "effect": "update"
+  },
+  "threshold_observation.value": {
+   "effect": "update"
+  }
+ }
+}

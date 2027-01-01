@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_key_vault_certificate_contacts",
+ "properties": {
+  "contact": {
+   "effect": "update"
+  },
+  "contact.email": {
+   "effect": "update"
+  },
+  "contact.name": {
+   "effect": "update"
+  },
+  "contact.phone": {
+   "effect": "update"
+  },
+  "key_vault_id": {
+   "effect": "replace"
+  }
+ }
+}

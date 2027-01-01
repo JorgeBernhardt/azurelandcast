@@ -1,0 +1,33 @@
+{
+ "name": "azurerm_network_manager_routing_rule",
+ "since": "4.51.0",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "destination": {
+   "effect": "update"
+  },
+  "destination.address": {
+   "effect": "update"
+  },
+  "destination.type": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "next_hop": {
+   "effect": "update"
+  },
+  "next_hop.address": {
+   "effect": "update"
+  },
+  "next_hop.type": {
+   "effect": "update"
+  },
+  "rule_collection_id": {
+   "effect": "replace"
+  }
+ }
+}

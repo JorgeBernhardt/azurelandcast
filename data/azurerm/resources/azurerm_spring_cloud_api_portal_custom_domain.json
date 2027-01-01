@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_spring_cloud_api_portal_custom_domain",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "spring_cloud_api_portal_id": {
+   "effect": "replace"
+  },
+  "thumbprint": {
+   "effect": "update"
+  }
+ }
+}

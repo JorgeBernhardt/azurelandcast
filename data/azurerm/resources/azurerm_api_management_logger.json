@@ -1,0 +1,52 @@
+{
+ "name": "azurerm_api_management_logger",
+ "properties": {
+  "api_management_name": {
+   "effect": "replace"
+  },
+  "application_insights": {
+   "effect": "replace"
+  },
+  "application_insights.connection_string": {
+   "effect": "update",
+   "since": "4.1.0"
+  },
+  "application_insights.identity_client_id": {
+   "effect": "update",
+   "since": "4.81.0"
+  },
+  "application_insights.instrumentation_key": {
+   "effect": "update"
+  },
+  "buffered": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "eventhub": {
+   "effect": "replace"
+  },
+  "eventhub.connection_string": {
+   "effect": "update"
+  },
+  "eventhub.endpoint_uri": {
+   "effect": "update"
+  },
+  "eventhub.name": {
+   "effect": "update"
+  },
+  "eventhub.user_assigned_identity_client_id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "resource_id": {
+   "effect": "replace"
+  }
+ }
+}

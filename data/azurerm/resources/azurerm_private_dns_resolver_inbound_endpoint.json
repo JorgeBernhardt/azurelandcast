@@ -1,0 +1,53 @@
+{
+ "name": "azurerm_private_dns_resolver_inbound_endpoint",
+ "properties": {
+  "ip_configurations": {
+   "effect": "replace"
+  },
+  "ip_configurations.private_ip_address": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.69.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": true
+    }
+   ]
+  },
+  "ip_configurations.private_ip_allocation_method": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.69.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": true
+    }
+   ]
+  },
+  "ip_configurations.subnet_id": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.69.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": true
+    }
+   ]
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "private_dns_resolver_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

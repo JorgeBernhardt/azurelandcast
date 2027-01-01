@@ -1,0 +1,50 @@
+{
+ "name": "azurerm_cosmosdb_cassandra_cluster",
+ "properties": {
+  "authentication_method": {
+   "effect": "update"
+  },
+  "client_certificate_pems": {
+   "effect": "update"
+  },
+  "default_admin_password": {
+   "effect": "replace"
+  },
+  "delegated_management_subnet_id": {
+   "effect": "replace"
+  },
+  "external_gossip_certificate_pems": {
+   "effect": "update"
+  },
+  "external_seed_node_ip_addresses": {
+   "effect": "update"
+  },
+  "hours_between_backups": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "repair_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "version": {
+   "effect": "replace"
+  }
+ }
+}

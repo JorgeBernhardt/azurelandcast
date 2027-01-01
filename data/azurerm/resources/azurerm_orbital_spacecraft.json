@@ -1,0 +1,45 @@
+{
+ "name": "azurerm_orbital_spacecraft",
+ "properties": {
+  "links": {
+   "effect": "replace"
+  },
+  "links.bandwidth_mhz": {
+   "effect": "update"
+  },
+  "links.center_frequency_mhz": {
+   "effect": "update"
+  },
+  "links.direction": {
+   "effect": "update"
+  },
+  "links.name": {
+   "effect": "update"
+  },
+  "links.polarization": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "norad_id": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "title_line": {
+   "effect": "update"
+  },
+  "two_line_elements": {
+   "effect": "replace"
+  }
+ },
+ "removed": "5.0.0"
+}

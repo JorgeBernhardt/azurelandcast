@@ -1,0 +1,50 @@
+{
+ "name": "azurerm_data_factory_linked_service_sql_server",
+ "properties": {
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "connection_string": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "integration_runtime_name": {
+   "effect": "update"
+  },
+  "key_vault_connection_string": {
+   "effect": "update"
+  },
+  "key_vault_connection_string.linked_service_name": {
+   "effect": "update"
+  },
+  "key_vault_connection_string.secret_name": {
+   "effect": "update"
+  },
+  "key_vault_password": {
+   "effect": "update"
+  },
+  "key_vault_password.linked_service_name": {
+   "effect": "update"
+  },
+  "key_vault_password.secret_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "user_name": {
+   "effect": "update"
+  }
+ }
+}

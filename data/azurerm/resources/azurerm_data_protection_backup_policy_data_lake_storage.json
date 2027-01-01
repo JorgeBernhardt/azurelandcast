@@ -1,0 +1,45 @@
+{
+ "name": "azurerm_data_protection_backup_policy_data_lake_storage",
+ "since": "4.67.0",
+ "properties": {
+  "backup_schedule": {
+   "effect": "replace"
+  },
+  "data_protection_backup_vault_id": {
+   "effect": "replace"
+  },
+  "default_retention_duration": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "retention_rule": {
+   "effect": "replace"
+  },
+  "retention_rule.absolute_criteria": {
+   "effect": "replace"
+  },
+  "retention_rule.days_of_week": {
+   "effect": "replace"
+  },
+  "retention_rule.duration": {
+   "effect": "replace"
+  },
+  "retention_rule.months_of_year": {
+   "effect": "replace"
+  },
+  "retention_rule.name": {
+   "effect": "replace"
+  },
+  "retention_rule.scheduled_backup_times": {
+   "effect": "replace"
+  },
+  "retention_rule.weeks_of_month": {
+   "effect": "replace"
+  },
+  "time_zone": {
+   "effect": "replace"
+  }
+ }
+}

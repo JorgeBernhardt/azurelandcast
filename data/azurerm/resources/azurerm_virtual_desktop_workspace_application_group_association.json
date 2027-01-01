@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_virtual_desktop_workspace_application_group_association",
+ "properties": {
+  "application_group_id": {
+   "effect": "replace"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

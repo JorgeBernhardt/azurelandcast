@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_iotcentral_application",
+ "properties": {
+  "display_name": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_network_access_enabled": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "sub_domain": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "template": {
+   "effect": "replace"
+  }
+ }
+}

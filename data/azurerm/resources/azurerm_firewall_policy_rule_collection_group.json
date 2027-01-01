@@ -1,0 +1,164 @@
+{
+ "name": "azurerm_firewall_policy_rule_collection_group",
+ "properties": {
+  "application_rule.description": {
+   "effect": "update"
+  },
+  "application_rule.destination_addresses": {
+   "effect": "update"
+  },
+  "application_rule.destination_fqdn_tags": {
+   "effect": "update"
+  },
+  "application_rule.destination_fqdns": {
+   "effect": "update"
+  },
+  "application_rule.destination_urls": {
+   "effect": "update"
+  },
+  "application_rule.http_headers": {
+   "effect": "update"
+  },
+  "application_rule.name": {
+   "effect": "update"
+  },
+  "application_rule.protocols": {
+   "effect": "update"
+  },
+  "application_rule.source_addresses": {
+   "effect": "update"
+  },
+  "application_rule.source_ip_groups": {
+   "effect": "update"
+  },
+  "application_rule.terminate_tls": {
+   "effect": "update"
+  },
+  "application_rule.web_categories": {
+   "effect": "update"
+  },
+  "application_rule_collection": {
+   "effect": "update"
+  },
+  "application_rule_collection.action": {
+   "effect": "update"
+  },
+  "application_rule_collection.name": {
+   "effect": "update"
+  },
+  "application_rule_collection.priority": {
+   "effect": "update"
+  },
+  "application_rule_collection.rule": {
+   "effect": "update"
+  },
+  "firewall_policy_id": {
+   "effect": "replace"
+  },
+  "http_headers.name": {
+   "effect": "update"
+  },
+  "http_headers.value": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "nat_rule.description": {
+   "effect": "update"
+  },
+  "nat_rule.destination_address": {
+   "effect": "update"
+  },
+  "nat_rule.destination_ports": {
+   "effect": "update"
+  },
+  "nat_rule.name": {
+   "effect": "update"
+  },
+  "nat_rule.protocols": {
+   "effect": "update"
+  },
+  "nat_rule.source_addresses": {
+   "effect": "update"
+  },
+  "nat_rule.source_ip_groups": {
+   "effect": "update"
+  },
+  "nat_rule.translated_address": {
+   "effect": "update"
+  },
+  "nat_rule.translated_fqdn": {
+   "effect": "update"
+  },
+  "nat_rule.translated_port": {
+   "effect": "update"
+  },
+  "nat_rule_collection": {
+   "effect": "update"
+  },
+  "nat_rule_collection.action": {
+   "effect": "update"
+  },
+  "nat_rule_collection.name": {
+   "effect": "update"
+  },
+  "nat_rule_collection.priority": {
+   "effect": "update"
+  },
+  "nat_rule_collection.rule": {
+   "effect": "update"
+  },
+  "network_rule.description": {
+   "effect": "update"
+  },
+  "network_rule.destination_addresses": {
+   "effect": "update"
+  },
+  "network_rule.destination_fqdns": {
+   "effect": "update"
+  },
+  "network_rule.destination_ip_groups": {
+   "effect": "update"
+  },
+  "network_rule.destination_ports": {
+   "effect": "update"
+  },
+  "network_rule.name": {
+   "effect": "update"
+  },
+  "network_rule.protocols": {
+   "effect": "update"
+  },
+  "network_rule.source_addresses": {
+   "effect": "update"
+  },
+  "network_rule.source_ip_groups": {
+   "effect": "update"
+  },
+  "network_rule_collection": {
+   "effect": "update"
+  },
+  "network_rule_collection.action": {
+   "effect": "update"
+  },
+  "network_rule_collection.name": {
+   "effect": "update"
+  },
+  "network_rule_collection.priority": {
+   "effect": "update"
+  },
+  "network_rule_collection.rule": {
+   "effect": "update"
+  },
+  "priority": {
+   "effect": "update"
+  },
+  "protocols.port": {
+   "effect": "update"
+  },
+  "protocols.type": {
+   "effect": "update"
+  }
+ }
+}

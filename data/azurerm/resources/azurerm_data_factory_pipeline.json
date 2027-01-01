@@ -1,0 +1,40 @@
+{
+ "name": "azurerm_data_factory_pipeline",
+ "properties": {
+  "activities_json": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "concurrency": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "folder": {
+   "effect": "update"
+  },
+  "moniter_metrics_after_duration": {
+   "effect": "update",
+   "removed": "5.0.0"
+  },
+  "monitor_metrics_after_duration": {
+   "effect": "update",
+   "since": "5.0.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "variables": {
+   "effect": "update"
+  }
+ }
+}

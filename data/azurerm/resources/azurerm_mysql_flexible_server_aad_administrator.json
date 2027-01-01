@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_mysql_flexible_server_aad_administrator",
+ "properties": {
+  "identity_id": {
+   "effect": "update"
+  },
+  "login": {
+   "effect": "update"
+  },
+  "object_id": {
+   "effect": "update"
+  },
+  "server_id": {
+   "effect": "replace"
+  },
+  "tenant_id": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.15.0"
+}

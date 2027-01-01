@@ -1,0 +1,91 @@
+{
+ "name": "azurerm_data_factory_linked_service_azure_blob_storage",
+ "properties": {
+  "additional_properties": {
+   "effect": "update"
+  },
+  "annotations": {
+   "effect": "update"
+  },
+  "connection_string": {
+   "effect": "update"
+  },
+  "connection_string_insecure": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "integration_runtime_name": {
+   "effect": "update"
+  },
+  "key_vault_sas_token": {
+   "effect": "update",
+   "removed": "4.61.0"
+  },
+  "key_vault_sas_token.linked_service_name": {
+   "effect": "update",
+   "removed": "4.61.0"
+  },
+  "key_vault_sas_token.secret_name": {
+   "effect": "update",
+   "removed": "4.61.0"
+  },
+  "key_vault_sas_token.service_principal_linked_key_vault_key": {
+   "effect": "update",
+   "removed": "4.61.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "sas_token_linked_key_vault_key": {
+   "effect": "update",
+   "since": "4.61.0"
+  },
+  "sas_token_linked_key_vault_key.linked_service_name": {
+   "effect": "update",
+   "since": "4.61.0"
+  },
+  "sas_token_linked_key_vault_key.secret_name": {
+   "effect": "update",
+   "since": "4.61.0"
+  },
+  "sas_token_linked_key_vault_key.service_principal_linked_key_vault_key": {
+   "effect": "update",
+   "since": "4.61.0"
+  },
+  "sas_uri": {
+   "effect": "update"
+  },
+  "service_principal_linked_key_vault_key.linked_service_name": {
+   "effect": "update"
+  },
+  "service_principal_linked_key_vault_key.secret_name": {
+   "effect": "update"
+  },
+  "service_principal_linked_key_vault_key.service_endpoint": {
+   "effect": "update"
+  },
+  "service_principal_linked_key_vault_key.service_principal_id": {
+   "effect": "update"
+  },
+  "service_principal_linked_key_vault_key.service_principal_key": {
+   "effect": "update"
+  },
+  "service_principal_linked_key_vault_key.storage_kind": {
+   "effect": "update"
+  },
+  "service_principal_linked_key_vault_key.tenant_id": {
+   "effect": "update"
+  },
+  "service_principal_linked_key_vault_key.use_managed_identity": {
+   "effect": "update"
+  }
+ }
+}

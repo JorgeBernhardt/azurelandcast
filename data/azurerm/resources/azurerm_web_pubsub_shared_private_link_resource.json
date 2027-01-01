@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_web_pubsub_shared_private_link_resource",
+ "since": "4.29.0",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "request_message": {
+   "effect": "update"
+  },
+  "subresource_name": {
+   "effect": "replace"
+  },
+  "target_resource_id": {
+   "effect": "replace"
+  },
+  "web_pubsub_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "azurerm_automation_module",
+ "properties": {
+  "automation_account_name": {
+   "effect": "replace"
+  },
+  "hash.algorithm": {
+   "effect": "update"
+  },
+  "hash.value": {
+   "effect": "update"
+  },
+  "module_link": {
+   "effect": "update"
+  },
+  "module_link.hash": {
+   "effect": "update"
+  },
+  "module_link.uri": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

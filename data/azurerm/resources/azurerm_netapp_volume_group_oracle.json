@@ -1,0 +1,144 @@
+{
+ "name": "azurerm_netapp_volume_group_oracle",
+ "since": "4.19.0",
+ "properties": {
+  "account_name": {
+   "effect": "replace"
+  },
+  "application_identifier": {
+   "effect": "replace"
+  },
+  "data_protection_snapshot_policy.snapshot_policy_id": {
+   "effect": "update"
+  },
+  "export_policy_rule.allowed_clients": {
+   "effect": "update"
+  },
+  "export_policy_rule.nfsv3_enabled": {
+   "effect": "update"
+  },
+  "export_policy_rule.nfsv41_enabled": {
+   "effect": "update"
+  },
+  "export_policy_rule.root_access_enabled": {
+   "effect": "update"
+  },
+  "export_policy_rule.rule_index": {
+   "effect": "update"
+  },
+  "export_policy_rule.unix_read_only": {
+   "effect": "update"
+  },
+  "export_policy_rule.unix_read_write": {
+   "effect": "update"
+  },
+  "group_description": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "volume": {
+   "effect": "update"
+  },
+  "volume.capacity_pool_id": {
+   "effect": "replace"
+  },
+  "volume.data_protection_replication": {
+   "effect": "replace",
+   "since": "4.33.0"
+  },
+  "volume.data_protection_snapshot_policy": {
+   "effect": "update"
+  },
+  "volume.encryption_key_source": {
+   "effect": "replace"
+  },
+  "volume.endpoint_type": {
+   "effect": "replace",
+   "since": "4.33.0"
+  },
+  "volume.export_policy_rule": {
+   "effect": "update"
+  },
+  "volume.key_vault_private_endpoint_id": {
+   "effect": "replace"
+  },
+  "volume.name": {
+   "effect": "replace"
+  },
+  "volume.network_features": {
+   "effect": "update"
+  },
+  "volume.protocols": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.46.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "volume.proximity_placement_group_id": {
+   "effect": "replace"
+  },
+  "volume.remote_volume_location": {
+   "effect": "update",
+   "since": "4.33.0",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "volume.remote_volume_resource_id": {
+   "effect": "replace",
+   "since": "4.33.0"
+  },
+  "volume.replication_frequency": {
+   "effect": "replace",
+   "since": "4.33.0"
+  },
+  "volume.security_style": {
+   "effect": "replace"
+  },
+  "volume.service_level": {
+   "effect": "replace"
+  },
+  "volume.snapshot_directory_visible": {
+   "effect": "replace"
+  },
+  "volume.storage_quota_in_gb": {
+   "effect": "update"
+  },
+  "volume.subnet_id": {
+   "effect": "replace"
+  },
+  "volume.tags": {
+   "effect": "update"
+  },
+  "volume.throughput_in_mibps": {
+   "effect": "update"
+  },
+  "volume.volume_path": {
+   "effect": "replace"
+  },
+  "volume.volume_spec_name": {
+   "effect": "replace"
+  },
+  "volume.zone": {
+   "effect": "replace"
+  }
+ }
+}

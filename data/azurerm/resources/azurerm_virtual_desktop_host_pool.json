@@ -1,0 +1,74 @@
+{
+ "name": "azurerm_virtual_desktop_host_pool",
+ "properties": {
+  "custom_rdp_properties": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "friendly_name": {
+   "effect": "update"
+  },
+  "load_balancer_type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "maximum_sessions_allowed": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "personal_desktop_assignment_type": {
+   "effect": "replace"
+  },
+  "preferred_app_group_type": {
+   "effect": "update"
+  },
+  "public_network_access": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "schedule.day_of_week": {
+   "effect": "update"
+  },
+  "schedule.hour_of_day": {
+   "effect": "update"
+  },
+  "scheduled_agent_updates": {
+   "effect": "update"
+  },
+  "scheduled_agent_updates.enabled": {
+   "effect": "update"
+  },
+  "scheduled_agent_updates.schedule": {
+   "effect": "update"
+  },
+  "scheduled_agent_updates.timezone": {
+   "effect": "update"
+  },
+  "scheduled_agent_updates.use_session_host_timezone": {
+   "effect": "update"
+  },
+  "start_vm_on_connect": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "type": {
+   "effect": "replace"
+  },
+  "validate_environment": {
+   "effect": "update"
+  },
+  "vm_template": {
+   "effect": "update"
+  }
+ }
+}

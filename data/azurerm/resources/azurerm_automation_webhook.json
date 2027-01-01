@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_automation_webhook",
+ "properties": {
+  "automation_account_name": {
+   "effect": "replace"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "expiry_time": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "parameters": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "run_on_worker_group": {
+   "effect": "update"
+  },
+  "runbook_name": {
+   "effect": "update"
+  },
+  "uri": {
+   "effect": "replace"
+  }
+ }
+}

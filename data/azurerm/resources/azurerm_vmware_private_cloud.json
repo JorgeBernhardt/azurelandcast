@@ -1,0 +1,38 @@
+{
+ "name": "azurerm_vmware_private_cloud",
+ "properties": {
+  "internet_connection_enabled": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "management_cluster": {
+   "effect": "update"
+  },
+  "management_cluster.size": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_subnet_cidr": {
+   "effect": "replace"
+  },
+  "nsxt_password": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sku_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "vcenter_password": {
+   "effect": "replace"
+  }
+ }
+}

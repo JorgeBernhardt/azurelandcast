@@ -1,0 +1,220 @@
+{
+ "name": "azurerm_stack_hci_deployment_setting",
+ "since": "4.3.0",
+ "properties": {
+  "adapter_property_override.jumbo_packet": {
+   "effect": "replace"
+  },
+  "adapter_property_override.network_direct": {
+   "effect": "replace"
+  },
+  "adapter_property_override.network_direct_technology": {
+   "effect": "replace"
+  },
+  "arc_resource_ids": {
+   "effect": "replace"
+  },
+  "cluster.azure_service_endpoint": {
+   "effect": "replace"
+  },
+  "cluster.cloud_account_name": {
+   "effect": "replace"
+  },
+  "cluster.name": {
+   "effect": "replace"
+  },
+  "cluster.witness_path": {
+   "effect": "replace"
+  },
+  "cluster.witness_type": {
+   "effect": "replace"
+  },
+  "host_network.intent": {
+   "effect": "replace"
+  },
+  "host_network.storage_auto_ip_enabled": {
+   "effect": "replace"
+  },
+  "host_network.storage_connectivity_switchless_enabled": {
+   "effect": "replace"
+  },
+  "host_network.storage_network": {
+   "effect": "replace"
+  },
+  "infrastructure_network.dhcp_enabled": {
+   "effect": "replace"
+  },
+  "infrastructure_network.dns_server": {
+   "effect": "replace"
+  },
+  "infrastructure_network.gateway": {
+   "effect": "replace"
+  },
+  "infrastructure_network.ip_pool": {
+   "effect": "replace"
+  },
+  "infrastructure_network.subnet_mask": {
+   "effect": "replace"
+  },
+  "intent.adapter": {
+   "effect": "replace"
+  },
+  "intent.adapter_property_override": {
+   "effect": "replace"
+  },
+  "intent.adapter_property_override_enabled": {
+   "effect": "replace"
+  },
+  "intent.name": {
+   "effect": "replace"
+  },
+  "intent.qos_policy_override": {
+   "effect": "replace"
+  },
+  "intent.qos_policy_override_enabled": {
+   "effect": "replace"
+  },
+  "intent.traffic_type": {
+   "effect": "replace"
+  },
+  "intent.virtual_switch_configuration_override": {
+   "effect": "replace"
+  },
+  "intent.virtual_switch_configuration_override_enabled": {
+   "effect": "replace"
+  },
+  "ip_pool.ending_address": {
+   "effect": "replace"
+  },
+  "ip_pool.starting_address": {
+   "effect": "replace"
+  },
+  "observability.episodic_data_upload_enabled": {
+   "effect": "replace"
+  },
+  "observability.eu_location_enabled": {
+   "effect": "replace"
+  },
+  "observability.streaming_data_client_enabled": {
+   "effect": "replace"
+  },
+  "optional_service.custom_location": {
+   "effect": "replace"
+  },
+  "physical_node.ipv4_address": {
+   "effect": "replace"
+  },
+  "physical_node.name": {
+   "effect": "replace"
+  },
+  "qos_policy_override.bandwidth_percentage_smb": {
+   "effect": "replace"
+  },
+  "qos_policy_override.priority_value8021_action_cluster": {
+   "effect": "replace"
+  },
+  "qos_policy_override.priority_value8021_action_smb": {
+   "effect": "replace"
+  },
+  "scale_unit": {
+   "effect": "replace"
+  },
+  "scale_unit.active_directory_organizational_unit_path": {
+   "effect": "replace"
+  },
+  "scale_unit.bitlocker_boot_volume_enabled": {
+   "effect": "replace"
+  },
+  "scale_unit.bitlocker_data_volume_enabled": {
+   "effect": "replace"
+  },
+  "scale_unit.cluster": {
+   "effect": "replace"
+  },
+  "scale_unit.credential_guard_enabled": {
+   "effect": "replace"
+  },
+  "scale_unit.domain_fqdn": {
+   "effect": "replace"
+  },
+  "scale_unit.drift_control_enabled": {
+   "effect": "replace"
+  },
+  "scale_unit.drtm_protection_enabled": {
+   "effect": "replace"
+  },
+  "scale_unit.episodic_data_upload_enabled": {
+   "effect": "replace"
+  },
+  "scale_unit.eu_location_enabled": {
+   "effect": "replace"
+  },
+  "scale_unit.host_network": {
+   "effect": "replace"
+  },
+  "scale_unit.hvci_protection_enabled": {
+   "effect": "replace"
+  },
+  "scale_unit.infrastructure_network": {
+   "effect": "replace"
+  },
+  "scale_unit.name_prefix": {
+   "effect": "replace"
+  },
+  "scale_unit.optional_service": {
+   "effect": "replace"
+  },
+  "scale_unit.physical_node": {
+   "effect": "replace"
+  },
+  "scale_unit.secrets_location": {
+   "effect": "replace"
+  },
+  "scale_unit.security_setting": {
+   "effect": "replace",
+   "removed": "4.54.0"
+  },
+  "scale_unit.side_channel_mitigation_enabled": {
+   "effect": "replace"
+  },
+  "scale_unit.smb_cluster_encryption_enabled": {
+   "effect": "replace"
+  },
+  "scale_unit.smb_signing_enabled": {
+   "effect": "replace"
+  },
+  "scale_unit.storage": {
+   "effect": "replace"
+  },
+  "scale_unit.streaming_data_client_enabled": {
+   "effect": "replace"
+  },
+  "scale_unit.wdac_enabled": {
+   "effect": "replace"
+  },
+  "stack_hci_cluster_id": {
+   "effect": "replace"
+  },
+  "storage.configuration_mode": {
+   "effect": "replace"
+  },
+  "storage_network.name": {
+   "effect": "replace"
+  },
+  "storage_network.network_adapter_name": {
+   "effect": "replace"
+  },
+  "storage_network.vlan_id": {
+   "effect": "replace"
+  },
+  "version": {
+   "effect": "replace"
+  },
+  "virtual_switch_configuration_override.enable_iov": {
+   "effect": "replace"
+  },
+  "virtual_switch_configuration_override.load_balancing_algorithm": {
+   "effect": "replace"
+  }
+ }
+}

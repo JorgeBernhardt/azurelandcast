@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_logic_app_integration_account_session",
+ "properties": {
+  "content": {
+   "effect": "update"
+  },
+  "integration_account_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "name": "azurerm_shared_image",
+ "properties": {
+  "accelerated_network_support_enabled": {
+   "effect": "replace"
+  },
+  "architecture": {
+   "effect": "replace"
+  },
+  "confidential_vm_enabled": {
+   "effect": "replace"
+  },
+  "confidential_vm_supported": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "disk_controller_type_nvme_enabled": {
+   "effect": "replace",
+   "since": "4.3.0"
+  },
+  "disk_types_not_allowed": {
+   "effect": "update"
+  },
+  "end_of_life_date": {
+   "effect": "update"
+  },
+  "eula": {
+   "effect": "replace"
+  },
+  "gallery_name": {
+   "effect": "replace"
+  },
+  "hibernation_enabled": {
+   "effect": "replace"
+  },
+  "hyper_v_generation": {
+   "effect": "replace"
+  },
+  "identifier": {
+   "effect": "update"
+  },
+  "identifier.offer": {
+   "effect": "replace"
+  },
+  "identifier.publisher": {
+   "effect": "replace"
+  },
+  "identifier.sku": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "max_recommended_memory_in_gb": {
+   "effect": "update"
+  },
+  "max_recommended_vcpu_count": {
+   "effect": "update"
+  },
+  "min_recommended_memory_in_gb": {
+   "effect": "update"
+  },
+  "min_recommended_vcpu_count": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "os_type": {
+   "effect": "replace"
+  },
+  "privacy_statement_uri": {
+   "effect": "replace"
+  },
+  "purchase_plan": {
+   "effect": "update"
+  },
+  "purchase_plan.name": {
+   "effect": "replace"
+  },
+  "purchase_plan.product": {
+   "effect": "replace"
+  },
+  "purchase_plan.publisher": {
+   "effect": "replace"
+  },
+  "release_note_uri": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "specialized": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "trusted_launch_enabled": {
+   "effect": "replace"
+  },
+  "trusted_launch_supported": {
+   "effect": "replace"
+  }
+ }
+}

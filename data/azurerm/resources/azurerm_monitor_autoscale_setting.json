@@ -1,0 +1,164 @@
+{
+ "name": "azurerm_monitor_autoscale_setting",
+ "properties": {
+  "capacity.default": {
+   "effect": "update"
+  },
+  "capacity.maximum": {
+   "effect": "update"
+  },
+  "capacity.minimum": {
+   "effect": "update"
+  },
+  "dimensions.name": {
+   "effect": "update"
+  },
+  "dimensions.operator": {
+   "effect": "update"
+  },
+  "dimensions.values": {
+   "effect": "update"
+  },
+  "email.custom_emails": {
+   "effect": "update"
+  },
+  "email.send_to_subscription_administrator": {
+   "effect": "update"
+  },
+  "email.send_to_subscription_co_administrator": {
+   "effect": "update"
+  },
+  "enabled": {
+   "effect": "update"
+  },
+  "fixed_date.end": {
+   "effect": "update"
+  },
+  "fixed_date.start": {
+   "effect": "update"
+  },
+  "fixed_date.timezone": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "metric_trigger.dimensions": {
+   "effect": "update"
+  },
+  "metric_trigger.divide_by_instance_count": {
+   "effect": "update"
+  },
+  "metric_trigger.metric_name": {
+   "effect": "update"
+  },
+  "metric_trigger.metric_namespace": {
+   "effect": "update"
+  },
+  "metric_trigger.metric_resource_id": {
+   "effect": "update"
+  },
+  "metric_trigger.operator": {
+   "effect": "update"
+  },
+  "metric_trigger.statistic": {
+   "effect": "update"
+  },
+  "metric_trigger.threshold": {
+   "effect": "update"
+  },
+  "metric_trigger.time_aggregation": {
+   "effect": "update"
+  },
+  "metric_trigger.time_grain": {
+   "effect": "update"
+  },
+  "metric_trigger.time_window": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "notification": {
+   "effect": "update"
+  },
+  "notification.email": {
+   "effect": "update"
+  },
+  "notification.webhook": {
+   "effect": "update"
+  },
+  "predictive": {
+   "effect": "update"
+  },
+  "predictive.look_ahead_time": {
+   "effect": "update"
+  },
+  "predictive.scale_mode": {
+   "effect": "update"
+  },
+  "profile": {
+   "effect": "update"
+  },
+  "profile.capacity": {
+   "effect": "update"
+  },
+  "profile.fixed_date": {
+   "effect": "update"
+  },
+  "profile.name": {
+   "effect": "update"
+  },
+  "profile.recurrence": {
+   "effect": "update"
+  },
+  "profile.rule": {
+   "effect": "update"
+  },
+  "recurrence.days": {
+   "effect": "update"
+  },
+  "recurrence.hours": {
+   "effect": "update"
+  },
+  "recurrence.minutes": {
+   "effect": "update"
+  },
+  "recurrence.timezone": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "rule.metric_trigger": {
+   "effect": "update"
+  },
+  "rule.scale_action": {
+   "effect": "update"
+  },
+  "scale_action.cooldown": {
+   "effect": "update"
+  },
+  "scale_action.direction": {
+   "effect": "update"
+  },
+  "scale_action.type": {
+   "effect": "update"
+  },
+  "scale_action.value": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "target_resource_id": {
+   "effect": "replace"
+  },
+  "webhook.properties": {
+   "effect": "update"
+  },
+  "webhook.service_uri": {
+   "effect": "update"
+  }
+ }
+}

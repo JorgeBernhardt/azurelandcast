@@ -1,0 +1,36 @@
+{
+ "name": "azurerm_data_factory_integration_runtime_azure",
+ "properties": {
+  "cleanup_enabled": {
+   "effect": "update"
+  },
+  "compute_type": {
+   "effect": "update"
+  },
+  "core_count": {
+   "effect": "update"
+  },
+  "data_factory_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "interactive_authoring_time_to_live_in_minutes": {
+   "effect": "update",
+   "since": "4.74.0"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "time_to_live_min": {
+   "effect": "update"
+  },
+  "virtual_network_enabled": {
+   "effect": "replace"
+  }
+ }
+}

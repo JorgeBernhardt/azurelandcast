@@ -1,0 +1,76 @@
+{
+ "name": "azurerm_point_to_site_vpn_gateway",
+ "properties": {
+  "connection_configuration": {
+   "effect": "update"
+  },
+  "connection_configuration.internet_security_enabled": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.61.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": true
+    }
+   ]
+  },
+  "connection_configuration.name": {
+   "effect": "update"
+  },
+  "connection_configuration.route": {
+   "effect": "update"
+  },
+  "connection_configuration.vpn_client_address_pool": {
+   "effect": "update"
+  },
+  "dns_servers": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "propagated_route_table.ids": {
+   "effect": "update"
+  },
+  "propagated_route_table.labels": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "route.associated_route_table_id": {
+   "effect": "update"
+  },
+  "route.inbound_route_map_id": {
+   "effect": "update"
+  },
+  "route.outbound_route_map_id": {
+   "effect": "update"
+  },
+  "route.propagated_route_table": {
+   "effect": "update"
+  },
+  "routing_preference_internet_enabled": {
+   "effect": "replace"
+  },
+  "scale_unit": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "virtual_hub_id": {
+   "effect": "replace"
+  },
+  "vpn_client_address_pool.address_prefixes": {
+   "effect": "update"
+  },
+  "vpn_server_configuration_id": {
+   "effect": "replace"
+  }
+ }
+}

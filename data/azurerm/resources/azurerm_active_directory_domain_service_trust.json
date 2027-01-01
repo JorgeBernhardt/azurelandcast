@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_active_directory_domain_service_trust",
+ "properties": {
+  "domain_service_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "password": {
+   "effect": "update"
+  },
+  "trusted_domain_dns_ips": {
+   "effect": "update"
+  },
+  "trusted_domain_fqdn": {
+   "effect": "update"
+  }
+ }
+}

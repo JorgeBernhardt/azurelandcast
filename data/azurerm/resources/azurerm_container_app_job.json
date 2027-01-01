@@ -1,0 +1,366 @@
+{
+ "name": "azurerm_container_app_job",
+ "properties": {
+  "authentication.secret_name": {
+   "effect": "update"
+  },
+  "authentication.trigger_parameter": {
+   "effect": "update"
+  },
+  "container.args": {
+   "effect": "update"
+  },
+  "container.command": {
+   "effect": "update"
+  },
+  "container.cpu": {
+   "effect": "update"
+  },
+  "container.env": {
+   "effect": "update"
+  },
+  "container.ephemeral_storage": {
+   "effect": "update"
+  },
+  "container.image": {
+   "effect": "update"
+  },
+  "container.liveness_probe": {
+   "effect": "update"
+  },
+  "container.memory": {
+   "effect": "update"
+  },
+  "container.name": {
+   "effect": "update"
+  },
+  "container.readiness_probe": {
+   "effect": "update"
+  },
+  "container.startup_probe": {
+   "effect": "update"
+  },
+  "container.volume_mounts": {
+   "effect": "update"
+  },
+  "container_app_environment_id": {
+   "effect": "replace"
+  },
+  "env.name": {
+   "effect": "update"
+  },
+  "env.secret_name": {
+   "effect": "update"
+  },
+  "env.value": {
+   "effect": "update"
+  },
+  "event_trigger_config": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "event_trigger_config.parallelism": {
+   "effect": "update"
+  },
+  "event_trigger_config.replica_completion_count": {
+   "effect": "update"
+  },
+  "event_trigger_config.scale": {
+   "effect": "update"
+  },
+  "header.name": {
+   "effect": "update"
+  },
+  "header.value": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "init_container.args": {
+   "effect": "update"
+  },
+  "init_container.command": {
+   "effect": "update"
+  },
+  "init_container.cpu": {
+   "effect": "update"
+  },
+  "init_container.env": {
+   "effect": "update"
+  },
+  "init_container.ephemeral_storage": {
+   "effect": "update"
+  },
+  "init_container.image": {
+   "effect": "update"
+  },
+  "init_container.memory": {
+   "effect": "update"
+  },
+  "init_container.name": {
+   "effect": "update"
+  },
+  "init_container.volume_mounts": {
+   "effect": "update"
+  },
+  "liveness_probe.failure_count_threshold": {
+   "effect": "update"
+  },
+  "liveness_probe.header": {
+   "effect": "update"
+  },
+  "liveness_probe.host": {
+   "effect": "update"
+  },
+  "liveness_probe.initial_delay": {
+   "effect": "update"
+  },
+  "liveness_probe.interval_seconds": {
+   "effect": "update"
+  },
+  "liveness_probe.path": {
+   "effect": "update"
+  },
+  "liveness_probe.port": {
+   "effect": "update"
+  },
+  "liveness_probe.termination_grace_period_seconds": {
+   "effect": "update",
+   "removed": "4.17.0"
+  },
+  "liveness_probe.timeout": {
+   "effect": "update"
+  },
+  "liveness_probe.transport": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "manual_trigger_config": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "manual_trigger_config.parallelism": {
+   "effect": "update"
+  },
+  "manual_trigger_config.replica_completion_count": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "readiness_probe.failure_count_threshold": {
+   "effect": "update"
+  },
+  "readiness_probe.header": {
+   "effect": "update"
+  },
+  "readiness_probe.host": {
+   "effect": "update"
+  },
+  "readiness_probe.initial_delay": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "readiness_probe.interval_seconds": {
+   "effect": "update"
+  },
+  "readiness_probe.path": {
+   "effect": "update"
+  },
+  "readiness_probe.port": {
+   "effect": "update"
+  },
+  "readiness_probe.success_count_threshold": {
+   "effect": "update"
+  },
+  "readiness_probe.timeout": {
+   "effect": "update"
+  },
+  "readiness_probe.transport": {
+   "effect": "update"
+  },
+  "registry": {
+   "effect": "update"
+  },
+  "registry.identity": {
+   "effect": "update"
+  },
+  "registry.password_secret_name": {
+   "effect": "update"
+  },
+  "registry.server": {
+   "effect": "update"
+  },
+  "registry.username": {
+   "effect": "update"
+  },
+  "replica_retry_limit": {
+   "effect": "update"
+  },
+  "replica_timeout_in_seconds": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "rules.authentication": {
+   "effect": "update"
+  },
+  "rules.custom_rule_type": {
+   "effect": "update"
+  },
+  "rules.identity_id": {
+   "effect": "update",
+   "since": "4.73.0"
+  },
+  "rules.metadata": {
+   "effect": "update"
+  },
+  "rules.name": {
+   "effect": "update"
+  },
+  "scale.max_executions": {
+   "effect": "update"
+  },
+  "scale.min_executions": {
+   "effect": "update"
+  },
+  "scale.polling_interval_in_seconds": {
+   "effect": "update"
+  },
+  "scale.rules": {
+   "effect": "update"
+  },
+  "schedule_trigger_config": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.54.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "schedule_trigger_config.cron_expression": {
+   "effect": "update"
+  },
+  "schedule_trigger_config.parallelism": {
+   "effect": "update"
+  },
+  "schedule_trigger_config.replica_completion_count": {
+   "effect": "update"
+  },
+  "secret": {
+   "effect": "update"
+  },
+  "secret.identity": {
+   "effect": "update"
+  },
+  "secret.key_vault_secret_id": {
+   "effect": "update"
+  },
+  "secret.name": {
+   "effect": "update"
+  },
+  "secret.value": {
+   "effect": "update"
+  },
+  "startup_probe.failure_count_threshold": {
+   "effect": "update"
+  },
+  "startup_probe.header": {
+   "effect": "update"
+  },
+  "startup_probe.host": {
+   "effect": "update"
+  },
+  "startup_probe.initial_delay": {
+   "effect": "update",
+   "since": "4.54.0"
+  },
+  "startup_probe.interval_seconds": {
+   "effect": "update"
+  },
+  "startup_probe.path": {
+   "effect": "update"
+  },
+  "startup_probe.port": {
+   "effect": "update"
+  },
+  "startup_probe.termination_grace_period_seconds": {
+   "effect": "update",
+   "removed": "4.17.0"
+  },
+  "startup_probe.timeout": {
+   "effect": "update"
+  },
+  "startup_probe.transport": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "template": {
+   "effect": "update"
+  },
+  "template.container": {
+   "effect": "update"
+  },
+  "template.init_container": {
+   "effect": "update"
+  },
+  "template.volume": {
+   "effect": "update"
+  },
+  "volume.mount_options": {
+   "effect": "update",
+   "since": "4.22.0"
+  },
+  "volume.name": {
+   "effect": "update"
+  },
+  "volume.storage_name": {
+   "effect": "update"
+  },
+  "volume.storage_type": {
+   "effect": "update"
+  },
+  "volume_mounts.name": {
+   "effect": "update"
+  },
+  "volume_mounts.path": {
+   "effect": "update"
+  },
+  "volume_mounts.sub_path": {
+   "effect": "update",
+   "since": "4.35.0"
+  },
+  "workload_profile_name": {
+   "effect": "update"
+  }
+ }
+}

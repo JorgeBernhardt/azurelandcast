@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_log_analytics_cluster_customer_managed_key",
+ "properties": {
+  "key_vault_key_id": {
+   "effect": "update"
+  },
+  "log_analytics_cluster_id": {
+   "effect": "replace"
+  }
+ }
+}

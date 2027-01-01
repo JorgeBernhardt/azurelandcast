@@ -1,0 +1,21 @@
+{
+ "name": "azurerm_cognitive_account_project_connection_entra_id",
+ "since": "5.14.0",
+ "properties": {
+  "category": {
+   "effect": "replace"
+  },
+  "cognitive_account_project_id": {
+   "effect": "replace"
+  },
+  "metadata": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "target": {
+   "effect": "update"
+  }
+ }
+}

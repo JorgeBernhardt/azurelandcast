@@ -1,0 +1,102 @@
+{
+ "name": "azurerm_mobile_network_service",
+ "properties": {
+  "guaranteed_bit_rate.downlink": {
+   "effect": "update"
+  },
+  "guaranteed_bit_rate.uplink": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "maximum_bit_rate.downlink": {
+   "effect": "update"
+  },
+  "maximum_bit_rate.uplink": {
+   "effect": "update"
+  },
+  "mobile_network_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "pcc_rule": {
+   "effect": "update"
+  },
+  "pcc_rule.name": {
+   "effect": "update"
+  },
+  "pcc_rule.precedence": {
+   "effect": "update"
+  },
+  "pcc_rule.qos_policy": {
+   "effect": "update"
+  },
+  "pcc_rule.service_data_flow_template": {
+   "effect": "update"
+  },
+  "pcc_rule.traffic_control_enabled": {
+   "effect": "update"
+  },
+  "qos_policy.allocation_and_retention_priority_level": {
+   "effect": "update"
+  },
+  "qos_policy.guaranteed_bit_rate": {
+   "effect": "update"
+  },
+  "qos_policy.maximum_bit_rate": {
+   "effect": "update"
+  },
+  "qos_policy.preemption_capability": {
+   "effect": "update"
+  },
+  "qos_policy.preemption_vulnerability": {
+   "effect": "update"
+  },
+  "qos_policy.qos_indicator": {
+   "effect": "update"
+  },
+  "service_data_flow_template.direction": {
+   "effect": "update"
+  },
+  "service_data_flow_template.name": {
+   "effect": "update"
+  },
+  "service_data_flow_template.ports": {
+   "effect": "update"
+  },
+  "service_data_flow_template.protocol": {
+   "effect": "update"
+  },
+  "service_data_flow_template.remote_ip_list": {
+   "effect": "update"
+  },
+  "service_precedence": {
+   "effect": "update"
+  },
+  "service_qos_policy": {
+   "effect": "update"
+  },
+  "service_qos_policy.allocation_and_retention_priority_level": {
+   "effect": "update"
+  },
+  "service_qos_policy.maximum_bit_rate": {
+   "effect": "update"
+  },
+  "service_qos_policy.preemption_capability": {
+   "effect": "update"
+  },
+  "service_qos_policy.preemption_vulnerability": {
+   "effect": "update"
+  },
+  "service_qos_policy.qos_indicator": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.57.0"
+}

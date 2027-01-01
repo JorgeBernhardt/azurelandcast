@@ -1,0 +1,196 @@
+{
+ "name": "azurerm_oracle_exadata_infrastructure",
+ "since": "4.6.0",
+ "properties": {
+  "compute_count": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "customer_contacts": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "database_server_type": {
+   "effect": "replace",
+   "since": "4.36.0"
+  },
+  "display_name": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "maintenance_window": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "maintenance_window.days_of_week": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "maintenance_window.hours_of_day": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "maintenance_window.lead_time_in_weeks": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "maintenance_window.months": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "maintenance_window.patching_mode": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "maintenance_window.preference": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "maintenance_window.weeks_of_month": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "name": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "resource_group_name": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "shape": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "storage_count": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  },
+  "storage_server_type": {
+   "effect": "replace",
+   "since": "4.36.0"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "zones": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.12.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": false
+    }
+   ]
+  }
+ }
+}

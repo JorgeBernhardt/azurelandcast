@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_storage_mover_target_endpoint",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  },
+  "storage_container_name": {
+   "effect": "replace"
+  },
+  "storage_mover_id": {
+   "effect": "replace"
+  }
+ }
+}

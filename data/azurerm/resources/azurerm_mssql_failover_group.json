@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_mssql_failover_group",
+ "properties": {
+  "databases": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "partner_server": {
+   "effect": "update"
+  },
+  "partner_server.id": {
+   "effect": "update"
+  },
+  "read_write_endpoint_failover_policy": {
+   "effect": "update"
+  },
+  "read_write_endpoint_failover_policy.grace_minutes": {
+   "effect": "update"
+  },
+  "read_write_endpoint_failover_policy.mode": {
+   "effect": "update"
+  },
+  "readonly_endpoint_failover_policy_enabled": {
+   "effect": "update"
+  },
+  "server_id": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

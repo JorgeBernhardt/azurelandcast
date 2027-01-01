@@ -1,0 +1,27 @@
+{
+ "name": "azurerm_mongo_cluster_user",
+ "since": "4.55.0",
+ "properties": {
+  "identity_provider_type": {
+   "effect": "replace"
+  },
+  "mongo_cluster_id": {
+   "effect": "replace"
+  },
+  "object_id": {
+   "effect": "replace"
+  },
+  "principal_type": {
+   "effect": "replace"
+  },
+  "role": {
+   "effect": "replace"
+  },
+  "role.database": {
+   "effect": "replace"
+  },
+  "role.name": {
+   "effect": "replace"
+  }
+ }
+}

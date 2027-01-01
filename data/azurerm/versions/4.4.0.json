@@ -1,0 +1,22 @@
+{
+ "version": "4.4.0",
+ "newResources": [],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_site_recovery_replicated_vm",
+   "property": "target_virtual_machine_size",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_storage_blob",
+   "property": "source",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  }
+ ]
+}

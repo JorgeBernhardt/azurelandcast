@@ -1,0 +1,83 @@
+{
+ "name": "azurerm_healthcare_fhir_service",
+ "properties": {
+  "access_policy_object_ids": {
+   "effect": "update"
+  },
+  "authentication": {
+   "effect": "update"
+  },
+  "authentication.audience": {
+   "effect": "update"
+  },
+  "authentication.authority": {
+   "effect": "update"
+  },
+  "authentication.smart_proxy_enabled": {
+   "effect": "update"
+  },
+  "configuration_export_storage_account_name": {
+   "effect": "update"
+  },
+  "container_registry_login_server_url": {
+   "effect": "update"
+  },
+  "cors": {
+   "effect": "update"
+  },
+  "cors.allowed_headers": {
+   "effect": "update"
+  },
+  "cors.allowed_methods": {
+   "effect": "update"
+  },
+  "cors.allowed_origins": {
+   "effect": "update"
+  },
+  "cors.credentials_allowed": {
+   "effect": "update"
+  },
+  "cors.max_age_in_seconds": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "kind": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "oci_artifact": {
+   "effect": "update"
+  },
+  "oci_artifact.digest": {
+   "effect": "update"
+  },
+  "oci_artifact.image_name": {
+   "effect": "update"
+  },
+  "oci_artifact.login_server": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "replace"
+  }
+ }
+}

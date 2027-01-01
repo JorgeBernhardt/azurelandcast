@@ -1,0 +1,60 @@
+{
+ "version": "4.11.0",
+ "newResources": [
+  "azurerm_eventgrid_namespace"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_arc_machine",
+   "property": "identity",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_arc_machine",
+   "property": "tags",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_arc_machine",
+   "property": "type",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_network_watcher_flow_log",
+   "property": "target_resource_id",
+   "to": "replace"
+  }
+ ],
+ "removed": [
+  {
+   "resource": "azurerm_monitor_aad_diagnostic_setting",
+   "property": "enabled_log.retention_policy",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_monitor_aad_diagnostic_setting",
+   "property": "retention_policy.days",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_monitor_aad_diagnostic_setting",
+   "property": "retention_policy.enabled",
+   "from": "update"
+  },
+  {
+   "resource": "azurerm_network_watcher_flow_log",
+   "property": "network_security_group_id",
+   "from": "replace"
+  }
+ ],
+ "changed": [
+  {
+   "resource": "azurerm_virtual_network_gateway",
+   "property": "ip_configuration",
+   "from": "update",
+   "to": "replace",
+   "confirmed": false
+  }
+ ]
+}

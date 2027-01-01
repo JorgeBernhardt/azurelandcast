@@ -1,0 +1,76 @@
+{
+ "name": "azurerm_cdn_frontdoor_security_policy",
+ "properties": {
+  "association.domain": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.46.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "association.patterns_to_match": {
+   "effect": "replace"
+  },
+  "cdn_frontdoor_profile_id": {
+   "effect": "replace"
+  },
+  "domain.active": {
+   "effect": "update",
+   "removed": "4.71.0"
+  },
+  "domain.cdn_frontdoor_domain_id": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.46.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "firewall.association": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.46.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "firewall.cdn_frontdoor_firewall_policy_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "security_policies": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.46.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "security_policies.firewall": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.46.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  }
+ }
+}

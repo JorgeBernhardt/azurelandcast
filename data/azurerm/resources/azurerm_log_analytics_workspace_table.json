@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_log_analytics_workspace_table",
+ "properties": {
+  "name": {
+   "effect": "update"
+  },
+  "plan": {
+   "effect": "update"
+  },
+  "retention_in_days": {
+   "effect": "update"
+  },
+  "total_retention_in_days": {
+   "effect": "update"
+  },
+  "workspace_id": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_storage_sync_group",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "storage_sync_id": {
+   "effect": "replace"
+  }
+ }
+}

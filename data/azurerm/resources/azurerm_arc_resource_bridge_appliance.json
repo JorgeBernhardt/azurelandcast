@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_arc_resource_bridge_appliance",
+ "properties": {
+  "distro": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "replace"
+  },
+  "identity.type": {
+   "effect": "replace"
+  },
+  "infrastructure_provider": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "public_key_base64": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "name": "azurerm_iothub_file_upload",
+ "properties": {
+  "authentication_type": {
+   "effect": "update"
+  },
+  "connection_string": {
+   "effect": "update"
+  },
+  "container_name": {
+   "effect": "update"
+  },
+  "default_ttl": {
+   "effect": "update"
+  },
+  "identity_id": {
+   "effect": "update"
+  },
+  "iothub_id": {
+   "effect": "replace"
+  },
+  "lock_duration": {
+   "effect": "update"
+  },
+  "max_delivery_count": {
+   "effect": "update"
+  },
+  "notifications_enabled": {
+   "effect": "update"
+  },
+  "sas_ttl": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "name": "azurerm_bot_channel_sms",
+ "properties": {
+  "bot_name": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "phone_number": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "sms_channel_account_security_id": {
+   "effect": "update"
+  },
+  "sms_channel_auth_token": {
+   "effect": "update"
+  }
+ }
+}

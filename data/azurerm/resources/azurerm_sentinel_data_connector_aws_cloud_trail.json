@@ -1,0 +1,14 @@
+{
+ "name": "azurerm_sentinel_data_connector_aws_cloud_trail",
+ "properties": {
+  "aws_role_arn": {
+   "effect": "update"
+  },
+  "log_analytics_workspace_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  }
+ }
+}

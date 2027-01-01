@@ -1,0 +1,122 @@
+{
+ "name": "azurerm_storage_management_policy",
+ "properties": {
+  "actions.base_blob": {
+   "effect": "update"
+  },
+  "actions.snapshot": {
+   "effect": "update"
+  },
+  "actions.version": {
+   "effect": "update"
+  },
+  "base_blob.auto_tier_to_hot_from_cool_enabled": {
+   "effect": "update"
+  },
+  "base_blob.delete_after_days_since_creation_greater_than": {
+   "effect": "update"
+  },
+  "base_blob.delete_after_days_since_last_access_time_greater_than": {
+   "effect": "update"
+  },
+  "base_blob.delete_after_days_since_modification_greater_than": {
+   "effect": "update"
+  },
+  "base_blob.tier_to_archive_after_days_since_creation_greater_than": {
+   "effect": "update"
+  },
+  "base_blob.tier_to_archive_after_days_since_last_access_time_greater_than": {
+   "effect": "update"
+  },
+  "base_blob.tier_to_archive_after_days_since_last_tier_change_greater_than": {
+   "effect": "update"
+  },
+  "base_blob.tier_to_archive_after_days_since_modification_greater_than": {
+   "effect": "update"
+  },
+  "base_blob.tier_to_cold_after_days_since_creation_greater_than": {
+   "effect": "update"
+  },
+  "base_blob.tier_to_cold_after_days_since_last_access_time_greater_than": {
+   "effect": "update"
+  },
+  "base_blob.tier_to_cold_after_days_since_modification_greater_than": {
+   "effect": "update"
+  },
+  "base_blob.tier_to_cool_after_days_since_creation_greater_than": {
+   "effect": "update"
+  },
+  "base_blob.tier_to_cool_after_days_since_last_access_time_greater_than": {
+   "effect": "update"
+  },
+  "base_blob.tier_to_cool_after_days_since_modification_greater_than": {
+   "effect": "update"
+  },
+  "filters.blob_types": {
+   "effect": "update"
+  },
+  "filters.match_blob_index_tag": {
+   "effect": "update"
+  },
+  "filters.prefix_match": {
+   "effect": "update"
+  },
+  "match_blob_index_tag.name": {
+   "effect": "update"
+  },
+  "match_blob_index_tag.operation": {
+   "effect": "update"
+  },
+  "match_blob_index_tag.value": {
+   "effect": "update"
+  },
+  "rule": {
+   "effect": "update"
+  },
+  "rule.actions": {
+   "effect": "update"
+  },
+  "rule.enabled": {
+   "effect": "update"
+  },
+  "rule.filters": {
+   "effect": "update"
+  },
+  "rule.name": {
+   "effect": "update"
+  },
+  "snapshot.change_tier_to_archive_after_days_since_creation": {
+   "effect": "update"
+  },
+  "snapshot.change_tier_to_cool_after_days_since_creation": {
+   "effect": "update"
+  },
+  "snapshot.delete_after_days_since_creation_greater_than": {
+   "effect": "update"
+  },
+  "snapshot.tier_to_archive_after_days_since_last_tier_change_greater_than": {
+   "effect": "update"
+  },
+  "snapshot.tier_to_cold_after_days_since_creation_greater_than": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  },
+  "version.change_tier_to_archive_after_days_since_creation": {
+   "effect": "update"
+  },
+  "version.change_tier_to_cool_after_days_since_creation": {
+   "effect": "update"
+  },
+  "version.delete_after_days_since_creation": {
+   "effect": "update"
+  },
+  "version.tier_to_archive_after_days_since_last_tier_change_greater_than": {
+   "effect": "update"
+  },
+  "version.tier_to_cold_after_days_since_creation_greater_than": {
+   "effect": "update"
+  }
+ }
+}

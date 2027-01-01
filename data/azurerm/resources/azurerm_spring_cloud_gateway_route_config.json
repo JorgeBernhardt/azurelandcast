@@ -1,0 +1,62 @@
+{
+ "name": "azurerm_spring_cloud_gateway_route_config",
+ "properties": {
+  "filters": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "open_api": {
+   "effect": "update"
+  },
+  "open_api.uri": {
+   "effect": "update"
+  },
+  "predicates": {
+   "effect": "update"
+  },
+  "protocol": {
+   "effect": "update"
+  },
+  "route": {
+   "effect": "update"
+  },
+  "route.classification_tags": {
+   "effect": "update"
+  },
+  "route.description": {
+   "effect": "update"
+  },
+  "route.filters": {
+   "effect": "update"
+  },
+  "route.order": {
+   "effect": "update"
+  },
+  "route.predicates": {
+   "effect": "update"
+  },
+  "route.sso_validation_enabled": {
+   "effect": "update"
+  },
+  "route.title": {
+   "effect": "update"
+  },
+  "route.token_relay": {
+   "effect": "update"
+  },
+  "route.uri": {
+   "effect": "update"
+  },
+  "spring_cloud_app_id": {
+   "effect": "update"
+  },
+  "spring_cloud_gateway_id": {
+   "effect": "replace"
+  },
+  "sso_validation_enabled": {
+   "effect": "update"
+  }
+ }
+}

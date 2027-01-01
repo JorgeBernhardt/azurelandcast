@@ -1,0 +1,45 @@
+{
+ "version": "4.19.0",
+ "newResources": [
+  "azurerm_ai_foundry",
+  "azurerm_ai_foundry_project",
+  "azurerm_mssql_job_step",
+  "azurerm_netapp_volume_group_oracle",
+  "azurerm_virtual_machine_scale_set_standby_pool"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_app_configuration",
+   "property": "data_plane_proxy_authentication_mode",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_app_configuration",
+   "property": "data_plane_proxy_private_link_delegation_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_container_app",
+   "property": "ingress.client_certificate_mode",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_express_route_circuit",
+   "property": "rate_limiting_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_mssql_managed_instance_failover_group",
+   "property": "secondary_type",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_service_plan",
+   "property": "premium_plan_auto_scale_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}

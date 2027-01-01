@@ -1,0 +1,41 @@
+{
+ "name": "azurerm_spring_cloud_app_dynamics_application_performance_monitoring",
+ "properties": {
+  "agent_account_access_key": {
+   "effect": "update"
+  },
+  "agent_account_name": {
+   "effect": "update"
+  },
+  "agent_application_name": {
+   "effect": "update"
+  },
+  "agent_node_name": {
+   "effect": "update"
+  },
+  "agent_tier_name": {
+   "effect": "update"
+  },
+  "agent_unique_host_id": {
+   "effect": "update"
+  },
+  "controller_host_name": {
+   "effect": "update"
+  },
+  "controller_port": {
+   "effect": "update"
+  },
+  "controller_ssl_enabled": {
+   "effect": "update"
+  },
+  "globally_enabled": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "spring_cloud_service_id": {
+   "effect": "replace"
+  }
+ }
+}

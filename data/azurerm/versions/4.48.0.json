@@ -1,0 +1,55 @@
+{
+ "version": "4.48.0",
+ "newResources": [
+  "azurerm_oracle_autonomous_database_clone_from_backup",
+  "azurerm_oracle_autonomous_database_clone_from_database"
+ ],
+ "removedResources": [],
+ "added": [
+  {
+   "resource": "azurerm_kubernetes_cluster",
+   "property": "ai_toolchain_operator_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "resilient_vm_creation_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_linux_virtual_machine_scale_set",
+   "property": "resilient_vm_deletion_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_notification_hub_namespace",
+   "property": "replication_region",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_notification_hub_namespace",
+   "property": "zone_redundancy_enabled",
+   "to": "replace"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "resilient_vm_creation_enabled",
+   "to": "update"
+  },
+  {
+   "resource": "azurerm_windows_virtual_machine_scale_set",
+   "property": "resilient_vm_deletion_enabled",
+   "to": "update"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "resource": "azurerm_network_watcher_flow_log",
+   "property": "target_resource_id",
+   "from": "replace",
+   "to": "update",
+   "confirmed": true
+  }
+ ]
+}

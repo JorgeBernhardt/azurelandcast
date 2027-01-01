@@ -1,0 +1,15 @@
+{
+ "name": "azurerm_storage_account_static_website",
+ "since": "4.9.0",
+ "properties": {
+  "error_404_document": {
+   "effect": "update"
+  },
+  "index_document": {
+   "effect": "update"
+  },
+  "storage_account_id": {
+   "effect": "replace"
+  }
+ }
+}

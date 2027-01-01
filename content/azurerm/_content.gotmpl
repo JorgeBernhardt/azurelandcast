@@ -1,0 +1,8 @@
+{{ $data := resources.Get "azurerm/pages.json" | transform.Unmarshal }}
+{{ range $data.pages }}
+  {{ $.AddPage (dict
+    "path" .slug
+    "title" .name
+    "params" (dict "description" (printf "Which %s properties replace the resource when you change them, and how that changed between azurerm versions." .name))
+  ) }}
+{{ end }}

@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_network_profile",
+ "properties": {
+  "container_network_interface": {
+   "effect": "update"
+  },
+  "container_network_interface.ip_configuration": {
+   "effect": "update"
+  },
+  "container_network_interface.name": {
+   "effect": "update"
+  },
+  "ip_configuration.name": {
+   "effect": "update"
+  },
+  "ip_configuration.subnet_id": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}

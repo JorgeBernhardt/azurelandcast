@@ -1,0 +1,45 @@
+{
+ "name": "azurerm_subscription_cost_management_export",
+ "properties": {
+  "active": {
+   "effect": "update"
+  },
+  "export_data_options": {
+   "effect": "update"
+  },
+  "export_data_options.time_frame": {
+   "effect": "update"
+  },
+  "export_data_options.type": {
+   "effect": "update"
+  },
+  "export_data_storage_location": {
+   "effect": "update"
+  },
+  "export_data_storage_location.container_id": {
+   "effect": "replace"
+  },
+  "export_data_storage_location.root_folder_path": {
+   "effect": "replace"
+  },
+  "file_format": {
+   "effect": "update",
+   "since": "4.15.0"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "recurrence_period_end_date": {
+   "effect": "update"
+  },
+  "recurrence_period_start_date": {
+   "effect": "update"
+  },
+  "recurrence_type": {
+   "effect": "update"
+  },
+  "subscription_id": {
+   "effect": "replace"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "name": "azurerm_mobile_network_sim",
+ "properties": {
+  "authentication_key": {
+   "effect": "update"
+  },
+  "device_type": {
+   "effect": "update"
+  },
+  "integrated_circuit_card_identifier": {
+   "effect": "replace"
+  },
+  "international_mobile_subscriber_identity": {
+   "effect": "replace"
+  },
+  "mobile_network_sim_group_id": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "operator_key_code": {
+   "effect": "update"
+  },
+  "sim_policy_id": {
+   "effect": "update"
+  },
+  "static_ip_configuration": {
+   "effect": "update"
+  },
+  "static_ip_configuration.attached_data_network_id": {
+   "effect": "update"
+  },
+  "static_ip_configuration.slice_id": {
+   "effect": "update"
+  },
+  "static_ip_configuration.static_ipv4_address": {
+   "effect": "update"
+  }
+ },
+ "removed": "4.57.0"
+}

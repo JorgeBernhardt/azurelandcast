@@ -1,0 +1,17 @@
+{
+ "name": "azurerm_spring_cloud_custom_domain",
+ "properties": {
+  "certificate_name": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "spring_cloud_app_id": {
+   "effect": "replace"
+  },
+  "thumbprint": {
+   "effect": "replace"
+  }
+ }
+}

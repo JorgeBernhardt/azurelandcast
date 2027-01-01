@@ -1,0 +1,50 @@
+{
+ "name": "azurerm_network_manager_admin_rule",
+ "properties": {
+  "action": {
+   "effect": "update"
+  },
+  "admin_rule_collection_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "destination": {
+   "effect": "update"
+  },
+  "destination.address_prefix": {
+   "effect": "update"
+  },
+  "destination.address_prefix_type": {
+   "effect": "update"
+  },
+  "destination_port_ranges": {
+   "effect": "update"
+  },
+  "direction": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "priority": {
+   "effect": "update"
+  },
+  "protocol": {
+   "effect": "update"
+  },
+  "source": {
+   "effect": "update"
+  },
+  "source.address_prefix": {
+   "effect": "update"
+  },
+  "source.address_prefix_type": {
+   "effect": "update"
+  },
+  "source_port_ranges": {
+   "effect": "update"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_data_share",
+ "properties": {
+  "account_id": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "kind": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "snapshot_schedule": {
+   "effect": "update"
+  },
+  "snapshot_schedule.name": {
+   "effect": "update"
+  },
+  "snapshot_schedule.recurrence": {
+   "effect": "update"
+  },
+  "snapshot_schedule.start_time": {
+   "effect": "update"
+  },
+  "terms": {
+   "effect": "update"
+  }
+ }
+}

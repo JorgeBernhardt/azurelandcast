@@ -1,0 +1,32 @@
+{
+ "name": "azurerm_dev_test_policy",
+ "properties": {
+  "description": {
+   "effect": "update"
+  },
+  "evaluator_type": {
+   "effect": "replace"
+  },
+  "fact_data": {
+   "effect": "update"
+  },
+  "lab_name": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "policy_set_name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "threshold": {
+   "effect": "update"
+  }
+ }
+}

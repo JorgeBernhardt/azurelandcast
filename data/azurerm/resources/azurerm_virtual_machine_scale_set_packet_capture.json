@@ -1,0 +1,59 @@
+{
+ "name": "azurerm_virtual_machine_scale_set_packet_capture",
+ "properties": {
+  "filter": {
+   "effect": "replace"
+  },
+  "filter.local_ip_address": {
+   "effect": "replace"
+  },
+  "filter.local_port": {
+   "effect": "replace"
+  },
+  "filter.protocol": {
+   "effect": "replace"
+  },
+  "filter.remote_ip_address": {
+   "effect": "replace"
+  },
+  "filter.remote_port": {
+   "effect": "replace"
+  },
+  "machine_scope": {
+   "effect": "replace"
+  },
+  "machine_scope.exclude_instance_ids": {
+   "effect": "replace"
+  },
+  "machine_scope.include_instance_ids": {
+   "effect": "replace"
+  },
+  "maximum_bytes_per_packet": {
+   "effect": "replace"
+  },
+  "maximum_bytes_per_session": {
+   "effect": "replace"
+  },
+  "maximum_capture_duration_in_seconds": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_watcher_id": {
+   "effect": "replace"
+  },
+  "storage_location": {
+   "effect": "replace"
+  },
+  "storage_location.file_path": {
+   "effect": "update"
+  },
+  "storage_location.storage_account_id": {
+   "effect": "update"
+  },
+  "virtual_machine_scale_set_id": {
+   "effect": "replace"
+  }
+ }
+}

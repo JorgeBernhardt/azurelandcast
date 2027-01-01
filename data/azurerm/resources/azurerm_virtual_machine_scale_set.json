@@ -1,0 +1,329 @@
+{
+ "name": "azurerm_virtual_machine_scale_set",
+ "properties": {
+  "additional_unattend_config.component": {
+   "effect": "update"
+  },
+  "additional_unattend_config.content": {
+   "effect": "update"
+  },
+  "additional_unattend_config.pass": {
+   "effect": "update"
+  },
+  "additional_unattend_config.setting_name": {
+   "effect": "update"
+  },
+  "automatic_os_upgrade": {
+   "effect": "update"
+  },
+  "boot_diagnostics": {
+   "effect": "update"
+  },
+  "boot_diagnostics.enabled": {
+   "effect": "update"
+  },
+  "boot_diagnostics.storage_uri": {
+   "effect": "update"
+  },
+  "dns_settings.dns_servers": {
+   "effect": "update"
+  },
+  "eviction_policy": {
+   "effect": "replace"
+  },
+  "extension": {
+   "effect": "update"
+  },
+  "extension.auto_upgrade_minor_version": {
+   "effect": "update"
+  },
+  "extension.name": {
+   "effect": "update"
+  },
+  "extension.protected_settings": {
+   "effect": "update"
+  },
+  "extension.provision_after_extensions": {
+   "effect": "update"
+  },
+  "extension.publisher": {
+   "effect": "update"
+  },
+  "extension.settings": {
+   "effect": "update"
+  },
+  "extension.type": {
+   "effect": "update"
+  },
+  "extension.type_handler_version": {
+   "effect": "update"
+  },
+  "health_probe_id": {
+   "effect": "update"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "ip_configuration.application_gateway_backend_address_pool_ids": {
+   "effect": "update"
+  },
+  "ip_configuration.application_security_group_ids": {
+   "effect": "update"
+  },
+  "ip_configuration.load_balancer_backend_address_pool_ids": {
+   "effect": "update"
+  },
+  "ip_configuration.load_balancer_inbound_nat_rules_ids": {
+   "effect": "update"
+  },
+  "ip_configuration.name": {
+   "effect": "update"
+  },
+  "ip_configuration.primary": {
+   "effect": "update"
+  },
+  "ip_configuration.public_ip_address_configuration": {
+   "effect": "update"
+  },
+  "ip_configuration.subnet_id": {
+   "effect": "update"
+  },
+  "license_type": {
+   "effect": "update"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "network_profile": {
+   "effect": "update"
+  },
+  "network_profile.accelerated_networking": {
+   "effect": "update"
+  },
+  "network_profile.dns_settings": {
+   "effect": "update"
+  },
+  "network_profile.ip_configuration": {
+   "effect": "update"
+  },
+  "network_profile.ip_forwarding": {
+   "effect": "update"
+  },
+  "network_profile.name": {
+   "effect": "update"
+  },
+  "network_profile.network_security_group_id": {
+   "effect": "update"
+  },
+  "network_profile.primary": {
+   "effect": "update"
+  },
+  "os_profile": {
+   "effect": "update"
+  },
+  "os_profile.admin_password": {
+   "effect": "update"
+  },
+  "os_profile.admin_username": {
+   "effect": "update"
+  },
+  "os_profile.computer_name_prefix": {
+   "effect": "replace"
+  },
+  "os_profile.custom_data": {
+   "effect": "update"
+  },
+  "os_profile_linux_config": {
+   "effect": "update"
+  },
+  "os_profile_linux_config.disable_password_authentication": {
+   "effect": "replace"
+  },
+  "os_profile_linux_config.ssh_keys": {
+   "effect": "update"
+  },
+  "os_profile_secrets": {
+   "effect": "update"
+  },
+  "os_profile_secrets.source_vault_id": {
+   "effect": "update"
+  },
+  "os_profile_secrets.vault_certificates": {
+   "effect": "update"
+  },
+  "os_profile_windows_config": {
+   "effect": "update"
+  },
+  "os_profile_windows_config.additional_unattend_config": {
+   "effect": "update"
+  },
+  "os_profile_windows_config.enable_automatic_upgrades": {
+   "effect": "update"
+  },
+  "os_profile_windows_config.provision_vm_agent": {
+   "effect": "update"
+  },
+  "os_profile_windows_config.winrm": {
+   "effect": "update"
+  },
+  "overprovision": {
+   "effect": "update"
+  },
+  "plan": {
+   "effect": "update"
+  },
+  "plan.name": {
+   "effect": "update"
+  },
+  "plan.product": {
+   "effect": "update"
+  },
+  "plan.publisher": {
+   "effect": "update"
+  },
+  "priority": {
+   "effect": "replace"
+  },
+  "proximity_placement_group_id": {
+   "effect": "replace"
+  },
+  "public_ip_address_configuration.domain_name_label": {
+   "effect": "update"
+  },
+  "public_ip_address_configuration.idle_timeout": {
+   "effect": "update"
+  },
+  "public_ip_address_configuration.name": {
+   "effect": "update"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "rolling_upgrade_policy": {
+   "effect": "update"
+  },
+  "rolling_upgrade_policy.max_batch_instance_percent": {
+   "effect": "update"
+  },
+  "rolling_upgrade_policy.max_unhealthy_instance_percent": {
+   "effect": "update"
+  },
+  "rolling_upgrade_policy.max_unhealthy_upgraded_instance_percent": {
+   "effect": "update"
+  },
+  "rolling_upgrade_policy.pause_time_between_batches": {
+   "effect": "update"
+  },
+  "single_placement_group": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "update"
+  },
+  "sku.capacity": {
+   "effect": "update"
+  },
+  "sku.name": {
+   "effect": "update"
+  },
+  "sku.tier": {
+   "effect": "update"
+  },
+  "ssh_keys.key_data": {
+   "effect": "update"
+  },
+  "ssh_keys.path": {
+   "effect": "update"
+  },
+  "storage_profile_data_disk": {
+   "effect": "update"
+  },
+  "storage_profile_data_disk.caching": {
+   "effect": "update"
+  },
+  "storage_profile_data_disk.create_option": {
+   "effect": "update"
+  },
+  "storage_profile_data_disk.disk_size_gb": {
+   "effect": "update"
+  },
+  "storage_profile_data_disk.lun": {
+   "effect": "update"
+  },
+  "storage_profile_data_disk.managed_disk_type": {
+   "effect": "update"
+  },
+  "storage_profile_image_reference": {
+   "effect": "update"
+  },
+  "storage_profile_image_reference.id": {
+   "effect": "update"
+  },
+  "storage_profile_image_reference.offer": {
+   "effect": "update"
+  },
+  "storage_profile_image_reference.publisher": {
+   "effect": "update"
+  },
+  "storage_profile_image_reference.sku": {
+   "effect": "update"
+  },
+  "storage_profile_image_reference.version": {
+   "effect": "update"
+  },
+  "storage_profile_os_disk": {
+   "effect": "update"
+  },
+  "storage_profile_os_disk.caching": {
+   "effect": "update"
+  },
+  "storage_profile_os_disk.create_option": {
+   "effect": "update"
+  },
+  "storage_profile_os_disk.image": {
+   "effect": "update"
+  },
+  "storage_profile_os_disk.managed_disk_type": {
+   "effect": "update"
+  },
+  "storage_profile_os_disk.name": {
+   "effect": "update"
+  },
+  "storage_profile_os_disk.os_type": {
+   "effect": "update"
+  },
+  "storage_profile_os_disk.vhd_containers": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "upgrade_policy_mode": {
+   "effect": "update"
+  },
+  "vault_certificates.certificate_store": {
+   "effect": "update"
+  },
+  "vault_certificates.certificate_url": {
+   "effect": "update"
+  },
+  "winrm.certificate_url": {
+   "effect": "update"
+  },
+  "winrm.protocol": {
+   "effect": "update"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

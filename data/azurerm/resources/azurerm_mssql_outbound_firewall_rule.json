@@ -1,0 +1,11 @@
+{
+ "name": "azurerm_mssql_outbound_firewall_rule",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "server_id": {
+   "effect": "replace"
+  }
+ }
+}

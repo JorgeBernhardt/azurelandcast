@@ -1,0 +1,20 @@
+{
+ "name": "azurerm_container_registry_scope_map",
+ "properties": {
+  "actions": {
+   "effect": "update"
+  },
+  "container_registry_name": {
+   "effect": "replace"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  }
+ }
+}

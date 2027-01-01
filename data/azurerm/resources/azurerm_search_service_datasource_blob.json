@@ -1,0 +1,45 @@
+{
+ "name": "azurerm_search_service_datasource_blob",
+ "since": "5.15.0",
+ "properties": {
+  "connection_string_wo": {
+   "effect": "update"
+  },
+  "connection_string_wo_version": {
+   "effect": "update"
+  },
+  "container_name": {
+   "effect": "update"
+  },
+  "container_query": {
+   "effect": "update"
+  },
+  "description": {
+   "effect": "update"
+  },
+  "encryption_key": {
+   "effect": "replace"
+  },
+  "encryption_key.client_id": {
+   "effect": "update"
+  },
+  "encryption_key.client_secret": {
+   "effect": "update"
+  },
+  "encryption_key.key_vault_key_id": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "search_service_endpoint": {
+   "effect": "replace"
+  },
+  "soft_delete_column_name": {
+   "effect": "update"
+  },
+  "soft_delete_marker_value": {
+   "effect": "update"
+  }
+ }
+}

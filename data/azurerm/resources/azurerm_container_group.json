@@ -1,0 +1,289 @@
+{
+ "name": "azurerm_container_group",
+ "properties": {
+  "container": {
+   "effect": "replace"
+  },
+  "container.commands": {
+   "effect": "replace"
+  },
+  "container.cpu": {
+   "effect": "replace"
+  },
+  "container.cpu_limit": {
+   "effect": "update"
+  },
+  "container.environment_variables": {
+   "effect": "replace"
+  },
+  "container.image": {
+   "effect": "replace"
+  },
+  "container.liveness_probe": {
+   "effect": "replace"
+  },
+  "container.memory": {
+   "effect": "replace"
+  },
+  "container.memory_limit": {
+   "effect": "update"
+  },
+  "container.name": {
+   "effect": "replace"
+  },
+  "container.ports": {
+   "effect": "replace"
+  },
+  "container.readiness_probe": {
+   "effect": "replace"
+  },
+  "container.secure_environment_variables": {
+   "effect": "replace"
+  },
+  "container.security": {
+   "effect": "replace"
+  },
+  "container.volume": {
+   "effect": "replace"
+  },
+  "diagnostics": {
+   "effect": "replace"
+  },
+  "diagnostics.log_analytics": {
+   "effect": "replace"
+  },
+  "dns_config": {
+   "effect": "replace"
+  },
+  "dns_config.nameservers": {
+   "effect": "replace"
+  },
+  "dns_config.options": {
+   "effect": "replace"
+  },
+  "dns_config.search_domains": {
+   "effect": "replace"
+  },
+  "dns_name_label": {
+   "effect": "replace"
+  },
+  "dns_name_label_reuse_policy": {
+   "effect": "replace",
+   "changes": [
+    {
+     "version": "4.24.0",
+     "from": "update",
+     "to": "replace",
+     "confirmed": true
+    }
+   ]
+  },
+  "exposed_port": {
+   "effect": "replace"
+  },
+  "exposed_port.port": {
+   "effect": "replace"
+  },
+  "exposed_port.protocol": {
+   "effect": "replace"
+  },
+  "git_repo.directory": {
+   "effect": "replace"
+  },
+  "git_repo.revision": {
+   "effect": "replace"
+  },
+  "git_repo.url": {
+   "effect": "replace"
+  },
+  "http_get.http_headers": {
+   "effect": "replace"
+  },
+  "http_get.path": {
+   "effect": "replace"
+  },
+  "http_get.port": {
+   "effect": "replace"
+  },
+  "http_get.scheme": {
+   "effect": "replace"
+  },
+  "identity": {
+   "effect": "update"
+  },
+  "identity.identity_ids": {
+   "effect": "update"
+  },
+  "identity.type": {
+   "effect": "update"
+  },
+  "image_registry_credential": {
+   "effect": "replace"
+  },
+  "image_registry_credential.password": {
+   "effect": "replace"
+  },
+  "image_registry_credential.server": {
+   "effect": "replace"
+  },
+  "image_registry_credential.user_assigned_identity_id": {
+   "effect": "replace"
+  },
+  "image_registry_credential.username": {
+   "effect": "replace"
+  },
+  "init_container": {
+   "effect": "replace"
+  },
+  "init_container.commands": {
+   "effect": "replace"
+  },
+  "init_container.environment_variables": {
+   "effect": "replace"
+  },
+  "init_container.image": {
+   "effect": "replace"
+  },
+  "init_container.name": {
+   "effect": "replace"
+  },
+  "init_container.secure_environment_variables": {
+   "effect": "replace"
+  },
+  "init_container.security": {
+   "effect": "replace"
+  },
+  "init_container.volume": {
+   "effect": "replace"
+  },
+  "ip_address_type": {
+   "effect": "replace"
+  },
+  "key_vault_key_id": {
+   "effect": "replace"
+  },
+  "key_vault_user_assigned_identity_id": {
+   "effect": "update"
+  },
+  "liveness_probe.exec": {
+   "effect": "replace"
+  },
+  "liveness_probe.failure_threshold": {
+   "effect": "replace"
+  },
+  "liveness_probe.http_get": {
+   "effect": "replace"
+  },
+  "liveness_probe.initial_delay_seconds": {
+   "effect": "replace"
+  },
+  "liveness_probe.period_seconds": {
+   "effect": "replace"
+  },
+  "liveness_probe.success_threshold": {
+   "effect": "replace"
+  },
+  "liveness_probe.timeout_seconds": {
+   "effect": "replace"
+  },
+  "location": {
+   "effect": "replace"
+  },
+  "log_analytics.log_type": {
+   "effect": "replace"
+  },
+  "log_analytics.metadata": {
+   "effect": "replace"
+  },
+  "log_analytics.workspace_id": {
+   "effect": "replace"
+  },
+  "log_analytics.workspace_key": {
+   "effect": "replace"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "os_type": {
+   "effect": "replace"
+  },
+  "ports.port": {
+   "effect": "replace"
+  },
+  "ports.protocol": {
+   "effect": "replace"
+  },
+  "priority": {
+   "effect": "replace"
+  },
+  "readiness_probe.exec": {
+   "effect": "replace"
+  },
+  "readiness_probe.failure_threshold": {
+   "effect": "replace"
+  },
+  "readiness_probe.http_get": {
+   "effect": "replace"
+  },
+  "readiness_probe.initial_delay_seconds": {
+   "effect": "replace"
+  },
+  "readiness_probe.period_seconds": {
+   "effect": "replace"
+  },
+  "readiness_probe.success_threshold": {
+   "effect": "replace"
+  },
+  "readiness_probe.timeout_seconds": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "restart_policy": {
+   "effect": "replace"
+  },
+  "security.privilege_enabled": {
+   "effect": "replace"
+  },
+  "sku": {
+   "effect": "replace"
+  },
+  "subnet_ids": {
+   "effect": "replace"
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "volume.empty_dir": {
+   "effect": "replace"
+  },
+  "volume.git_repo": {
+   "effect": "replace"
+  },
+  "volume.mount_path": {
+   "effect": "replace"
+  },
+  "volume.name": {
+   "effect": "replace"
+  },
+  "volume.read_only": {
+   "effect": "replace"
+  },
+  "volume.secret": {
+   "effect": "replace"
+  },
+  "volume.share_name": {
+   "effect": "replace"
+  },
+  "volume.storage_account_key": {
+   "effect": "replace"
+  },
+  "volume.storage_account_name": {
+   "effect": "replace"
+  },
+  "zones": {
+   "effect": "replace"
+  }
+ }
+}

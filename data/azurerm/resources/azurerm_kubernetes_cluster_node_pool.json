@@ -1,0 +1,781 @@
+{
+ "name": "azurerm_kubernetes_cluster_node_pool",
+ "properties": {
+  "allowed_host_ports.port_end": {
+   "effect": "update"
+  },
+  "allowed_host_ports.port_start": {
+   "effect": "update"
+  },
+  "allowed_host_ports.protocol": {
+   "effect": "update"
+  },
+  "auto_scaling_enabled": {
+   "effect": "update"
+  },
+  "capacity_reservation_group_id": {
+   "effect": "replace"
+  },
+  "eviction_policy": {
+   "effect": "replace"
+  },
+  "fips_enabled": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "gpu_driver": {
+   "effect": "replace",
+   "since": "4.40.0"
+  },
+  "gpu_instance": {
+   "effect": "replace"
+  },
+  "host_encryption_enabled": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "host_group_id": {
+   "effect": "replace"
+  },
+  "kubelet_config": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "kubelet_config.allowed_unsafe_sysctls": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "kubelet_config.container_log_max_files": {
+   "effect": "update",
+   "since": "4.71.0"
+  },
+  "kubelet_config.container_log_max_line": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ],
+   "removed": "4.71.0"
+  },
+  "kubelet_config.container_log_max_size_mb": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "kubelet_config.cpu_cfs_quota_enabled": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "kubelet_config.cpu_cfs_quota_period": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "kubelet_config.cpu_manager_policy": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "kubelet_config.image_gc_high_threshold": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "kubelet_config.image_gc_low_threshold": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "kubelet_config.pod_max_pid": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "kubelet_config.topology_manager_policy": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "kubelet_disk_type": {
+   "effect": "update"
+  },
+  "kubernetes_cluster_id": {
+   "effect": "replace"
+  },
+  "linux_os_config": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "linux_os_config.swap_file_size_mb": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "linux_os_config.sysctl_config": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "linux_os_config.transparent_huge_page": {
+   "effect": "update",
+   "since": "4.36.0"
+  },
+  "linux_os_config.transparent_huge_page_defrag": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "linux_os_config.transparent_huge_page_enabled": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ],
+   "removed": "4.36.0"
+  },
+  "max_count": {
+   "effect": "update"
+  },
+  "max_pods": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "min_count": {
+   "effect": "update"
+  },
+  "mode": {
+   "effect": "update"
+  },
+  "name": {
+   "effect": "replace"
+  },
+  "node_count": {
+   "effect": "update"
+  },
+  "node_labels": {
+   "effect": "update"
+  },
+  "node_network_profile": {
+   "effect": "update"
+  },
+  "node_network_profile.allowed_host_ports": {
+   "effect": "update"
+  },
+  "node_network_profile.application_security_group_ids": {
+   "effect": "update"
+  },
+  "node_network_profile.node_public_ip_tags": {
+   "effect": "replace"
+  },
+  "node_public_ip_enabled": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "node_public_ip_prefix_id": {
+   "effect": "replace"
+  },
+  "node_taints": {
+   "effect": "update"
+  },
+  "orchestrator_version": {
+   "effect": "update"
+  },
+  "os_disk_size_gb": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "os_disk_type": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "os_sku": {
+   "effect": "conditional"
+  },
+  "os_type": {
+   "effect": "replace"
+  },
+  "pod_subnet_id": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "priority": {
+   "effect": "replace"
+  },
+  "proximity_placement_group_id": {
+   "effect": "replace"
+  },
+  "scale_down_mode": {
+   "effect": "update"
+  },
+  "security": {
+   "effect": "update",
+   "since": "5.14.0"
+  },
+  "security.secure_boot_enabled": {
+   "effect": "update",
+   "since": "5.14.0"
+  },
+  "security.vtpm_enabled": {
+   "effect": "update",
+   "since": "5.14.0"
+  },
+  "snapshot_id": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "spot_max_price": {
+   "effect": "replace"
+  },
+  "sysctl_config.fs_aio_max_nr": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.fs_file_max": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.fs_inotify_max_user_watches": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.fs_nr_open": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.kernel_threads_max": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_core_netdev_max_backlog": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_core_optmem_max": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_core_rmem_default": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_core_rmem_max": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_core_somaxconn": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_core_wmem_default": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_core_wmem_max": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_ipv4_ip_local_port_range_max": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_ipv4_ip_local_port_range_min": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_ipv4_neigh_default_gc_thresh1": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_ipv4_neigh_default_gc_thresh2": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_ipv4_neigh_default_gc_thresh3": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_ipv4_tcp_fin_timeout": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_ipv4_tcp_keepalive_intvl": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_ipv4_tcp_keepalive_probes": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_ipv4_tcp_keepalive_time": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_ipv4_tcp_max_syn_backlog": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_ipv4_tcp_max_tw_buckets": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_ipv4_tcp_tw_reuse": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_netfilter_nf_conntrack_buckets": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.net_netfilter_nf_conntrack_max": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.vm_max_map_count": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.vm_swappiness": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "sysctl_config.vm_vfs_cache_pressure": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "tags": {
+   "effect": "update"
+  },
+  "temporary_name_for_rotation": {
+   "effect": "update",
+   "since": "4.16.0"
+  },
+  "ultra_ssd_enabled": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "upgrade_settings": {
+   "effect": "update"
+  },
+  "upgrade_settings.drain_timeout_in_minutes": {
+   "effect": "conditional"
+  },
+  "upgrade_settings.max_surge": {
+   "effect": "update"
+  },
+  "upgrade_settings.max_unavailable": {
+   "effect": "update",
+   "since": "4.53.0"
+  },
+  "upgrade_settings.node_soak_duration_in_minutes": {
+   "effect": "update"
+  },
+  "upgrade_settings.undrainable_node_behavior": {
+   "effect": "conditional",
+   "since": "4.53.0"
+  },
+  "vm_size": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "vnet_subnet_id": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  },
+  "windows_profile": {
+   "effect": "replace"
+  },
+  "windows_profile.outbound_nat_enabled": {
+   "effect": "replace"
+  },
+  "workload_runtime": {
+   "effect": "update"
+  },
+  "zones": {
+   "effect": "update",
+   "changes": [
+    {
+     "version": "4.16.0",
+     "from": "replace",
+     "to": "update",
+     "confirmed": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "name": "azurerm_dns_zone",
+ "properties": {
+  "name": {
+   "effect": "replace"
+  },
+  "resource_group_name": {
+   "effect": "replace"
+  },
+  "soa_record": {
+   "effect": "update"
+  },
+  "soa_record.email": {
+   "effect": "update"
+  },
+  "soa_record.expire_time": {
+   "effect": "update"
+  },
+  "soa_record.host_name": {
+   "effect": "update",
+   "removed": "4.55.0"
+  },
+  "soa_record.minimum_ttl": {
+   "effect": "update"
+  },
+  "soa_record.refresh_time": {
+   "effect": "update"
+  },
+  "soa_record.retry_time": {
+   "effect": "update"
+  },
+  "soa_record.serial_number": {
+   "effect": "update"
+  },
+  "soa_record.tags": {
+   "effect": "update"
+  },
+  "soa_record.ttl": {
+   "effect": "update"
+  },
+  "tags": {
+   "effect": "update"
+  }
+ }
+}
