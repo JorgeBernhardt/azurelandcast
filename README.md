@@ -29,7 +29,7 @@ npm run preview  # serves public/ the way Cloudflare will (headers included)
 3. Open a PR from `dev` to `main`. Merging it (merge commit, not squash) publishes to production.
 
 The test site shows a visible banner and sends `noindex` to keep it out of search engines.
-Domains: once the zone is active in Cloudflare, set `routes` in `wrangler.jsonc`.
+Domains are set in `routes` in `wrangler.jsonc`, not in the dashboard.
 
 ## Adding a tool
 
