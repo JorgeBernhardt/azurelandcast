@@ -113,12 +113,12 @@ code,pre,textarea,.path b,dd{font-variant-ligatures:none;font-family:"Overpass M
 .intro .examples{font-size:1rem}
 /* The gates of one resource. */
 .gates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:2rem;padding:0;overflow:hidden}
-.board.gates a{display:flex;flex-direction:column;align-items:flex-start;gap:.6rem;padding:1rem 1.25rem;border-bottom:4px solid transparent;color:var(--soft);font-weight:400;font-size:.9375rem;line-height:1.4;text-decoration:none}
-.gates a+a{border-left:1px solid var(--line)}
-.gates a:hover{background:#1b1224}
-.board.gates [aria-current]{color:#fff;border-bottom-color:var(--link)}
-.gates a:not([aria-current]) .flaps i{color:var(--soft)}
-.gates a:focus-visible{outline-offset:-4px}
+.board.gates :is(a,button){display:flex;flex-direction:column;align-items:flex-start;gap:.6rem;padding:1rem 1.25rem;border-bottom:4px solid transparent;color:var(--soft);font-weight:400;font-size:.9375rem;line-height:1.4;text-decoration:none}
+.gates :is(a,button)+:is(a,button){border-left:1px solid var(--line)}
+.gates :is(a,button):hover{background:#1b1224}
+.board.gates :is([aria-current],[aria-pressed=true]){color:#fff;border-bottom-color:var(--link)}
+.gates :is(a:not([aria-current]),[aria-pressed=false]) .flaps i{color:var(--soft)}
+.gates :is(a,button):focus-visible{outline-offset:-4px}
 .gate{margin-top:2.5rem}.gate>h2{margin-top:0}.gate>#tool{margin-top:1rem}
 .gate label[for=azure-id]{display:block;margin:1rem 0 .4rem}
 .find-id{margin-top:2rem}.find-id+.code{margin-top:.5rem}
@@ -170,7 +170,7 @@ dt{font-weight:600}dd{margin:0;overflow-wrap:anywhere}
 pre{margin:0;padding:.9rem;overflow-x:auto;line-height:1.55}
 @media(max-width:40rem){
   .arrivals li{grid-template-columns:minmax(0,1fr) auto;gap:.4rem 1rem}.arrivals b{grid-area:1/2}.arrivals time,.arrivals li>span{grid-column:1/-1}
-  .gates{grid-template-columns:minmax(0,1fr)}.gates a+a{border-left:0;border-top:1px solid var(--line)}
+  .gates{grid-template-columns:minmax(0,1fr)}.gates :is(a,button)+:is(a,button){border-left:0;border-top:1px solid var(--line)}
   .ticket{grid-template-columns:minmax(0,1fr)}.ticket header{padding-inline:1rem}.leg{padding:1rem;gap:.75rem}.leg select{font-size:1.25rem}
   .stub{flex-direction:row;justify-content:flex-start;align-items:baseline;gap:.5rem;padding:.9rem 1rem;border-left:0;border-top:3px dotted var(--soft)}.stub b{font-size:1.75rem}
   .stub::before,.stub::after{top:calc(-.75rem - 1.5px);bottom:auto;left:-.75rem}.stub::after{left:auto;right:-.75rem}
@@ -282,3 +282,42 @@ h1.resource{font-size:clamp(1.5rem,4.2vw,2.75rem);overflow-wrap:anywhere}
   .resources summary{grid-template-columns:1rem minmax(0,1fr) auto;row-gap:.35rem}.resources summary code{grid-column:2/-1}.resources .track-line{grid-column:2}
   .numbers{gap:.5rem}.inside,.removed ul{padding-left:0}
   .line{grid-template-columns:1rem minmax(0,1fr)}.line .notes{grid-column:2}}
+/* The state reader: what a state holds, and the lines from one resource to the ones it is tied to. */
+.drop{display:grid;gap:1.25rem;padding:1.5rem;border:3px dotted var(--soft);border-radius:10px;background:var(--land)}
+.drop p{margin:0}.drop input[type=file]{margin-top:.5rem}.drop .quiet{justify-self:start}
+input::file-selector-button{margin-right:.75rem;padding:.55rem 1rem;border:0;border-radius:3px;background:var(--blue);color:#fff;font:700 1rem Lato,sans-serif;cursor:pointer}
+.summary h2{margin:0}.summary .facts{margin:.25rem 0 1rem;color:var(--soft)}
+.findings{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.findings>li{display:grid;grid-template-columns:1.5rem minmax(0,1fr);align-items:baseline;padding-block:.75rem;border-top:1px solid var(--line)}
+.findings p{margin:.1rem 0 0;color:var(--soft)}.findings details,.detail details{border:0;padding-block:.35rem}
+.findings details ul,.detail details ul{list-style:none;margin:.35rem 0;padding:0}.findings button{padding:0}
+.gates.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.board.gates button{border-radius:0;background:none;text-align:left;justify-content:flex-start}
+.verdict{margin:2rem 0 1.25rem}.ticket[hidden]{display:none}
+.manifest{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:2.5rem;align-items:start}
+.holdings{position:relative;padding-left:2.75rem}
+.holdings h3{margin:0 0 .5rem;color:var(--soft)}.holdings section+section h3{margin-top:1.75rem}
+.holdings ul{list-style:none;margin:0;padding:0}
+.holding{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 1rem;width:100%;padding:.5rem .75rem;border-radius:3px;background:none;color:var(--ink);font-weight:400;text-align:left}
+.holding:hover{background:var(--land)}.holding b{overflow-wrap:anywhere}.holding small{overflow-wrap:anywhere}
+.holding :is(.note,.tie){text-align:right;font-size:.9375rem}.holding .note>span+span{margin-left:.75rem}.holding .tie{font-size:.875rem;color:var(--link)}
+.holding[aria-pressed=true]{background:var(--blue);color:#fff}.holding[aria-pressed=true] small{color:#fff}
+.holding[aria-pressed=true] .mark{border-color:#fff}.holding[aria-pressed=true] .mark.edit{background:#fff}.holding[aria-pressed=true] .mark.careful{background:linear-gradient(transparent 50%,#fff 50%)}
+.d1{padding-left:1.75rem}.d2{padding-left:2.75rem}.d3{padding-left:3.75rem}
+.ties{position:absolute;left:0;top:0;pointer-events:none}
+.ties path{fill:none;stroke:var(--link);stroke-width:2}.ties path.needed{stroke-dasharray:1 5;stroke-linecap:round;stroke-width:3}
+.ties circle{fill:var(--link)}
+.detail{position:sticky;top:1rem;margin:0;padding:1.25rem 1.5rem;border-radius:10px;background:var(--land);scroll-margin-top:1rem}
+.detail h2{margin:0;overflow-wrap:anywhere}.detail h3{margin-top:1.5rem}.detail .where{margin:.25rem 0 .75rem;color:var(--soft);overflow-wrap:anywhere}
+.detail .code{background:var(--paper)}.detail .code h3{margin:0}.detail .changes li{grid-template-columns:minmax(0,1fr);gap:.2rem}.detail .changes header small{width:100%;margin-left:0}.detail .changes h3{margin:0}.detail .src span{display:inline}.detail .quiet{padding:0}
+.values{margin:.5rem 0;align-items:baseline}.values dt{font-weight:400;overflow-wrap:anywhere}.values dd{font-weight:600}.values em{font-style:normal;color:var(--soft)}
+.order{margin:.5rem 0;padding-left:1.5rem}.order li{padding-block:.2rem;overflow-wrap:anywhere}.order small{display:block}
+@media(max-width:52rem){.manifest{grid-template-columns:minmax(0,1fr)}.detail{position:static;padding:1rem}.gates.four{grid-template-columns:repeat(2,minmax(0,1fr))}.board.gates.four button{border-left:0;border-top:0;padding:.75rem}.gates.four .flaps{font-size:1rem}.values{grid-template-columns:minmax(0,1fr)}.values dd{margin-bottom:.5rem}}
+/* With an odd number of passes the first one takes the whole row, with its stub on the side. */
+@media(min-width:52.5rem){
+  .pass:first-child:nth-last-child(odd){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .pass:first-child:nth-last-child(odd) .strip{grid-column:1/-1;position:relative;z-index:1}
+  .pass:first-child:nth-last-child(odd) .about{border-top:0;border-left:3px dotted var(--soft)}
+  .pass:first-child:nth-last-child(odd) .about::before{top:-.75rem;left:calc(-.75rem - 1.5px)}
+  .pass:first-child:nth-last-child(odd) .about::after{top:auto;bottom:-.75rem;right:auto;left:calc(-.75rem - 1.5px)}
+}

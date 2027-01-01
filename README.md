@@ -39,7 +39,7 @@ Domains are set in `routes` in `wrangler.jsonc`, not in the dashboard.
 
 ## Adding a tool
 
-1. `content/tools/<id>/index.md` with `title`, `description`, `tool: <id>` and `stage` (`import`, `write`, `upgrade` or `destroy`).
+1. `content/tools/<id>/index.md` with `title`, `description`, `tool: <id>` and `stage` (`import`, `write`, `upgrade` or `destroy`, or `state` for the state reader, which serves the four).
    Its card in Departures comes from `pass`: what you have (`from`), what you get (`to`), `text` and `action`.
    `newest_versions: true` fills `from` and `to` with the last two azurerm versions.
 2. `assets/tools/<id>/main.ts`, mounted on `#tool`.
@@ -78,3 +78,6 @@ In `assets/tools/azurerm-changes`, `advice.ts` decides what each change means fo
 `code.ts` marks Terraform code, and `views.ts` draws the parts that every page shares: the line of releases, the list of changes
 and the marks (full, half or hollow), always with the same meaning. What the reader chooses is kept after the `#` (`assets/lib/address.ts`), so every link can be shared. `main.ts` is the comparison of every
 resource and `page.ts` the page of one.
+
+`assets/tools/state-reader` reads a Terraform state. `logic.ts` drops the secret values while it reads, so the
+rest of the tool cannot show them, and a test checks it. `npm run site` writes its data to `assets/azurerm/state.json`.
