@@ -10,7 +10,7 @@
 {{ end }}
 {{ define "main" }}
 {{ $data := partialCached "azurerm-data.html" "all" }}
-<section class="board arrivals">
+<section id="arrivals" class="board arrivals">
   <header><h2>Arrivals</h2><p>The latest azurerm releases</p></header>
   <ul>
     {{ range $data.arrivals }}<li>

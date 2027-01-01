@@ -3,6 +3,12 @@ title: Azurerm Change Explorer
 description: See what changes when you upgrade the azurerm provider, what to edit in your code, and which properties replace your resources.
 tool: azurerm-changes
 stage: upgrade
+pass:
+  from_label: From
+  to_label: To
+  newest_versions: true
+  text: See what to edit in your code and which properties replace your resources.
+  action: Compare versions
 chooser: true
 data: azurerm/changes.json
 related_tools: [resource-id-explorer]

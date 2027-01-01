@@ -40,10 +40,12 @@ Domains are set in `routes` in `wrangler.jsonc`, not in the dashboard.
 ## Adding a tool
 
 1. `content/tools/<id>/index.md` with `title`, `description`, `tool: <id>` and `stage` (`import`, `write`, `upgrade` or `destroy`).
+   Its card in Departures comes from `pass`: what you have (`from`), what you get (`to`), `text` and `action`.
+   `newest_versions: true` fills `from` and `to` with the last two azurerm versions.
 2. `assets/tools/<id>/main.ts`, mounted on `#tool`.
 3. Logic in `logic.ts` and tests in `logic.test.ts`.
 
-The catalog updates itself. Use the CSS color variables so both themes work.
+The catalog updates itself. Tools that do not exist yet go in `planned`, in `content/tools/_index.md`. Use the CSS color variables so both themes work.
 The CSP (`static/_headers`) blocks every network request from the pages; if a tool
 needs to load its own data, change `connect-src 'none'` to `'self'`.
 

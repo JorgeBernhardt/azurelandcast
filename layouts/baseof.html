@@ -22,7 +22,7 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   {{ if ne hugo.Environment "production" }}<p class="env">Test environment</p>{{ end }}
-  <header class="site"><div class="wrap"><a class="brand" href="/"><img src="/logo.svg" alt="" width="36" height="36">Azure Landcast</a><nav><a href="/tools/">Tools</a>{{ partial "theme-button.html" . }}</nav></div></header>
+  <header class="site"><div class="wrap"><a class="brand" href="/"><img src="/logo.svg" alt="" width="36" height="36">Azure Landcast</a><nav><a href="/#arrivals">Arrivals</a><a href="/#departures">Departures</a>{{ partial "theme-button.html" . }}</nav></div></header>
   {{ block "hero" . }}{{ end }}
   <main id="main" class="wrap">{{ block "main" . }}{{ end }}</main>
   <footer class="site wrap">A personal project, not affiliated with Microsoft. Azure is a trademark of Microsoft.</footer>

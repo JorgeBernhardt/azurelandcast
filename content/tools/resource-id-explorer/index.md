@@ -3,6 +3,13 @@ title: Azure Resource ID Explorer
 description: Turn Azure resource IDs or portal URLs into Terraform import blocks, with your tfvars ready.
 tool: resource-id-explorer
 stage: import
+pass:
+  from_label: You have
+  from: Azure IDs
+  to_label: You get
+  to: Terraform
+  text: Paste resource IDs or portal URLs and get import blocks, with your tfvars ready.
+  action: Import resources
 related_tools: [azurerm-changes]
 ---
 ## What you can paste
