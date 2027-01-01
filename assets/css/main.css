@@ -39,7 +39,11 @@ header.site:has(+.hero){border:0}
 [data-theme=light] #theme .rays{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){#theme *{transition:none!important}}
 .brand{display:flex;align-items:center;gap:.6rem;font-weight:900;font-size:1.375rem;letter-spacing:-.01em;color:var(--ink);text-decoration:none}
-footer.site{margin-top:5rem;padding-block:1.5rem;color:var(--soft);font-size:.9375rem}
+footer.site{margin-top:5rem;border-top:4px solid var(--ground);color:var(--soft);font-size:.9375rem}
+footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem 2rem;padding-block:1.5rem}
+footer.site p{margin:0}
+footer.site .by{display:flex;align-items:center;gap:.6rem;color:var(--ink);font-size:1.0625rem}
+footer.site .by a{font-weight:700}
 main{padding-top:2.5rem}
 h1,h2,h3{line-height:1.15;text-wrap:balance;margin:0}
 h1{font-size:clamp(2rem,5vw,3rem);font-weight:900;letter-spacing:-.02em}
