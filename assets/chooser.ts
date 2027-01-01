@@ -1,4 +1,5 @@
 /** Everything starts here: choose an azurerm resource by name, Azure type or ID. */
+import { carried } from "./lib/address";
 import { el } from "./lib/dom";
 import { search, type Entry } from "./lib/search";
 import { parseResourceId } from "./tools/resource-id-explorer/logic";
@@ -15,7 +16,7 @@ function address(slug: string): string {
   const text = input.value.trim();
   // The part after # never leaves the browser.
   if (/^(\/|https?:)/i.test(text)) return `/azurerm/${slug}/#id=${encodeURIComponent(parseResourceId(text).id)}`;
-  return `/azurerm/${slug}/${/^#from=/.test(location.hash) ? location.hash : ""}`;
+  return `/azurerm/${slug}/${carried(location.hash)}`;
 }
 function draw(): Entry[] {
   const found = search(entries, input.value, typeOf);
