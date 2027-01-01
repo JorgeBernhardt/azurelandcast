@@ -46,5 +46,12 @@
    "effect": "replace",
    "since": "4.48.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.48.0",
+   "text": "add support for `replication_region` and `zone_redundancy_enabled`",
+   "issue": 30531
+  }
+ ]
 }

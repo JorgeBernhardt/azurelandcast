@@ -37,5 +37,13 @@
   "zone_redundant": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.41.0",
+   "text": "fix drift on the `allow_new_private_endpoint_connections` property",
+   "issue": 30391,
+   "fix": true
+  }
+ ]
 }

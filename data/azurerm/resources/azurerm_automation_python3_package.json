@@ -25,5 +25,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.8.0",
+   "text": "correctly mark resource as gone if it's absent when reading it",
+   "issue": 27797,
+   "fix": true
+  }
+ ]
 }

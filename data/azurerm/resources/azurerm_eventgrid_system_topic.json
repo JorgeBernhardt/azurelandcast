@@ -38,5 +38,17 @@
   "topic_type": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.39.0",
+   "text": "add support for the `SystemAssigned, UserAssigned` value for the `identity.type` property",
+   "issue": 30339
+  },
+  {
+   "version": "4.40.0",
+   "text": "suppress case difference on `source_resource_id`",
+   "issue": 30379
+  }
+ ]
 }

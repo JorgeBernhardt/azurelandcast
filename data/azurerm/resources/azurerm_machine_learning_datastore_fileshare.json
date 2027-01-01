@@ -25,5 +25,13 @@
   "workspace_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.80.0",
+   "text": "fix 5.0 migration bug for the `storage_fileshare_id` property",
+   "issue": 32586,
+   "fix": true
+  }
+ ]
 }

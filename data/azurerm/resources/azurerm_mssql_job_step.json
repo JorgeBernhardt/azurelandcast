@@ -58,5 +58,12 @@
   "timeout_seconds": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.37.0",
+   "text": "the `job_credential_id` and `output_target.job_credential_id` properties are now optional",
+   "issue": 30031
+  }
+ ]
 }

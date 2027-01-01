@@ -7,5 +7,13 @@
   "virtual_network_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "moved locks to prevent the creation of subnets with stale data",
+   "issue": 27036,
+   "fix": true
+  }
+ ]
 }

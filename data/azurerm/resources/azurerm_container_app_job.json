@@ -362,5 +362,44 @@
   "workload_profile_name": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.22.0",
+   "text": "add support for the `template.volume.mount_options` property",
+   "issue": 28619
+  },
+  {
+   "version": "4.35.0",
+   "text": "add support for the `volume_mounts.sub_path` property",
+   "issue": 29883
+  },
+  {
+   "version": "4.62.0",
+   "text": "fix an issue where `template.container.startup_probe.initial_delay` and `template.container.readiness_probe.initial_delay` were not set in the API request",
+   "issue": 31796,
+   "fix": true
+  },
+  {
+   "version": "4.73.0",
+   "text": "add support for `identity_id` property to `scaling.rules`",
+   "issue": 31312
+  },
+  {
+   "version": "5.8.0",
+   "text": "the `event_stream_endpoint` and `outbound_ip_addresses` properties are now set into state",
+   "issue": 33513,
+   "fix": true
+  },
+  {
+   "version": "5.12.0",
+   "text": "add `azure-durabletask-scheduler` as a valid value for the `event_trigger_config.scale.rules.custom_rule_type` property",
+   "issue": 33722
+  },
+  {
+   "version": "5.13.0",
+   "text": "add `temporal` as a valid value for the `event_trigger_config.scale.rules.custom_rule_type` property",
+   "issue": 33748
+  }
+ ]
 }

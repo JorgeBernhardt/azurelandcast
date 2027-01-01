@@ -84,5 +84,12 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "add support for the `root_squash` block",
+   "issue": 29876
+  }
+ ]
 }

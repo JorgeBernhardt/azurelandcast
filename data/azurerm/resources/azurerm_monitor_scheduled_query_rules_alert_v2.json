@@ -116,5 +116,12 @@
   "workspace_alerts_storage_enabled": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.69.0",
+   "text": "add support for email_subject within action block",
+   "issue": 32132
+  }
+ ]
 }

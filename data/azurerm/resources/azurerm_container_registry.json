@@ -112,5 +112,23 @@
   "zone_redundancy_enabled": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.36.0",
+   "text": "add support for the `data_endpoint_host_names` property",
+   "issue": 30086
+  },
+  {
+   "version": "4.49.0",
+   "text": "fix the `name` length validation to allow 50 rather than 49",
+   "issue": 30858,
+   "fix": true
+  },
+  {
+   "version": "5.0.0",
+   "text": "the `trust_policy_enabled` property has been deprecated and removed from the provider",
+   "issue": 32752
+  }
+ ]
 }

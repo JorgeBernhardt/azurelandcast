@@ -30,5 +30,12 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.67.0",
+   "text": "add support for the `StandardV2` SKU",
+   "issue": 31197
+  }
+ ]
 }

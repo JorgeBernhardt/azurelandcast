@@ -29,5 +29,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.2.0",
+   "text": "added create/update/delete lock on parent AccountID to make sure operations on parent account are processed in serial (required by Cognitive service)",
+   "issue": 33151,
+   "fix": true
+  }
+ ]
 }

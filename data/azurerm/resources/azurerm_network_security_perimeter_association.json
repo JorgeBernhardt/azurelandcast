@@ -14,5 +14,13 @@
   "resource_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.81.0",
+   "text": "fix create/update methods to poll for async operation completion before returning",
+   "issue": 32742,
+   "fix": true
+  }
+ ]
 }

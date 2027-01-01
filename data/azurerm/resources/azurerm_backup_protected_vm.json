@@ -22,5 +22,17 @@
   "source_vm_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.17.0",
+   "text": "add support for feature `vm_backup_suspend_protection_and_retain_data_on_destroy`",
+   "issue": 27950
+  },
+  {
+   "version": "4.31.0",
+   "text": "add support for the `BackupsSuspended` value to the `protection_state` property",
+   "issue": 29710
+  }
+ ]
 }

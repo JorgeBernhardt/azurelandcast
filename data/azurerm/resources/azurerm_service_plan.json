@@ -37,9 +37,6 @@
   },
   "zone_balancing_enabled": {
    "effect": "conditional",
-   "changelog": [
-    "4.36.0"
-   ],
    "changes": [
     {
      "version": "4.40.0",
@@ -49,5 +46,38 @@
     }
    ]
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.19.0",
+   "text": "support for `premium_plan_auto_scale_enabled`",
+   "issue": 28524
+  },
+  {
+   "version": "4.21.0",
+   "text": "add support for the `I1mv2`, `I2mv2`, `I3mv2`, `I4mv2`, `I5mv2` skus",
+   "issue": 28316
+  },
+  {
+   "version": "4.36.0",
+   "text": "allow updating `zone_balancing_enabled` without recreating the resource in supported configurations",
+   "issue": 29810
+  },
+  {
+   "version": "4.38.0",
+   "text": "fix an issue that prevented supported SKUs from specifying `zone_balancing_enabled` as `true`",
+   "issue": 30165,
+   "fix": true
+  },
+  {
+   "version": "4.44.0",
+   "text": "add support for Premium V4 SKUs",
+   "issue": 30163
+  },
+  {
+   "version": "4.54.0",
+   "text": "suppress casing difference on `sku_name`",
+   "issue": 30907
+  }
+ ]
 }

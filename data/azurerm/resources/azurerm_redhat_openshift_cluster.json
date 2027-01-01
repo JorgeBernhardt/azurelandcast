@@ -151,5 +151,22 @@
   "worker_profile.vm_size": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.75.0",
+   "text": "update API version to `2025-07-25`",
+   "issue": 32029
+  },
+  {
+   "version": "5.2.0",
+   "text": "add support for the `network_profile.load_balancer_profile` block",
+   "issue": 32473
+  },
+  {
+   "version": "5.2.0",
+   "text": "add support for the `platform_workload_identity_profile` block",
+   "issue": 32473
+  }
+ ]
 }

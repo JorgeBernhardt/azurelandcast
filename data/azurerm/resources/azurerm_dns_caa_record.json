@@ -28,5 +28,12 @@
   "zone_name": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.30.0",
+   "text": "add support for the `contactemail` value in the `tag` property",
+   "issue": 29664
+  }
+ ]
 }

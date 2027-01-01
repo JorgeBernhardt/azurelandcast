@@ -40,5 +40,12 @@
   "use_managed_identity": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.72.0",
+   "text": "set schema fields `service_principal_key` and `storage_account_key` as sensitive",
+   "issue": 32284
+  }
+ ]
 }

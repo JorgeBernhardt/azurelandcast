@@ -16,5 +16,18 @@
   "triggers": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.29.0",
+   "text": "add support for the `Routing` value in the `scope_access` property",
+   "issue": 29536
+  },
+  {
+   "version": "4.77.0",
+   "text": "add a custom poller to work around an API issue on creation",
+   "issue": 32530,
+   "fix": true
+  }
+ ]
 }

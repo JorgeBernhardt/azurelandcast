@@ -55,5 +55,18 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.60.0",
+   "text": "add support for `GcmAesXpn128` and `GcmAesXpn256` ciphers to `link*.macsec_cipher`",
+   "issue": 30240
+  },
+  {
+   "version": "4.60.0",
+   "text": "fix an issue that caused `identity` to be removed when updating unrelated properties",
+   "issue": 30240,
+   "fix": true
+  }
+ ]
 }

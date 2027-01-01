@@ -34,5 +34,17 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "add support for the `managed_virtual_network_regions` property",
+   "issue": 30061
+  },
+  {
+   "version": "4.43.0",
+   "text": "add support for the `single_sign_on_enabled` property",
+   "issue": 30440
+  }
+ ]
 }

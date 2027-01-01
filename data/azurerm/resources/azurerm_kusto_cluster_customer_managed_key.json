@@ -20,5 +20,18 @@
   "user_identity": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.34.0",
+   "text": "add support for `managed_hsm_key_id`",
+   "issue": 29416
+  },
+  {
+   "version": "4.38.0",
+   "text": "resource is now removed from state if it no longer exists",
+   "issue": 30232,
+   "fix": true
+  }
+ ]
 }

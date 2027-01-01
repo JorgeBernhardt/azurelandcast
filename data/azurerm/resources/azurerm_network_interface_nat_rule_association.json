@@ -10,5 +10,13 @@
   "network_interface_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.10.0",
+   "text": "change resource update lock to `ByID()` to align with locks in other nic resources",
+   "issue": 33625,
+   "fix": true
+  }
+ ]
 }

@@ -36,5 +36,22 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "allow `1` as a valid value for `size_in_tb`",
+   "issue": 27095
+  },
+  {
+   "version": "4.29.0",
+   "text": "add support for `cool_access_enabled`",
+   "issue": 29468
+  },
+  {
+   "version": "4.41.0",
+   "text": "add support for `custom_throughput_mibps`",
+   "issue": 30404
+  }
+ ]
 }

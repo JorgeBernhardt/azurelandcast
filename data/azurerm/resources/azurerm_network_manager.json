@@ -28,5 +28,17 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.11.0",
+   "text": "`scope_accesses` now accepts `Routing`",
+   "issue": 28033
+  },
+  {
+   "version": "4.25.0",
+   "text": "`scope_accesses` is now optional",
+   "issue": 28781
+  }
+ ]
 }

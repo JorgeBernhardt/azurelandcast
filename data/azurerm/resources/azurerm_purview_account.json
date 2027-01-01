@@ -32,5 +32,18 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.35.0",
+   "text": "add support for the `managed_event_hub_enabled` and `aws_external_id` properties",
+   "issue": 29732
+  },
+  {
+   "version": "4.64.0",
+   "text": "use correct API values for identity type",
+   "issue": 31905,
+   "fix": true
+  }
+ ]
 }

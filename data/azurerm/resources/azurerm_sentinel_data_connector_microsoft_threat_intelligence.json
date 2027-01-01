@@ -13,5 +13,13 @@
   "tenant_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.1",
+   "text": "prevent error by removing deprecated property `bing_safety_phishing_url_lookback_date`",
+   "issue": 27171,
+   "fix": true
+  }
+ ]
 }

@@ -16,10 +16,7 @@
    "since": "4.21.0"
   },
   "azuread_administrator": {
-   "effect": "update",
-   "changelog": [
-    "4.48.0"
-   ]
+   "effect": "update"
   },
   "azuread_administrator.azuread_authentication_only": {
    "effect": "update"
@@ -79,5 +76,47 @@
   "version": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.21.0",
+   "text": "add support for the `administrator_login_password_wo` and `administrator_login_password_wo_version` properties",
+   "issue": 28818
+  },
+  {
+   "version": "4.21.1",
+   "text": "prevent panic by checking if `administrator_login` exists in the raw config map",
+   "issue": 28909,
+   "fix": true
+  },
+  {
+   "version": "4.22.0",
+   "text": "prevent panic by removing function call on a value that may be unknown",
+   "issue": 28949,
+   "fix": true
+  },
+  {
+   "version": "4.24.0",
+   "text": "fix an issue where the provider would incorrectly error during plan operations if `administrator_login` or `administrator_login_password` were added to `lifecycle.ignore_changes`",
+   "issue": 29107,
+   "fix": true
+  },
+  {
+   "version": "4.26.0",
+   "text": "add support for the `express_vulnerability_assessment_enabled` property",
+   "issue": 29168
+  },
+  {
+   "version": "4.48.0",
+   "text": "the `azuread_administrator` block now updates in place rather than being deleted/recreated",
+   "issue": 30742,
+   "fix": true
+  },
+  {
+   "version": "4.71.0",
+   "text": "fix resource update to conform with enforcement of \"AD Auth Only\" policy",
+   "issue": 31901,
+   "fix": true
+  }
+ ]
 }

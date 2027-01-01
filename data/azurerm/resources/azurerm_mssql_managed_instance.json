@@ -2,10 +2,7 @@
  "name": "azurerm_mssql_managed_instance",
  "properties": {
   "administrator_login": {
-   "effect": "replace",
-   "changelog": [
-    "4.38.0"
-   ]
+   "effect": "replace"
   },
   "administrator_login_password": {
    "effect": "update"
@@ -16,10 +13,7 @@
   },
   "azure_active_directory_administrator.azuread_authentication_only_enabled": {
    "effect": "update",
-   "since": "4.15.0",
-   "changelog": [
-    "4.38.0"
-   ]
+   "since": "4.15.0"
   },
   "azure_active_directory_administrator.login_username": {
    "effect": "update",
@@ -137,5 +131,67 @@
   "zone_redundant_enabled": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.7.0",
+   "text": "the `storage_account_type` property can now be updated",
+   "issue": 27737
+  },
+  {
+   "version": "4.15.0",
+   "text": "support for new property `azure_active_directory_administrator`",
+   "issue": 24801
+  },
+  {
+   "version": "4.15.0",
+   "text": "allow system and user assigned identities, fix update failure",
+   "issue": 28319,
+   "fix": true
+  },
+  {
+   "version": "4.21.0",
+   "text": "add support for the `database_format` and `hybrid_secondary_usage` properties",
+   "issue": 28248
+  },
+  {
+   "version": "4.22.0",
+   "text": "fix an issue that prevented using values only known during apply for `administrator_login_password`",
+   "issue": 28843,
+   "fix": true
+  },
+  {
+   "version": "4.38.0",
+   "text": "`administrator_login` is now Computed, preventing resource recreation when `azure_active_directory_administrator.azuread_authentication_only_enabled` is `true`",
+   "issue": 30263,
+   "fix": true
+  },
+  {
+   "version": "4.58.0",
+   "text": "increase `storage_size_in_gb` maximum to `32768`",
+   "issue": 31387
+  },
+  {
+   "version": "4.68.0",
+   "text": "export the `general_purpose_v2_enabled` property",
+   "issue": 29303
+  },
+  {
+   "version": "4.77.0",
+   "text": "fix an issue that caused an error when changing from a `GP_*` SKU to a `BC_*` SKU",
+   "issue": 32560,
+   "fix": true
+  },
+  {
+   "version": "4.78.0",
+   "text": "add support for the `storage_iops` property",
+   "issue": 32250
+  },
+  {
+   "version": "5.13.0",
+   "text": "fix an edge case that caused `storage_iops` restriction errors to trigger incorrectly",
+   "issue": 33778,
+   "fix": true
+  }
+ ]
 }

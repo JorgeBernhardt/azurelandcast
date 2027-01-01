@@ -19,5 +19,12 @@
   "storage_account_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.61.0",
+   "text": "update to API version `2025-06-01`",
+   "issue": 31759
+  }
+ ]
 }

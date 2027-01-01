@@ -11,5 +11,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.76.0",
+   "text": "fix validation for the `name` property to allow hyphens",
+   "issue": 32481,
+   "fix": true
+  }
+ ]
 }

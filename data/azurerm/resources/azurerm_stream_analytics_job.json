@@ -70,5 +70,18 @@
   "type": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.25.0",
+   "text": "update validation to notify users if `content_storage_policy` hasn't been correctly set to setup `job_storage_account`",
+   "issue": 29158,
+   "fix": true
+  },
+  {
+   "version": "4.47.0",
+   "text": "add support for the `Msi` value in the `job_storage_account.authentication_mode` property",
+   "issue": 30728
+  }
+ ]
 }

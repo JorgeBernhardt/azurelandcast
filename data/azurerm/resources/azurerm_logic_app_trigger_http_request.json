@@ -16,5 +16,13 @@
   "schema": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.59.0",
+   "text": "fix an issue that prevented importing existing resources due to empty trigger inputs",
+   "issue": 31433,
+   "fix": true
+  }
+ ]
 }

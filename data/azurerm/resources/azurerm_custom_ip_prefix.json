@@ -34,5 +34,13 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.44.0",
+   "text": "fix an incorrect type-assertion that caused an error when attempting to read the API response",
+   "issue": 30537,
+   "fix": true
+  }
+ ]
 }

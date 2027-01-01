@@ -43,5 +43,12 @@
   "week_days": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.11.0",
+   "text": "add support for the `Minute` value for the `frequency` property",
+   "issue": 33680
+  }
+ ]
 }

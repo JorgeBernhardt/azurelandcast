@@ -16,5 +16,13 @@
   "virtual_network_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.12.0",
+   "text": "handle a missing parent backend address pool during refresh",
+   "issue": 33719,
+   "fix": true
+  }
+ ]
 }

@@ -62,5 +62,13 @@
   "vault_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.10.0",
+   "text": "fix an error when creating a backup policy with both operational and vaulted retention configured",
+   "issue": 33485,
+   "fix": true
+  }
+ ]
 }

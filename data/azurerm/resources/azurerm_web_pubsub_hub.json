@@ -43,5 +43,13 @@
   "web_pubsub_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.23.0",
+   "text": "validation for the `auth.managed_identity_id` now supports token audience as a valid input",
+   "issue": 28495,
+   "fix": true
+  }
+ ]
 }

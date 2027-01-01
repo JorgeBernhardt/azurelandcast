@@ -56,7 +56,13 @@ It stops without touching the data when the numbers look wrong; after checking w
 
 - `effect`: `replace`, `conditional` (depends on the values) or `update` (no replacement documented).
 - `confirmed`: the provider changelog reports the change. If `false`, it may only be a docs fix.
+- `log`: the changelog lines about the resource. HashiCorp completes them after each release,
+  so every run reads the newest changelog again.
+- `guides/`: what the official upgrade guide of each major version says about each resource.
 
 `npm run site` turns that data into `assets/azurerm` (not committed): the comparison in
 `/tools/azurerm-changes/` and one page per resource in `/azurerm/`. `npm run dev` and both
 builds run it. `scripts/azurerm/corrections.json` lists known errors in the provider docs.
+
+In `assets/tools/azurerm-changes`, `advice.ts` decides what each change means for the reader,
+`code.ts` marks Terraform code, and `views.ts` draws the views. To add a view, add it to `VIEWS`.

@@ -67,5 +67,12 @@
   "workspace_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.15.0",
+   "text": "add support for the `data_partitions_enabled`, `cors`, `encryption_key_url` and `storage` properties",
+   "issue": 27375
+  }
+ ]
 }

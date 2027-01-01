@@ -73,5 +73,17 @@
   "zone_resilient": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "add support for the `disk_encryption_set_id` property to the `data_disk` block",
+   "issue": 27015
+  },
+  {
+   "version": "4.38.0",
+   "text": "improve validation for `os_disk`, `data_disk` and `zone_resilient`",
+   "issue": 30222
+  }
+ ]
 }

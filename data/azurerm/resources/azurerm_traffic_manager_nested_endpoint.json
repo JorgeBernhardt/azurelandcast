@@ -55,5 +55,13 @@
   "weight": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.26.0",
+   "text": "remove `Computed` from `priority` property as these are assigned dynamically by the API",
+   "issue": 29217,
+   "fix": true
+  }
+ ]
 }

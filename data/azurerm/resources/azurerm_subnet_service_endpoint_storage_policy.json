@@ -28,5 +28,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.51.0",
+   "text": "add support for the `/services/Azure/Databricks` value in the `definition.service_resources` property",
+   "issue": 30762
+  }
+ ]
 }

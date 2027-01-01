@@ -467,5 +467,13 @@
   "zookeeper_node.vm_size": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.31.0",
+   "text": "changing the `script_action` property now forces a new resource to be created instead of silenty failing to update",
+   "issue": 28262,
+   "fix": true
+  }
+ ]
 }

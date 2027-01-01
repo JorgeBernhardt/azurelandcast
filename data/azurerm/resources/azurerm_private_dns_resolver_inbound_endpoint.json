@@ -49,5 +49,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.69.0",
+   "text": "the `ip_configurations.private_ip_address`, `ip_configurations.private_ip_allocation_method`, and `ip_configurations.subnet_id` properties are now ForceNew as the API does not allow updating these values",
+   "issue": 31088,
+   "fix": true
+  }
+ ]
 }

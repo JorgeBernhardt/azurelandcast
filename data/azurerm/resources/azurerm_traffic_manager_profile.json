@@ -64,5 +64,13 @@
   "traffic_view_enabled": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.55.0",
+   "text": "fix an issue that prevented changing `traffic_view_enabled` from `true` to `false`",
+   "issue": 31066,
+   "fix": true
+  }
+ ]
 }

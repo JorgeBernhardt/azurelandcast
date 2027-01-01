@@ -58,5 +58,13 @@
   "steps.name": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.10.0",
+   "text": "remove a problematic custom poller in favour of the `go-azure-sdk` built-in poller",
+   "issue": 32703,
+   "fix": true
+  }
+ ]
 }

@@ -50,5 +50,13 @@
    "effect": "update",
    "since": "4.42.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.55.0",
+   "text": "fix an issue that prevented changing `floating_ip_enabled` and `tcp_reset_enabled` from `true` to `false`",
+   "issue": 31244,
+   "fix": true
+  }
+ ]
 }

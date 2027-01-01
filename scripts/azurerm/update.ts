@@ -6,7 +6,7 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { applyVersion, changelogOf, compareVersions, parseVersion, problems, renderSummary, type Resource, type Summary } from "./history.ts";
+import { applyChangelog, applyVersion, compareVersions, parseGuide, parseVersion, problems, renderSummary, type Resource, type Summary } from "./history.ts";
 import { parseDoc, type ParsedDoc } from "./parse.ts";
 
 const REPO = process.env.AZURERM_REPO ?? "https://github.com/hashicorp/terraform-provider-azurerm.git";
@@ -16,6 +16,7 @@ const DATA = "data/azurerm";
 const DOCS = "website/docs/r/";
 const force = process.argv.includes("--force");
 
+const guideOf = (v: string) => `website/docs/guides/${parseVersion(v)[0]}.0-upgrade-guide.html.markdown`;
 const git = (args: string[], input?: string) =>
   execFileSync("git", ["-C", CACHE, ...args], { input, maxBuffer: 1 << 30, stdio: ["pipe", "pipe", "inherit"] });
 const text = (args: string[], input?: string) => git(args, input).toString().trim();
@@ -41,7 +42,7 @@ git(["fetch", "-q", "--filter=blob:none", "--depth=1", "--no-tags", "--stdin", "
 interface Blob { oid: string; path: string }
 const tree = new Map<string, Blob[]>();
 for (const v of pending)
-  tree.set(v, text(["ls-tree", `v${v}`, DOCS, "CHANGELOG.md"]).split("\n").map((l) => { const [meta, path] = l.split("\t"); return { oid: meta!.split(" ")[2]!, path: path! }; }));
+  tree.set(v, text(["ls-tree", `v${v}`, DOCS, "CHANGELOG.md", guideOf(v)]).split("\n").map((l) => { const [meta, path] = l.split("\t"); return { oid: meta!.split(" ")[2]!, path: path! }; }));
 const oids = [...new Set([...tree.values()].flat().map((b) => b.oid))];
 git(["-c", "fetch.negotiationAlgorithm=noop", "fetch", "-q", "--no-tags", "--no-write-fetch-head", "--filter=blob:none", "--stdin", "origin"], oids.join("\n"));
 
@@ -60,6 +61,8 @@ if (existsSync(`${DATA}/resources`))
   for (const f of readdirSync(`${DATA}/resources`)) { const r = JSON.parse(readFileSync(`${DATA}/resources/${f}`, "utf8")) as Resource; state.set(r.name, r); }
 const parsed = new Map<string, ParsedDoc | undefined>();
 const summaries: Summary[] = [];
+const guides = new Map<string, Record<string, string[]>>();
+const changelogs = new Map<number, string>();
 for (const v of pending) {
   const files = tree.get(v)!.filter((b) => b.path.startsWith(DOCS));
   const docs = files.map((b) => { const key = b.path + b.oid; if (!parsed.has(key)) parsed.set(key, parseDoc(blobs.get(b.oid)!, b.path)); return parsed.get(key); }).filter((d) => d !== undefined);
@@ -68,17 +71,26 @@ for (const v of pending) {
     console.error(`azurerm ${v} looks wrong:\n- ${wrong.join("\n- ")}`);
     if (!force) process.exit(1);
   }
+  summaries.push(applyVersion(state, docs, v, !last && v === pending[0]));
   const log = tree.get(v)!.find((b) => b.path === "CHANGELOG.md");
-  summaries.push(applyVersion(state, docs, v, changelogOf(log ? blobs.get(log.oid)! : "", v), !last && v === pending[0]));
+  if (log) changelogs.set(parseVersion(v)[0], blobs.get(log.oid)!); // the newest of each major
+  const guide = tree.get(v)!.find((b) => b.path === guideOf(v));
+  // The guide of the first version is about coming from an older major: not ours.
+  if (guide && parseVersion(v)[0] > parseVersion(FIRST)[0]) guides.set(`${parseVersion(v)[0]}.0.0`, parseGuide(blobs.get(guide.oid)!));
   index.versions.push(v);
 }
+
+for (const markdown of changelogs.values()) applyChangelog(state, markdown);
 
 // 4. Write everything at the end: a failed run leaves the data untouched.
 rmSync(`${DATA}/resources`, { recursive: true, force: true });
 mkdirSync(`${DATA}/resources`, { recursive: true });
 mkdirSync(`${DATA}/versions`, { recursive: true });
 for (const r of state.values()) save(`${DATA}/resources/${r.name}.json`, { ...r, properties: Object.fromEntries(Object.entries(r.properties).sort(([a], [b]) => (a < b ? -1 : 1))) });
+const summary = summaries.toReversed().map((s) => renderSummary(s, state)).join("\n"); // also marks what is confirmed
 for (const s of summaries) save(`${DATA}/versions/${s.version}.json`, s);
+mkdirSync(`${DATA}/guides`, { recursive: true });
+for (const [v, guide] of guides) save(`${DATA}/guides/${v}.json`, guide);
 save(`${DATA}/index.json`, index);
-writeFileSync("summary.md", summaries.reverse().map(renderSummary).join("\n"));
+writeFileSync("summary.md", summary);
 console.log(`Done: ${state.size} resources, ${index.versions.length} versions.`);

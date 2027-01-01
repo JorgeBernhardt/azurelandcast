@@ -16,5 +16,13 @@
   "send_key_name": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.55.0",
+   "text": "remove validation preventing resource import when using an elastic service plan SKU",
+   "issue": 31134,
+   "fix": true
+  }
+ ]
 }

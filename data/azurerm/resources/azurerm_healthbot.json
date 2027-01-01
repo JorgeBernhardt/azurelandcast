@@ -25,5 +25,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.56.0",
+   "text": "add support for the `C1` and `PES` SKUs",
+   "issue": 31328
+  }
+ ]
 }

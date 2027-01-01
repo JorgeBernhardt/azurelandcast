@@ -61,5 +61,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.69.0",
+   "text": "add support for the `microsoft_app_type`, `microsoft_app_tenant_id`, and `microsoft_app_user_assigned_identity_id` properties",
+   "issue": 30457
+  }
+ ]
 }

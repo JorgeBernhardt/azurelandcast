@@ -28,5 +28,12 @@
   "root_file": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.18.0",
+   "text": "add support for the `protected_file.content_hash` property",
+   "issue": 28532
+  }
+ ]
 }

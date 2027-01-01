@@ -118,5 +118,18 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.43.0",
+   "text": "add support for the `Security` value in the `recommendation_category` property",
+   "issue": 30192
+  },
+  {
+   "version": "4.44.0",
+   "text": "fix `name` validation",
+   "issue": 30590,
+   "fix": true
+  }
+ ]
 }

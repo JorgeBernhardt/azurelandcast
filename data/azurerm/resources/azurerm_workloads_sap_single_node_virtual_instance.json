@@ -128,5 +128,12 @@
   "virtual_machine_resource_names.virtual_machine_name": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.22.0",
+   "text": "add support for the `managed_resources_network_access_type` property",
+   "issue": 28881
+  }
+ ]
 }

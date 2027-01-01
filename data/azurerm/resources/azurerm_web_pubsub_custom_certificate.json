@@ -10,5 +10,13 @@
   "web_pubsub_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.28.0",
+   "text": "no longer crashes when `custom_certificate_id` is in a different subscription",
+   "issue": 29410,
+   "fix": true
+  }
+ ]
 }

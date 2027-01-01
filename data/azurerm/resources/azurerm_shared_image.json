@@ -104,5 +104,17 @@
   "trusted_launch_supported": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "add support for the `hibernation_enabled` property",
+   "issue": 26975
+  },
+  {
+   "version": "4.3.0",
+   "text": "support for the `disk_controller_type_nvme_enabled` property",
+   "issue": 26370
+  }
+ ]
 }

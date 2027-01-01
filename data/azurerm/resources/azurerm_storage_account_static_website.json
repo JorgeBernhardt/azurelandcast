@@ -11,5 +11,23 @@
   "storage_account_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.22.0",
+   "text": "now gets the parent account directly rather than searching the list of all accounts when the Resource Manager ID is available",
+   "issue": 28617
+  },
+  {
+   "version": "4.25.0",
+   "text": "prevent a panic when the storage account is removed out of band",
+   "issue": 28371,
+   "fix": true
+  },
+  {
+   "version": "4.28.0",
+   "text": "the `index_document` property now has validation for length and excluding slashes",
+   "issue": 29431
+  }
+ ]
 }

@@ -73,5 +73,12 @@
     }
    ]
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.16.0",
+   "text": "add support for updating the resource without recreating it",
+   "issue": 33981
+  }
+ ]
 }

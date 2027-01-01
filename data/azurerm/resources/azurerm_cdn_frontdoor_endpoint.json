@@ -13,5 +13,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.81.0",
+   "text": "migrate to `go-azure-sdk`",
+   "issue": 32741
+  }
+ ]
 }

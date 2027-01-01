@@ -31,5 +31,13 @@
   "terms": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.31.0",
+   "text": "allow setting the `subscriptions_limit` property to `0`",
+   "issue": 28133,
+   "fix": true
+  }
+ ]
 }

@@ -7,5 +7,12 @@
   "public_ip_address_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.70.0",
+   "text": "add support for IPv6 public IP addresses",
+   "issue": 32176
+  }
+ ]
 }

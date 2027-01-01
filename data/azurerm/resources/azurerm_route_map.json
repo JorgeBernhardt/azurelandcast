@@ -49,5 +49,13 @@
   "virtual_hub_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.29.0",
+   "text": "the validation for the `name` now allows numbers",
+   "issue": 29519,
+   "fix": true
+  }
+ ]
 }

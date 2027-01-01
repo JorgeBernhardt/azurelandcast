@@ -11,10 +11,7 @@
    "effect": "replace"
   },
   "ipfx_ingestion.source_resource_ids": {
-   "effect": "replace",
-   "changelog": [
-    "4.14.0"
-   ]
+   "effect": "replace"
   },
   "location": {
    "effect": "replace"
@@ -28,5 +25,12 @@
   "traffic_collector_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.14.0",
+   "text": "the API doesn't preserve the ordering of the `ipfx_ingestion.source_resource_ids` property causing non-empty plans after apply, this property's type has been changed from a list to a set to prevent Terraform from continually trying to recreate this resource. If this property is being referenced anywhere you will need to update your config to convert it to a list before referencing it",
+   "issue": 27915
+  }
+ ]
 }

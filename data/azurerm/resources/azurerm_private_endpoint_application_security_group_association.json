@@ -7,5 +7,12 @@
   "private_endpoint_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.29.0",
+   "text": "resource is now removed from state if it no longer exist",
+   "issue": 29601
+  }
+ ]
 }

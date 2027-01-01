@@ -30,5 +30,13 @@
   "workspace_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.17.0",
+   "text": "use subscription from workspace ID when building the resource ID",
+   "issue": 28469,
+   "fix": true
+  }
+ ]
 }

@@ -22,5 +22,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.25.0",
+   "text": "add support for `A7` and `A8` values for `sku_name`",
+   "issue": 29153
+  }
+ ]
 }

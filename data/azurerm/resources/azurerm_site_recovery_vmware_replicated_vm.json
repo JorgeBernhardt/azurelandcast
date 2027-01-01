@@ -94,5 +94,13 @@
   "test_network_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.75.0",
+   "text": "fixes a bug where `test_subnet_name` not set correctly",
+   "issue": 32407,
+   "fix": true
+  }
+ ]
 }

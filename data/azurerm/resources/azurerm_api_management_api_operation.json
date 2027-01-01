@@ -196,5 +196,13 @@
   "url_template": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.34.0",
+   "text": "fix validation for the `url_template` property to allow parameters prefixed with `*`",
+   "issue": 29895,
+   "fix": true
+  }
+ ]
 }

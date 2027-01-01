@@ -37,5 +37,13 @@
    "effect": "update"
   }
  },
- "removed": "4.57.0"
+ "removed": "4.57.0",
+ "log": [
+  {
+   "version": "4.36.0",
+   "text": "the `single_network_slice_selection_assistance_information` property is now updated correctly",
+   "issue": 30057,
+   "fix": true
+  }
+ ]
 }

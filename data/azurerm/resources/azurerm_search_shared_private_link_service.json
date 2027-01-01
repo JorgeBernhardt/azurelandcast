@@ -16,5 +16,13 @@
   "target_resource_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.27.0",
+   "text": "add locks to prevent conflicts when creating multiple instances",
+   "issue": 29294,
+   "fix": true
+  }
+ ]
 }

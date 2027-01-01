@@ -28,5 +28,18 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.55.0",
+   "text": "add support for the `certificate_key_vault` block",
+   "issue": 30510
+  },
+  {
+   "version": "4.56.0",
+   "text": "fix an issue that prevented creating the resource with an empty value for `certificate_password`",
+   "issue": 31335,
+   "fix": true
+  }
+ ]
 }

@@ -446,5 +446,30 @@
   "windows_user_configuration.login_mode": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.15.0",
+   "text": "support for new block `security_profile`",
+   "issue": 28069,
+   "fix": true
+  },
+  {
+   "version": "4.28.0",
+   "text": "prevent error when `certificate` is not used",
+   "issue": 29443,
+   "fix": true
+  },
+  {
+   "version": "4.31.0",
+   "text": "the `data_disks` property will now be correctly updated",
+   "issue": 29377,
+   "fix": true
+  },
+  {
+   "version": "4.38.0",
+   "text": "fix `start_task.0.task_retry_maximum` validation",
+   "issue": 30182
+  }
+ ]
 }

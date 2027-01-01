@@ -55,5 +55,12 @@
    "effect": "update",
    "since": "4.78.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.78.0",
+   "text": "add support for the `connected_group_address_overlap`, `connected_group_private_endpoints_scale`, and `peering_enforcement` properties",
+   "issue": 31562
+  }
+ ]
 }

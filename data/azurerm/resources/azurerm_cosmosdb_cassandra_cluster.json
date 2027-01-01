@@ -46,5 +46,12 @@
   "version": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.58.0",
+   "text": "`version` now supports `4.1` and `5.0`",
+   "issue": 31424
+  }
+ ]
 }

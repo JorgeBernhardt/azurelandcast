@@ -10,5 +10,12 @@
   "target_virtual_network_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.56.0",
+   "text": "add support for using a subnet as the target resource",
+   "issue": 30672
+  }
+ ]
 }

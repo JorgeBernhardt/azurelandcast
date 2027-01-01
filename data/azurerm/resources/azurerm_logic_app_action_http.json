@@ -31,5 +31,13 @@
   "uri": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.18.0",
+   "text": "fix issue where `queries` would be set to an empty map instead of null when omitted from the configuration",
+   "issue": 28447,
+   "fix": true
+  }
+ ]
 }

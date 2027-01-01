@@ -36,5 +36,17 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.15.0",
+   "text": "add support for the `identity` property",
+   "issue": 28281
+  },
+  {
+   "version": "4.41.0",
+   "text": "add support for the `log_scrubbing_rule` block",
+   "issue": 30115
+  }
+ ]
 }

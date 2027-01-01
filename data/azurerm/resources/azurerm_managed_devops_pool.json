@@ -185,5 +185,12 @@
   "work_folder": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.1.0",
+   "text": "add support for the `CreatorOnly` value to `azure_devops_organization.permission.kind` property",
+   "issue": 32753
+  }
+ ]
 }

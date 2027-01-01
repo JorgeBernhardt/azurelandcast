@@ -23,5 +23,12 @@
   "subscription_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.16.0",
+   "text": "add support for the `notification_email` property",
+   "issue": 27680
+  }
+ ]
 }

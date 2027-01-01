@@ -72,5 +72,12 @@
     }
    ]
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.46.0",
+   "text": "add update ability",
+   "issue": 30299
+  }
+ ]
 }

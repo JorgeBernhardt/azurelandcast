@@ -27,5 +27,18 @@
   "tier": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.8.0",
+   "text": "correctly type assert the `additional_extension_properties` property when building the payload",
+   "issue": 27721,
+   "fix": true
+  },
+  {
+   "version": "4.30.0",
+   "text": "add support for the `AI` value for the `resource_type` property",
+   "issue": 29631
+  }
+ ]
 }

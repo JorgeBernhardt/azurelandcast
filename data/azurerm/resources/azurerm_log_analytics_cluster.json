@@ -33,5 +33,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.5.0",
+   "text": "the `size_gb` property now supports all of 100, 200, 300, 400, 500, 1000, 2000, 5000, 10000, 25000, and 50000",
+   "issue": 27616
+  }
+ ]
 }

@@ -55,5 +55,19 @@
   "status": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.2.0",
+   "text": "fix defaults of the `default_message_ttl` and `auto_delete_on_idle` properties",
+   "issue": 27305,
+   "fix": true
+  },
+  {
+   "version": "4.28.0",
+   "text": "no longer waits on resource creation",
+   "issue": 29435,
+   "fix": true
+  }
+ ]
 }

@@ -26,5 +26,12 @@
   "name": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.50.0",
+   "text": "the `job_target.job_credential_id` property is no longer required when `database_name` is not set to allow for authentication using a managed identity",
+   "issue": 30898
+  }
+ ]
 }

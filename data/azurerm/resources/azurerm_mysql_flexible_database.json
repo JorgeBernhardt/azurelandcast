@@ -16,5 +16,12 @@
   "server_name": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.8.0",
+   "text": "suppress persistent diffs on `charset` and `collation` when using the `utf8` aliases as the API now returns `utf8mb3` prefixed values",
+   "issue": 33138
+  }
+ ]
 }

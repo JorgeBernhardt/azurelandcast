@@ -41,5 +41,12 @@
   "recurrence_type": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.15.0",
+   "text": "add support for the `file_format` property",
+   "issue": 27122
+  }
+ ]
 }

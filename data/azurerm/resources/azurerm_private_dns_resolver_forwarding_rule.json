@@ -25,5 +25,12 @@
   "target_dns_servers.port": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.13.0",
+   "text": "improve validation for the `name` property",
+   "issue": 33750
+  }
+ ]
 }

@@ -186,5 +186,28 @@
    "effect": "update",
    "since": "4.15.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.15.0",
+   "text": "add support for the `post_build` and `wait` properties",
+   "issue": 25695
+  },
+  {
+   "version": "4.17.0",
+   "text": "fix issue where removing `post_build` from a `kustomization` resulted in an error from the API",
+   "issue": 28590,
+   "fix": true
+  },
+  {
+   "version": "4.37.0",
+   "text": "add support for the `git_repository.provider` property",
+   "issue": 30082
+  },
+  {
+   "version": "4.69.0",
+   "text": "the `git_repository.provider` property now supports `GitHub`",
+   "issue": 32080
+  }
+ ]
 }

@@ -95,5 +95,23 @@
   "user.phone_number": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "add support for the `environment_properties` block",
+   "issue": 29251
+  },
+  {
+   "version": "4.53.0",
+   "text": "support for the `YEARLY` value in the `billing_cycle` property",
+   "issue": 31078
+  },
+  {
+   "version": "4.53.0",
+   "text": "the `phone_number` and `country` properties are no longer Required",
+   "issue": 31077,
+   "fix": true
+  }
+ ]
 }

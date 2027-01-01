@@ -879,5 +879,13 @@
    "effect": "update",
    "removed": "5.0.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.31.0",
+   "text": "fix shared schema validation of the `operator` property and use the correct package for validations",
+   "issue": 29482,
+   "fix": true
+  }
+ ]
 }

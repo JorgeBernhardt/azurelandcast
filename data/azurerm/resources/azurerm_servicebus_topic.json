@@ -40,5 +40,13 @@
   "support_ordering": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.19.0",
+   "text": "prevent perma diff when provisioning a partitioned topic within a non-partitioned namespace",
+   "issue": 26680,
+   "fix": true
+  }
+ ]
 }

@@ -60,5 +60,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "add support for the `browser_credential` property",
+   "issue": 27058
+  }
+ ]
 }

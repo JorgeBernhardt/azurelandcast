@@ -42,5 +42,17 @@
   "source_storage_account_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.3.0",
+   "text": "changing the `rules.x. source_container_name` and `rules.x. destination_container_name` properties no longer creates a new resource",
+   "issue": 27394
+  },
+  {
+   "version": "4.77.0",
+   "text": "add support for the `metrics_enabled` property",
+   "issue": 32204
+  }
+ ]
 }

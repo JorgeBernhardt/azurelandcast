@@ -18,9 +18,6 @@
   },
   "grafana_major_version": {
    "effect": "update",
-   "changelog": [
-    "4.26.0"
-   ],
    "changes": [
     {
      "version": "4.54.0",
@@ -91,5 +88,38 @@
   "zone_redundancy_enabled": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.24.0",
+   "text": "add support for `grafana_major_version` `11`",
+   "issue": 28884
+  },
+  {
+   "version": "4.26.0",
+   "text": "`grafana_major_version` is no longer ForceNew",
+   "issue": 29212
+  },
+  {
+   "version": "4.62.0",
+   "text": "add support for the `12` value in the `grafana_major_version` property and remove the deprecated `10` value",
+   "issue": 31653
+  },
+  {
+   "version": "4.70.0",
+   "text": "add support for the `sku_size` property",
+   "issue": 31047
+  },
+  {
+   "version": "5.0.0",
+   "text": "the `11` value for the `grafana_major_version` property has been deprecated and the property now supports `13`",
+   "issue": 32777
+  },
+  {
+   "version": "5.9.0",
+   "text": "fix an issue that prevented updates when `smtp` was set but not changed",
+   "issue": 32720,
+   "fix": true
+  }
+ ]
 }

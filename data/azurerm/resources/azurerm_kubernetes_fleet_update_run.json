@@ -43,5 +43,13 @@
   "upgrade.type": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.55.0",
+   "text": "fix a nil pointer dereference to prevent panics",
+   "issue": 31213,
+   "fix": true
+  }
+ ]
 }

@@ -147,10 +147,7 @@
    "since": "5.4.0"
   },
   "storage_mb": {
-   "effect": "update",
-   "changelog": [
-    "4.27.0"
-   ]
+   "effect": "update"
   },
   "storage_throughput": {
    "effect": "update",
@@ -167,13 +164,133 @@
    "effect": "update"
   },
   "version": {
-   "effect": "conditional",
-   "changelog": [
-    "4.27.0"
-   ]
+   "effect": "conditional"
   },
   "zone": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.21.0",
+   "text": "add support for the `administrator_password_wo` and `administrator_password_wo_version` properties",
+   "issue": 28857
+  },
+  {
+   "version": "4.23.0",
+   "text": "fix validation for `customer_managed_key.key_vault_key_id` and `customer_managed_key.geo_backup_key_id` to disallow versionless keys preventing unclear error messages",
+   "issue": 28981,
+   "fix": true
+  },
+  {
+   "version": "4.27.0",
+   "text": "downgrading `version` forces a new resource to be created",
+   "issue": 28559,
+   "fix": true
+  },
+  {
+   "version": "4.27.0",
+   "text": "downgrading `storage_mb` forces a new resource to be created",
+   "issue": 29309,
+   "fix": true
+  },
+  {
+   "version": "4.31.0",
+   "text": "lock the source server when creating a replica server",
+   "issue": 29337
+  },
+  {
+   "version": "4.32.0",
+   "text": "add support for versionless key vault key IDs to the `customer_managed_key.key_vault_key_id` property",
+   "issue": 29741
+  },
+  {
+   "version": "4.33.0",
+   "text": "the `create_mode` property now supports the `ReviveDropped` value",
+   "issue": 29814
+  },
+  {
+   "version": "4.33.0",
+   "text": "add support for `SystemAssigned, UserAssigned` to the `identity.type` property",
+   "issue": 29320
+  },
+  {
+   "version": "4.39.0",
+   "text": "the `customer_managed_key.geo_backup_key_vault_key_id` now supports versionless IDs",
+   "issue": 30305
+  },
+  {
+   "version": "4.39.0",
+   "text": "fix an issue where `administrator_password_wo` was not set to the update request payload",
+   "issue": 29475,
+   "fix": true
+  },
+  {
+   "version": "4.44.0",
+   "text": "fix a bug when setting the `source_server_id` property",
+   "issue": 30497,
+   "fix": true
+  },
+  {
+   "version": "4.46.0",
+   "text": "add support for the `17` value in the `version` property",
+   "issue": 30683
+  },
+  {
+   "version": "4.55.0",
+   "text": "update validation for `customer_managed_key.key_vault_key_id` and `customer_managed_key.geo_backup_key_vault_key_id` to allow managed HSM keys as input",
+   "issue": 31148
+  },
+  {
+   "version": "4.55.0",
+   "text": "add support for PostgreSQL version `18`",
+   "issue": 31162
+  },
+  {
+   "version": "4.60.0",
+   "text": "add support for `cluster`",
+   "issue": 31315
+  },
+  {
+   "version": "4.70.0",
+   "text": "add support for confidential compute server type SKU",
+   "issue": 32209
+  },
+  {
+   "version": "4.79.0",
+   "text": "add Ddsv6 skus to validation",
+   "issue": 32657
+  },
+  {
+   "version": "5.4.0",
+   "text": "add support for the `storage_type`, `storage_iops`, and `storage_throughput` properties which allows choice of the new \"Premium V2 LRS\" storage type",
+   "issue": 32121
+  },
+  {
+   "version": "5.7.0",
+   "text": "fix `cluster` block read for replica `create_mode`",
+   "issue": 33082,
+   "fix": true
+  },
+  {
+   "version": "5.8.0",
+   "text": "improve validation for `storage_mb` to allow increments of 1024 for `storage_type` of `PremiumV22_LRS`",
+   "issue": 33197
+  },
+  {
+   "version": "5.12.0",
+   "text": "add support for the `ads_v6` SKUs and the missing `ds_v6` sizes in `sku_name`",
+   "issue": 33706
+  },
+  {
+   "version": "5.15.0",
+   "text": "support the Burstable v2 SKUs (`B2ats_v2`, `B2afs_v2`, `B2als_v2`, `B2as_v2`, `B4as_v2`, `B8as_v2`, `B16as_v2` and `B32as_v2`) for the `sku_name` property",
+   "issue": 33889
+  },
+  {
+   "version": "5.16.0",
+   "text": "support the Dsv5, Dasv5, Dsv6, Dasv6, Esv5, Easv5, Esv6 and Easv6 SKUs, `E20ads_v5` and the isolated `E104is_v5`, `E112ias_v5`, `E192is_v6` and `E192ids_v6` SKUs for the `sku_name` property",
+   "issue": 33979
+  }
+ ]
 }

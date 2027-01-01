@@ -31,5 +31,17 @@
   "workspace_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.13.0",
+   "text": "can now be used with storage account in a different subscription",
+   "issue": 28123
+  },
+  {
+   "version": "4.52.0",
+   "text": "improve validation for `storage_container_id`",
+   "issue": 31002
+  }
+ ]
 }

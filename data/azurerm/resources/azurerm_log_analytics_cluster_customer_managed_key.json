@@ -7,5 +7,30 @@
   "log_analytics_cluster_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.21.0",
+   "text": "fix error due to read-only property included in request payload during create/update/delete operations",
+   "issue": 28862,
+   "fix": true
+  },
+  {
+   "version": "4.21.0",
+   "text": "remove resource from state when deleted outside of Terraform",
+   "issue": 28862,
+   "fix": true
+  },
+  {
+   "version": "4.21.0",
+   "text": "fix resource delete function",
+   "issue": 28862,
+   "fix": true
+  },
+  {
+   "version": "4.57.0",
+   "text": "the `key_vault_key_id` property now supports keys from a Managed HSM vault",
+   "issue": 31375
+  }
+ ]
 }

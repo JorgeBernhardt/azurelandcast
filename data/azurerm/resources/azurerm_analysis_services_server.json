@@ -40,5 +40,19 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.63.0",
+   "text": "fix an issue that prevented creation of the resource with `power_bi_service_enabled` set to `false` and one or more `ipv4_firewall_rule` blocks defined",
+   "issue": 31870,
+   "fix": true
+  },
+  {
+   "version": "4.63.0",
+   "text": "fix an issue that prevented adding or removing `ipv4_firewall_rule` blocks without also modifying `power_bi_service_enabled`",
+   "issue": 31870,
+   "fix": true
+  }
+ ]
 }

@@ -544,5 +544,70 @@
     }
    ]
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.3.0",
+   "text": "the `zones` property can now be updated without creating a new resource",
+   "issue": 27288
+  },
+  {
+   "version": "4.8.0",
+   "text": "add support for `sku_profile` block",
+   "issue": 27599
+  },
+  {
+   "version": "4.14.0",
+   "text": "support hot patching for `2025-datacenter-azure-edition-core-smalldisk`",
+   "issue": 28160
+  },
+  {
+   "version": "4.17.0",
+   "text": "prevent crash caused by ommited `extensions_to_provision_after_vm_creation` block",
+   "issue": 28549,
+   "fix": true
+  },
+  {
+   "version": "4.26.0",
+   "text": "add support for the `upgrade_mode` and `rolling_upgrade_policy` properties",
+   "issue": 28354
+  },
+  {
+   "version": "4.34.0",
+   "text": "prevent a panic when an empty `os_profile` block is present in the configuration",
+   "issue": 29809,
+   "fix": true
+  },
+  {
+   "version": "4.37.0",
+   "text": "add support for `auxiliary_mode` and `auxiliary_sku`",
+   "issue": 30102
+  },
+  {
+   "version": "4.54.0",
+   "text": "Fix issue when using a specialized image",
+   "issue": 30889,
+   "fix": true
+  },
+  {
+   "version": "4.75.0",
+   "text": "add support for the `virtual_machine_size` block",
+   "issue": 30260
+  },
+  {
+   "version": "4.81.0",
+   "text": "support for the `tags` property within the `network_interface` block",
+   "issue": 32592
+  },
+  {
+   "version": "5.9.0",
+   "text": "`os_disk.0.diff_disk_settings.0.placement` supports `NvmeDisk`",
+   "issue": 33578
+  },
+  {
+   "version": "5.13.0",
+   "text": "add support for the `automatic_zone_rebalancing_enabled`, `resilient_virtual_machine_creation_enabled`, and `resilient_virtual_machine_deletion_enabled` property",
+   "issue": 32564
+  }
+ ]
 }

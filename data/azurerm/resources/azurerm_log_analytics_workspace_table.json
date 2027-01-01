@@ -16,5 +16,36 @@
   "workspace_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "add support for more `total_retention_in_days` and `retention_in_days` values",
+   "issue": 27053
+  },
+  {
+   "version": "4.3.0",
+   "text": "will now correctly set `total_retention_in_days` when `sku` is `Basic`",
+   "issue": 27420,
+   "fix": true
+  },
+  {
+   "version": "4.10.0",
+   "text": "use the subscription from workspace ID",
+   "issue": 27590,
+   "fix": true
+  },
+  {
+   "version": "4.38.0",
+   "text": "the `retention_in_days` property can now be reset",
+   "issue": 29182,
+   "fix": true
+  },
+  {
+   "version": "4.65.0",
+   "text": "fix validation for `basic` plan",
+   "issue": 30925,
+   "fix": true
+  }
+ ]
 }

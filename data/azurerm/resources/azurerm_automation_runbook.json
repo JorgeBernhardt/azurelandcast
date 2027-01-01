@@ -98,5 +98,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.59.0",
+   "text": "add support for the `runtime_environment_name` property",
+   "issue": 30992
+  }
+ ]
 }

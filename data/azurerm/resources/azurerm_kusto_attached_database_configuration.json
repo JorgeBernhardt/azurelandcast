@@ -72,5 +72,18 @@
   "sharing.tables_to_include": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "resource is now removed from state if it no longer exists",
+   "issue": 30232,
+   "fix": true
+  },
+  {
+   "version": "4.67.0",
+   "text": "add support for the `database_name_override`, `database_name_prefix`, `sharing.functions_to_exclude`, and `sharing.functions_to_include` properties",
+   "issue": 31470
+  }
+ ]
 }

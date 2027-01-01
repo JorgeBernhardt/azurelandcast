@@ -82,5 +82,13 @@
   "topic_spaces_configuration.static_routing_enrichment": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.34.0",
+   "text": "validations for `maximum_session_expiry_in_hours` and `maximum_client_sessions_per_authentication_name` are now correct",
+   "issue": 29919,
+   "fix": true
+  }
+ ]
 }

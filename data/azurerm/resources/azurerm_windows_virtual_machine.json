@@ -295,5 +295,42 @@
   "zone": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.14.0",
+   "text": "support hot patching for `2025-datacenter-azure-edition-core-smalldisk`",
+   "issue": 28160
+  },
+  {
+   "version": "4.15.0",
+   "text": "export the `os_disk.0.id` attribute",
+   "issue": 28352
+  },
+  {
+   "version": "4.26.0",
+   "text": "the `vm_agent_platform_updates_enabled` property is now read-only due to a recent API breaking change",
+   "issue": 29211
+  },
+  {
+   "version": "4.35.0",
+   "text": "`os_disk.0.diff_disk_settings.0.placement` now supports `NvmeDisk`",
+   "issue": 29922
+  },
+  {
+   "version": "4.42.0",
+   "text": "add support for `os_managed_disk_id` property",
+   "issue": 30394
+  },
+  {
+   "version": "5.1.0",
+   "text": "`encryption_at_host_enabled` can now be set to `true` when `os_disk.security_encryption_type` is set to `DiskWithVMGuestState`",
+   "issue": 32885
+  },
+  {
+   "version": "5.13.0",
+   "text": "support in-place association of `capacity_reservation_group_id` for zonal VMs",
+   "issue": 33172
+  }
+ ]
 }

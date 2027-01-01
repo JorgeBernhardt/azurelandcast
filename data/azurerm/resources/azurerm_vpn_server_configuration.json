@@ -106,5 +106,13 @@
   "vpn_protocols": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.9.0",
+   "text": "fix a persistent diff on the `radius` property",
+   "issue": 33212,
+   "fix": true
+  }
+ ]
 }

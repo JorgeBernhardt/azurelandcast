@@ -34,5 +34,13 @@
   "storage_account_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.60.0",
+   "text": "add polling as a workaround to an eventual consistency issue",
+   "issue": 31123,
+   "fix": true
+  }
+ ]
 }

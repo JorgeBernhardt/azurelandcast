@@ -167,5 +167,13 @@
   "vm_secrets.vault_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.31.0",
+   "text": "support for the `subnet_id` property",
+   "issue": 29216,
+   "fix": true
+  }
+ ]
 }

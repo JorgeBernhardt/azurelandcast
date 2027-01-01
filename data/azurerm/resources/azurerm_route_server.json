@@ -29,5 +29,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.18.0",
+   "text": "add support for the `hub_routing_preference` property",
+   "issue": 28363
+  }
+ ]
 }

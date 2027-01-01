@@ -33,5 +33,12 @@
   "write_accelerator_enabled": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.29.0",
+   "text": "the `disk_size_gb` property can now be increased without recreating the resource",
+   "issue": 29239
+  }
+ ]
 }

@@ -22,5 +22,18 @@
   "tenant_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.21.0",
+   "text": "add support for `AllDatabaseMonitor` role type",
+   "issue": 28685
+  },
+  {
+   "version": "4.38.0",
+   "text": "resource is now removed from state if it no longer exists",
+   "issue": 30232,
+   "fix": true
+  }
+ ]
 }

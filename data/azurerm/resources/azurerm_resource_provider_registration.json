@@ -13,5 +13,13 @@
   "name": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.64.0",
+   "text": "add additional polling logic to prevent errors due to inconsistent API behaviour",
+   "issue": 31909,
+   "fix": true
+  }
+ ]
 }

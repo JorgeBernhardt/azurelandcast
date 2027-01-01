@@ -89,5 +89,18 @@
   "validation_rules.ssl_check_enabled": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.44.0",
+   "text": "prevent Resource ID parsing errors when parsing `hidden-link` tags",
+   "issue": 28034,
+   "fix": true
+  },
+  {
+   "version": "5.12.0",
+   "text": "add support for the `ignore_status_code` property",
+   "issue": 29357
+  }
+ ]
 }

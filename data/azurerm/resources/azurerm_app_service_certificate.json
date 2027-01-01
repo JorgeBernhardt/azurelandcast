@@ -28,5 +28,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.4.0",
+   "text": "`key_vault_secret_id` can now be versionless",
+   "issue": 27537,
+   "fix": true
+  }
+ ]
 }

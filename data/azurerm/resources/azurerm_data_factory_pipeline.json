@@ -36,5 +36,13 @@
   "variables": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.20.0",
+   "text": "fix error when unmarshaling the headers for a web activity",
+   "issue": 28768,
+   "fix": true
+  }
+ ]
 }

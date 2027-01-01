@@ -36,5 +36,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "add support for the `public_network_access` property",
+   "issue": 29725
+  }
+ ]
 }

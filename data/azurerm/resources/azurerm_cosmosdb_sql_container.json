@@ -99,5 +99,19 @@
   "unique_key.paths": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.7.0",
+   "text": "fix recreation logic for `partition_key_version`",
+   "issue": 27692,
+   "fix": true
+  },
+  {
+   "version": "4.75.0",
+   "text": "fix Read function to ensure the resource is able to track drift",
+   "issue": 32443,
+   "fix": true
+  }
+ ]
 }

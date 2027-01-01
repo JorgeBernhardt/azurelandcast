@@ -29,5 +29,13 @@
   "weekly_backups_to_keep": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.35.0",
+   "text": "the `weekly_backups_to_keep` and `monthly_backups_to_keep` properties can now be set to `0`",
+   "issue": 29920,
+   "fix": true
+  }
+ ]
 }

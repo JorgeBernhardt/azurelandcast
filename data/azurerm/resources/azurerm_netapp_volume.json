@@ -246,5 +246,74 @@
   "zone": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.1.0",
+   "text": "support for the `smb3_protocol_encryption_enabled` property",
+   "issue": 27228
+  },
+  {
+   "version": "4.15.0",
+   "text": "make the `network_features` property Optional/Computed",
+   "issue": 28390
+  },
+  {
+   "version": "4.26.0",
+   "text": "`service_level` can now be updated",
+   "issue": 29209
+  },
+  {
+   "version": "4.27.0",
+   "text": "update validation for `storage_quota_in_gb` to allow values from `50` to `102400`",
+   "issue": 29341,
+   "fix": true
+  },
+  {
+   "version": "4.32.0",
+   "text": "allow volumes made from snapshots to have a different pool than the original volume",
+   "issue": 29425
+  },
+  {
+   "version": "4.32.0",
+   "text": "add support for the `large_volume_enabled` property",
+   "issue": 29712
+  },
+  {
+   "version": "4.36.0",
+   "text": "add support for the `cool_access` block",
+   "issue": 29915
+  },
+  {
+   "version": "4.44.0",
+   "text": "add support for `accept_grow_capacity_pool_for_short_term_clone_split`",
+   "issue": 30494
+  },
+  {
+   "version": "4.46.0",
+   "text": "add support for updating `protocols`",
+   "issue": 30643
+  },
+  {
+   "version": "4.68.0",
+   "text": "add support for `data_protection_advanced_ransomware`",
+   "issue": 32099
+  },
+  {
+   "version": "5.4.0",
+   "text": "support for the `breakthrough_mode_enabled` property",
+   "issue": 33215
+  },
+  {
+   "version": "5.10.0",
+   "text": "add support for the `unix_permissions` property",
+   "issue": 31113
+  },
+  {
+   "version": "5.13.0",
+   "text": "remove the default for `unix_permissions` as this prevented provisioning SMB or dual protocol volumes with NTFS security style",
+   "issue": 33766,
+   "fix": true
+  }
+ ]
 }

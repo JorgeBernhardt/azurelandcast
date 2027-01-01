@@ -209,5 +209,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.42.0",
+   "text": "add support for `endpoint.subscription_id` property",
+   "issue": 27524
+  }
+ ]
 }

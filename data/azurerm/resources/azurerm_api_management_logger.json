@@ -48,5 +48,12 @@
   "resource_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.1.0",
+   "text": "support for the `application_insights.connection_string` property",
+   "issue": 27137
+  }
+ ]
 }

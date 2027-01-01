@@ -85,5 +85,18 @@
   "workflow_version": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.36.0",
+   "text": "The `access_control.trigger.allowed_caller_ip_address_range` property is now optional",
+   "issue": 30041
+  },
+  {
+   "version": "4.53.0",
+   "text": "fix inaccurate error messages",
+   "issue": 30963,
+   "fix": true
+  }
+ ]
 }

@@ -86,5 +86,17 @@
   "subscription_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "improve validation for the `name` property",
+   "issue": 30179
+  },
+  {
+   "version": "4.43.0",
+   "text": "`override.kind` can now be configured",
+   "issue": 30524
+  }
+ ]
 }

@@ -43,5 +43,13 @@
   "weeks_of_month": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.14.0",
+   "text": "Mark `email_address_sender` as (conditionally) O+C",
+   "issue": 32151,
+   "fix": true
+  }
+ ]
 }

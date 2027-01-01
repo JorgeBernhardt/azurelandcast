@@ -61,5 +61,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.2.0",
+   "text": "`create_option` now supports `CopyStart`",
+   "issue": 32834
+  }
+ ]
 }

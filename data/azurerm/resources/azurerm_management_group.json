@@ -13,5 +13,13 @@
   "subscription_ids": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.14.0",
+   "text": "fix regression where subscription ID can't be parsed correctly anymore",
+   "issue": 28228,
+   "fix": true
+  }
+ ]
 }

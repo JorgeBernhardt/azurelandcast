@@ -31,5 +31,18 @@
   "show_in_portal": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.9.0",
+   "text": "expand validation for the `name` property to allow spaces, periods, underscores, and `@`",
+   "issue": 33522
+  },
+  {
+   "version": "5.10.0",
+   "text": "fix `name` property `ValidateFunc`",
+   "issue": 33634,
+   "fix": true
+  }
+ ]
 }

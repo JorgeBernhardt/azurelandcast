@@ -47,5 +47,24 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.19.0",
+   "text": "add support for the `rate_limiting_enabled` property",
+   "issue": 28659
+  },
+  {
+   "version": "4.22.0",
+   "text": "`allow_classic_operations` is now set when resource is created",
+   "issue": 28748,
+   "fix": true
+  },
+  {
+   "version": "4.24.0",
+   "text": "fix issue where `bandwidth_in_mbps` isn't updated correctly",
+   "issue": 28822,
+   "fix": true
+  }
+ ]
 }

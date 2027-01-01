@@ -84,5 +84,12 @@
    "effect": "update"
   }
  },
- "removed": "5.0.0"
+ "removed": "5.0.0",
+ "log": [
+  {
+   "version": "4.24.0",
+   "text": "add support for the `network_acls.bypass` property",
+   "issue": 28569
+  }
+ ]
 }

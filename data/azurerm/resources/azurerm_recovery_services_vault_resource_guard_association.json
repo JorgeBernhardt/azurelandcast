@@ -7,5 +7,13 @@
   "vault_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.77.0",
+   "text": "normalize `resource_guard_id` before persisting to state to work around an API issue",
+   "issue": 32554,
+   "fix": true
+  }
+ ]
 }

@@ -40,5 +40,12 @@
   "ticket.system": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.20.0",
+   "text": "add support for Azure RBAC conditions",
+   "issue": 27947
+  }
+ ]
 }

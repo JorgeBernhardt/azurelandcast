@@ -117,5 +117,24 @@
   "virtual_network_gateway_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "allow `0` as a valid value for `ipsec_policy.sa_datasize`",
+   "issue": 27056,
+   "fix": true
+  },
+  {
+   "version": "4.4.0",
+   "text": "revert `shared_key` to Optional and Computed",
+   "issue": 27560,
+   "fix": true
+  },
+  {
+   "version": "5.9.0",
+   "text": "skip unnecessary update request when only `shared_key` has changed",
+   "issue": 33392
+  }
+ ]
 }

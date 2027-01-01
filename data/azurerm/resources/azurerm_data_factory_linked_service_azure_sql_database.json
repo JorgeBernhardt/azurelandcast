@@ -59,5 +59,18 @@
   "use_managed_identity": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.8.0",
+   "text": "add support for the `credential_name` property",
+   "issue": 27629
+  },
+  {
+   "version": "4.12.0",
+   "text": "send `tenant_id` only if it has been specified",
+   "issue": 28120,
+   "fix": true
+  }
+ ]
 }

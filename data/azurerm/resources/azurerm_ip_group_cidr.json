@@ -7,5 +7,13 @@
   "ip_group_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "fixed the position of the CIDR check to correctly refresh the resource when it's no longer present",
+   "issue": 27103,
+   "fix": true
+  }
+ ]
 }

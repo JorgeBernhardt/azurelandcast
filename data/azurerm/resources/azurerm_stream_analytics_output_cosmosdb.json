@@ -26,5 +26,12 @@
   "stream_analytics_job_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.17.0",
+   "text": "support for the `authentication_mode` property",
+   "issue": 28372
+  }
+ ]
 }

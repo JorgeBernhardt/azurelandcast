@@ -44,5 +44,12 @@
   "time_format": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.17.0",
+   "text": "add support for `authentication_mode`",
+   "issue": 27853
+  }
+ ]
 }

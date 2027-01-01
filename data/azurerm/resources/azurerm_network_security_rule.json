@@ -55,5 +55,18 @@
   "source_port_ranges": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "improve validation for source and destination properties",
+   "issue": 29675
+  },
+  {
+   "version": "4.71.0",
+   "text": "add case-insensitive handling for application security group IDs",
+   "issue": 30913,
+   "fix": true
+  }
+ ]
 }

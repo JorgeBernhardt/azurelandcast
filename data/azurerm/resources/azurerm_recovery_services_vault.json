@@ -80,5 +80,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.64.0",
+   "text": "skip request to modify soft delete state for vaults that are currently set to `AlwaysON` due to Azure's new `secure-by-default` policy",
+   "fix": true
+  }
+ ]
 }

@@ -119,5 +119,18 @@
   "timezone": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.67.0",
+   "text": "fix the Update function to properly set all timestamps when any of `backup.time`, `retention_daily`, `retention_weekly`, `retention_montly`, or `retention_yearly` change",
+   "issue": 31969,
+   "fix": true
+  },
+  {
+   "version": "4.70.0",
+   "text": "add support for the `consistency_type` property",
+   "issue": 32203
+  }
+ ]
 }

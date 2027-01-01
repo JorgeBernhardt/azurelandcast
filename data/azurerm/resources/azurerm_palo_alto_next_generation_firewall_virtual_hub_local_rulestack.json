@@ -74,5 +74,18 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.18.0",
+   "text": "add support for the `marketplace_offer_id` and `plan_id` properties",
+   "issue": 28537
+  },
+  {
+   "version": "4.44.0",
+   "text": "fix import by parsing `network_virtual_appliance_id` insensitively",
+   "issue": 30597,
+   "fix": true
+  }
+ ]
 }

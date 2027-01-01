@@ -38,5 +38,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.24.0",
+   "text": "prevent crash when retrieving Key Vault details when updating",
+   "issue": 29018,
+   "fix": true
+  }
+ ]
 }

@@ -52,5 +52,13 @@
   "virtual_machine_size": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.67.0",
+   "text": "fix setting `node_public_ip_enabled` into state",
+   "issue": 31725,
+   "fix": true
+  }
+ ]
 }

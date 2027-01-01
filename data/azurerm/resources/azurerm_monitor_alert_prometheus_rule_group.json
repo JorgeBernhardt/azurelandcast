@@ -73,5 +73,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "prevent an error caused by the request containing an empty string for the `rule.for` property when not set",
+   "issue": 30180,
+   "fix": true
+  }
+ ]
 }

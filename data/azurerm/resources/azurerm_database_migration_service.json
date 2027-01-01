@@ -19,5 +19,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.14.0",
+   "text": "export the `network_interface_id` attribute",
+   "issue": 33763
+  }
+ ]
 }

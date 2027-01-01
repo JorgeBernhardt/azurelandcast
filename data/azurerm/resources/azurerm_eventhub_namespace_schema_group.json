@@ -13,5 +13,12 @@
   "schema_type": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.30.0",
+   "text": "add support for the `Json` value in the `schema_type` property",
+   "issue": 29641
+  }
+ ]
 }

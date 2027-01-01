@@ -121,5 +121,12 @@
    "effect": "replace",
    "since": "5.10.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.10.0",
+   "text": "support for the `uefi` block",
+   "issue": 28076
+  }
+ ]
 }

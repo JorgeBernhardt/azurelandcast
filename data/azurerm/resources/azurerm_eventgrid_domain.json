@@ -87,5 +87,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.10.0",
+   "text": "support for `minimum_tls_version` and `data_residency`",
+   "issue": 30708
+  }
+ ]
 }

@@ -51,5 +51,17 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.8.0",
+   "text": "`description` can now be updated",
+   "issue": 27800
+  },
+  {
+   "version": "4.40.0",
+   "text": "improved validation for the `encryption.identity.identity_id` property",
+   "issue": 30323
+  }
+ ]
 }

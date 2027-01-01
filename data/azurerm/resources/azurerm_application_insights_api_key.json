@@ -13,5 +13,13 @@
   "write_permissions": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.12.0",
+   "text": "fix condition that nil checks the list of available API keys to prevent an indefinate loop when keys created outside of Terraform are present",
+   "issue": 28037,
+   "fix": true
+  }
+ ]
 }

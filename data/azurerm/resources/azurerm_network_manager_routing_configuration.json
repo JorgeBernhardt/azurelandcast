@@ -15,5 +15,12 @@
    "effect": "update",
    "since": "4.58.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.58.0",
+   "text": "add support for the `route_table_usage_mode` property",
+   "issue": 31463
+  }
+ ]
 }

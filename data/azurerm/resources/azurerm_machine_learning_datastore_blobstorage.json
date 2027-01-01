@@ -28,5 +28,22 @@
   "workspace_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.36.0",
+   "text": "the `shared_access_signature` and `account_key` properties are now optional",
+   "issue": 30079
+  },
+  {
+   "version": "4.52.0",
+   "text": "improve validation for `storage_container_id`",
+   "issue": 31002
+  },
+  {
+   "version": "4.70.0",
+   "text": "improved storage account retrieval",
+   "issue": 32222
+  }
+ ]
 }

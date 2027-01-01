@@ -1,18 +1,20 @@
 export type Effect = "replace" | "conditional" | "update";
 /** From this version index, the property has this effect; was it reported in the changelog? */
 export type Step = [index: number, effect: Effect, confirmed: boolean];
-type Property = [name: string, since: number, removed: number, steps: Step[]];
+export type Property = [name: string, since: number, removed: number, steps: Step[]];
 /** Only what changes: resources and properties that never changed have nothing to compare. -1 = never. */
-export interface ChangeData { versions: string[]; resources: [name: string, since: number, removed: number, properties: Property[]][] }
+export type Line = [version: number, text: string, issue: number, fix: 0 | 1];
+export type ResourceData = [name: string, since: number, removed: number, properties: Property[], log: Line[], guide: [version: number, text: string][]];
+export interface ChangeData { versions: string[]; resources: ResourceData[] }
 
 export type Kind = "replace" | "conditional" | "gone" | "update" | "new";
 /** A stretch of versions with the same effect, as [start, end). */
 export interface Bar { start: number; end: number; effect: Effect }
-export interface Move { property: string; kind: Kind; from?: Effect; to?: Effect; confirmed: boolean; bars: Bar[] }
+export interface Move { property: string; kind: Kind; from?: Effect; to?: Effect; confirmed: boolean; bars: Bar[]; version: number }
 export interface Impact { resource: string; kind?: "gone" | "new"; moves: Move[] }
 
-const exists = (since: number, removed: number, v: number) => since <= v && (removed < 0 || v < removed);
-const effectAt = (steps: Step[], v: number) => steps.findLast(([i]) => i <= v)?.[1] ?? steps[0]![1];
+export const exists = (since: number, removed: number, v: number) => since <= v && (removed < 0 || v < removed);
+export const effectAt = (steps: Step[], v: number) => steps.findLast(([i]) => i <= v)?.[1] ?? steps[0]![1];
 /** The life of a property between two versions, both included. */
 function barsOf(since: number, removed: number, steps: Step[], from: number, to: number): Bar[] {
   const stop = removed < 0 ? to + 1 : Math.min(removed, to + 1);
@@ -33,11 +35,11 @@ export function compare(data: ChangeData, from: number, to: number): Impact[] {
       const bars = barsOf(s, r, steps, from, to);
       const was = exists(s, r, from);
       const is = exists(s, r, to);
-      if (was && !is) moves.push({ property, kind: "gone", from: effectAt(steps, from), confirmed: true, bars });
-      else if (!was && is) moves.push({ property, kind: "new", to: effectAt(steps, to), confirmed: true, bars });
+      if (was && !is) moves.push({ property, kind: "gone", from: effectAt(steps, from), confirmed: true, bars, version: r });
+      else if (!was && is) moves.push({ property, kind: "new", to: effectAt(steps, to), confirmed: true, bars, version: s });
       else if (was && is) {
         const [a, b] = [effectAt(steps, from), effectAt(steps, to)];
-        if (a !== b) moves.push({ property, kind: b, from: a, to: b, confirmed: steps.some(([i, e, c]) => i > from && i <= to && e === b && c), bars });
+        if (a !== b) moves.push({ property, kind: b, from: a, to: b, confirmed: steps.some(([i, e, c]) => i > from && i <= to && e === b && c), bars, version: steps.findLast(([i]) => i <= to)![0] });
       }
     }
     if (moves.length) out.push({ resource, moves: moves.sort((a, b) => WEIGHT[b.kind] - WEIGHT[a.kind]) });

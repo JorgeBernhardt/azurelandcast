@@ -58,5 +58,33 @@
   "skip_service_principal_aad_check": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "add support for the `/`, `/providers/Microsoft.Capacity` and `/providers/Microsoft.BillingBenefits` scopes",
+   "issue": 26663
+  },
+  {
+   "version": "4.4.0",
+   "text": "correctly parse ID when it's a root or provider scope",
+   "issue": 27237,
+   "fix": true
+  },
+  {
+   "version": "4.11.0",
+   "text": "`condition_version` will be defaulted to `2.0` when `condition` has been set",
+   "issue": 27189
+  },
+  {
+   "version": "5.2.0",
+   "text": "the `condition`, `condition_version`, and `description` properties can now be updated in-place",
+   "issue": 32714
+  },
+  {
+   "version": "5.14.0",
+   "text": "use deterministic generation for the `name` property to align with ARM, Bicep, and Azure CLI",
+   "issue": 32446
+  }
+ ]
 }

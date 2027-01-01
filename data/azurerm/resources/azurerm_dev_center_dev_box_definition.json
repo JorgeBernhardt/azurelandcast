@@ -23,5 +23,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.36.0",
+   "text": "add support for the `hibernate_support_enabled` property",
+   "issue": 29995
+  }
+ ]
 }

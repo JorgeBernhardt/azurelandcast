@@ -137,5 +137,12 @@
   "sso.scope": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.3.0",
+   "text": "changing the `environment_variables` and `sensitive_environment_variables` properties no longer creates a new resource",
+   "issue": 27404
+  }
+ ]
 }

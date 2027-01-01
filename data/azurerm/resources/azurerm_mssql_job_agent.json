@@ -29,5 +29,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.25.0",
+   "text": "add support for the `identity` and `sku` properties",
+   "issue": 29090
+  }
+ ]
 }

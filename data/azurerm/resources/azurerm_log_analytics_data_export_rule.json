@@ -19,5 +19,13 @@
   "workspace_resource_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.15.0",
+   "text": "now creates successfully without returning `404`",
+   "issue": 27876,
+   "fix": true
+  }
+ ]
 }

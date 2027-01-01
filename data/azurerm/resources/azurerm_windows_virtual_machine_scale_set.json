@@ -531,5 +531,48 @@
     }
    ]
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.3.0",
+   "text": "the `zones` property can now be updated without creating a new resource",
+   "issue": 27288
+  },
+  {
+   "version": "4.17.0",
+   "text": "Prevent crash caused by ommited `extensions_to_provision_after_vm_creation` block",
+   "issue": 28549,
+   "fix": true
+  },
+  {
+   "version": "4.36.0",
+   "text": "add support for the `network_interface.auxiliary_mode` and `network_interface.auxiliary_sku` properties",
+   "issue": 29724
+  },
+  {
+   "version": "4.48.0",
+   "text": "add support for the `resilient_vm_creation_enabled` and `resilient_vm_deletion_enabled` properties",
+   "issue": 30204
+  },
+  {
+   "version": "5.1.0",
+   "text": "`encryption_at_host_enabled` can now be set to `true` when `os_disk.security_encryption_type` is set to `DiskWithVMGuestState`",
+   "issue": 32885
+  },
+  {
+   "version": "5.4.0",
+   "text": "add support for the `NvmeDisk` value to the `os_disk.diff_disk_settings.placement` property",
+   "issue": 30328
+  },
+  {
+   "version": "5.13.0",
+   "text": "add support for the `automatic_zone_rebalancing_enabled` property",
+   "issue": 32564
+  },
+  {
+   "version": "5.14.0",
+   "text": "support in-place association of `capacity_reservation_group_id` for uniform zonal VMSS",
+   "issue": 33199
+  }
+ ]
 }

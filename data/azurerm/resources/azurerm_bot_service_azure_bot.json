@@ -64,5 +64,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.1.0",
+   "text": "will now send the value for the `developer_app_insights_api_key` property",
+   "issue": 27280
+  }
+ ]
 }

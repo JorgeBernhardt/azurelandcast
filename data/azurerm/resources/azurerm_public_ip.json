@@ -64,5 +64,23 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.9.0",
+   "text": "support for the `domain_name_label_scope` property",
+   "issue": 27748
+  },
+  {
+   "version": "4.67.0",
+   "text": "add support for the `StandardV2` SKU",
+   "issue": 31197
+  },
+  {
+   "version": "4.68.0",
+   "text": "`domain_name_label`, `reverse_fqdn`, `domain_name_label_scope` can now be set to empty",
+   "issue": 31699,
+   "fix": true
+  }
+ ]
 }

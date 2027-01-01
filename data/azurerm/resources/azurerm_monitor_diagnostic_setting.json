@@ -54,5 +54,24 @@
   "target_resource_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "add further polling to work around an eventual consistency issue when creating the resource",
+   "issue": 27088,
+   "fix": true
+  },
+  {
+   "version": "4.24.0",
+   "text": "the `enabled_log` block can now be removed",
+   "issue": 28485,
+   "fix": true
+  },
+  {
+   "version": "4.41.0",
+   "text": "update validation for `target_resource_id` to allow management group IDs as input",
+   "issue": 30447
+  }
+ ]
 }

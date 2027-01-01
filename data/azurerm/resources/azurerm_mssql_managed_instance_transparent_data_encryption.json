@@ -15,5 +15,17 @@
   "managed_instance_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.17.0",
+   "text": "support for the `managed_hsm_key_id` property",
+   "issue": 28480
+  },
+  {
+   "version": "4.75.0",
+   "text": "support versionless `key_vault_key_id`",
+   "issue": 32399
+  }
+ ]
 }

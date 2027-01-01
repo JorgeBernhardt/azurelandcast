@@ -55,5 +55,12 @@
   "topic_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.81.0",
+   "text": "added new provider feature flag that will remove the \"$Default\" rule immediately on new subscription creation",
+   "issue": 32452
+  }
+ ]
 }

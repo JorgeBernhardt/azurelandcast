@@ -8,5 +8,12 @@
   "key_vault_key_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.57.0",
+   "text": "the `key_vault_key_id` property now supports keys from a Managed HSM vault",
+   "issue": 31365
+  }
+ ]
 }

@@ -53,5 +53,18 @@
   "virtual_hub_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.25.0",
+   "text": "add support for the `static_vnet_propagate_static_routes` property",
+   "issue": 28560
+  },
+  {
+   "version": "4.81.0",
+   "text": "`remote_virtual_network_id` value will now be parsed case insensitive",
+   "issue": 32734,
+   "fix": true
+  }
+ ]
 }

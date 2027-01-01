@@ -130,5 +130,23 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "add support for the `access_keys_authentication_enabled` property",
+   "issue": 27039
+  },
+  {
+   "version": "4.16.0",
+   "text": "`data_persistence_authentication_method` can now be unset",
+   "issue": 27932,
+   "fix": true
+  },
+  {
+   "version": "4.24.0",
+   "text": "tighten validation for `sku_name`, `family`, `capacity`",
+   "issue": 29079
+  }
+ ]
 }

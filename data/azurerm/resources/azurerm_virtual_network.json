@@ -121,5 +121,65 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.11.0",
+   "text": "`Informatica.DataManagement/organizations` is a valid `service_delegation`",
+   "issue": 27993
+  },
+  {
+   "version": "4.15.0",
+   "text": "support for the `private_endpoint_vnet_policies` property",
+   "issue": 27830
+  },
+  {
+   "version": "4.27.0",
+   "text": "add support for the `Microsoft.PowerAutomate/hostedRpa` value in the `subnet.delegation.service_delegation.name` property",
+   "issue": 29271
+  },
+  {
+   "version": "4.27.0",
+   "text": "add support for the `Microsoft.Network/applicationGateways` value in the `subnet.delegation.service_delegation.name` property",
+   "issue": 29361
+  },
+  {
+   "version": "4.32.0",
+   "text": "add support for the `ip_address_pool` block",
+   "issue": 29021
+  },
+  {
+   "version": "4.37.0",
+   "text": "suppress a perpetual diff on `address_space` when using `ip_address_pool`",
+   "issue": 30073,
+   "fix": true
+  },
+  {
+   "version": "4.54.0",
+   "text": "remove RO values from update to avoid issues with API payload size limitation",
+   "issue": 30945,
+   "fix": true
+  },
+  {
+   "version": "4.64.0",
+   "text": "add support for the `PureStorage.Block/storagePools` value in the `subnet.delegation.service_delegation.name` property",
+   "issue": 31878
+  },
+  {
+   "version": "4.72.0",
+   "text": "add support for the `Microsoft.MessagingConnectors/connectors` value in the `subnet.delegation.service_delegation.name` property",
+   "issue": 32305
+  },
+  {
+   "version": "4.77.0",
+   "text": "fix an issue that incorrectly caused a validation error when increasing `ip_address_pool.number_of_ip_addresses`",
+   "issue": 32500,
+   "fix": true
+  },
+  {
+   "version": "5.14.0",
+   "text": "add support for the `advertised_gateway_prefixes` property",
+   "issue": 33543
+  }
+ ]
 }

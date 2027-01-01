@@ -58,5 +58,17 @@
   "vault_name": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.9.0",
+   "text": "add support for `VaultStore` to the `default_retention_rule.life_cycle.data_store_type` property",
+   "issue": 32356
+  },
+  {
+   "version": "5.9.0",
+   "text": "add support for `VaultStore` to the `retention_rule.life_cycle.data_store_type` property",
+   "issue": 32356
+  }
+ ]
 }

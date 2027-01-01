@@ -89,5 +89,58 @@
   "version_upgrade_option": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.1",
+   "text": "fixed replacement of `scale` block with `sku`",
+   "issue": 27173,
+   "fix": true
+  },
+  {
+   "version": "4.9.0",
+   "text": "`sku.0.name` now supports `DataZoneStandard`",
+   "issue": 27926
+  },
+  {
+   "version": "4.13.0",
+   "text": "support for the `dynamic_throttling_enabled` property",
+   "issue": 28100
+  },
+  {
+   "version": "4.15.0",
+   "text": "`DataZoneProvisionedManaged` and `GlobalProvisionedManaged` skus are now supported",
+   "issue": 28404
+  },
+  {
+   "version": "4.23.0",
+   "text": "add support for `DataZoneBatch` in the `sku.name` property",
+   "issue": 28973
+  },
+  {
+   "version": "4.27.0",
+   "text": "add support for the `Cohere` value in the `model.format` property",
+   "issue": 29143
+  },
+  {
+   "version": "4.39.0",
+   "text": "remove `model.format` validation",
+   "issue": 30276
+  },
+  {
+   "version": "4.69.0",
+   "text": "the `rai_policy_name` property is now Optional + Computed as Azure returns a value when not set in the creation request",
+   "issue": 32131
+  },
+  {
+   "version": "5.3.0",
+   "text": "add Resource Identity support",
+   "issue": 33149
+  },
+  {
+   "version": "5.10.0",
+   "text": "add support for `spillover_deployment_name` property",
+   "issue": 32876
+  }
+ ]
 }

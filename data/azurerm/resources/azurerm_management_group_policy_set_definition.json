@@ -67,5 +67,18 @@
   "policy_type": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "now forces a new resource to be created when the number of `parameters` is decreased",
+   "issue": 29866
+  },
+  {
+   "version": "4.43.0",
+   "text": "fix an issue that caused API errors when `policy_definition_reference` blocks were added or removed",
+   "issue": 30493,
+   "fix": true
+  }
+ ]
 }

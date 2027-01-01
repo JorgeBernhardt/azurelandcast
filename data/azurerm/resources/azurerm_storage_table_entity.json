@@ -27,5 +27,18 @@
     }
    ]
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.53.0",
+   "text": "resource is now removed from state if it no longer exists in Azure",
+   "issue": 31064
+  },
+  {
+   "version": "5.0.1",
+   "text": "add a state migration for the `storage_table_id` field, fixing the upgrade path from 4.x to 5.x",
+   "issue": 32929,
+   "fix": true
+  }
+ ]
 }

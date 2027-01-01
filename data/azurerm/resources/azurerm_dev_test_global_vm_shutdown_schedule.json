@@ -34,5 +34,13 @@
   "virtual_machine_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.11.0",
+   "text": "fix `virtual_machine_id` parsing",
+   "issue": 33606,
+   "fix": true
+  }
+ ]
 }

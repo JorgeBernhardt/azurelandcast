@@ -46,5 +46,23 @@
   "weight": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.27.0",
+   "text": "support `managedEnvironments` value for `private_link.target_type`",
+   "issue": 28239
+  },
+  {
+   "version": "4.27.0",
+   "text": "add support for the `web_secondary` `Gateway` values in the `private_link.target_type` property",
+   "issue": 29380
+  },
+  {
+   "version": "5.0.1",
+   "text": "fix a regression that prevented valid values as input to `private_link.private_link_target_id`",
+   "issue": 32912,
+   "fix": true
+  }
+ ]
 }

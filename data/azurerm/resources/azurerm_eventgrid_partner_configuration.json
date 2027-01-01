@@ -23,5 +23,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.14.0",
+   "text": "the `partner_name` and `partner_registration_id` properties are now optional, requiring at least one in each `partner_authorization` block",
+   "issue": 33770
+  }
+ ]
 }

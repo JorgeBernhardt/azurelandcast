@@ -26,5 +26,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.34.0",
+   "text": "`display_name` is now optional",
+   "issue": 29842
+  }
+ ]
 }

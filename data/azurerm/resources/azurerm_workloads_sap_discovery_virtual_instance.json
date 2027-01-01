@@ -41,5 +41,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.22.0",
+   "text": "add support for the `managed_resources_network_access_type` property",
+   "issue": 28881
+  }
+ ]
 }

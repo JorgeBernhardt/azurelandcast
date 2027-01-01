@@ -97,5 +97,13 @@
   "x509_certificate_properties.validity_in_months": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.22.0",
+   "text": "set partial when updating key vault certificate",
+   "issue": 28848,
+   "fix": true
+  }
+ ]
 }

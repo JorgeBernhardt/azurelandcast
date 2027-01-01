@@ -50,5 +50,24 @@
   "storage_account_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "the `filter` property can now be set when `scope` is `container`",
+   "issue": 27113,
+   "fix": true
+  },
+  {
+   "version": "4.56.0",
+   "text": "fix setting Resource Identity data",
+   "issue": 31313,
+   "fix": true
+  },
+  {
+   "version": "5.9.0",
+   "text": "add support for the `filter.created_within_days` property",
+   "issue": 30675
+  }
+ ]
 }

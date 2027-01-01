@@ -97,5 +97,12 @@
    "effect": "replace"
   }
  },
- "removed": "5.0.0"
+ "removed": "5.0.0",
+ "log": [
+  {
+   "version": "4.21.0",
+   "text": "add support for the `administrator_login_password_wo` and `administrator_login_password_wo_version` properties",
+   "issue": 28856
+  }
+ ]
 }

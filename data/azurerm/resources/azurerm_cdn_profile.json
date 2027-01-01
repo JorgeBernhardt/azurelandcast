@@ -16,5 +16,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.35.0",
+   "text": "block creation of all Azure CDN(classic) resources while allowing existing resources to be updated",
+   "issue": 29299
+  }
+ ]
 }

@@ -13,5 +13,18 @@
   "name": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.3.0",
+   "text": "support other certificate types",
+   "issue": 25972
+  },
+  {
+   "version": "4.58.0",
+   "text": "no longer error during read when container app is deleted outside of Terraform",
+   "issue": 31523,
+   "fix": true
+  }
+ ]
 }

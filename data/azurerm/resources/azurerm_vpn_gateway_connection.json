@@ -125,5 +125,18 @@
   "vpn_link.vpn_site_link_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.37.0",
+   "text": "add support for the `dpd_timeout_seconds` property",
+   "issue": 29434
+  },
+  {
+   "version": "4.37.0",
+   "text": "the `shared_key` is now Optional + Computed",
+   "issue": 30152,
+   "fix": true
+  }
+ ]
 }

@@ -86,5 +86,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.81.0",
+   "text": "fix an issue that set arguments not present in schema causing an error",
+   "issue": 32768,
+   "fix": true
+  }
+ ]
 }

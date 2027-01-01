@@ -81,5 +81,12 @@
   "time_period.start_date": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.49.0",
+   "text": "remove the maximum count validation for the `notification` block",
+   "issue": 29200
+  }
+ ]
 }

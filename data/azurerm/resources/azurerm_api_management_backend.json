@@ -142,5 +142,18 @@
   "url": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.53.0",
+   "text": "add support for the `circuit_breaker_rule` block",
+   "issue": 30471
+  },
+  {
+   "version": "4.75.0",
+   "text": "the `proxy.username` property is now optional",
+   "issue": 32433,
+   "fix": true
+  }
+ ]
 }

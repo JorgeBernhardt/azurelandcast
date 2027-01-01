@@ -49,5 +49,13 @@
   "weight": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.10.0",
+   "text": "the value for `priority` will be dynamically assigned by the API",
+   "issue": 27966,
+   "fix": true
+  }
+ ]
 }

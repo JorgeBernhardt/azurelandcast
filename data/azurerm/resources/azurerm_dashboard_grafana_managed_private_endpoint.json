@@ -30,5 +30,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.31.0",
+   "text": "add support for the `privatelink_service_url` property",
+   "issue": 29466
+  }
+ ]
 }

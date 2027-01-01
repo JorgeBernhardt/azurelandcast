@@ -16,5 +16,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.36.0",
+   "text": "fix an issue where `private_dns_resolver_outbound_endpoint_ids` failed to update",
+   "issue": 30046,
+   "fix": true
+  }
+ ]
 }

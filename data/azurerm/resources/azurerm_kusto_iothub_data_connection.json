@@ -44,5 +44,18 @@
   "table_name": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.27.0",
+   "text": "update `event_system_properties` validation and documentation to be more flexible",
+   "issue": 29314,
+   "fix": true
+  },
+  {
+   "version": "4.58.0",
+   "text": "add support for `retrieval_start_date`",
+   "issue": 31413
+  }
+ ]
 }

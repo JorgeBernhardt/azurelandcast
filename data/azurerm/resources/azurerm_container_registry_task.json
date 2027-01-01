@@ -217,5 +217,18 @@
   "timer_trigger.schedule": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.12.0",
+   "text": "add validation on `cpu` as well as on `agent_pool_name`and `agent_setting`",
+   "issue": 28098
+  },
+  {
+   "version": "4.52.0",
+   "text": "prevent a panic by adding a nil check",
+   "issue": 31043,
+   "fix": true
+  }
+ ]
 }

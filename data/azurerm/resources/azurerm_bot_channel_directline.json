@@ -40,5 +40,12 @@
   "site.v3_allowed": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.70.0",
+   "text": "export the `extension_key_1` and `extension_key_2` properties",
+   "issue": 30242
+  }
+ ]
 }

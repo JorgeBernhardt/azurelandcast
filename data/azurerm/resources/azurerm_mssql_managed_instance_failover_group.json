@@ -29,5 +29,12 @@
    "effect": "update",
    "since": "4.19.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.19.0",
+   "text": "add support for `secondary_type`",
+   "issue": 28633
+  }
+ ]
 }

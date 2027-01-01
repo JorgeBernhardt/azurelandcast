@@ -697,5 +697,58 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.7.0",
+   "text": "support for the new `Basic` SKU value",
+   "issue": 27440
+  },
+  {
+   "version": "4.10.0",
+   "text": "support more values for the `status_code` property",
+   "issue": 27535
+  },
+  {
+   "version": "4.11.0",
+   "text": "`1.1` is now accepted as a valid `rule_set_version` in the `waf_configuration` block",
+   "issue": 28039
+  },
+  {
+   "version": "4.11.0",
+   "text": "`rewrite_rule_set` can be supplied when using `Basic` sku",
+   "issue": 28011,
+   "fix": true
+  },
+  {
+   "version": "4.52.0",
+   "text": "add support for the `backend_http_settings.dedicated_backend_connection_enabled` property",
+   "issue": 31033
+  },
+  {
+   "version": "4.60.0",
+   "text": "add support for `2.2` to `waf_configuration.rule_set_version`",
+   "issue": 31674
+  },
+  {
+   "version": "4.60.0",
+   "text": "add support for `MS-ThreatIntel-XSS` to `waf_configuration.disabled_rule_group.rule_group_name`",
+   "issue": 31674
+  },
+  {
+   "version": "4.67.0",
+   "text": "add support for the `backend`, `listener`, and `routing_rule` properties",
+   "issue": 30376
+  },
+  {
+   "version": "4.75.0",
+   "text": "add support for `certificate_chain_validation_enabled`, `sni_validation_enabled`, and `sni_name` properties to `backend_http_settings`",
+   "issue": 31206
+  },
+  {
+   "version": "5.9.0",
+   "text": "add support for the `ssl_profile.client_authentication_mode` property",
+   "issue": 33536
+  }
+ ]
 }

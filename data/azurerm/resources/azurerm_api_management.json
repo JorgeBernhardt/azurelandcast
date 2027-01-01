@@ -370,5 +370,41 @@
   "zones": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.6.0",
+   "text": "prevent a panic",
+   "issue": 27649,
+   "fix": true
+  },
+  {
+   "version": "4.11.0",
+   "text": "`public_ip_address_id` is no longer required when `zone` has been set",
+   "issue": 27976,
+   "fix": true
+  },
+  {
+   "version": "4.15.0",
+   "text": "update the `capacity` property to allow increasing the apim scalability to `31`",
+   "issue": 28427,
+   "fix": true
+  },
+  {
+   "version": "4.17.0",
+   "text": "`capacity` now has a max limit of 50",
+   "issue": 28648
+  },
+  {
+   "version": "4.36.0",
+   "text": "`sku_name` now supports V2 Tiers",
+   "issue": 29657
+  },
+  {
+   "version": "4.58.0",
+   "text": "fix an issue that prevented updates to `hostname_configuration.*.key_vault_certificate_id`",
+   "issue": 31534,
+   "fix": true
+  }
+ ]
 }

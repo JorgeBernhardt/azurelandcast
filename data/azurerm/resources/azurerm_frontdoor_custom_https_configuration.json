@@ -22,5 +22,12 @@
   "frontend_endpoint_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.35.0",
+   "text": "block new resource creation while allowing existing resources to be updated",
+   "issue": 29257
+  }
+ ]
 }

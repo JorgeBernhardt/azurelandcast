@@ -16,5 +16,12 @@
   "storage_account_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.55.0",
+   "text": "update validation for `key_vault_key_id` to allow managed HSM keys as input",
+   "issue": 31145
+  }
+ ]
 }

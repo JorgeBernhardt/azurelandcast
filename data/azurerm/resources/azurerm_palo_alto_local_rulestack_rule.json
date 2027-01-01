@@ -91,5 +91,17 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.47.0",
+   "text": "increase limit for `priority` to `1000000`",
+   "issue": 30712
+  },
+  {
+   "version": "5.13.0",
+   "text": "support port ranges in the `protocol` and `protocol_ports` properties and `any` in the `protocol` property",
+   "issue": 32758
+  }
+ ]
 }

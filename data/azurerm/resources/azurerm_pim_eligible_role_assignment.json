@@ -48,5 +48,13 @@
   "ticket.system": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.48.0",
+   "text": "improve filter used during List requests to prevent timeouts",
+   "issue": 30705,
+   "fix": true
+  }
+ ]
 }

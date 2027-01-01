@@ -37,5 +37,12 @@
    "effect": "replace",
    "since": "4.54.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.54.0",
+   "text": "Deprecate `storage_share_id` in favour of `storage_share_url`",
+   "issue": 28457
+  }
+ ]
 }

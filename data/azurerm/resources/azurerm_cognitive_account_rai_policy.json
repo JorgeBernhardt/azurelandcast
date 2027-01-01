@@ -35,5 +35,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.0.0",
+   "text": "the `content_filter.severity_threshold` property is now optional",
+   "issue": 32100
+  }
+ ]
 }

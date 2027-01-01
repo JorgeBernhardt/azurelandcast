@@ -81,5 +81,12 @@
   "vnet_configuration.virtual_network_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.18.0",
+   "text": "add support for the `marketplace_offer_id` and `plan_id` properties",
+   "issue": 28537
+  }
+ ]
 }

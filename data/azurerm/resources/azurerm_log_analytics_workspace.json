@@ -70,5 +70,45 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.25.0",
+   "text": "add support for the `LACluster` SKU",
+   "issue": 29137
+  },
+  {
+   "version": "4.25.0",
+   "text": "prevent an error when the workspace is in a soft-deleted state and linked to a log analytics cluster",
+   "issue": 29137,
+   "fix": true
+  },
+  {
+   "version": "4.36.0",
+   "text": "now returns an error during planning when creating with/updating to a `Standard` or `Premium` SKU as this is no longer supported by Azure",
+   "issue": 30101
+  },
+  {
+   "version": "4.48.0",
+   "text": "fix the default value for `local_authentication_enabled`",
+   "issue": 30759,
+   "fix": true
+  },
+  {
+   "version": "4.66.0",
+   "text": "preserve default value of `local_authentication_enabled`",
+   "issue": 32004,
+   "fix": true
+  },
+  {
+   "version": "4.72.0",
+   "text": "add support for the `10000`, `25000` and `50000` values in the `reservation_capacity_in_gb_per_day` property",
+   "issue": 32322
+  },
+  {
+   "version": "5.0.0",
+   "text": "add support for the `internet_ingestion_access_type` and `internet_query_access_type` properties",
+   "issue": 32562
+  }
+ ]
 }

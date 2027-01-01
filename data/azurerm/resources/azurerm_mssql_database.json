@@ -190,5 +190,78 @@
   "zone_redundant": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.5.0",
+   "text": "now creates successfully when elastic pool is hyperscale",
+   "issue": 27505,
+   "fix": true
+  },
+  {
+   "version": "4.6.0",
+   "text": "make `short_term_retention_policy.backup_interval_in_hours` computed",
+   "issue": 27656,
+   "fix": true
+  },
+  {
+   "version": "4.7.0",
+   "text": "updating short term retention policy now works as expected",
+   "issue": 27714,
+   "fix": true
+  },
+  {
+   "version": "4.16.0",
+   "text": "fix bug where verifying TDE might fail to return an error on failure",
+   "issue": 28505,
+   "fix": true
+  },
+  {
+   "version": "4.16.0",
+   "text": "fix several potential bugs where retry functions could return false negatives for actual errors",
+   "issue": 28505,
+   "fix": true
+  },
+  {
+   "version": "4.24.0",
+   "text": "fix validation for `auto_pause_delay_in_minutes`",
+   "issue": 28670,
+   "fix": true
+  },
+  {
+   "version": "4.38.0",
+   "text": "the `max_size_gb` can now support `0.1` and `0.5`",
+   "issue": 28334,
+   "fix": true
+  },
+  {
+   "version": "4.48.0",
+   "text": "add validation to ensure that `min_capacity` and `auto_pause_delay_in_minutes` can only be set on serverless dbs",
+   "issue": 30790,
+   "fix": true
+  },
+  {
+   "version": "4.49.0",
+   "text": "fix validation for `min_capacity` and `auto_pause_delay_in_minutes` being set on non-serverless SKUs",
+   "issue": 30856,
+   "fix": true
+  },
+  {
+   "version": "4.50.0",
+   "text": "allow existing zero or null value for `auto_pause_delay_in_minutes` and `min_capacity` of non-serverless database",
+   "issue": 30924,
+   "fix": true
+  },
+  {
+   "version": "4.57.0",
+   "text": "the `transparent_data_encryption_key_vault_key_id` property now supports keys from a Managed HSM vault",
+   "issue": 31373
+  },
+  {
+   "version": "4.59.0",
+   "text": "fix validation for `min_capacity` and `auto_pause_delay_in_minutes`",
+   "issue": 31690,
+   "fix": true
+  }
+ ]
 }

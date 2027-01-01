@@ -37,5 +37,43 @@
     }
    ]
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.7.0",
+   "text": "retrieve and parse `replica_server_id` for cross-region scenarios as well as remove custom poller for the delete operation",
+   "issue": 27509,
+   "fix": true
+  },
+  {
+   "version": "4.19.0",
+   "text": "allow `source_server_id` and `replica_server_id` to reference the same server",
+   "issue": 28733,
+   "fix": true
+  },
+  {
+   "version": "4.25.0",
+   "text": "add a lock on the replica server to prevent a race condition",
+   "issue": 29071,
+   "fix": true
+  },
+  {
+   "version": "4.28.0",
+   "text": "is no longer removed from state when a fail-over occurs",
+   "issue": 29424,
+   "fix": true
+  },
+  {
+   "version": "4.38.0",
+   "text": "no longer causes an error when `replica_server_id` is from another subscription",
+   "issue": 29270,
+   "fix": true
+  },
+  {
+   "version": "4.48.0",
+   "text": "fix read error when in replica set in failover state",
+   "issue": 30789,
+   "fix": true
+  }
+ ]
 }

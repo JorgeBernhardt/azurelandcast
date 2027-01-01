@@ -50,5 +50,23 @@
    "effect": "update",
    "since": "4.72.0"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.80.0",
+   "text": "add basic validation for the `host_name` property",
+   "issue": 32349
+  },
+  {
+   "version": "4.80.0",
+   "text": "improve validation for additional `host_name` constraints when `tls.certificate_type` is `ManagedCertificate`",
+   "issue": 32349
+  },
+  {
+   "version": "4.81.0",
+   "text": "fix a validation regression that prevented previously valid wildcard inputs to the `host_name` property",
+   "issue": 32738,
+   "fix": true
+  }
+ ]
 }

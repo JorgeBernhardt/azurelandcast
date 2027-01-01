@@ -2,10 +2,7 @@
  "name": "azurerm_app_configuration_key",
  "properties": {
   "configuration_store_id": {
-   "effect": "replace",
-   "changelog": [
-    "4.27.0"
-   ]
+   "effect": "replace"
   },
   "content_type": {
    "effect": "update"
@@ -31,5 +28,13 @@
   "vault_key_reference": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.27.0",
+   "text": "suppress casing differences for `configuration_store_id` to prevent resource recreation",
+   "issue": 29285,
+   "fix": true
+  }
+ ]
 }

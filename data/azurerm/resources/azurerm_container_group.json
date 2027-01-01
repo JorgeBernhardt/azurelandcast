@@ -285,5 +285,19 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.13.0",
+   "text": "retrieve log analytics workspace key from config when updating resource",
+   "issue": 28025,
+   "fix": true
+  },
+  {
+   "version": "4.24.0",
+   "text": "`dns_name_label_reuse_policy` is now marked as ForceNew",
+   "issue": 29040,
+   "fix": true
+  }
+ ]
 }

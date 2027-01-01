@@ -238,5 +238,19 @@
   "zones": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.17.0",
+   "text": "parse `os_disk` insensitively to handle inconsistent casing",
+   "issue": 28592,
+   "fix": true
+  },
+  {
+   "version": "4.43.0",
+   "text": "fix potential panic caused by the hash function for the `os_profile_linux_config` block",
+   "issue": 30456,
+   "fix": true
+  }
+ ]
 }

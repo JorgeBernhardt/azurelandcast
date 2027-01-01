@@ -19,5 +19,12 @@
   "task_retry_maximum": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.79.0",
+   "text": "migrate to `go-azure-sdk`",
+   "issue": 32662
+  }
+ ]
 }

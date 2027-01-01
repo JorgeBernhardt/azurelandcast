@@ -21,5 +21,30 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.54.0",
+   "text": "refactored from legacy SDK to use `go-azure-sdk`",
+   "issue": 30616
+  },
+  {
+   "version": "4.55.0",
+   "text": "fix poller for the `prevent_deletion_if_contains_resources` feature, resolving an Azure eventual consistency issue",
+   "issue": 31253,
+   "fix": true
+  },
+  {
+   "version": "4.68.0",
+   "text": "fix parallelism issue in create_poller",
+   "issue": 32123,
+   "fix": true
+  },
+  {
+   "version": "5.5.0",
+   "text": "the `managed_by` property now forces recreation when changed as the API does not support changing this value",
+   "issue": 33339,
+   "fix": true
+  }
+ ]
 }

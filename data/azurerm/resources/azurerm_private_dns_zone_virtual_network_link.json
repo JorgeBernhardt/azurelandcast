@@ -29,5 +29,12 @@
   "virtual_network_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.36.0",
+   "text": "add support for the `resolution_policy` property",
+   "issue": 29861
+  }
+ ]
 }

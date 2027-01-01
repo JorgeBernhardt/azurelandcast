@@ -295,5 +295,22 @@
   "windows_firewall_log.streams": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.49.0",
+   "text": "improve validation for `data_sources.*.name`",
+   "issue": 30851
+  },
+  {
+   "version": "5.9.0",
+   "text": "add support for the `logs_ingestion_endpoint` and `metrics_ingestion_endpoint` properties",
+   "issue": 31317
+  },
+  {
+   "version": "5.9.0",
+   "text": "add support for the `Direct` kind",
+   "issue": 31317
+  }
+ ]
 }

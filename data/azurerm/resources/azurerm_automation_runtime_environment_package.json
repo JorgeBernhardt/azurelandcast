@@ -20,5 +20,12 @@
   "name": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.13.0",
+   "text": "add Resource Identity support",
+   "issue": 33742
+  }
+ ]
 }

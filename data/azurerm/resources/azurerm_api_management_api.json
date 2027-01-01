@@ -118,5 +118,30 @@
   "wsdl_selector.service_name": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.22.0",
+   "text": "split create/update methods",
+   "issue": 28271,
+   "fix": true
+  },
+  {
+   "version": "4.29.0",
+   "text": "fix `import` of resources",
+   "issue": 28193
+  },
+  {
+   "version": "4.29.0",
+   "text": "no longer returns an error on the `oauth2_authorization` and `openid_authentication` properties when updating",
+   "issue": 29042,
+   "fix": true
+  },
+  {
+   "version": "4.31.0",
+   "text": "add additional validation to catch when `api_type` is `websocket` but `service_url` is left empty",
+   "issue": 29624,
+   "fix": true
+  }
+ ]
 }

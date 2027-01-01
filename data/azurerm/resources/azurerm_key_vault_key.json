@@ -66,5 +66,28 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.8.0",
+   "text": "`expiration_date` only recreates the resource when it is removed from the config file",
+   "issue": 27813
+  },
+  {
+   "version": "4.55.0",
+   "text": "`not_before_date` and `expiration_date` are now set into state when empty, fixing an issue where drift was not detected",
+   "issue": 31192,
+   "fix": true
+  },
+  {
+   "version": "4.70.0",
+   "text": "migrate to `go-azure-sdk`",
+   "issue": 31806
+  },
+  {
+   "version": "4.76.0",
+   "text": "add support for the `release_policy` block",
+   "issue": 32478
+  }
+ ]
 }

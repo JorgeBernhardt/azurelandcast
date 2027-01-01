@@ -23,5 +23,12 @@
   "vault_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.36.0",
+   "text": "support cross subscription snapshot resource group",
+   "issue": 30087
+  }
+ ]
 }

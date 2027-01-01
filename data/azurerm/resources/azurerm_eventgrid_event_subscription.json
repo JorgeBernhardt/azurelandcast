@@ -234,5 +234,13 @@
   "webhook_endpoint.url": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.12.0",
+   "text": "fix crash when flattening `advanced_filter`",
+   "issue": 28110,
+   "fix": true
+  }
+ ]
 }

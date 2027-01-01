@@ -71,5 +71,12 @@
   "visibility_subscription_ids": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.35.0",
+   "text": "add support for the `destination_ip_address` property",
+   "issue": 29395
+  }
+ ]
 }

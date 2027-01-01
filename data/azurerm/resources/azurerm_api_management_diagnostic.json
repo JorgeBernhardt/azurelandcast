@@ -101,5 +101,24 @@
   "verbosity": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.11.0",
+   "text": "raise and error when `operation_name_format` is used with and `identity` that is not `applicationinsights`",
+   "issue": 27630,
+   "fix": true
+  },
+  {
+   "version": "5.11.0",
+   "text": "add support for the `metrics_enabled` property",
+   "issue": 28499
+  },
+  {
+   "version": "5.12.0",
+   "text": "correctly send `sampling_percentage` when set to `0`",
+   "issue": 33718,
+   "fix": true
+  }
+ ]
 }

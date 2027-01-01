@@ -10,5 +10,13 @@
   "signalr_service_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.49.0",
+   "text": "remove unnecessary API requests and checks that could lead to a panic",
+   "issue": 30412,
+   "fix": true
+  }
+ ]
 }

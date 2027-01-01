@@ -88,5 +88,84 @@
   "virtual_network_name": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.1.0",
+   "text": "support `Microsoft.DevOpsInfrastructure` as delegation service",
+   "issue": 27259
+  },
+  {
+   "version": "4.9.0",
+   "text": "`default_outbound_access_enabled` can now be updated",
+   "issue": 27858
+  },
+  {
+   "version": "4.11.0",
+   "text": "`Informatica.DataManagement/organizations` is a valid `service_delegation`",
+   "issue": 27993
+  },
+  {
+   "version": "4.27.0",
+   "text": "add support for the `Microsoft.PowerAutomate/hostedRpa` value in the `delegation.service_delegation.name` property",
+   "issue": 29271
+  },
+  {
+   "version": "4.27.0",
+   "text": "add support for the `Microsoft.Network/applicationGateways` value in the `delegation.service_delegation.name` property",
+   "issue": 29361
+  },
+  {
+   "version": "4.38.0",
+   "text": "add support for the `ip_address_pool` block",
+   "issue": 29840
+  },
+  {
+   "version": "4.45.0",
+   "text": "add support for `sharing_scope`",
+   "issue": 30600
+  },
+  {
+   "version": "4.64.0",
+   "text": "add support for the `PureStorage.Block/storagePools` value in the `delegation.service_delegation.name` property",
+   "issue": 31878
+  },
+  {
+   "version": "4.72.0",
+   "text": "add support for the `Microsoft.MessagingConnectors/connectors` value in the `delegation.service_delegation.name` property",
+   "issue": 32305
+  },
+  {
+   "version": "4.77.0",
+   "text": "fix an issue that incorrectly caused a validation error when increasing `ip_address_pool.number_of_ip_addresses`",
+   "issue": 32500,
+   "fix": true
+  },
+  {
+   "version": "5.0.0",
+   "text": "add support for the `network_security_group_id_wo` and `network_security_group_id_wo_version` properties",
+   "issue": 32847
+  },
+  {
+   "version": "5.0.0",
+   "text": "add support for the `route_table_id_wo` and `route_table_id_wo_version` properties",
+   "issue": 32847
+  },
+  {
+   "version": "5.0.0",
+   "text": "export the `network_security_group_id` property",
+   "issue": 32847
+  },
+  {
+   "version": "5.0.0",
+   "text": "export the `route_table_id` property",
+   "issue": 32847
+  },
+  {
+   "version": "5.10.0",
+   "text": "fix plan difference on `service_endpoint` when list order is only difference",
+   "issue": 33613,
+   "fix": true
+  }
+ ]
 }

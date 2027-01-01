@@ -141,5 +141,55 @@
   "zone": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.1.0",
+   "text": "correctly set `source_server_id` in the state file",
+   "issue": 27295,
+   "fix": true
+  },
+  {
+   "version": "4.21.0",
+   "text": "add support for the `administrator_password_wo` and `administrator_password_wo_version` properties",
+   "issue": 28799
+  },
+  {
+   "version": "4.26.0",
+   "text": "deprecate `public_network_access_enabled` in favor of `public_network_access`",
+   "issue": 28890
+  },
+  {
+   "version": "4.26.0",
+   "text": "prevent a panic when `customer_managed_key` is nil",
+   "issue": 29225,
+   "fix": true
+  },
+  {
+   "version": "4.27.0",
+   "text": "support for the `log_on_disk_enabled` property",
+   "issue": 28929
+  },
+  {
+   "version": "4.31.0",
+   "text": "add support for the `MO_Standard_E96ads_v5` value to the `sku_name` property",
+   "issue": 29709
+  },
+  {
+   "version": "4.34.0",
+   "text": "reverted a change made to the validation of the `sku_name` property that caused errors for existing resources",
+   "issue": 29909,
+   "fix": true
+  },
+  {
+   "version": "4.46.0",
+   "text": "add support for the `managed_hsm_key_id` property",
+   "issue": 30502
+  },
+  {
+   "version": "4.55.0",
+   "text": "add support for MySQL version `8.4`",
+   "issue": 31099
+  }
+ ]
 }

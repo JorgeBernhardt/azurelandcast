@@ -8,5 +8,13 @@
   "managed_redis_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.61.0",
+   "text": "fix an issue that prevented linking 3 or more clusters",
+   "issue": 31385,
+   "fix": true
+  }
+ ]
 }

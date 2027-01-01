@@ -29,5 +29,12 @@
   "parameters": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.75.0",
+   "text": "add support for the `driver_version` property",
+   "issue": 32076
+  }
+ ]
 }

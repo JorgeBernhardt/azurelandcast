@@ -26,5 +26,12 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.15.0",
+   "text": "support `F0`, `F4096` and `F8192` for the `sku.name` property",
+   "issue": 33930
+  }
+ ]
 }

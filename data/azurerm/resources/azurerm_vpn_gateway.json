@@ -43,5 +43,12 @@
   "virtual_hub_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.32.0",
+   "text": "export the `ip_configuration` block",
+   "issue": 29186
+  }
+ ]
 }

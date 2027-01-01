@@ -323,5 +323,12 @@
   "url_rewrite.source_pattern": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.2.0",
+   "text": "allow `/` as an input to `rule.conditions.request_path.values`",
+   "issue": 33023
+  }
+ ]
 }

@@ -367,5 +367,27 @@
     }
    ]
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.8.0",
+   "text": "export the `ocid` property",
+   "issue": 27785
+  },
+  {
+   "version": "4.9.0",
+   "text": "support for the `domain`, `scan_listener_port_tcp`, `scan_listener_port_tcp_ssl` and `zone_id` properties",
+   "issue": 27808
+  },
+  {
+   "version": "4.25.0",
+   "text": "add support for the `system_version` property",
+   "issue": 29093
+  },
+  {
+   "version": "4.38.0",
+   "text": "add support for the `file_system_configuration` block",
+   "issue": 30092
+  }
+ ]
 }

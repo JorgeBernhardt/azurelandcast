@@ -40,5 +40,19 @@
   "session_affinity_enabled": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.13.0",
+   "text": "update validation of the `interval_in_seconds` property to match API behaviour",
+   "issue": 28143,
+   "fix": true
+  },
+  {
+   "version": "4.24.0",
+   "text": "`health_probe` no longer resets during update unless specified",
+   "issue": 29094,
+   "fix": true
+  }
+ ]
 }

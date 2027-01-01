@@ -8,10 +8,7 @@
    "effect": "conditional"
   },
   "account_replication_type": {
-   "effect": "conditional",
-   "changelog": [
-    "5.4.0"
-   ]
+   "effect": "conditional"
   },
   "account_tier": {
    "effect": "replace"
@@ -398,5 +395,109 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.0.0",
+   "text": "support `queue_encryption_key_type` and `table_encryption_key_type` for more storage account kinds",
+   "issue": 27112
+  },
+  {
+   "version": "4.0.0",
+   "text": "prevent API error by populating `infrastructure_encryption_enabled` when updating `customer_managed_key`",
+   "issue": 26971,
+   "fix": true
+  },
+  {
+   "version": "4.15.0",
+   "text": "fix error handling for `static_website` and `queue_properties` availability checks",
+   "issue": 28279,
+   "fix": true
+  },
+  {
+   "version": "4.21.0",
+   "text": "nested attributes in `immutability_policy` can now be updated",
+   "issue": 28122
+  },
+  {
+   "version": "4.22.0",
+   "text": "now gets the parent account directly rather than searching the list of all accounts when the Resource Manager ID is available",
+   "issue": 28617
+  },
+  {
+   "version": "4.37.0",
+   "text": "add support for the `provisioned_billing_model_version` property",
+   "issue": 29043
+  },
+  {
+   "version": "4.45.0",
+   "text": "`expiration_action` supports `Block`",
+   "issue": 30599
+  },
+  {
+   "version": "4.47.0",
+   "text": "fix error that occurs around `queue_properties` when not specified",
+   "issue": 30746,
+   "fix": true
+  },
+  {
+   "version": "4.55.0",
+   "text": "ensure Resource Identity data is set on create to avoid `Missing Resource Identity After Create` errors",
+   "issue": 31246,
+   "fix": true
+  },
+  {
+   "version": "4.58.0",
+   "text": "can now update a Storage Standard ZRS account",
+   "issue": 31431,
+   "fix": true
+  },
+  {
+   "version": "4.68.0",
+   "text": "the `is_hns_enabled` property is now validated at plan time",
+   "issue": 30536
+  },
+  {
+   "version": "4.68.0",
+   "text": "Remove `TLS1_3` as a valid value for `min_tls_version`",
+   "issue": 32072,
+   "fix": true
+  },
+  {
+   "version": "4.71.0",
+   "text": "add support for the `Smart` value to `access_tier`",
+   "issue": 32218
+  },
+  {
+   "version": "4.71.0",
+   "text": "add support for the `All` value to `allowed_copy_scope`",
+   "issue": 32218
+  },
+  {
+   "version": "5.4.0",
+   "text": "add support for an in-place migration of `account_replication_type` between matching non-zonal and zonal types instead of resource recreation",
+   "issue": 33236
+  },
+  {
+   "version": "5.5.0",
+   "text": "add support for the `public_network_access` property",
+   "issue": 33292
+  },
+  {
+   "version": "5.8.0",
+   "text": "prevent replacement of resource when `account_kind` changes from `StorageV2` to `Storage` as `Storage` is deprecated and can no longer be used to create accounts",
+   "issue": 33531
+  },
+  {
+   "version": "5.13.0",
+   "text": "add support for the `smb_oauth_enabled` property",
+   "issue": 32457
+  },
+  {
+   "version": "5.13.0",
+   "text": "expand compatibility check for `customer_managed_key` to support `FileStorage` on `Standard` tier when using the `V2` billing model",
+   "issue": 33767,
+   "fix": true
+  }
+ ]
 }

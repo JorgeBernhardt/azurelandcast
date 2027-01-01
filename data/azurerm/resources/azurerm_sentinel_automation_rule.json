@@ -80,5 +80,18 @@
   "triggers_when": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.1.0",
+   "text": "no longer panics when using `condition_json`",
+   "issue": 27269,
+   "fix": true
+  },
+  {
+   "version": "4.43.0",
+   "text": "add support for the `action_incident_task` block",
+   "issue": 29295
+  }
+ ]
 }

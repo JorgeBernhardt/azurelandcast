@@ -17,5 +17,12 @@
   "workspace_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "5.9.0",
+   "text": "add support for `account` to the `sub_resource_target` property",
+   "issue": 28568
+  }
+ ]
 }

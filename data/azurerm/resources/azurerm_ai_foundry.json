@@ -68,5 +68,13 @@
   "tags": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.38.0",
+   "text": "no longer crashes when the `key_vault_id` property is nil",
+   "issue": 30252,
+   "fix": true
+  }
+ ]
 }

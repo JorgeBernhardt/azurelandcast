@@ -13,5 +13,13 @@
   "tenant_id": {
    "effect": "update"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.8.0",
+   "text": "will no correctly delete when using `azurerm_synapse_workspace_aad_admin` with `azurerm_synapse_workspace`",
+   "issue": 27606,
+   "fix": true
+  }
+ ]
 }

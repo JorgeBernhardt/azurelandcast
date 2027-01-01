@@ -235,5 +235,40 @@
   "vpn_type": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.12.0",
+   "text": "fix crash issue when specifying `root_certificate` or `revoked_certificate`",
+   "issue": 28099,
+   "fix": true
+  },
+  {
+   "version": "4.28.0",
+   "text": "prevent a panic when `vpn_client_configuration` is removed from from the configuration",
+   "issue": 29456,
+   "fix": true
+  },
+  {
+   "version": "4.35.0",
+   "text": "the `ip_configuration.public_ip_address_id` property is now optional",
+   "issue": 30038
+  },
+  {
+   "version": "4.53.0",
+   "text": "fix validation for `policy_group.name` and `vpn_client_configuration.virtual_network_gateway_client_connection.policy_group_names`",
+   "issue": 30454,
+   "fix": true
+  },
+  {
+   "version": "4.56.0",
+   "text": "add support for the `ErGwScale` SKU",
+   "issue": 31082
+  },
+  {
+   "version": "4.79.0",
+   "text": "add support for `maximum_scale_unit` and `minimum_scale_unit`",
+   "issue": 32647
+  }
+ ]
 }

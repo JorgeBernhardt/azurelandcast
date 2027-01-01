@@ -34,5 +34,12 @@
   "vault_id": {
    "effect": "replace"
   }
- }
+ },
+ "log": [
+  {
+   "version": "4.35.0",
+   "text": "the `absolute_criteria` property now supports the `AllBackup`, `FirstOfMonth` and `FirstOfYear` values",
+   "issue": 29917
+  }
+ ]
 }
