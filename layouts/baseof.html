@@ -25,6 +25,9 @@
   <header class="site"><div class="wrap"><a class="brand" href="/"><img src="/logo.svg" alt="" width="36" height="36">Azure Landcast</a><nav><a href="/tools/">Tools</a>{{ partial "theme-button.html" . }}</nav></div></header>
   {{ block "hero" . }}{{ end }}
   <main id="main" class="wrap">{{ block "main" . }}{{ end }}</main>
-  <footer class="site wrap">A personal project, not affiliated with Microsoft. Azure is a trademark of Microsoft.</footer>
+  <footer class="site"><div class="wrap">
+    <p class="by"><img src="/logo.svg" alt="" width="28" height="28"><span>A personal project by <a href="https://www.jorgebernhardt.com/" rel="author">Jorge Bernhardt</a></span></p>
+    <p>Not affiliated with Microsoft. Azure is a trademark of Microsoft.</p>
+  </div></footer>
 </body>
 </html>
