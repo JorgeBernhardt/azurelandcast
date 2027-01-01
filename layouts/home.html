@@ -4,7 +4,7 @@
     <div class="intro"><h1>{{ range split .Title ". " }}<span>{{ strings.TrimSuffix "." . }}.</span> {{ end }}</h1>{{ .Content }}
       {{ partial "chooser.html" . }}
     </div>
-    <div class="flight"><img src="/logo.svg" alt="" width="240" height="240"></div>
+    <img class="plane" src="/logo.svg" alt="" width="240" height="240">
   </div>
 </div>
 {{ end }}

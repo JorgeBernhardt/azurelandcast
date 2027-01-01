@@ -21,8 +21,7 @@ header.site .wrap{display:flex;justify-content:space-between;align-items:center;
 header.site:has(+.hero){border:0}
 .hero{overflow-x:clip;background:url(/landscape.svg) 60% 100%/cover no-repeat,var(--stars) 60% 100%/cover no-repeat,linear-gradient(var(--sky-top),var(--sky-low))}
 .hero .wrap{display:flex;justify-content:space-between;align-items:center;gap:2rem;padding-block:2.5rem clamp(13rem,21vw,24rem)}
-.flight{flex:none;width:clamp(13rem,34vw,25rem);aspect-ratio:4/3;background:url(/trail.svg) 0 100%/100% no-repeat}
-.flight img{display:block;width:56%;height:auto;margin-left:44%;rotate:38deg}
+.plane{flex:none;width:clamp(8rem,22vw,15rem);height:auto}
 .hero h1 span{display:block}
 .hero h1{font-size:clamp(2.25rem,5.5vw,4rem)}
 .site nav{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:0 1rem}
@@ -168,7 +167,7 @@ pre{margin:0;padding:.9rem;overflow-x:auto;line-height:1.55}
   .stub{flex-direction:row;justify-content:flex-start;align-items:baseline;gap:.5rem;padding:.9rem 1rem;border-left:0;border-top:3px dotted var(--soft)}.stub b{font-size:1.75rem}
   .stub::before,.stub::after{top:calc(-.75rem - 1.5px);bottom:auto;left:-.75rem}.stub::after{left:auto;right:-.75rem}
 }
-@media(max-width:40rem){.flight{width:13rem}.hero .wrap{flex-direction:column-reverse;align-items:flex-start;gap:1.25rem;padding-block:1.5rem 13rem}}
+@media(max-width:40rem){.plane{width:7rem}.hero .wrap{flex-direction:column-reverse;align-items:flex-start;gap:1.25rem;padding-block:1.5rem 13rem}}
 @media(max-width:30rem){.brand{line-height:1.05;font-size:1.125rem;gap:.4rem}.brand img{width:30px;height:30px}header.site .wrap{gap:.4rem}.site nav{flex-wrap:nowrap;gap:.5rem;font-size:.9375rem}#theme{width:2.25rem}}
 /* Azurerm explorer. Full mark: always. Half mark: sometimes. Hollow mark: gone. */
 /* Orchid is for charts and their legends only: never for text, buttons or the brand. Checked for color blindness. */
