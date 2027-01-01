@@ -1,0 +1,4 @@
+{{- /* One property. Long names break after an underscore or a dot; what it did before goes under it. */ -}}
+{{- $was := dict "replace" "Replaced it" "conditional" "Sometimes replaced it" "update" "Changed in place" -}}
+<li><code>{{ replaceRE `([_.])` "$1<wbr>" .name | safeHTML }}</code>{{ with .until }}<small><i class="key {{ $.was }}"></i>{{ index $was $.was }} before {{ . }}</small>{{ end }}</li>
+{{- /**/ -}}

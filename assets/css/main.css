@@ -175,34 +175,22 @@ pre{margin:0;padding:.9rem;overflow-x:auto;line-height:1.55}
 }
 @media(max-width:40rem){.plane{width:7rem}.hero .wrap{flex-direction:column-reverse;align-items:flex-start;gap:1.25rem;padding-block:1.5rem 13rem}}
 @media(max-width:30rem){.brand{line-height:1.05;font-size:1.125rem;gap:.4rem}.brand img{width:30px;height:30px}header.site .wrap{gap:.4rem}.site nav{flex-wrap:nowrap;gap:.5rem;font-size:.875rem}.site nav a{flex-direction:column;justify-content:center;gap:.1rem;line-height:1.3}#theme{width:2.25rem}}
-/* Azurerm explorer. Full mark: always. Half mark: sometimes. Hollow mark: gone. */
+/* Azurerm explorer. */
 /* Orchid is for charts and their legends only: never for text, buttons or the brand. Checked for color blindness. */
-:root{--replace:light-dark(#b03fb5,#d66bd2);--update:light-dark(#3d2ffa,#6353ff);--gone:light-dark(#6d5a7a,#a99bb5)}
+:root{--replace:light-dark(#b03fb5,#d66bd2);--update:light-dark(#3d2ffa,#6353ff)}
 .key{display:inline-block;width:.85em;height:.85em;margin-right:.4em;vertical-align:-.06em;border-radius:2px;background:var(--link)}
 .key.replace{background:var(--replace)}
 .key.update{background:var(--update)}
 .key.conditional{background:linear-gradient(transparent 50%,var(--replace) 50%);box-shadow:inset 0 0 0 1.5px var(--replace)}
-.key.gone{background:none;box-shadow:inset 0 0 0 2px var(--gone)}
-.key.new{border-radius:50%;background:none;box-shadow:inset 0 0 0 2px var(--soft)}
 svg .replace,svg .conditional{fill:var(--replace)}
 svg .update{fill:var(--update)}
-svg .gone{fill:var(--gone)}
-.map{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:.25rem .75rem;margin-top:1.5rem}
-.map .rows{display:grid;grid-template-rows:repeat(4,1fr);align-items:center;font-size:.9375rem}
-.map svg{width:100%;height:9rem;cursor:crosshair;touch-action:pan-y;user-select:none}
-.map .cell:not([class*=" "]){fill:var(--land)}
-.map .l1{opacity:.4}.map .l2{opacity:.6}.map .l3{opacity:.8}
-.map .selection{fill:var(--link);opacity:.22}
-.map .cursor{fill:var(--ink);opacity:.18}
-.map .major{fill:var(--ink)}
-.map .ends{grid-column:2;display:flex;justify-content:space-between;color:var(--soft);font-size:.875rem}
 .readout{min-height:1.6em;margin:.25rem 0 1.5rem;color:var(--soft)}
 .readout b{color:var(--ink)}
 .totals{color-scheme:dark;background:var(--night);border-radius:6px;overflow:hidden;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);margin-bottom:2rem}
 .totals button{display:flex;flex-direction:column;justify-content:flex-start;gap:.25rem;padding:.9rem .75rem;border-radius:0;background:none;color:var(--ink);text-align:left;font-weight:400;border-bottom:4px solid transparent}
 .totals button+button{border-left:1px solid var(--line)}
-.totals b{align-self:flex-start;font-size:1.875rem}
-.totals [aria-pressed=false]{color:var(--soft)}.totals [aria-pressed=false] i{color:var(--soft)}
+.totals b{font-size:2rem;line-height:1.1;font-weight:900}
+.totals [aria-pressed=false]{color:var(--soft)}
 .totals [aria-pressed=true]{border-bottom-color:var(--link)}
 .views{display:flex;flex-wrap:wrap;gap:.25rem;margin-block:1.5rem 1rem}
 .views button{background:none;color:var(--ink);font-weight:400;padding:.6rem 1rem}
@@ -210,70 +198,7 @@ svg .gone{fill:var(--gone)}
 .views [aria-pressed=true],.views [aria-pressed=true]:hover{background:var(--blue);color:#fff;font-weight:700}
 .explorer h2{margin:1.5rem 0 1.25rem}
 small{color:var(--soft);font-size:.875rem}
-.arrow{margin-inline:.5rem;color:var(--soft)}
-.step{font-size:.9375rem;color:var(--soft)}
-.impacts{margin-top:1rem}
-.impacts article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.5rem 2rem;margin:0;padding-block:1.25rem;border-top:1px solid var(--line)}
-.impacts h3,.group code,.bars code,.stops code{overflow-wrap:anywhere}
-.impacts ul,.groups ul,.names,.group ul,.bars,.stops,.stops ul{list-style:none;margin:0;padding:0}
-/* What to do */
-.group{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:.5rem 2rem;padding-block:1.25rem;border-top:1px solid var(--line)}
-.group header b{display:block;font-size:2.75rem;line-height:1;font-weight:900}
-.group header h3{font-size:1.1875rem;margin-top:.25rem}
-.group header p{margin:.15rem 0 0;color:var(--soft);font-size:.9375rem;line-height:1.4}
-.group li+li{margin-top:1.25rem}
-.group li p,.stops p{margin:.15rem 0}
-.what{font-weight:600}
-.was{text-decoration:line-through;color:var(--soft)}
-.blocks{color:var(--soft);font-weight:400}
-.fresh{margin:0;color:var(--soft);line-height:1.8}
-.impacts .group{grid-template-columns:minmax(0,1fr);padding-block:0 1rem;border:0}
-.impacts .group:last-child{padding-bottom:0}
-.impacts .group header{display:flex;align-items:baseline;gap:.5rem}
-.impacts .group header b{font-size:1.1875rem}.impacts .group header p{display:none}
-.whole{border-bottom:0;margin-top:1rem}
-.whole summary,.groups summary{color:var(--ink);font-weight:700;font-size:1.1875rem}
-.whole ul{list-style:none;margin:.75rem 0 .5rem;padding:0}
-.whole li{padding-block:.2rem;overflow-wrap:anywhere}
-/* Bars */
-.bars li+li{margin-top:.9rem}
-.bars p{margin:.1rem 0 0}
-svg.bar{display:block;width:100%;height:1.1rem;margin-top:.25rem}
-svg .track{fill:var(--line)}
-/* By version */
-.stops li{display:grid;grid-template-columns:4.5rem minmax(0,1fr);gap:3.5rem;position:relative;padding-bottom:1.75rem}
-.stops li li{display:block;padding-bottom:.9rem}
-.stops li li:last-child{padding-bottom:0}
-.stops>li>b{text-align:right;font-size:1.125rem}
-.stops>li::before{content:"";position:absolute;left:5.9rem;top:.35rem;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--paper);border:3px solid var(--soft);z-index:1}
-.stops>li::after{content:"";position:absolute;left:6.4rem;top:.6rem;bottom:-.6rem;width:3px;margin-left:-.05rem;background:var(--line)}
-.stops>li:last-child::after{display:none}
-.stops>.edit::before{background:var(--ink);border-color:var(--ink)}
-.stops>.careful::before{background:linear-gradient(var(--paper) 50%,var(--replace) 50%);border-color:var(--replace)}
-.stops>.easier::before{background:var(--update);border-color:var(--update)}
-.stops>.edge::before{border-color:var(--ink)}
-.stops>.minor>b{color:var(--soft);font-weight:400}
-.stops details,.output details{border:0;padding:0}
-.stops details ul{margin:.25rem 0 0;color:var(--soft)}
-.stops summary{font-weight:400}
-/* Route: one line, with a mark only where something changes. Full: change your code. Half: be careful. Hollow: nothing to do. */
-.route-scroll{overflow-x:auto;padding-bottom:.5rem}
-.route{display:flex;list-style:none;margin:0;padding:0}
-.stop{position:relative;flex:1 0 12rem;min-width:0;padding:1.75rem 1.5rem 0 0}
-.stop.wide{flex:2 0 17rem}.stop.short{flex:0 0 8.5rem}
-.stop::before{content:"";position:absolute;inset:.4375rem 0 auto;height:2px;background:var(--line)}
-.stop:last-child::before{display:none}
-.stop::after{content:"";box-sizing:border-box;position:absolute;left:0;top:0;width:1rem;height:1rem;border:2px solid var(--soft);border-radius:50%;background:var(--paper)}
-.stop.edit::after{border-color:var(--link);background:var(--link)}
-.stop.careful::after{border-color:var(--link);background:linear-gradient(var(--paper) 50%,var(--link) 50%)}
-.stop h3{font-size:1.25rem;font-weight:700}
-.stop p{margin:.1rem 0 0;color:var(--soft);font-size:.9375rem;line-height:1.4}
-.stop ul{list-style:none;margin:.75rem 0 0;padding:0}
-.stop details{border:0}.stop details ul{margin-top:.5rem}
-.stop .arrives{margin-top:.75rem;padding-top:.6rem;border-top:1px solid var(--line)}
-.stop li{padding-block:.6rem;border-top:1px solid var(--line);overflow-wrap:anywhere}
-.stop .fresh-list{margin-top:.1rem}.stop .fresh-list li{border:0;padding-block:.15rem}
-.stop li>small,.stop li>code{display:block}
+.step{font-size:.9375rem}
 /* In my code */
 .marked{border:1px solid var(--line);padding-block:.75rem;margin-top:1rem}
 .line{display:grid;grid-template-columns:1.25rem minmax(0,1.1fr) minmax(0,1fr);gap:0 .75rem;padding:.1rem .9rem;border-left:4px solid transparent}
@@ -282,24 +207,76 @@ svg .track{fill:var(--line)}
 .line:not(:has(.notes)) code{grid-column:2/-1}
 .line:has(.notes){background:var(--land);padding-block:.5rem}
 .line.old code{text-decoration:line-through;color:var(--soft)}
-.line.edit{border-color:var(--link)}.line.careful{border-color:var(--ink)}.line.easier{border-color:var(--line)}
+.line.edit{border-color:var(--update)}.line.careful{border-color:var(--replace)}.line.easier{border-color:var(--line)}
 .notes p{margin:0;font-size:.9375rem;line-height:1.45}
 .notes p+p{margin-top:.6rem}
 .notes code{font-size:.875rem}
-.groups details{border:0;padding-block:.5rem}
-.groups summary span{color:var(--soft);font-weight:400}
-.groups ul{display:flex;flex-wrap:wrap;gap:.35rem 1.25rem;margin-top:.5rem}
-.groups li{overflow-wrap:anywhere}
 .back{margin:0 0 .5rem}
 h1.resource{font-size:clamp(1.5rem,4.2vw,2.75rem);overflow-wrap:anywhere}
 .share{display:block;width:100%;height:2.5rem;margin-block:1rem 1.5rem}
-.names{columns:18rem;column-gap:2rem;margin-top:2rem}
+.names{list-style:none;padding:0;margin-bottom:0;columns:18rem;column-gap:2rem;margin-top:2rem}
 .names li{overflow-wrap:anywhere;padding-block:.15rem}
-@media(max-width:40rem){
-  .map{grid-template-columns:minmax(0,1fr)}.map .rows{display:flex;flex-wrap:wrap;gap:0 1rem}.map .ends{grid-column:1}
-  .totals{grid-template-columns:repeat(2,minmax(0,1fr))}.totals button+button{border-left:0}.totals b{font-size:1.5rem}
-  .impacts article,.group{grid-template-columns:minmax(0,1fr)}
-  .stops li{grid-template-columns:minmax(0,1fr);gap:0;padding-left:2rem}.stops li li{padding-left:0}.stops>li>b{text-align:left}
-  .stops>li::before{left:0}.stops>li::after{left:.5rem}
-  .route{display:block}.stop{padding:0 0 1.75rem 2rem}.stop::before{inset:.5rem auto -.5rem .4375rem;width:2px;height:auto}.stop::after{top:.3rem}
+/* What to do. Full: change your code. Half: be careful. Hollow: nothing to do. The same marks in every drawing. */
+.mark{display:inline-block;width:.95em;height:.95em;margin-right:.45em;vertical-align:-.1em;border-radius:50%;border:2px solid var(--soft)}
+.mark.edit{background:var(--update);border-color:var(--update)}
+.mark.careful{border-color:var(--replace);background:linear-gradient(transparent 50%,var(--replace) 50%)}
+.mark.easier{border-color:var(--update)}
+.was{text-decoration:line-through;color:var(--soft)}
+.blocks{color:var(--soft);font-weight:400}
+/* The line of releases */
+.drawing{width:100%;overflow:hidden}
+.drawing text{font:.875rem Lato,sans-serif;fill:var(--soft)}
+.drawing :is(.count,.end){fill:var(--ink);font-weight:700}.drawing .stop-name{fill:var(--ink)}
+.track-line{display:block;overflow:visible}
+.rail{stroke:var(--line);stroke-width:2}.tick{stroke:var(--line);stroke-width:1.5}.tick.major{stroke:var(--soft)}
+.ring{fill:var(--paper);stroke:var(--soft);stroke-width:2}
+.dot.edit .ring{fill:var(--update);stroke:var(--update)}.dot.careful .ring{stroke:var(--replace)}.dot.careful .half{fill:var(--replace)}.dot.easier .ring{stroke:var(--update)}
+.hit{fill:transparent}.dot[role]{cursor:pointer}.dot.dim{opacity:.4}.dot[role]:hover .ring{stroke-width:4}
+.dot:focus-visible{outline:none}.dot:focus-visible .ring{stroke:var(--ink);stroke-width:4}
+/* The list of changes */
+.only{margin:.5rem 0}
+.changes{margin-top:1.5rem}
+.changes header{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .6rem;padding-bottom:.5rem;border-bottom:1px solid var(--line)}
+.changes h3{font-size:1.1875rem}.changes .mark{margin:0}.changes header small{margin-left:auto}
+.changes ul,.log ul,.resources,.resources ul,.effects ul{list-style:none;margin:0;padding:0}
+.changes li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) minmax(0,11rem);gap:.25rem 1.5rem;padding-block:.65rem;border-bottom:1px solid var(--line)}
+.changes p{margin:0}.changes code,.log li{overflow-wrap:anywhere}
+.prop,.now{font-weight:600}.now{color:var(--ink)}
+.why{color:var(--soft);line-height:1.5}.why p+p{margin-top:.35rem}.step{display:block;color:var(--ink)}
+.src{font-size:.875rem}.src span{display:block}
+.changes .fresh{padding-top:.65rem;color:var(--soft);line-height:1.8}
+.log{margin-top:1rem;border:0}.log ul{margin-top:.5rem}
+.log li{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:.75rem;padding-block:.3rem;color:var(--soft)}
+/* Every release, one column each */
+.releases{display:block;cursor:crosshair;touch-action:pan-y;user-select:none}
+.releases .selection{fill:var(--link);opacity:.16}.releases .cursor{fill:var(--ink);opacity:.12}.releases .grid{stroke:var(--line)}
+.column.edit{fill:var(--update)}.column.careful{fill:var(--replace)}.column.easier{fill:none;stroke:var(--update)}.column.new{fill:none;stroke:var(--soft)}
+.cut{fill:var(--paper)}
+.hint+.status{min-height:0;margin:.35rem 0 0}
+.hint{margin:.35rem 0 0;color:var(--soft);font-size:.9375rem}
+/* Every resource, one line each */
+.resources{margin-block:1rem}
+.resources>li{border-top:1px solid var(--line)}.resources details{border:0;padding:0}
+.resources summary{display:grid;grid-template-columns:1rem minmax(0,1fr) 150px minmax(9rem,auto);gap:0 .75rem;align-items:center;padding:.6rem .25rem;color:var(--ink);list-style:none}
+.resources summary::-webkit-details-marker{display:none}
+.resources summary::before{content:"+";color:var(--link);font-family:"Overpass Mono",monospace}.resources [open]>summary::before{content:"−"}
+.resources summary:hover{background:var(--land)}
+.resources summary code{overflow-wrap:anywhere}
+.numbers{display:flex;gap:1rem;justify-content:flex-end}.numbers>span{min-width:3.2rem}.numbers .none{opacity:.35}
+.inside{padding:0 .25rem 1.25rem 2rem}.inside .changes{margin-top:.75rem}
+.resources .removed summary{grid-template-columns:1rem auto minmax(0,1fr)}
+.removed ul{padding:0 0 1rem 2rem}
+.removed ul li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 1.5rem;padding-block:.25rem;overflow-wrap:anywhere}
+/* What replaces the resource. The bar sits on the three lists: their headings are its legend. */
+.share .some{fill:var(--replace);opacity:.3}
+.find{max-width:32rem;margin-bottom:1.5rem}.find input{margin-top:.4rem}.find .status{margin:.35rem 0 0;min-height:0}
+.effects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.5rem 2rem}
+.effects h3{margin-bottom:.5rem}.effects h3 span{color:var(--soft);font-weight:400}
+.effects li{padding-block:.35rem;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.effects small{display:block}.effects details{padding-block:.5rem}.effects summary{margin-bottom:.35rem}
+@media(max-width:44rem){
+  .totals{grid-template-columns:repeat(2,minmax(0,1fr))}.totals button+button{border-left:0}
+  .changes li,.removed ul li{grid-template-columns:minmax(0,1fr)}.changes header small{width:100%;margin-left:0}
+  .resources summary{grid-template-columns:1rem minmax(0,1fr) auto;row-gap:.35rem}.resources summary code{grid-column:2/-1}.resources .track-line{grid-column:2}
+  .numbers{gap:.5rem}.inside,.removed ul{padding-left:0}
   .line{grid-template-columns:1rem minmax(0,1fr)}.line .notes{grid-column:2}}

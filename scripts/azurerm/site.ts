@@ -14,12 +14,14 @@ const guides = readdirSync("data/azurerm/guides").map((f) => [versions.indexOf(f
 const data: ChangeData = { versions, resources: [] };
 const pages = resources.map((r) => {
   const all: Property[] = [];
-  const groups: Record<string, string[]> = { replace: [], conditional: [], update: [] };
+  interface Name { name: string; was?: string; until?: string }
+  const groups: Record<string, Name[]> = { replace: [], conditional: [], update: [] };
   const from = Math.max(at(r.since), 0);
   for (const [name, p] of Object.entries(r.properties)) {
     const steps: Step[] = [[Math.max(at(p.since), from), p.changes?.[0]?.from ?? p.effect, false], ...(p.changes ?? []).map((c): Step => [at(c.version), c.to, c.confirmed])];
     all.push([name, at(p.since), at(p.removed), steps]);
-    if (!p.removed) groups[p.effect]!.push(name);
+    const change = p.changes?.at(-1);
+    if (!p.removed) groups[p.effect]!.push({ name, ...(change ? { was: change.from, until: change.version } : {}) });
   }
   const log = (r.log ?? []).map((l): ResourceData[4][number] => [at(l.version), l.text, l.issue ?? 0, l.fix ? 1 : 0]);
   const guide = guides.flatMap(([v, lines]) => (lines[r.name] ?? []).map((text): ResourceData[5][number] => [v, text]));
@@ -27,6 +29,8 @@ const pages = resources.map((r) => {
   // The comparison only needs what changes; the page of a resource shows everything.
   data.resources.push(entry(all.filter(([, since, removed, steps]) => since >= 0 || removed >= 0 || steps.length > 1)));
   const total = Object.values(groups).reduce((n, g) => n + g.length, 0);
+  // What behaves differently now goes first: it is what people remember wrongly.
+  for (const g of Object.values(groups)) g.sort((a, b) => Number(!a.until) - Number(!b.until));
   let x = 0;
   return {
     name: r.name, slug: r.name.slice(8), since: r.since, removed: r.removed, importId: r.importId, total,

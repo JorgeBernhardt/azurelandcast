@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { adviseResource, headline, readGuideLine, stopsOf, type Advice } from "./advice";
+import { adviseResource, headline, perRelease, readGuideLine, stopsOf, type Advice } from "./advice";
 import { annotate, sampleCode } from "./code";
 import type { ChangeData, ResourceData } from "./logic";
 
@@ -75,4 +75,16 @@ describe("stopsOf", () => {
     expect(stops.map((s) => [s.version, s.advice.map((a) => a.path)])).toEqual([[1, ["d", "c", "b"]], [5, ["a"]]]);
   });
   it("has no stops when nothing changes", () => expect(stopsOf([])).toEqual([]));
+});
+
+it("counts what each release changes, against the one before it", () => {
+  const data: ChangeData = { versions: ["1.0.0", "1.1.0", "2.0.0"], resources: [CLUSTER] };
+  const sum = perRelease(data);
+  for (const v of [1, 2]) {
+    const advice = adviseResource(data, CLUSTER, v - 1, v);
+    expect(sum.edit[v]).toBe(new Set(advice.filter((a) => a.group === "edit").map((a) => a.path)).size);
+  }
+  expect(sum.careful[1]).toBe(1);
+  expect(sum.edit[2]).toBeGreaterThan(0);
+  expect(Object.values(sum).map((row) => row[0])).toEqual([0, 0, 0, 0]);
 });
