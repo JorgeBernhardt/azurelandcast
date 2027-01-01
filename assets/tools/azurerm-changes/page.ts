@@ -22,7 +22,7 @@ if (importer) importer.replaceChildren(importView(document.querySelector("h1")!.
 
 const data = JSON.parse(document.getElementById("data")!.textContent!) as ChangeData;
 const resource = data.resources[0]!;
-const views: View[] = ["advice", "code", "versions", "bars", "map"];
+const views: View[] = ["advice", "code", "versions", "bars", "route"];
 let view = savedView(views);
 let code = savedCode();
 const output = el("div", { className: "output" });

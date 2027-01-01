@@ -12,7 +12,7 @@ related_tools: [resource-id-explorer]
 - **What to do:** the changes grouped by action. Start here if you are not sure.
 - **In my code:** your own Terraform code, with a note next to each line that changes.
 - **Bars:** each property over time, in color.
-- **By version** and **Map:** on the page of each resource.
+- **By version** and **Route:** on the page of each resource. The route only stops at the versions where something changes.
 
 Your choice is remembered in this browser.
 

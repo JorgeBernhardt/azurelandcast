@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { adviseResource, headline, readGuideLine } from "./advice";
+import { adviseResource, headline, readGuideLine, stopsOf, type Advice } from "./advice";
 import { annotate, sampleCode } from "./code";
 import type { ChangeData, ResourceData } from "./logic";
 
@@ -66,4 +66,13 @@ describe("annotate", () => {
     const marked = annotate(sampleCode("cluster", advice), () => advice).flatMap((l) => l.notes.map((n) => n.path));
     expect(marked.sort()).toEqual(["access_enabled", "issuer", "plugin", "pool.kubelet.max_line", "profile", "queue"]);
   });
+});
+
+describe("stopsOf", () => {
+  const note = (version: number, group: Advice["group"], path: string): Advice => ({ version, group, path, use: [], text: "", source: "docs" });
+  it("stops once per version, in order, with the work first", () => {
+    const stops = stopsOf([note(5, "new", "a"), note(1, "new", "b"), note(1, "careful", "c"), note(1, "edit", "d")]);
+    expect(stops.map((s) => [s.version, s.advice.map((a) => a.path)])).toEqual([[1, ["d", "c", "b"]], [5, ["a"]]]);
+  });
+  it("has no stops when nothing changes", () => expect(stopsOf([])).toEqual([]));
 });
