@@ -1,6 +1,7 @@
 /** Prepares data/azurerm for the website: the comparison data and one entry per resource page. */
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { parseResourceId } from "../../assets/tools/resource-id-explorer/logic.ts";
+import { GROUPS, perRelease } from "../../assets/tools/azurerm-changes/advice.ts";
 import type { ChangeData, Property, ResourceData, Step } from "../../assets/tools/azurerm-changes/logic.ts";
 import type { Resource, Summary } from "./history.ts";
 
@@ -44,10 +45,11 @@ const pages = resources.map((r) => {
 // IDs like "scope|name" have no Azure type of their own.
 const typeOf = (id = "") => { if (id.includes("|")) return ""; try { return parseResourceId(id).type; } catch { return ""; } };
 const search = JSON.stringify(resources.map((r) => [r.name.slice(8), typeOf(r.importId), r.removed ?? ""].join(" ")));
-/** The last releases, for the arrivals board of the home page. */
+/** The last releases, for the arrivals board of the home page. The changes are counted like in the comparison it opens. */
+const counts = perRelease(data);
 const arrivals = versions.slice(-5).toReversed().map((version) => {
   const s = read(`data/azurerm/versions/${version}.json`) as Summary;
-  return { version, previous: versions[at(version) - 1], date: dates[version], resources: s.newResources.length, changes: s.added.length + s.removed.length + s.changed.length };
+  return { version, previous: versions[at(version) - 1], date: dates[version], resources: s.newResources.length, changes: GROUPS.reduce((n, g) => n + counts[g][at(version)]!, 0) };
 });
 mkdirSync("assets/azurerm", { recursive: true });
 writeFileSync("assets/azurerm/changes.json", JSON.stringify(data));

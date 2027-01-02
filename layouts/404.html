@@ -1,5 +1,6 @@
 {{ define "main" }}
 <p class="cancelled">{{ partial "flaps.html" "Cancelled" }}</p>
 <h1>This page didn’t land</h1>
-<p>There is nothing at this address; it may have changed. Look for the tool in the <a href="/tools/">catalog</a>.</p>
+<p class="lead">There is nothing at this address; it may have changed. Choose a resource, or go to the <a href="/tools/">tools</a>.</p>
+{{ partial "chooser.html" . }}
 {{ end }}

@@ -21,6 +21,8 @@ header.site .wrap{display:flex;justify-content:space-between;align-items:center;
 header.site:has(+.hero){border:0}
 .hero{overflow-x:clip;background:url(/landscape.svg) 60% 100%/cover no-repeat,var(--stars) 60% 100%/cover no-repeat,linear-gradient(var(--sky-top),var(--sky-low))}
 .hero .wrap{display:flex;justify-content:space-between;align-items:center;gap:2rem;padding-block:2.5rem clamp(13rem,21vw,24rem)}
+/* On narrow screens the hero is tall: the land keeps its height, so it never climbs under the text. */
+@media(max-width:75rem){.hero{background-size:auto 27rem,cover,auto}}
 .plane{flex:none;width:clamp(8rem,22vw,15rem);height:auto}
 .hero h1 span{display:block}
 .hero h1{font-size:clamp(2.25rem,5.5vw,4rem)}
@@ -147,6 +149,9 @@ input[type=checkbox]{accent-color:var(--link);width:1.1rem;height:1.1rem;vertica
 button{font-size:1rem;font-weight:700;padding:.55rem 1rem;border:0;border-radius:3px;background:var(--blue);color:#fff;cursor:pointer}
 button.quiet{background:none;color:var(--link);padding:.35rem .25rem;text-decoration:underline;text-underline-offset:.2em}
 #tool{margin-top:2rem}
+/* Until the tool is drawn it keeps its place, so the text under it does not jump. */
+@media(scripting:enabled){#tool:has(>noscript){min-height:100vh}.chooser[hidden]{display:grid;visibility:hidden}
+  .gates:not(:has([aria-current]))~.gate:not(#upgrade){display:none}}
 .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1.5rem}
 .bar.options{justify-content:flex-start;align-items:center;margin-block:1rem}
 details{padding-block:.75rem;border-block:1px solid var(--line)}
@@ -216,8 +221,14 @@ small{color:var(--soft);font-size:.875rem}
 .back{margin:0 0 .5rem}
 h1.resource{font-size:clamp(1.5rem,4.2vw,2.75rem);overflow-wrap:anywhere}
 .share{display:block;width:100%;height:2.5rem;margin-block:1rem 1.5rem}
-.names{list-style:none;padding:0;margin-bottom:0;columns:18rem;column-gap:2rem;margin-top:2rem}
-.names li{overflow-wrap:anywhere;padding-block:.15rem}
+/* The whole list, by letter. The letters stay at hand while the list goes by. */
+.letters{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;margin:2rem -.5rem 0;padding-block:.35rem;background:var(--paper);border-bottom:1px solid var(--line)}
+.letters a{display:grid;place-items:center;min-width:2rem;min-height:2.25rem;font-weight:700;text-decoration:none}
+.letters a:hover{text-decoration:underline}
+.letter{scroll-margin-top:4rem}.letter h2{margin-top:2rem}
+.names{list-style:none;padding:0;margin:.75rem 0 0;columns:18rem;column-gap:2rem}
+.names li{overflow-wrap:anywhere;break-inside:avoid}.names a{display:inline-block;padding-block:.2rem}
+@media(max-width:44rem){.names a{padding-block:.4rem}.letter{scroll-margin-top:6.5rem}}
 /* What to do. Full: change your code. Half: be careful. Hollow: nothing to do. The same marks in every drawing. */
 .mark{display:inline-block;width:.95em;height:.95em;margin-right:.45em;vertical-align:-.1em;border-radius:50%;border:2px solid var(--soft)}
 .mark.edit{background:var(--update);border-color:var(--update)}

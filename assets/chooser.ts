@@ -43,5 +43,7 @@ form.onkeydown = (e) => {
 };
 document.addEventListener("click", (e) => { if (!form.contains(e.target as Node)) list.hidden = true; });
 input.onfocus = () => { if (input.value.trim()) draw(); };
+// The examples open with the versions the reader already chose, like the search.
+for (const a of document.querySelectorAll<HTMLAnchorElement>(".examples a[href^='/azurerm/']")) a.onclick = () => { a.hash = carried(location.hash); };
 form.hidden = false;
 if (input.value) draw(); // the browser may bring the text back

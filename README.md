@@ -6,7 +6,8 @@ Every tool belongs to one moment of that work: import, write, upgrade or destroy
 about Azure or only about Terraform, it does not belong here.
 
 Everything starts by choosing a resource: the search (`chooser.html`, `assets/chooser.ts`) opens
-`/azurerm/<name>/`, where each moment is a gate. The tools in `/tools/` are for many resources at once.
+`/azurerm/<name>/`, where each moment is a gate. Names that people use and azurerm does not ("load balancer", "waf") go in
+`KNOWN_AS`, in `assets/lib/search.ts`. The tools in `/tools/` are for many resources at once.
 
 ## Development
 
