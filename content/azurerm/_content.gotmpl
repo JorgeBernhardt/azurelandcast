@@ -3,6 +3,6 @@
   {{ $.AddPage (dict
     "path" .slug
     "title" .name
-    "params" (dict "description" (printf "Which %s properties replace the resource when you change them, and how that changed between azurerm versions." .name))
+    "params" (dict "letter" (upper (substr .slug 0 1)) "description" (printf "Which %s properties replace the resource when you change them, and how that changed between azurerm versions." .name))
   ) }}
 {{ end }}

@@ -14,7 +14,9 @@ const counts = perRelease(data);
 let view = savedView();
 let text = savedCode();
 let limit = PAGE;
-const shown = new Set<Group>(["edit", "careful"]);
+const WORK: Group[] = ["edit", "careful"];
+let shown = new Set<Group>(WORK);
+let chosen = false; // Until the reader chooses, we show what needs work, or the rest when nothing does.
 const open = new Set<string>();
 const range = rangePicker(versions, () => { limit = PAGE; render(); });
 
@@ -99,6 +101,12 @@ function row(f: Found): HTMLElement {
   fill();
   return el("li", {}, details);
 }
+/** New resources have nothing to compare: only their names. */
+function addedRow(names: string[]): HTMLElement[] {
+  if (!names.length) return [];
+  return [el("li", { className: "removed" }, el("details", { open: names.length <= 5 }, el("summary", {}, el("b", {}, `${names.length} new ${names.length === 1 ? "resource" : "resources"}`), el("small", {}, "in the provider")),
+    el("ul", {}, ...names.map((name) => el("li", {}, link(name))))))];
+}
 /** Removed resources are a different kind of work: they go together. */
 function removedRow(gone: Found[], unfolded: boolean): HTMLElement[] {
   if (!gone.length) return [];
@@ -112,10 +120,13 @@ function render(): void {
   const all: Found[] = data.resources.filter(([name]) => filter.test(name))
     .map((resource) => ({ resource, advice: adviseResource(data, resource, range.from, range.to), gone: exists(resource[1], resource[2], range.from) && !exists(resource[1], resource[2], range.to) }))
     .filter((f) => f.advice.length);
+  const work = all.some((f) => WORK.some((g) => count(f, g)));
+  const added = data.resources.filter(([name, since, removed]) => filter.test(name) && !exists(since, removed, range.from) && exists(since, removed, range.to)).map(([name]) => name);
+  if (!chosen) shown = new Set<Group>(work || (!all.length && !added.length) ? WORK : ["easier", "new"]);
   totals.replaceChildren(...GROUPS.map((g) => {
     const b = el("button", { type: "button", className: g }, el("b", {}, String(all.reduce((n, f) => n + count(f, g), 0))), el("span", {}, mark(g), GROUP[g].title));
     b.setAttribute("aria-pressed", String(shown.has(g)));
-    b.onclick = () => { if (!shown.delete(g)) shown.add(g); limit = PAGE; render(); totals.querySelector<HTMLElement>(`.${g}`)!.focus(); };
+    b.onclick = () => { chosen = true; if (!shown.delete(g)) shown.add(g); limit = PAGE; render(); totals.querySelector<HTMLElement>(`.${g}`)!.focus(); };
     return b;
   }));
   drawReleases();
@@ -123,7 +134,7 @@ function render(): void {
   found.textContent = filter.code ? "Showing only the resources in your code." : unknown ? "No azurerm resources found in this text." : "";
   paste.rows = view === "code" || text.includes("\n") ? 6 : 1;
   const visible = all.map((f) => ({ ...f, advice: f.advice.filter((a) => shown.has(a.group)) })).filter((f) => f.advice.length)
-    .sort((a, b) => count(b, "edit") - count(a, "edit") || count(b, "careful") - count(a, "careful") || a.resource[0].localeCompare(b.resource[0]));
+    .sort((a, b) => count(b, "edit") - count(a, "edit") || count(b, "careful") - count(a, "careful") || count(b, "easier") - count(a, "easier") || a.resource[0].localeCompare(b.resource[0]));
   more.hidden = true;
   if (view === "code") {
     const own = /resource\s+"azurerm_/.test(text);
@@ -134,8 +145,10 @@ function render(): void {
   }
   const gone = visible.filter((f) => f.gone);
   const moved = visible.filter((f) => !f.gone);
-  heading.textContent = `${moved.length} ${moved.length === 1 ? "resource" : "resources"} to review${gone.length ? `, and ${gone.length} removed` : ""}`;
-  results.replaceChildren(visible.length ? el("ul", { className: "resources" }, ...removedRow(gone, gone.length <= 3), ...moved.slice(0, limit).map(row))
+  const fresh = shown.has("new") ? added : [];
+  heading.textContent = !work && (all.length || added.length) ? "Nothing to change in your code"
+    : `${moved.length} ${moved.length === 1 ? "resource" : "resources"} to review${gone.length ? `, and ${gone.length} removed` : ""}`;
+  results.replaceChildren(visible.length || fresh.length ? el("ul", { className: "resources" }, ...removedRow(gone, gone.length <= 3), ...addedRow(fresh), ...moved.slice(0, limit).map(row))
     : el("p", {}, range.from === range.to ? "Choose two different versions." : "Nothing to review with these filters."));
   more.hidden = moved.length <= limit;
   more.textContent = `Show all ${moved.length}`;

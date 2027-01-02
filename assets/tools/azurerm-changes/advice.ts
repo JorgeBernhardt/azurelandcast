@@ -1,5 +1,5 @@
 /** Turns the differences between two versions into what the reader has to do about them. */
-import { compare, touched, type ChangeData, type Effect, type Move, type ResourceData } from "./logic";
+import { compare, touched, type ChangeData, type Effect, type Move, type ResourceData } from "./logic.ts";
 
 export type Group = "edit" | "careful" | "easier" | "new";
 /** From what needs work to what does not. */

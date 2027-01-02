@@ -18,4 +18,16 @@ export function carried(hash: string): string {
   for (const name of [...params.keys()]) if (!CARRIED.includes(name)) params.delete(name);
   return params.size ? `#${params}` : "";
 }
-export const keep = (choices: Record<string, string | undefined>) => history.replaceState(null, "", withChoices(location.hash, choices) || location.pathname);
+/** What the page shows now. After going back, the address of that moment may be older than the other choices. */
+let current: string | undefined;
+// Each load has its own mark: what an earlier load left in the history has to be read again.
+const mark = { load: Math.random() };
+function write(hash: string, add: boolean): void {
+  current = hash;
+  history[add ? "pushState" : "replaceState"](mark, "", hash || location.pathname);
+}
+/** `step` adds an entry to the history, so the Back button returns to the choice before it. */
+export const keep = (choices: Record<string, string | undefined>, step = false) => write(withChoices(current ?? location.hash, choices), step);
+/** Marks the address the page opened with. An address without the mark was typed or pasted. */
+export const claim = () => history.replaceState(mark, "");
+export const isOurs = () => (history.state as { load?: number } | null)?.load === mark.load;

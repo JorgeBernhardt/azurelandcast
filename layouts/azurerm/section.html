@@ -1,7 +1,13 @@
 {{ define "main" }}
+{{ $letters := .RegularPages.ByTitle.GroupByParam "letter" }}
 <h1>{{ .Title }}</h1>
 <p class="lead">{{ .Description }}</p>
 {{ partial "chooser.html" . }}
 <p>Upgrading the provider? <a href="/tools/azurerm-changes/">Compare two versions</a> for all of them.</p>
-<ul class="names">{{ range .RegularPages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+<nav class="letters" aria-label="Resources by letter">{{ range $letters }}<a href="#{{ .Key }}">{{ .Key }}</a>{{ end }}</nav>
+{{- /* The azurerm_ that every name starts with is left out, and long names break after an underscore. */ -}}
+{{ range $letters }}
+<section class="letter" id="{{ .Key }}"><h2>{{ .Key }}</h2>
+<ul class="names">{{ range .Pages }}<li><a href="{{ .RelPermalink }}">{{ replace (strings.TrimPrefix "azurerm_" .Title) "_" "_<wbr>" | safeHTML }}</a></li>{{ end }}</ul></section>
+{{ end }}
 {{ end }}

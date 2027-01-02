@@ -1,6 +1,6 @@
 ---
 title: Tools
-description: One tool for each moment of managing Azure with Terraform.
+description: Import what already exists in Azure, and see what an azurerm upgrade changes.
 stages:
   - id: import
     title: Import

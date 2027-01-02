@@ -1,10 +1,15 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { expect, it } from "vitest";
+import { KNOWN_AS } from "../../assets/lib/search.ts";
 import types from "../../assets/tools/resource-id-explorer/types.json" with { type: "json" };
 
 it("every resource the Resource ID Explorer links to has a page", () => {
   const linked = Object.values(types as Record<string, string[]>).flat();
   expect(linked.filter((name) => !existsSync(`data/azurerm/resources/${name}.json`))).toEqual([]);
+});
+
+it("every other name of the search points to a resource", () => {
+  expect(Object.values(KNOWN_AS).flat().filter((name) => !existsSync(`data/azurerm/resources/azurerm_${name}.json`))).toEqual([]);
 });
 
 it("every tool has its page, so a build never publishes the site without it", () => {

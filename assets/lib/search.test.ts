@@ -20,4 +20,20 @@ it("puts a resource before its parts", () => {
   const list: Entry[] = [["storage_blob", "", ""], ["storage_queue", `${S}/queueServices/queues`, ""], ["storage_account", S, ""]];
   expect(search(list, "storage", () => "")[0]![0]).toBe("storage_account");
 });
+it("finds what azurerm calls by another name", () => {
+  const list: Entry[] = [["application_load_balancer", "", ""], ["lb", "", ""], ["data_factory_linked_service_sql_server", "", ""], ["mssql_server", "", ""], ["iotcentral_application", "", ""], ["web_app_active_slot", "", ""], ["linux_web_app", "", ""], ["app_service", "", "5.0.0"]];
+  const first = (text: string) => search(list, text, () => "")[0]?.[0];
+  expect(first("load balancer")).toBe("lb");
+  expect(first("load bal")).toBe("lb");
+  expect(first("sql server")).toBe("mssql_server");
+  expect(first("web app")).toBe("linux_web_app");
+  expect(first("app service")).toBe("linux_web_app");
+  expect(first("azurerm_app_service")).toBe("app_service");
+  expect(first("entra")).toBeUndefined();
+});
+it("does not need the spaces", () => {
+  expect(names("keyvault")[0]).toBe("key_vault");
+  const list: Entry[] = [["stream_analytics_output_eventhub", "", ""], ["eventhub_namespace", "", ""], ["eventhub", "", ""]];
+  for (const text of ["event hub", "event hu", "eventhub"]) expect(search(list, text, () => "")[0]![0]).toBe("eventhub");
+});
 it("finds nothing in an empty search", () => expect(names("  ")).toEqual([]));

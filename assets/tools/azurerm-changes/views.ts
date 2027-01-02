@@ -1,5 +1,5 @@
 /** What the pages of the explorer draw. Each part returns elements; none keeps state. */
-import { carried, keep, readAddress } from "../../lib/address";
+import { carried, isOurs, keep, readAddress } from "../../lib/address";
 import { el, svg } from "../../lib/dom";
 import { countOf, GROUPS, stopsOf, worst, type Advice, type Group } from "./advice";
 import type { CodeLine } from "./code";
@@ -23,7 +23,7 @@ const key = (effect: Effect) => el("i", { className: `key ${effect}` });
 export const breaks = (text: string) => text.split(/(?<=[_.])/).flatMap((part, i) => [...(i ? [el("wbr")] : []), part]);
 export const link = (name: string) => el("a", { href: `/azurerm/${name}/${carried(location.hash)}` }, ...breaks(`azurerm_${name}`));
 /** `code` in backticks becomes <code>; the rest stays as text. */
-const prose = (text: string) => text.split(/`([^`]+)`/).map((part, i, all) => (i % 2 ? el("code", {}, ...breaks(part)) : i < all.length - 1 && /[a-z]$/i.test(part) ? `${part} ` : part));
+const prose = (text: string, links: string[] = []) => text.split(/`([^`]+)`/).map((part, i, all) => (i % 2 ? el("code", {}, ...(links.includes(part) && part.startsWith("azurerm_") ? [link(part.slice(8))] : breaks(part))) : i < all.length - 1 && /[a-z]$/i.test(part) ? `${part} ` : part));
 const parentOf = (path: string) => path.slice(0, path.lastIndexOf(".") + 1);
 const sentence = (text: string) => { const t = text.charAt(0).toUpperCase() + text.slice(1); return /[.!?]$/.test(t) ? t : `${t}.`; };
 /** When the note already says "a → b", the long sentence of the guide adds nothing. */
@@ -94,7 +94,7 @@ function what(a: Advice): (Node | string)[] {
   const name = (u: string) => (parent && u.startsWith(parent) ? u.slice(parent.length) : u);
   if (a.use.length) {
     const lead = a.source === "docs" ? "It looks like it is now" : a.renamed ? "Renamed to" : a.use[0]!.startsWith("azurerm_") ? "Moved to" : "Use";
-    return [`${lead} `, ...a.use.flatMap((u, i) => [...(i ? [" or "] : []), el("code", { className: "now" }, ...breaks(name(u)))]), ...(a.source === "docs" || short(a) ? [] : [el("br"), ...prose(sentence(a.text))])];
+    return [`${lead} `, ...a.use.flatMap((u, i) => [...(i ? [" or "] : []), u.startsWith("azurerm_") ? el("code", { className: "now" }, link(u.slice(8))) : el("code", { className: "now" }, ...breaks(name(u)))]), ...(a.source === "docs" || short(a) ? [] : [el("br"), ...prose(sentence(a.text))])];
   }
   const step = a.to && a.group !== "new" ? [el("span", { className: "step" }, ...(a.from ? [key(a.from), EFFECT[a.from], " → "] : []), key(a.to), EFFECT[a.to])] : [];
   return [...step, ...prose(sentence(a.text))];
@@ -135,7 +135,7 @@ export function codeView(lines: CodeLine[], versions: string[]): HTMLElement {
   for (const line of lines) {
     const row = el("div", { className: `line ${line.state}${line.notes.length ? ` ${line.notes[0]!.group}` : ""}` },
       el("span", { className: "sign" }, line.state === "old" ? "−" : line.state === "new" ? "+" : ""), el("code", {}, line.text || " "));
-    if (line.notes.length) row.append(el("div", { className: "notes" }, ...line.notes.map((a) => el("p", {}, el("b", {}, a.whenMissing === "required" ? `Add ${a.path}` : a.whenMissing === "default" ? `You do not set ${a.path}` : GROUP[a.group].title), el("br"), ...prose(sentence(a.use.length && short(a) ? `${a.renamed ? "Renamed to" : "Removed: use"} ${a.use.map((u) => `\`${parentOf(a.path) && u.startsWith(parentOf(a.path)) ? u.slice(parentOf(a.path).length) : u}\``).join(" or ")}` : a.text)), " ", source(a, versions)))));
+    if (line.notes.length) row.append(el("div", { className: "notes" }, ...line.notes.map((a) => el("p", {}, el("b", {}, a.whenMissing === "required" ? `Add ${a.path}` : a.whenMissing === "default" ? `You do not set ${a.path}` : GROUP[a.group].title), el("br"), ...prose(sentence(a.use.length && short(a) ? `${a.renamed ? "Renamed to" : "Removed: use"} ${a.use.map((u) => `\`${parentOf(a.path) && u.startsWith(parentOf(a.path)) ? u.slice(parentOf(a.path).length) : u}\``).join(" or ")}` : a.text), a.use), " ", source(a, versions)))));
     body.append(row);
   }
   return body;
@@ -192,7 +192,7 @@ export function rangePicker(versions: string[], changed: () => void, passenger =
     changed();
   }
   // Another comparison pasted over this one: only the part after # changes, so the browser does not load it.
-  addEventListener("hashchange", () => { if (["from", "to", "view", "id"].some((name) => readAddress(location.hash).has(name))) location.reload(); });
+  addEventListener("hashchange", () => { if (!isOurs() && ["from", "to", "view", "id"].some((name) => readAddress(location.hash).has(name))) location.reload(); });
   a.onchange = b.onchange = () => set(Number(a.value), Number(b.value));
   set(pick("from", versions.findLastIndex((v) => Number(v.split(".")[0]) < major)), pick("to", last), true);
   return range;

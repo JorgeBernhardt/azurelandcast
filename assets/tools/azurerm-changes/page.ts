@@ -1,5 +1,5 @@
 /** The page of one resource. */
-import { carried, keep, readAddress } from "../../lib/address";
+import { carried, claim, isOurs, keep, readAddress } from "../../lib/address";
 import { el } from "../../lib/dom";
 import { adviseResource, headline } from "./advice";
 import { annotate, sampleCode } from "./code";
@@ -16,9 +16,13 @@ function go(id: string): void {
   links.forEach((a) => (a.hash === `#${id}` ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current")));
 }
 const fromHash = () => gates.find((g) => g.id === readAddress(location.hash).get("gate"))?.id;
-links.forEach((a) => (a.onclick = (e) => { e.preventDefault(); keep({ gate: a.hash.slice(1) }); go(a.hash.slice(1)); }));
-addEventListener("hashchange", () => { const id = fromHash(); if (id) go(id); });
-go(fromHash() ?? (start.has("id") ? "import" : "upgrade"));
+links.forEach((a) => (a.onclick = (e) => { e.preventDefault(); const id = a.hash.slice(1); if (a.hasAttribute("aria-current")) return; keep({ gate: id }, true); go(id); }));
+const first = start.has("id") ? "import" : "upgrade";
+addEventListener("hashchange", () => go(fromHash() ?? first));
+// Back and Forward move between destinations. The versions stay as they are on the page.
+addEventListener("popstate", () => { if (!isOurs()) return; const gate = fromHash(); keep({ gate }); go(gate ?? first); });
+claim();
+go(fromHash() ?? first);
 
 const importer = document.getElementById("importer");
 if (importer) importer.replaceChildren(importView(document.querySelector("h1")!.textContent!.trim(), importer.dataset.example!, start.get("id") ?? ""));
@@ -55,6 +59,7 @@ let view = savedView();
 let code = savedCode();
 let chosen: number | undefined;
 const everyone = document.querySelector<HTMLAnchorElement>("#upgrade a[href='/tools/azurerm-changes/']")!;
+const back = document.querySelector<HTMLAnchorElement>(".back a")!;
 const title = el("h2");
 const drawing = el("div", { className: "drawing" });
 const output = el("div", { className: "output" });
@@ -74,7 +79,7 @@ function choose(v: number): void {
 }
 function drawLine(): void { drawing.replaceChildren(line(advice(), versions, { from: range.from, to: range.to, width: Math.max(280, drawing.clientWidth), chosen, choose })); }
 function draw(): void {
-  everyone.hash = carried(location.hash);
+  everyone.hash = back.hash = carried(location.hash);
   const all = advice();
   title.textContent = headline(all);
   drawLine();
